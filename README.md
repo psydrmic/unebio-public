@@ -138,7 +138,7 @@ Ouvrez le dossier `android/` dans Android Studio. L’application utilise par d�
 
 ## Auteur
 
-**Michaël Bégin**, fondateur d’[unebio.com](https://unebio.com).
+fondateur d’[unebio.com](https://unebio.com).
 
 ## Licence
 
