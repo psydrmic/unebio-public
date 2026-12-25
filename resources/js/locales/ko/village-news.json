@@ -1,0 +1,24 @@
+{
+    "title": "마을 소식",
+    "description": "마을 소식을 통해 이웃들에게 우리 동네에서 있었던 일들을 알려주세요. 움푹 팬 도로를 발견했거나, 동네에 불편한 일이 생겼거나, 마을을 활기차게 만들 만한 이야기가 있다면요. 소통해봐요!",
+    "publishFor": "{{city}}에 게시하기",
+    "searchPlaceholder": "살펴볼 도시나 마을 찾기...",
+    "noCity": {
+        "text": "내 Bio 페이지에 도시를 추가하면 우리 마을에 소식을 게시할 수 있어요.",
+        "editProfile": "내 프로필 수정"
+    },
+    "empty": "아직 게시된 소식이 없습니다. 첫 번째로 게시해보세요!",
+    "newsCount_one": "소식 {{count}}개",
+    "newsCount_other": "소식 {{count}}개",
+    "cityView": {
+        "pageTitle": "{{city}} 소식",
+        "newsCount_one": "소식 {{count}}개",
+        "newsCount_other": "소식 {{count}}개",
+        "contentPlaceholder": "{{city}}에 무슨 새로운 일이 있나요?",
+        "addImage": "이미지 추가",
+        "previewAlt": "미리보기",
+        "publish": "게시",
+        "empty": "아직 {{city}}에 게시된 소식이 없습니다. 첫 번째로 게시해보세요!",
+        "seoDescription": "UneBio에서 만나는 {{city}}의 소식, 이벤트, 지역 이야기."
+    }
+}

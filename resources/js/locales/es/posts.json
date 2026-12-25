@@ -1,0 +1,41 @@
+{
+    "title": "Feed de noticias",
+    "sort": {
+        "recent": "Reciente",
+        "trending": "Tendencia"
+    },
+    "form": {
+        "placeholder": "¿Qué hay de nuevo?",
+        "preview": "Vista previa",
+        "publish": "Publicar",
+        "chooseImage": "Agregar una imagen",
+        "noImageSelected": "Ninguna imagen seleccionada",
+        "poll": {
+            "toggle": "Encuesta",
+            "questionPlaceholder": "Haz tu pregunta...",
+            "optionPlaceholder": "Opción {{number}}",
+            "addOption": "Agregar una opción",
+            "remove": "Quitar esta opción"
+        }
+    },
+    "skipped_one": "{{count}} publicación no se pudo mostrar correctamente y fue omitida.",
+    "skipped_other": "{{count}} publicaciones no se pudieron mostrar correctamente y fueron omitidas.",
+    "empty": "Ninguna publicación por el momento.",
+    "item": {
+        "reactions": {
+            "like": "Me gusta",
+            "dislike": "No me gusta",
+            "share": "Lo comparto en mi bio",
+            "notInterested": "No tengo ningún interés en esta publicación"
+        },
+        "replyToMessage": "Responder a este mensaje",
+        "replyPlaceholder": "Responder a {{name}}...",
+        "commentPlaceholder": "Escribir un comentario...",
+        "postImageAlt": "Imagen de la publicación",
+        "postImageFullscreenAlt": "Imagen de la publicación en pantalla completa",
+        "poll": {
+            "totalVotes_one": "{{count}} voto",
+            "totalVotes_other": "{{count}} votos"
+        }
+    }
+}

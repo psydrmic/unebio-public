@@ -1,0 +1,46 @@
+{
+    "title": "Conversații",
+    "subtitle": "Schimburile tale private cu ceilalți membri.",
+    "tabs": {
+        "active": "Active ({{count}})",
+        "undesirable": "Nedorite ({{count}})"
+    },
+    "empty": {
+        "active": "Nu ai încă nicio conversație activă. Scrie cuiva din Panoul de control sau din Găsește relații.",
+        "undesirable": "Nicio conversație pusă deoparte."
+    },
+    "defaultUser": "Utilizator",
+    "singleBadge": "Celibatar(ă)",
+    "mine": "Tu: ",
+    "viewProfile": {
+        "title": "Vezi profilul",
+        "label": "Vezi bio"
+    },
+    "toggle": {
+        "titleWhenActive": "Marchează ca nedorită",
+        "titleWhenUndesirable": "Readu la activ",
+        "forget": "Uită această persoană",
+        "restore": "Readu la activ"
+    },
+    "show": {
+        "headTitle": "Conversație cu {{name}}",
+        "headTitleFallback": "Conversație",
+        "defaultUser": "Utilizator",
+        "someone": "Această persoană",
+        "changeBackground": "Fotografie de fundal",
+        "changeBackgroundTitle": "Schimbă fotografia de fundal",
+        "markUndesirable": "Marchează nedorită",
+        "restore": "Readu la activ",
+        "emptyMessages": "Niciun mesaj deocamdată. Spune bună ziua!",
+        "typingLabel": "scrie:",
+        "messagePlaceholder": "Scrie un mesaj...",
+        "quickReplies": [
+            "Nu sunt disponibil(ă) 5-10 minute",
+            "Îți răspund mai târziu",
+            "Mulțumesc mult!!!",
+            "La revedere și seară bună, nu renunța! Pa",
+            "Îți mulțumesc"
+        ],
+        "quickRepliesLabel": "Răspunsuri rapide"
+    }
+}

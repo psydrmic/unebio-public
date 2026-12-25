@@ -1,0 +1,46 @@
+{
+    "title": "Konuşmalar",
+    "subtitle": "Diğer üyelerle özel yazışmaların.",
+    "tabs": {
+        "active": "Aktif ({{count}})",
+        "undesirable": "İstenmeyen ({{count}})"
+    },
+    "empty": {
+        "active": "Henüz aktif bir konuşman yok. Panelden veya İlişki Bul bölümünden birine yaz.",
+        "undesirable": "Kenara ayrılmış konuşma yok."
+    },
+    "defaultUser": "Kullanıcı",
+    "singleBadge": "Bekar",
+    "mine": "Sen: ",
+    "viewProfile": {
+        "title": "Profili gör",
+        "label": "Profili gör"
+    },
+    "toggle": {
+        "titleWhenActive": "İstenmeyen olarak işaretle",
+        "titleWhenUndesirable": "Yeniden aktif yap",
+        "forget": "Bu kişiyi unut",
+        "restore": "Yeniden aktif yap"
+    },
+    "show": {
+        "headTitle": "{{name}} ile konuşma",
+        "headTitleFallback": "Konuşma",
+        "defaultUser": "Kullanıcı",
+        "someone": "Bu kişi",
+        "changeBackground": "Arka plan fotoğrafı",
+        "changeBackgroundTitle": "Arka plan fotoğrafını değiştir",
+        "markUndesirable": "İstenmeyen olarak işaretle",
+        "restore": "Yeniden aktif yap",
+        "emptyMessages": "Henüz mesaj yok. Merhaba de!",
+        "typingLabel": "yazıyor:",
+        "messagePlaceholder": "Bir mesaj yaz...",
+        "quickReplies": [
+            "5-10 dakika müsait değilim",
+            "Sana daha sonra cevap vereceğim",
+            "Çok teşekkürler!!!",
+            "Hoşça kal, iyi akşamlar, pes etme! Bay bay",
+            "Teşekkür ederim"
+        ],
+        "quickRepliesLabel": "Hızlı yanıtlar"
+    }
+}

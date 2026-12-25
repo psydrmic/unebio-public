@@ -1,0 +1,17 @@
+{
+    "title": "Thành viên độc thân",
+    "subtitle": "Thành phố của bạn trước, và tối đa {{count}} thành phố khác theo lựa chọn của bạn.",
+    "maxCitiesReached": "Đã đạt số lượng thành phố tối đa",
+    "addCityPlaceholder": "Thêm một thành phố khác...",
+    "memberCount_one": "{{count}} thành viên",
+    "memberCount_other": "{{count}} thành viên",
+    "removeCity": "Xóa {{city}}",
+    "noCity": {
+        "text": "Thêm thành phố của bạn trên trang hồ sơ để xem những người độc thân gần bạn trước tiên.",
+        "editProfile": "Chỉnh sửa hồ sơ của tôi"
+    },
+    "yourCity": "Thành phố của bạn",
+    "emptyCity": "Hiện chưa có thành viên độc thân nào ở {{city}}.",
+    "loadMore": "Xem thêm",
+    "write": "Nhắn tin"
+}

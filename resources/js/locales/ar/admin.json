@@ -1,0 +1,137 @@
+{
+    "nav": {
+        "dashboard": "لوحة التحكم",
+        "users": "المستخدمون",
+        "posts": "المنشورات",
+        "comments": "التعليقات",
+        "classifiedAds": "الإعلانات المبوبة",
+        "reports": "التقارير",
+        "groups": "المجموعات",
+        "groupPosts": "منشورات المجموعات",
+        "videos": "الفيديوهات",
+        "conversations": "المحادثات"
+    },
+    "dashboard": {
+        "pageTitle": "الإدارة — لوحة التحكم",
+        "heading": "لوحة التحكم",
+        "stats": {
+            "users": "المستخدمون",
+            "suspendedUsers": "الحسابات المعلقة",
+            "newUsersLast7Days": "التسجيلات (7 أيام)",
+            "activeLast7Days": "النشطون (7 أيام)",
+            "posts": "المنشورات",
+            "comments": "التعليقات",
+            "classifiedAds": "الإعلانات المبوبة",
+            "pendingReports": "التقارير المعلقة"
+        },
+        "signupsChart": {
+            "title": "التسجيلات — آخر 14 يومًا",
+            "tooltip": "{{day}}: {{count}}"
+        }
+    },
+    "classifiedAds": {
+        "pageTitle": "الإدارة — الإعلانات المبوبة",
+        "heading": "الإعلانات المبوبة",
+        "untitled": "بدون عنوان",
+        "deletedAuthor": "الناشر محذوف",
+        "viewAuthor": "عرض الناشر",
+        "deleteConfirm": "حذف هذا الإعلان؟",
+        "empty": "لا توجد إعلانات مبوبة."
+    },
+    "comments": {
+        "pageTitle": "الإدارة — التعليقات",
+        "heading": "التعليقات",
+        "deletedAuthor": "الناشر محذوف",
+        "onPost": "على المنشور #{{id}}",
+        "viewAuthor": "عرض الناشر",
+        "deleteConfirm": "حذف هذا التعليق؟",
+        "empty": "لا توجد تعليقات."
+    },
+    "conversationsIndex": {
+        "pageTitle": "الإدارة — المحادثات",
+        "heading": "المحادثات الخاصة",
+        "disclaimer": "للاستخدام فقط للتحقيق في التقارير أو منع سوء الاستخدام — يجب احترام خصوصية الأعضاء خارج هذا السياق.",
+        "summary_one": "{{count}} رسالة · آخر نشاط {{date}}",
+        "summary_other": "{{count}} رسائل · آخر نشاط {{date}}",
+        "view": "عرض",
+        "deleteConfirm": "حذف هذه المحادثة وجميع رسائلها بشكل نهائي؟",
+        "empty": "لا توجد محادثات."
+    },
+    "conversationsShow": {
+        "pageTitle": "الإدارة — المحادثة",
+        "backToConversations": "العودة إلى المحادثات",
+        "deletedUser": "المستخدم محذوف",
+        "empty": "لا توجد رسائل."
+    },
+    "groupPosts": {
+        "pageTitle": "الإدارة — منشورات المجموعات",
+        "heading": "منشورات المجموعات",
+        "deletedGroup": "المجموعة محذوفة",
+        "deletedAuthor": "الناشر محذوف",
+        "byAuthor": "بواسطة {{name}} (@{{username}})",
+        "commentsCount_one": "{{count}} تعليق",
+        "commentsCount_other": "{{count}} تعليقات",
+        "viewGroup": "عرض المجموعة",
+        "deleteConfirm": "حذف هذا المنشور؟",
+        "empty": "لا توجد منشورات."
+    },
+    "groups": {
+        "pageTitle": "الإدارة — المجموعات",
+        "heading": "المجموعات",
+        "byOwner": "بواسطة {{name}} (@{{username}})",
+        "deletedOwner": "المالك محذوف",
+        "unspecifiedCity": "المدينة غير محددة",
+        "createdOn": "أُنشئت في {{date}}",
+        "postsCount_one": "{{count}} منشور",
+        "postsCount_other": "{{count}} منشورات",
+        "followersCount_one": "{{count}} متابع",
+        "followersCount_other": "{{count}} متابعين",
+        "viewsCount_one": "{{count}} مشاهدة",
+        "viewsCount_other": "{{count}} مشاهدات",
+        "viewGroup": "عرض المجموعة",
+        "deleteConfirm": "حذف المجموعة \"{{name}}\" وجميع منشوراتها؟",
+        "empty": "لا توجد مجموعات."
+    },
+    "posts": {
+        "pageTitle": "الإدارة — المنشورات",
+        "heading": "المنشورات",
+        "deletedAuthor": "الناشر محذوف",
+        "commentsCount_one": "{{count}} تعليق",
+        "commentsCount_other": "{{count}} تعليقات",
+        "viewAuthor": "عرض الناشر",
+        "deleteConfirm": "حذف هذا المنشور؟",
+        "empty": "لا توجد منشورات."
+    },
+    "users": {
+        "pageTitle": "الإدارة — المستخدمون",
+        "heading": "المستخدمون",
+        "searchPlaceholder": "الاسم، اسم المستخدم أو البريد الإلكتروني...",
+        "searchButton": "بحث",
+        "suspended": "معلّق",
+        "emailUnverified": "البريد الإلكتروني غير مؤكد",
+        "postsCount_one": "{{count}} منشور",
+        "postsCount_other": "{{count}} منشورات",
+        "reportsCount_one": "{{count}} تقرير",
+        "reportsCount_other": "{{count}} تقارير",
+        "registeredOn": "مسجّل في {{date}}",
+        "viewBio": "عرض الملف الشخصي",
+        "verifyEmail": "تأكيد البريد الإلكتروني",
+        "verifyEmailConfirm": "تأكيد العنوان {{email}} يدويًا؟",
+        "reactivate": "إعادة التنشيط",
+        "suspend": "تعليق",
+        "reasonPlaceholder": "السبب (اختياري)",
+        "confirm": "تأكيد",
+        "deleteConfirm": "حذف حساب {{name}} بشكل نهائي؟ هذا الإجراء لا يمكن التراجع عنه.",
+        "empty": "لم يتم العثور على أي مستخدم."
+    },
+    "videos": {
+        "pageTitle": "الإدارة — الفيديوهات",
+        "heading": "الفيديوهات",
+        "deletedAuthor": "الناشر محذوف",
+        "byAuthor": "بواسطة {{name}} (@{{username}})",
+        "durationInfo": "{{duration}} ثانية · نُشر في {{date}} · ينتهي في {{expires}}",
+        "viewAuthor": "عرض الناشر",
+        "deleteConfirm": "حذف هذا الفيديو؟",
+        "empty": "لا توجد فيديوهات."
+    }
+}

@@ -1,0 +1,41 @@
+{
+    "title": "动态",
+    "sort": {
+        "recent": "最新",
+        "trending": "热门"
+    },
+    "form": {
+        "placeholder": "有什么新鲜事？",
+        "preview": "预览",
+        "publish": "发布",
+        "chooseImage": "添加图片",
+        "noImageSelected": "未选择图片",
+        "poll": {
+            "toggle": "投票",
+            "questionPlaceholder": "提出你的问题...",
+            "optionPlaceholder": "选项 {{number}}",
+            "addOption": "添加选项",
+            "remove": "移除此选项"
+        }
+    },
+    "skipped_one": "{{count}} 篇帖子无法正常显示，已被跳过。",
+    "skipped_other": "{{count}} 篇帖子无法正常显示，已被跳过。",
+    "empty": "目前还没有帖子。",
+    "item": {
+        "reactions": {
+            "like": "赞",
+            "dislike": "踩",
+            "share": "分享到我的主页",
+            "notInterested": "对这条帖子不感兴趣"
+        },
+        "replyToMessage": "回复这条消息",
+        "replyPlaceholder": "回复 {{name}}...",
+        "commentPlaceholder": "写一条评论...",
+        "postImageAlt": "帖子图片",
+        "postImageFullscreenAlt": "全屏帖子图片",
+        "poll": {
+            "totalVotes_one": "{{count}} 票",
+            "totalVotes_other": "{{count}} 票"
+        }
+    }
+}

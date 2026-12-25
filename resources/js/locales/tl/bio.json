@@ -1,0 +1,124 @@
+{
+    "title": "Profile",
+    "identity": {
+        "editCover": "Palitan ang cover",
+        "editProfile": "I-edit ang aking bio",
+        "writeMessage": "Magsulat",
+        "single": "Single",
+        "inRelationship": "May kasintahan",
+        "age_one": "{{count}} taong gulang",
+        "age_other": "{{count}} taong gulang"
+    },
+    "stats": {
+        "relations_one": "{{count}} kasalukuyang relasyon",
+        "relations_other": "{{count}} kasalukuyang relasyon",
+        "discoveries_one": "{{count}} idinagdag na discovery",
+        "discoveries_other": "{{count}} idinagdag na discovery",
+        "classifiedAds_one": "{{count}} classified ad",
+        "classifiedAds_other": "{{count}} mga classified ad",
+        "posts_one": "{{count}} post",
+        "posts_other": "{{count}} mga post",
+        "groups_one": "{{count}} bukas na pahina ng grupo",
+        "groups_other": "{{count}} bukas na mga pahina ng grupo",
+        "villageNews_one": "{{count}} na-publish na balita ng nayon",
+        "villageNews_other": "{{count}} na-publish na mga balita ng nayon",
+        "videos_one": "{{count}} video",
+        "videos_other": "{{count}} mga video",
+        "healthPoints": "Health points (bumababa sa hindi aktibidad)",
+        "manaPoints": "Mana points (bumababa kapag maraming bagong usapan)"
+    },
+    "facts": {
+        "personality": "Personalidad",
+        "favoriteMeal": "Paboritong pagkain",
+        "favoriteRestaurant": "Paboritong restaurant",
+        "favoriteMusicGenre": "Paboritong genre ng musika",
+        "favoriteMovie": "Paboritong pelikula",
+        "favoriteActivity": "Paboritong aktibidad",
+        "favoriteWebsite": "Paboritong website",
+        "favoriteVideoGame": "Paboritong video game",
+        "favoriteArtist": "Paboritong artista o banda",
+        "favoriteQuebecPlace": "Paboritong lugar sa Canada",
+        "relationshipGoal": "Ang hinahanap ko",
+        "meetingPreference": "Uri ng pagkikita",
+        "relationshipRadius": "Nais na radius"
+    },
+    "personalityLabels": {
+        "introvert": "Introvert",
+        "extrovert": "Extrovert",
+        "ambivert": "Ambivert"
+    },
+    "relationshipGoalLabels": {
+        "new_relationships": "Naghahanap ng bagong pakikipagkaibigan o relasyon",
+        "not_looking": "Ayaw ng iba pang relasyon sa ngayon"
+    },
+    "meetingPreferenceLabels": {
+        "in_person": "Personal",
+        "virtual": "Virtual lamang",
+        "both": "Personal at virtual"
+    },
+    "avoidTopicLabels": {
+        "climate": "Pagbabago ng klima",
+        "politics": "Politika",
+        "religion": "Relihiyon",
+        "sex": "Sex",
+        "money": "Pera",
+        "family": "Aking pamilya",
+        "other": "Iba pa"
+    },
+    "employmentStatusLabels": {
+        "unemployed": "Walang trabaho",
+        "job_seeker": "Naghahanap ng trabaho",
+        "disability": "Pisikal at/o sikolohikal na kapansanan",
+        "employed": "May trabaho",
+        "retired": "Retirado",
+        "student": "Nag-aaral",
+        "entrepreneur": "Negosyante",
+        "self_employed": "Nagsasariling hanapbuhay"
+    },
+    "dailyRhythmLabels": {
+        "morning": "Maagang gumigising",
+        "evening": "Taong gabi",
+        "night": "Taong madaling araw"
+    },
+    "relationshipRadiusLabels": {
+        "1km": "1 km",
+        "2-4km": "2 hanggang 4 km",
+        "5-7km": "5 hanggang 7 km",
+        "7-10km": "7 hanggang 10 km",
+        "10km+": "10 km pataas"
+    },
+    "sections": {
+        "avoidTopics": "Mga paksang iiwasan",
+        "employmentStatus": "Katayuan sa trabaho",
+        "dailyRhythm": "Ikaw ay mas...",
+        "languages": "Mga wikang sinasalita",
+        "pets": "Mga alagang hayop",
+        "photoAlbums": "Mga photo album",
+        "portfolio": "Portfolio",
+        "photos": "Mga larawan",
+        "whatsNew": "Ano ang bago?",
+        "publications": "Mga post"
+    },
+    "memberSince": "Miyembro mula {{year}}",
+    "photos": {
+        "enlargeAlt": "Palakihin ang larawan",
+        "removeAlt": "Alisin ang larawang ito",
+        "add": "Magdagdag",
+        "countLabel": "{{current}}/{{max}} larawan · 12 MB pinakamataas kada larawan"
+    },
+    "lightbox": {
+        "previous": "Nakaraang larawan",
+        "next": "Susunod na larawan",
+        "counter": "{{current}} / {{total}}"
+    },
+    "postForm": {
+        "placeholder": "Magbahagi ng bagay sa iyong mga kaibigan...",
+        "imagePreviewAlt": "Preview",
+        "chooseImage": "Pumili ng larawan",
+        "publish": "I-publish"
+    },
+    "seo": {
+        "description": "Tuklasin ang profile ni {{name}} sa UneBio, ang social network na 100% Canadian.",
+        "descriptionWithCity": "Tuklasin ang profile ni {{name}} ({{city}}) sa UneBio, ang social network na 100% Canadian."
+    }
+}

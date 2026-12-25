@@ -1,0 +1,24 @@
+{
+    "title": "Notizie del paese",
+    "description": "Notizie del paese: informa le tue altre relazioni sulle tue attività in città, sulla scoperta di una buca, su un fastidio nella tua città o su qualsiasi cosa che animi il tuo paese. Connessi!",
+    "publishFor": "Pubblica per {{city}}",
+    "searchPlaceholder": "Trova una città o un paese da seguire...",
+    "noCity": {
+        "text": "Aggiungi la tua città nella pagina del tuo profilo per poter pubblicare notizie per il tuo paese.",
+        "editProfile": "Modifica il mio profilo"
+    },
+    "empty": "Nessuna notizia è stata ancora pubblicata. Sii il primo!",
+    "newsCount_one": "{{count}} notizia",
+    "newsCount_other": "{{count}} notizie",
+    "cityView": {
+        "pageTitle": "Notizie di {{city}}",
+        "newsCount_one": "{{count}} notizia",
+        "newsCount_other": "{{count}} notizie",
+        "contentPlaceholder": "Novità a {{city}}?",
+        "addImage": "Aggiungi un'immagine",
+        "previewAlt": "Anteprima",
+        "publish": "Pubblica",
+        "empty": "Nessuna notizia per {{city}} al momento. Sii il primo a pubblicare!",
+        "seoDescription": "Notizie, eventi e discussioni locali a {{city}} su UneBio."
+    }
+}

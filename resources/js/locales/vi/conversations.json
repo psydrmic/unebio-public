@@ -1,0 +1,46 @@
+{
+    "title": "Cuộc trò chuyện",
+    "subtitle": "Trao đổi riêng tư của bạn với các thành viên khác.",
+    "tabs": {
+        "active": "Đang hoạt động ({{count}})",
+        "undesirable": "Không mong muốn ({{count}})"
+    },
+    "empty": {
+        "active": "Bạn chưa có cuộc trò chuyện nào đang hoạt động. Hãy nhắn tin cho ai đó từ Bảng điều khiển hoặc Tìm mối quan hệ.",
+        "undesirable": "Không có cuộc trò chuyện nào bị gác lại."
+    },
+    "defaultUser": "Người dùng",
+    "singleBadge": "Độc thân",
+    "mine": "Bạn: ",
+    "viewProfile": {
+        "title": "Xem hồ sơ",
+        "label": "Xem giới thiệu"
+    },
+    "toggle": {
+        "titleWhenActive": "Đánh dấu là không mong muốn",
+        "titleWhenUndesirable": "Kích hoạt lại",
+        "forget": "Bỏ qua người này",
+        "restore": "Kích hoạt lại"
+    },
+    "show": {
+        "headTitle": "Trò chuyện với {{name}}",
+        "headTitleFallback": "Cuộc trò chuyện",
+        "defaultUser": "Người dùng",
+        "someone": "Người này",
+        "changeBackground": "Ảnh nền",
+        "changeBackgroundTitle": "Đổi ảnh nền",
+        "markUndesirable": "Đánh dấu là không mong muốn",
+        "restore": "Kích hoạt lại",
+        "emptyMessages": "Chưa có tin nhắn nào. Hãy chào hỏi!",
+        "typingLabel": "đang nhập:",
+        "messagePlaceholder": "Nhập tin nhắn...",
+        "quickReplies": [
+            "Tôi không rảnh trong 5-10 phút",
+            "Tôi sẽ trả lời bạn sau",
+            "Cảm ơn rất nhiều!!!",
+            "Tạm biệt và chúc buổi tối tốt lành, đừng bỏ cuộc! Bye",
+            "Tôi cảm ơn bạn"
+        ],
+        "quickRepliesLabel": "Trả lời nhanh"
+    }
+}

@@ -1,0 +1,82 @@
+{
+    "layout": {
+        "title": "Cài đặt",
+        "description": "Quản lý hồ sơ và cài đặt tài khoản của bạn",
+        "nav": {
+            "profile": "Hồ sơ",
+            "security": "Bảo mật",
+            "appearance": "Giao diện"
+        }
+    },
+    "appearance": {
+        "title": "Cài đặt giao diện",
+        "description": "Thay đổi cài đặt giao diện tài khoản của bạn"
+    },
+    "profile": {
+        "pageTitle": "Cài đặt hồ sơ",
+        "title": "Hồ sơ",
+        "description": "Thay đổi tên và địa chỉ email của bạn",
+        "avatar": {
+            "label": "Ảnh đại diện",
+            "previewAlt": "Xem trước ảnh đại diện"
+        },
+        "name": {
+            "label": "Tên",
+            "placeholder": "Họ và tên"
+        },
+        "username": {
+            "label": "Tên người dùng",
+            "placeholder": "tên người dùng"
+        },
+        "bio": {
+            "label": "Giới thiệu",
+            "placeholder": "Hãy kể cho chúng tôi nghe về bạn"
+        },
+        "email": {
+            "label": "Địa chỉ email",
+            "placeholder": "Địa chỉ email",
+            "unverified": "Địa chỉ email của bạn chưa được xác minh.",
+            "resendLink": "Nhấp vào đây để gửi lại email xác minh.",
+            "verificationSent": "Một liên kết xác minh mới đã được gửi đến email của bạn."
+        },
+        "visibility": {
+            "label": "Hiển thị trên Web",
+            "help": "Nếu được bật, trang Hồ sơ của bạn có thể hiển thị trong danh bạ công khai của thành viên và được các công cụ tìm kiếm (Google, v.v.) lập chỉ mục. Nếu tắt, hồ sơ của bạn chỉ dành riêng cho các thành viên đã đăng nhập."
+        }
+    },
+    "security": {
+        "pageTitle": "Cài đặt bảo mật",
+        "updatePassword": {
+            "title": "Cập nhật mật khẩu",
+            "description": "Đảm bảo tài khoản của bạn sử dụng mật khẩu dài và ngẫu nhiên để giữ an toàn"
+        },
+        "currentPassword": {
+            "label": "Mật khẩu hiện tại"
+        },
+        "newPassword": {
+            "label": "Mật khẩu mới"
+        },
+        "confirmPassword": {
+            "label": "Xác nhận mật khẩu"
+        }
+    },
+    "completeProfile": {
+        "title": "Hoàn thiện hồ sơ của bạn",
+        "welcome": "Chào mừng {{name}}! Trước khi tiếp tục, hãy chọn tên người dùng và thành phố của bạn.",
+        "username": {
+            "label": "Tên người dùng",
+            "placeholder": "tencuatoi",
+            "help": "Chữ cái, số, dấu gạch ngang và dấu gạch dưới."
+        },
+        "city": {
+            "label": "Thành phố",
+            "placeholder": "Chọn thành phố của bạn"
+        },
+        "submit": "Tiếp tục",
+        "avatar": {
+            "label": "Ảnh đại diện *",
+            "help": "Bắt buộc — bạn có thể thay đổi sau.",
+            "previewAlt": "Xem trước ảnh đại diện"
+        }
+    }
+}

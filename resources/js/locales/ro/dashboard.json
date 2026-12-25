@@ -1,0 +1,11 @@
+{
+    "title": "Persoane apropiate",
+    "noCity": {
+        "text": "Adaugă orașul tău pe pagina ta Bio pentru a vedea membrii care locuiesc aproape de tine.",
+        "editProfile": "Modifică-mi profilul"
+    },
+    "membersIn": "Membri în {{city}}",
+    "findRelations": "Găsește relații",
+    "write": "Scrie",
+    "noOneInCity": "Nimeni altcineva nu a indicat încă {{city}} ca oraș al său."
+}

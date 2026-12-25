@@ -1,0 +1,80 @@
+{
+    "feed": {
+        "title": "گروپ فیڈ",
+        "subtitle": "ان گروپس، کاروباروں اور تنظیموں کی پوسٹس جن کو آپ فالو کرتے ہیں — آپ کی ذاتی فیڈ سے الگ۔",
+        "emptyFollowText": "آپ ابھی تک کسی گروپ کو فالو نہیں کرتے۔",
+        "emptyFollowCta": "گروپس دریافت کریں",
+        "emptyPosts": "آپ کے فالو کردہ گروپس نے ابھی تک کچھ پوسٹ نہیں کیا۔"
+    },
+    "create": {
+        "pageTitle": "ایک گروپ بنائیں",
+        "heading": "گروپس",
+        "subtitle": "اپنے گروپ، کاروبار یا تنظیم کے لیے ایک صفحہ بنائیں، یا موجودہ صفحات کو فالو کریں۔",
+        "newGroupButton": "ایک گروپ بنائیں",
+        "form": {
+            "name": "گروپ یا کاروبار کا نام",
+            "city": "شہر",
+            "address": "پتہ",
+            "phone": "فون",
+            "website": "ویب سائٹ",
+            "openingHours": "کھلنے کے اوقات",
+            "openingHoursPlaceholder": "پیر-جمعہ 9بجے-17بجے",
+            "description": "تفصیل",
+            "avatar": "اوتار",
+            "coverPhoto": "کور تصویر",
+            "previewAlt": "پیش منظر",
+            "submit": "گروپ بنائیں"
+        },
+        "existingGroups": {
+            "title": "موجودہ گروپس",
+            "empty": "ابھی تک کوئی گروپ نہیں — ایک بنانے والے پہلے فرد بنیں!"
+        },
+        "followersCount_one": "{{count}} فالوور",
+        "followersCount_other": "{{count}} فالورز",
+        "follow": "فالو کریں",
+        "unfollow": "ان فالو کریں"
+    },
+    "edit": {
+        "title": "گروپ میں ترمیم کریں",
+        "headTitle": "{{name}} میں ترمیم کریں",
+        "form": {
+            "name": "نام",
+            "city": "شہر",
+            "address": "پتہ",
+            "phone": "فون",
+            "website": "ویب سائٹ",
+            "openingHours": "کھلنے کے اوقات",
+            "description": "تفصیل",
+            "avatarNew": "نیا اوتار (موجودہ رکھنے کے لیے خالی چھوڑیں)",
+            "coverNew": "نیا کور (موجودہ رکھنے کے لیے خالی چھوڑیں)"
+        }
+    },
+    "show": {
+        "breadcrumb": "گروپس",
+        "edit": "ترمیم کریں",
+        "follow": "فالو کریں",
+        "unfollow": "ان فالو کریں",
+        "followersCount_one": "{{count}} فالوور",
+        "followersCount_other": "{{count}} فالورز",
+        "viewsCount_one": "{{count}} ویو",
+        "viewsCount_other": "{{count}} ویوز",
+        "newPostPlaceholder": "{{name}} میں کیا نیا ہے؟",
+        "submitPost": "پوسٹ کریں",
+        "emptyPosts": "ابھی تک کوئی پوسٹ نہیں۔",
+        "chooseImage": "تصویر منتخب کریں",
+        "imagePreviewAlt": "پیش منظر"
+    },
+    "post": {
+        "reactions": {
+            "like": "پسند",
+            "dislike": "ناپسند",
+            "share": "شیئر کریں",
+            "notInterested": "دلچسپی نہیں"
+        },
+        "reply": "جواب دیں",
+        "replyPlaceholder": "{{name}} کو جواب دیں...",
+        "confirmDelete": "کیا یہ پوسٹ حذف کرنی ہے؟",
+        "postImageAlt": "پوسٹ کی تصویر",
+        "commentPlaceholder": "تبصرہ لکھیں..."
+    }
+}

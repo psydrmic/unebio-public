@@ -1,0 +1,65 @@
+{
+    "groups": {
+        "social": "Social",
+        "community": "Comunidades",
+        "content": "Contenido",
+        "services": "Servicios",
+        "mySpace": "Mi espacio"
+    },
+    "items": {
+        "feed": "Feed",
+        "findRelations": "Buscar relaciones",
+        "onlineUsers": "Personas en línea",
+        "conversations": "Conversaciones",
+        "nearbyPeople": "Personas cercanas",
+        "discoveries": "Descubrimientos",
+        "newMembers": "Nuevos miembros",
+        "singles": "Miembros solteros",
+        "groupFeed": "Feed de grupos",
+        "createGroup": "Crear un grupo",
+        "villageNews": "Noticias del pueblo",
+        "videos": "Videos",
+        "live": "En vivo",
+        "classifiedAds": "Anuncios clasificados",
+        "bio": "Bio",
+        "events": "Eventos",
+        "climat": "Clima",
+        "notifications": "Notificaciones"
+    },
+    "stats": {
+        "title": "Estadísticas",
+        "level": "Nivel: {{level}}",
+        "levels": {
+            "zombie": "un rebelde zombi",
+            "apprentice": "un aprendiz despierto",
+            "cultured": "una mente culta",
+            "seasoned": "un apasionado experimentado",
+            "confirmed": "un talento confirmado",
+            "machine": "una verdadera máquina",
+            "beast": "una bestia del contenido",
+            "legend": "una leyenda local",
+            "chosen": "un elegido de la matriz"
+        },
+        "conversations_one": "{{count}} diálogo en curso",
+        "conversations_other": "{{count}} diálogos en curso",
+        "classifiedAds_one": "{{count}} anuncio clasificado",
+        "classifiedAds_other": "{{count}} anuncios clasificados",
+        "posts_one": "{{count}} publicación",
+        "posts_other": "{{count}} publicaciones",
+        "discoveries_one": "{{count}} descubrimiento",
+        "discoveries_other": "{{count}} descubrimientos"
+    },
+    "recentBioViews": {
+        "title": "Últimas bios vistas ({{pinned}}/5 fijadas)",
+        "unpin": "Desfijar",
+        "pinMax": "Máximo de 5 perfiles fijados",
+        "pin": "Fijar"
+    },
+    "header": {
+        "healthPoints": "Puntos de vida (bajan con la inactividad)",
+        "manaPoints": "Puntos de maná (bajan cuando multiplicas las conversaciones nuevas)",
+        "unreadMessages_one": "{{count}} mensaje no leído",
+        "unreadMessages_other": "{{count}} mensajes no leídos",
+        "levelsLinkTitle": "Saber más sobre los niveles"
+    }
+}

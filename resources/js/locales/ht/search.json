@@ -1,0 +1,19 @@
+{
+    "title": "Rechèch",
+    "description": "Chèche pami manm yo, ti anons yo, dekouvèt yo ak nouvèl vilaj yo.",
+    "queryPlaceholder": "Chèche yon non, yon tit, yon mo kle...",
+    "cityPlaceholder": "Filtre pa vil",
+    "submit": "Chèche",
+    "prompt": "Antre yon mo kle oswa chwazi yon vil pou lanse rechèch la.",
+    "empty": "Pa gen rezilta.",
+    "sections": {
+        "members_one": "{{count}} manm",
+        "members_other": "{{count}} manm",
+        "classifiedAds_one": "{{count}} ti anons",
+        "classifiedAds_other": "{{count}} ti anons",
+        "discoveries_one": "{{count}} dekouvèt",
+        "discoveries_other": "{{count}} dekouvèt",
+        "villageNews_one": "{{count}} nouvèl vilaj",
+        "villageNews_other": "{{count}} nouvèl vilaj"
+    }
+}

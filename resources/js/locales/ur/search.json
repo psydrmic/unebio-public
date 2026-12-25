@@ -1,0 +1,19 @@
+{
+    "title": "تلاش",
+    "description": "اراکین، اشتہارات، دریافتوں اور گاؤں کی خبروں میں تلاش کریں۔",
+    "queryPlaceholder": "ایک نام، عنوان، کلیدی لفظ تلاش کریں...",
+    "cityPlaceholder": "شہر کے لحاظ سے فلٹر کریں",
+    "submit": "تلاش کریں",
+    "prompt": "تلاش شروع کرنے کے لیے ایک کلیدی لفظ درج کریں یا ایک شہر منتخب کریں۔",
+    "empty": "کوئی نتیجہ نہیں۔",
+    "sections": {
+        "members_one": "{{count}} رکن",
+        "members_other": "{{count}} اراکین",
+        "classifiedAds_one": "{{count}} اشتہار",
+        "classifiedAds_other": "{{count}} اشتہارات",
+        "discoveries_one": "{{count}} دریافت",
+        "discoveries_other": "{{count}} دریافتیں",
+        "villageNews_one": "{{count}} گاؤں کی خبر",
+        "villageNews_other": "{{count}} گاؤں کی خبریں"
+    }
+}

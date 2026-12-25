@@ -1,0 +1,65 @@
+{
+    "groups": {
+        "social": "Społeczność",
+        "community": "Społeczności",
+        "content": "Treści",
+        "services": "Usługi",
+        "mySpace": "Moja przestrzeń"
+    },
+    "items": {
+        "feed": "Tablica",
+        "findRelations": "Znajdź relacje",
+        "onlineUsers": "Osoby online",
+        "conversations": "Konwersacje",
+        "nearbyPeople": "Osoby w pobliżu",
+        "discoveries": "Odkrycia",
+        "newMembers": "Nowi członkowie",
+        "singles": "Single",
+        "groupFeed": "Tablica grup",
+        "createGroup": "Załóż grupę",
+        "villageNews": "Wieści z okolicy",
+        "videos": "Filmy",
+        "live": "Na żywo",
+        "classifiedAds": "Ogłoszenia drobne",
+        "bio": "Bio",
+        "events": "Wydarzenia",
+        "climat": "Klimat",
+        "notifications": "Powiadomienia"
+    },
+    "stats": {
+        "title": "Statystyki",
+        "level": "Poziom: {{level}}",
+        "levels": {
+            "zombie": "zbuntowanym zombie",
+            "apprentice": "przebudzonym uczniem",
+            "cultured": "wykształconym umysłem",
+            "seasoned": "doświadczonym pasjonatem",
+            "confirmed": "potwierdzonym talentem",
+            "machine": "prawdziwą maszyną",
+            "beast": "bestią treści",
+            "legend": "lokalną legendą",
+            "chosen": "wybrańcem matrixa"
+        },
+        "conversations_one": "{{count}} rozmowa w toku",
+        "conversations_other": "{{count}} rozmów w toku",
+        "classifiedAds_one": "{{count}} ogłoszenie drobne",
+        "classifiedAds_other": "{{count}} ogłoszeń drobnych",
+        "posts_one": "{{count}} post",
+        "posts_other": "{{count}} postów",
+        "discoveries_one": "{{count}} odkrycie",
+        "discoveries_other": "{{count}} odkryć"
+    },
+    "recentBioViews": {
+        "title": "Ostatnio przeglądane profile ({{pinned}}/5 przypiętych)",
+        "unpin": "Odepnij",
+        "pinMax": "Maksymalnie 5 przypiętych profili",
+        "pin": "Przypnij"
+    },
+    "header": {
+        "healthPoints": "Punkty życia (maleją wraz z brakiem aktywności)",
+        "manaPoints": "Punkty many (maleją, gdy rozpoczynasz wiele nowych konwersacji)",
+        "unreadMessages_one": "{{count}} nieprzeczytana wiadomość",
+        "unreadMessages_other": "{{count}} nieprzeczytanych wiadomości",
+        "levelsLinkTitle": "Dowiedz się więcej o poziomach"
+    }
+}

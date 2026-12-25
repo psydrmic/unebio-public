@@ -1,0 +1,41 @@
+{
+    "title": "Fil aktyalite",
+    "sort": {
+        "recent": "Resan",
+        "trending": "Tandans"
+    },
+    "form": {
+        "placeholder": "Ki sa k nouvo?",
+        "preview": "Apèsi",
+        "publish": "Pibliye",
+        "chooseImage": "Ajoute yon imaj",
+        "noImageSelected": "Pa gen imaj chwazi",
+        "poll": {
+            "toggle": "Sondaj",
+            "questionPlaceholder": "Poze kesyon w...",
+            "optionPlaceholder": "Opsyon {{number}}",
+            "addOption": "Ajoute yon opsyon",
+            "remove": "Retire opsyon sa a"
+        }
+    },
+    "skipped_one": "{{count}} piblikasyon pa t ka afiche kòrèkteman epi yo sote l.",
+    "skipped_other": "{{count}} piblikasyon pa t ka afiche kòrèkteman epi yo sote yo.",
+    "empty": "Pa gen piblikasyon kounye a.",
+    "item": {
+        "reactions": {
+            "like": "Mwen renmen l",
+            "dislike": "Mwen pa renmen l",
+            "share": "Mwen pataje l sou pwofil mwen",
+            "notInterested": "Mwen pa gen enterè pou piblikasyon sa a"
+        },
+        "replyToMessage": "Reponn mesaj sa a",
+        "replyPlaceholder": "Reponn {{name}}...",
+        "commentPlaceholder": "Ekri yon kòmantè...",
+        "postImageAlt": "Imaj piblikasyon an",
+        "postImageFullscreenAlt": "Imaj piblikasyon an nan tout ekran",
+        "poll": {
+            "totalVotes_one": "{{count}} vòt",
+            "totalVotes_other": "{{count}} vòt"
+        }
+    }
+}

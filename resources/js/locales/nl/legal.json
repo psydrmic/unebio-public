@@ -1,0 +1,290 @@
+{
+    "layout": {
+        "backToHome": "Terug naar home",
+        "lastUpdated": "Laatst bijgewerkt: {{date}}"
+    },
+    "cookies": {
+        "headTitle": "Cookies",
+        "title": "Cookiebeleid",
+        "updatedAt": "15 september 2026",
+        "intro": "Unebio.com gebruikt alleen cookies die strikt noodzakelijk zijn voor de werking van de site. Wij gebruiken geen advertentie- of trackingcookies voor commerciële doeleinden.",
+        "section1": {
+            "title": "1. Wat is een cookie?",
+            "body": "Een cookie is een klein tekstbestand dat op je apparaat wordt geplaatst wanneer je een website bezoekt. Het stelt de site in staat om bepaalde informatie te onthouden tussen je bezoeken door of tijdens je sessie."
+        },
+        "section2": {
+            "title": "2. De cookies die wij gebruiken",
+            "table": {
+                "headers": {
+                    "name": "Naam",
+                    "purpose": "Doel",
+                    "duration": "Duur"
+                },
+                "rows": [
+                    {
+                        "name": "unebiocom-session",
+                        "purpose": "Houdt je sessie actief zolang je bent ingelogd.",
+                        "duration": "Sessie"
+                    },
+                    {
+                        "name": "XSRF-TOKEN",
+                        "purpose": "Beschermt de site tegen aanvallen van het type request forgery (beveiliging).",
+                        "duration": "Sessie"
+                    },
+                    {
+                        "name": "remember_web_*",
+                        "purpose": "Houdt je ingelogd tussen twee bezoeken als je de optie 'Onthoud mij' kiest.",
+                        "duration": "Tot 5 jaar (of uitloggen)"
+                    },
+                    {
+                        "name": "appearance",
+                        "purpose": "Onthoudt je weergavevoorkeur (licht, donker of automatisch).",
+                        "duration": "1 jaar"
+                    },
+                    {
+                        "name": "sidebar_state",
+                        "purpose": "Onthoudt of het zijmenu open of ingeklapt is.",
+                        "duration": "1 jaar"
+                    }
+                ]
+            }
+        },
+        "section3": {
+            "title": "3. Cookies van derden",
+            "body": "Wij gebruiken geen enkele advertentiecookie, analytische trackingcookie of cookie van sociale netwerken van derden."
+        },
+        "section4": {
+            "title": "4. Cookies beheren",
+            "body": "Aangezien de cookies die wij gebruiken essentieel zijn voor de werking van de site (inloggen, beveiliging), zal het blokkeren ervan verhinderen dat Unebio.com correct werkt. Je kunt cookies beheren of verwijderen rechtstreeks in de instellingen van je browser."
+        },
+        "section5": {
+            "title": "5. Contacteer ons",
+            "contactPrefix": "Voor vragen over dit beleid, schrijf naar:"
+        }
+    },
+    "cookieBanner": {
+        "title": "Cookies",
+        "message": "We gebruiken alleen cookies die essentieel zijn voor de werking van de site. We gebruiken geen advertentie- of trackingcookies.",
+        "learnMore": "Meer informatie",
+        "accept": "Accepteren",
+        "reject": "Weigeren"
+    },
+    "privacyPolicy": {
+        "headTitle": "Privacybeleid",
+        "title": "Privacybeleid",
+        "updatedAt": "15 september 2026",
+        "introBeforeEm": "Unebio.com ('wij', 'ons') exploiteert een sociaal netwerk dat bedoeld is om leden van dezelfde regio met elkaar in contact te brengen. Dit beleid legt uit welke persoonsgegevens wij verzamelen, waarom, en hoe wij ze beschermen, in overeenstemming met de",
+        "introEm": "Wet op de bescherming van persoonsgegevens in de privésector",
+        "introAfterEm": "van Québec (Wet 25).",
+        "section1": {
+            "title": "1. Gegevens die wij verzamelen",
+            "lead": "Wanneer je Unebio.com gebruikt, verzamelen wij:",
+            "items": {
+                "signup": {
+                    "strong": "Bij inschrijving:",
+                    "text": "naam, e-mailadres, gebruikersnaam, wachtwoord (versleuteld)."
+                },
+                "profile": {
+                    "strong": "Op je profiel (optioneel):",
+                    "text": "bio, stad, geboortedatum, foto's, persoonlijke voorkeuren (activiteiten, muziek, films, talen, enz.), relatiestatus."
+                },
+                "content": {
+                    "strong": "Inhoud die je publiceert:",
+                    "text": "publicaties, reacties, likes, ontdekkingen, kleine advertenties, video's."
+                },
+                "messages": {
+                    "strong": "Privéberichten",
+                    "text": "uitgewisseld met andere leden."
+                },
+                "technical": {
+                    "strong": "Technische gegevens:",
+                    "text": "IP-adres, browsertype, verbindingslogboeken, voor beveiligings- en werkingsdoeleinden van de site."
+                }
+            }
+        },
+        "section2": {
+            "title": "2. Waarom wij deze gegevens verzamelen",
+            "items": [
+                "Je account en je openbare profiel aanmaken en beheren.",
+                "Je in staat stellen te communiceren met andere leden (berichten, publicaties, reacties).",
+                "De beveiliging van het platform waarborgen en misbruik voorkomen.",
+                "Meldingen van leden behandelen en onze algemene voorwaarden toepassen.",
+                "Met je communiceren over je account."
+            ],
+            "footer": "Wij verkopen je persoonsgegevens nooit aan derden."
+        },
+        "section3": {
+            "title": "3. Bewaring van gegevens",
+            "items": {
+                "activeProfile": "Je profiel en je inhoud worden bewaard zolang je account actief is.",
+                "videosBefore": "Korte video's worden automatisch verwijderd",
+                "videosStrong": "2 maanden",
+                "videosAfter": "na publicatie.",
+                "deletion": "Als je je account verwijdert, worden je persoonsgegevens verwijderd uit onze actieve systemen, onder voorbehoud van de toepasselijke wettelijke bewaarverplichtingen."
+            }
+        },
+        "section4": {
+            "title": "4. Delen van gegevens",
+            "body1": "Je naam, je gebruikersnaam, je bio en de informatie die je ervoor kiest openbaar te maken, zijn zichtbaar voor andere leden. Wij delen je gegevens niet met derden voor advertentiedoeleinden. Wij kunnen gegevens bekendmaken indien de wet dit vereist.",
+            "body2": "Met het oog op veiligheid en om illegale activiteiten te voorkomen (intimidatie, fraude, criminele inhoud), behouden wij ons het recht voor om privéberichten die op het platform worden uitgewisseld te bekijken, naar aanleiding van een melding of in het kader van een intern onderzoek."
+        },
+        "section5": {
+            "title": "5. Hosting en beveiliging",
+            "body": "De site wordt gehost op een privéserver. Wachtwoorden worden versleuteld. Wij nemen redelijke maatregelen om je gegevens te beschermen tegen ongeoorloofde toegang, maar geen enkel systeem is 100% waterdicht."
+        },
+        "section6": {
+            "title": "6. Jouw rechten",
+            "body1": "Overeenkomstig Wet 25 heb je het recht om toegang te krijgen tot je persoonsgegevens, ze te laten corrigeren, en om verwijdering ervan te vragen. Je kunt ook op elk moment je toestemming voor de verwerking ervan intrekken (wat kan leiden tot sluiting van je account).",
+            "body2Before": "Om deze rechten uit te oefenen, neem contact met ons op via onderstaand adres. Je hebt ook het recht om een klacht in te dienen bij de",
+            "body2LinkText": "Commission d'accès à l'information du Québec (CAI)"
+        },
+        "section7": {
+            "title": "7. Minimumleeftijd",
+            "body": "Unebio.com is voorbehouden aan personen van 18 jaar of ouder."
+        },
+        "section8": {
+            "title": "8. Contacteer ons",
+            "contactPrefix": "Voor vragen over dit beleid of je persoonsgegevens, schrijf naar:"
+        },
+        "section9": {
+            "title": "9. Wijzigingen",
+            "body": "Dit beleid kan van tijd tot tijd worden bijgewerkt. De datum van de laatste update staat bovenaan deze pagina."
+        }
+    },
+    "terms": {
+        "headTitle": "Algemene voorwaarden",
+        "title": "Algemene gebruiksvoorwaarden",
+        "updatedAt": "15 september 2026",
+        "intro": "Door een account aan te maken op Unebio.com, aanvaard je de volgende voorwaarden. Lees ze aandachtig door.",
+        "section1": {
+            "title": "1. Toelatingsvoorwaarden",
+            "body": "Je moet minstens 18 jaar oud zijn om een account aan te maken op Unebio.com. Door je in te schrijven bevestig je dat de verstrekte informatie juist is en dat je het wettelijke recht hebt om deze overeenkomst aan te gaan."
+        },
+        "section2": {
+            "title": "2. Jouw account",
+            "items": [
+                "Je bent verantwoordelijk voor het vertrouwelijk houden van je wachtwoord en voor elke activiteit die onder je account plaatsvindt.",
+                "Slechts één account per persoon. Nepprofielen zijn verboden.",
+                "Wij behouden ons het recht voor om elk account dat deze voorwaarden overtreedt te schorsen of te verwijderen."
+            ]
+        },
+        "section3": {
+            "title": "3. Inhoud die je publiceert",
+            "body1": "Je behoudt alle rechten op de inhoud die je publiceert (publicaties, foto's, video's, reacties). Door deze op Unebio.com te publiceren, verleen je ons een beperkte, niet-exclusieve licentie om ze weer te geven en te verspreiden op het platform in het kader van de normale werking ervan.",
+            "body2": "Je bent als enige verantwoordelijk voor de inhoud die je publiceert. Het is verboden om inhoud te publiceren die:",
+            "items": [
+                "Illegaal, lasterlijk, intimiderend of bedreigend is.",
+                "Van seksuele aard is en minderjarigen betreft, in welke vorm dan ook.",
+                "Inbreuk maakt op auteursrechten of intellectuele eigendom van anderen.",
+                "Zich voordoet als een andere persoon.",
+                "Spam, fraude of oplichting inhoudt."
+            ]
+        },
+        "section4": {
+            "title": "4. Korte video's",
+            "body": "Gepubliceerde video's zijn beperkt tot 30 seconden en tot maximaal 15 video's per maand per lid. Elke video wordt automatisch verwijderd 2 maanden na publicatie."
+        },
+        "section5": {
+            "title": "5. Meldingen en moderatie",
+            "body": "Als je getuige bent van ongepast gedrag, kun je een profiel of inhoud melden. Wij behouden ons het recht voor om inhoud te verwijderen of een account te schorsen dat deze voorwaarden overtreedt, naar eigen goeddunken."
+        },
+        "section6": {
+            "title": "6. Verboden gebruik",
+            "lead": "Het is verboden:",
+            "items": [
+                "Robots of geautomatiseerde scripts te gebruiken om toegang te krijgen tot de site.",
+                "Te proberen toegang te krijgen tot de accounts van andere leden.",
+                "De beveiligingsmaatregelen van de site te omzeilen.",
+                "Het platform te gebruiken voor niet-toegestane commerciële doeleinden."
+            ]
+        },
+        "section7": {
+            "title": "7. Beëindiging",
+            "body": "Je kunt je account op elk moment sluiten. Wij kunnen ook je toegang schorsen of beëindigen als je deze voorwaarden overtreedt, zonder voorafgaande kennisgeving in ernstige gevallen."
+        },
+        "section8": {
+            "title": "8. Beperking van aansprakelijkheid",
+            "body": "Unebio.com wordt geleverd 'zoals het is', zonder enige garantie. Wij zijn niet verantwoordelijk voor interacties tussen leden, online of persoonlijk. Gebruik je gezond verstand en neem redelijke voorzorgsmaatregelen bij ontmoetingen met andere leden."
+        },
+        "section9": {
+            "title": "9. Wijzigingen",
+            "body": "Wij kunnen deze voorwaarden van tijd tot tijd wijzigen. Belangrijke wijzigingen worden op de site aangekondigd. Het voortgezette gebruik van Unebio.com na een wijziging vormt je aanvaarding van de nieuwe voorwaarden."
+        },
+        "section10": {
+            "title": "10. Toepasselijk recht",
+            "body": "Deze voorwaarden worden beheerst door de wetten van de provincie Québec en de toepasselijke wetten van Canada."
+        },
+        "section11": {
+            "title": "11. Contacteer ons",
+            "contactPrefix": "Voor vragen over deze voorwaarden, schrijf naar:"
+        }
+    },
+    "dataLicenses": {
+        "headTitle": "Datalicenties",
+        "title": "Datalicenties",
+        "updatedAt": "18 september 2026",
+        "intro": "Unebio.com gebruikt open data over Canadese steden uit de volgende bronnen, waarvan we de auteurs bedanken.",
+        "section1": {
+            "title": "1. Simplemaps — Canada Cities Database",
+            "body": "De lijst met Canadese steden die wordt gebruikt voor het zoeken naar steden op de site komt deels uit de gratis Canada Cities-database van Simplemaps.com.",
+            "linkText": "Bekijk de bron: simplemaps.com/data/canada-cities"
+        },
+        "section2": {
+            "title": "2. Brandon Himpfen — Canadian Cities and Municipalities Dataset",
+            "body": "Een deel van de stadsgegevens komt ook uit de open dataset van Brandon Himpfen, verspreid onder de MIT-licentie.",
+            "linkText": "Bekijk de bron: github.com/brandonhimpfen/cities-canada"
+        }
+    },
+    "usageRules": {
+        "headTitle": "Gebruiksregels",
+        "title": "Gebruiksregels",
+        "updatedAt": "20 september 2026",
+        "intro": "Unebio.com is een sociaal netwerk voor mensen in de buurt: je komt elkaar tegen, je praat met elkaar, en soms ontmoet je elkaar ook persoonlijk. Deze regels vullen onze algemene voorwaarden aan en leggen concreet uit wat we van je verwachten zodat de gemeenschap voor iedereen aangenaam en veilig blijft.",
+        "section1": {
+            "title": "1. Respect en beleefdheid",
+            "lead": "Unebio.com is gebaseerd op wederzijds respect tussen leden. Te allen tijde verboden:",
+            "items": [
+                "Pesten, intimidatie of bedreigingen tegenover een ander lid.",
+                "Haatdragende uitspraken gerelateerd aan afkomst, religie, seksuele geaardheid, gender, een beperking of elk ander persoonlijk kenmerk.",
+                "Aandringen nadat iemand je heeft gevraagd om geen contact meer op te nemen.",
+                "Het publiekelijk zwartmaken van een lid (naam, foto of screenshot) naar aanleiding van een slechte ervaring."
+            ]
+        },
+        "section2": {
+            "title": "2. Authenticiteit van het profiel",
+            "lead": "Om ontmoetingen op vertrouwen te blijven baseren:",
+            "items": [
+                "Gebruik je echte voornaam en recente foto's van jezelf.",
+                "Doe je niet voor als iemand anders en gebruik geen foto's van een andere persoon.",
+                "Slechts één profiel per persoon.",
+                "Geef je stad eerlijk op: ze wordt gebruikt om je in contact te brengen met leden uit jouw regio."
+            ]
+        },
+        "section3": {
+            "title": "3. Gedeelde inhoud (publicaties, foto's, video's)",
+            "body": "Publicaties, foto's en video's moeten gepast blijven voor een openbare ruimte die wordt gedeeld door volwassenen van allerlei achtergronden. Expliciete seksuele, gewelddadige of choquerende inhoud hoort niet thuis op de hoofdfeed, in groepen of in het dorpsnieuws. Publiceer inhoud die je zou accepteren om samen met je naam getoond te worden."
+        },
+        "section4": {
+            "title": "4. Werving en handel",
+            "body": "Kleine advertenties zijn voorbehouden aan leden om te verkopen, weg te geven of te verhuren tussen particulieren. Herhaalde commerciële werving, colportage, spam in privéberichten of publicaties, evenals de promotie van een andere site of dienst zonder verband met het gemeenschapsleven, zijn niet toegestaan."
+        },
+        "section5": {
+            "title": "5. Andere leden persoonlijk ontmoeten",
+            "lead": "Unebio.com maakt het makkelijker om in contact te komen, maar wat er persoonlijk gebeurt, blijft jouw eigen verantwoordelijkheid. Enkele eenvoudige tips:",
+            "items": [
+                "Spreek voor een eerste ontmoeting af op een openbare plek.",
+                "Laat iemand in je omgeving weten hoe laat en waar je afspreekt.",
+                "Vertrouw op je eigen oordeel: je hoeft je nooit te verantwoorden voor het beëindigen van een gesprek of het verlaten van een ontmoeting waar je je ongemakkelijk bij voelt.",
+                "Meld ons elk ongepast gedrag, voor, tijdens of na een ontmoeting."
+            ]
+        },
+        "section6": {
+            "title": "6. Een probleem melden",
+            "body": "Elk profiel en elke publicatie kan rechtstreeks vanaf het platform worden gemeld. Wij onderzoeken alle meldingen en kunnen inhoud verwijderen, een account waarschuwen of schorsen naargelang de ernst van de situatie, in overeenstemming met onze algemene voorwaarden."
+        },
+        "section7": {
+            "title": "7. Contacteer ons",
+            "contactPrefix": "Voor vragen over deze regels, schrijf naar:"
+        }
+    }
+}

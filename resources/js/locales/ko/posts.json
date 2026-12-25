@@ -1,0 +1,41 @@
+{
+    "title": "뉴스피드",
+    "sort": {
+        "recent": "최신순",
+        "trending": "인기순"
+    },
+    "form": {
+        "placeholder": "무슨 생각을 하고 계신가요?",
+        "preview": "미리보기",
+        "publish": "게시",
+        "chooseImage": "이미지 추가",
+        "noImageSelected": "선택된 이미지 없음",
+        "poll": {
+            "toggle": "투표",
+            "questionPlaceholder": "질문을 입력하세요...",
+            "optionPlaceholder": "옵션 {{number}}",
+            "addOption": "옵션 추가",
+            "remove": "이 옵션 삭제"
+        }
+    },
+    "skipped_one": "게시물 {{count}}개를 제대로 표시할 수 없어 건너뛰었습니다.",
+    "skipped_other": "게시물 {{count}}개를 제대로 표시할 수 없어 건너뛰었습니다.",
+    "empty": "아직 게시물이 없습니다.",
+    "item": {
+        "reactions": {
+            "like": "좋아요",
+            "dislike": "싫어요",
+            "share": "내 Bio에 공유하기",
+            "notInterested": "이 게시물에 관심 없음"
+        },
+        "replyToMessage": "이 메시지에 답글",
+        "replyPlaceholder": "{{name}}님에게 답글...",
+        "commentPlaceholder": "댓글을 입력하세요...",
+        "postImageAlt": "게시물 이미지",
+        "postImageFullscreenAlt": "게시물 이미지 전체 화면",
+        "poll": {
+            "totalVotes_one": "{{count}}표",
+            "totalVotes_other": "{{count}}표"
+        }
+    }
+}

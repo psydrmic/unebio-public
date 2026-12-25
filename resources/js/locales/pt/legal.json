@@ -1,0 +1,290 @@
+{
+    "layout": {
+        "backToHome": "Voltar ao início",
+        "lastUpdated": "Última atualização: {{date}}"
+    },
+    "cookies": {
+        "headTitle": "Cookies",
+        "title": "Política de cookies",
+        "updatedAt": "15 de setembro de 2026",
+        "intro": "O Unebio.com utiliza cookies estritamente necessários para o funcionamento do site. Não utilizamos nenhum cookie publicitário ou de rastreamento para fins comerciais.",
+        "section1": {
+            "title": "1. O que é um cookie?",
+            "body": "Um cookie é um pequeno arquivo de texto armazenado no seu dispositivo quando você visita um site. Ele permite que o site se lembre de certas informações entre suas visitas ou durante sua sessão."
+        },
+        "section2": {
+            "title": "2. Os cookies que utilizamos",
+            "table": {
+                "headers": {
+                    "name": "Nome",
+                    "purpose": "Finalidade",
+                    "duration": "Duração"
+                },
+                "rows": [
+                    {
+                        "name": "unebiocom-session",
+                        "purpose": "Mantém sua sessão ativa enquanto você está conectado.",
+                        "duration": "Sessão"
+                    },
+                    {
+                        "name": "XSRF-TOKEN",
+                        "purpose": "Protege o site contra ataques de falsificação de solicitação (segurança).",
+                        "duration": "Sessão"
+                    },
+                    {
+                        "name": "remember_web_*",
+                        "purpose": "Mantém você conectado(a) entre duas visitas se escolher a opção «Lembrar de mim».",
+                        "duration": "Até 5 anos (ou logout)"
+                    },
+                    {
+                        "name": "appearance",
+                        "purpose": "Lembra sua preferência de exibição (claro, escuro ou automático).",
+                        "duration": "1 ano"
+                    },
+                    {
+                        "name": "sidebar_state",
+                        "purpose": "Lembra se o menu lateral está aberto ou reduzido.",
+                        "duration": "1 ano"
+                    }
+                ]
+            }
+        },
+        "section3": {
+            "title": "3. Cookies de terceiros",
+            "body": "Não utilizamos nenhum cookie publicitário, de análise ou de redes sociais de terceiros."
+        },
+        "section4": {
+            "title": "4. Gerenciar cookies",
+            "body": "Como os cookies que utilizamos são essenciais para o funcionamento do site (login, segurança), bloqueá-los impedirá que o Unebio.com funcione corretamente. Você pode gerenciar ou excluir cookies diretamente nas configurações do seu navegador."
+        },
+        "section5": {
+            "title": "5. Entre em contato",
+            "contactPrefix": "Para qualquer dúvida sobre esta política, escreva para:"
+        }
+    },
+    "cookieBanner": {
+        "title": "Cookies",
+        "message": "Utilizamos apenas cookies essenciais para o funcionamento do site. Não utilizamos cookies publicitários ou de rastreamento.",
+        "learnMore": "Saiba mais",
+        "accept": "Aceitar",
+        "reject": "Recusar"
+    },
+    "privacyPolicy": {
+        "headTitle": "Política de privacidade",
+        "title": "Política de privacidade",
+        "updatedAt": "15 de setembro de 2026",
+        "introBeforeEm": "O Unebio.com («nós», «nosso») opera uma rede social destinada a conectar membros de uma mesma região. Esta política explica quais informações pessoais coletamos, por quê e como as protegemos, em conformidade com a",
+        "introEm": "Lei sobre a proteção de informações pessoais no setor privado",
+        "introAfterEm": "de Quebec (Lei 25).",
+        "section1": {
+            "title": "1. Informações que coletamos",
+            "lead": "Ao usar o Unebio.com, coletamos:",
+            "items": {
+                "signup": {
+                    "strong": "No cadastro:",
+                    "text": "nome, endereço de e-mail, nome de usuário, senha (criptografada)."
+                },
+                "profile": {
+                    "strong": "No seu perfil (opcional):",
+                    "text": "bio, cidade, data de nascimento, fotos, preferências pessoais (atividades, música, filmes, idiomas, etc.), status de relacionamento."
+                },
+                "content": {
+                    "strong": "Conteúdo que você publica:",
+                    "text": "publicações, comentários, reações, descobertas, anúncios classificados, vídeos."
+                },
+                "messages": {
+                    "strong": "Mensagens privadas",
+                    "text": "trocadas com outros membros."
+                },
+                "technical": {
+                    "strong": "Dados técnicos:",
+                    "text": "endereço IP, tipo de navegador, registros de conexão, para fins de segurança e bom funcionamento do site."
+                }
+            }
+        },
+        "section2": {
+            "title": "2. Por que coletamos essas informações",
+            "items": [
+                "Criar e gerenciar sua conta e seu perfil público.",
+                "Permitir que você interaja com outros membros (mensagens, publicações, reações).",
+                "Garantir a segurança da plataforma e prevenir abusos.",
+                "Processar as denúncias enviadas pelos membros e aplicar nossos termos gerais.",
+                "Comunicar-nos com você sobre sua conta."
+            ],
+            "footer": "Nunca vendemos suas informações pessoais a terceiros."
+        },
+        "section3": {
+            "title": "3. Retenção de dados",
+            "items": {
+                "activeProfile": "Seu perfil e conteúdo são mantidos enquanto sua conta estiver ativa.",
+                "videosBefore": "Os vídeos curtos são excluídos automaticamente",
+                "videosStrong": "2 meses",
+                "videosAfter": "após sua publicação.",
+                "deletion": "Se você excluir sua conta, suas informações pessoais são removidas de nossos sistemas ativos, sujeitas às obrigações legais de retenção aplicáveis."
+            }
+        },
+        "section4": {
+            "title": "4. Compartilhamento de informações",
+            "body1": "Seu nome, nome de usuário, bio e as informações que você escolhe tornar públicas são visíveis para outros membros. Não compartilhamos suas informações com terceiros para fins publicitários. Podemos divulgar informações se a lei exigir.",
+            "body2": "Para fins de segurança e para prevenir atividades ilegais (assédio, fraude, conteúdo criminoso), reservamo-nos o direito de revisar as mensagens privadas trocadas na plataforma, em resposta a uma denúncia ou no âmbito de uma investigação interna."
+        },
+        "section5": {
+            "title": "5. Hospedagem e segurança",
+            "body": "O site é hospedado em um servidor privado. As senhas são criptografadas. Tomamos medidas razoáveis para proteger suas informações contra acesso não autorizado, mas nenhum sistema é 100% infalível."
+        },
+        "section6": {
+            "title": "6. Seus direitos",
+            "body1": "De acordo com a Lei 25, você tem o direito de acessar suas informações pessoais, corrigi-las e solicitar sua exclusão. Você também pode retirar seu consentimento para o tratamento delas a qualquer momento (o que pode levar ao encerramento da sua conta).",
+            "body2Before": "Para exercer esses direitos, entre em contato conosco no endereço abaixo. Você também tem o direito de registrar uma reclamação junto à",
+            "body2LinkText": "Comissão de Acesso à Informação de Quebec (CAI)"
+        },
+        "section7": {
+            "title": "7. Idade mínima",
+            "body": "O Unebio.com é reservado para pessoas com 18 anos ou mais."
+        },
+        "section8": {
+            "title": "8. Entre em contato",
+            "contactPrefix": "Para qualquer dúvida sobre esta política ou suas informações pessoais, escreva para:"
+        },
+        "section9": {
+            "title": "9. Alterações",
+            "body": "Esta política pode ser atualizada ocasionalmente. A data da última atualização é indicada no topo desta página."
+        }
+    },
+    "terms": {
+        "headTitle": "Termos gerais",
+        "title": "Termos gerais de uso",
+        "updatedAt": "15 de setembro de 2026",
+        "intro": "Ao criar uma conta no Unebio.com, você aceita os seguintes termos. Leia-os com atenção.",
+        "section1": {
+            "title": "1. Elegibilidade",
+            "body": "Você deve ter pelo menos 18 anos para criar uma conta no Unebio.com. Ao se cadastrar, você confirma que as informações fornecidas são precisas e que possui o direito legal de firmar este acordo."
+        },
+        "section2": {
+            "title": "2. Sua conta",
+            "items": [
+                "Você é responsável por manter sua senha confidencial e por qualquer atividade realizada com sua conta.",
+                "Apenas uma conta por pessoa. Perfis falsos são proibidos.",
+                "Reservamo-nos o direito de suspender ou excluir qualquer conta que viole estes termos."
+            ]
+        },
+        "section3": {
+            "title": "3. Conteúdo que você publica",
+            "body1": "Você mantém todos os direitos sobre o conteúdo que publica (publicações, fotos, vídeos, comentários). Ao publicá-lo no Unebio.com, você nos concede uma licença limitada e não exclusiva para exibi-lo e distribuí-lo na plataforma dentro do funcionamento normal dela.",
+            "body2": "Você é o único responsável pelo conteúdo que publica. É proibido publicar conteúdo:",
+            "items": [
+                "Ilegal, difamatório, assediador ou ameaçador.",
+                "De caráter sexual envolvendo menores, de qualquer forma.",
+                "Que viole direitos autorais ou propriedade intelectual de terceiros.",
+                "Que se faça passar por outra pessoa.",
+                "Que constitua spam, fraude ou golpe."
+            ]
+        },
+        "section4": {
+            "title": "4. Vídeos curtos",
+            "body": "Os vídeos publicados são limitados a 30 segundos e a um máximo de 15 vídeos por mês por membro. Todo vídeo é excluído automaticamente 2 meses após sua publicação."
+        },
+        "section5": {
+            "title": "5. Denúncias e moderação",
+            "body": "Se você testemunhar um comportamento inadequado, pode denunciar um perfil ou conteúdo. Reservamo-nos o direito de remover qualquer conteúdo ou suspender qualquer conta que viole estes termos, a nosso critério exclusivo."
+        },
+        "section6": {
+            "title": "6. Uso proibido",
+            "lead": "É proibido:",
+            "items": [
+                "Usar robôs ou scripts automatizados para acessar o site.",
+                "Tentar acessar contas de outros membros.",
+                "Contornar as medidas de segurança do site.",
+                "Usar a plataforma para fins comerciais não autorizados."
+            ]
+        },
+        "section7": {
+            "title": "7. Rescisão",
+            "body": "Você pode encerrar sua conta a qualquer momento. Também podemos suspender ou encerrar seu acesso se você violar estes termos, sem aviso prévio em casos graves."
+        },
+        "section8": {
+            "title": "8. Limitação de responsabilidade",
+            "body": "O Unebio.com é fornecido «como está», sem garantia de qualquer tipo. Não somos responsáveis pelas interações entre membros, online ou pessoalmente. Use seu bom senso e tome precauções razoáveis ao encontrar outros membros."
+        },
+        "section9": {
+            "title": "9. Alterações",
+            "body": "Podemos modificar estes termos ocasionalmente. Mudanças importantes serão anunciadas no site. O uso continuado do Unebio.com após uma modificação constitui sua aceitação dos novos termos."
+        },
+        "section10": {
+            "title": "10. Lei aplicável",
+            "body": "Estes termos são regidos pelas leis da província de Quebec e pelas leis aplicáveis do Canadá."
+        },
+        "section11": {
+            "title": "11. Entre em contato",
+            "contactPrefix": "Para qualquer dúvida sobre estes termos, escreva para:"
+        }
+    },
+    "dataLicenses": {
+        "headTitle": "Licenças de dados",
+        "title": "Licenças de dados",
+        "updatedAt": "18 de setembro de 2026",
+        "intro": "A Unebio.com utiliza dados abertos sobre as cidades canadenses provenientes das seguintes fontes, cujos autores agradecemos.",
+        "section1": {
+            "title": "1. Simplemaps — Canada Cities Database",
+            "body": "A lista de cidades canadenses usada na busca de cidade no site vem em parte do banco de dados gratuito Canada Cities do Simplemaps.com.",
+            "linkText": "Ver a fonte: simplemaps.com/data/canada-cities"
+        },
+        "section2": {
+            "title": "2. Brandon Himpfen — Canadian Cities and Municipalities Dataset",
+            "body": "Parte dos dados de cidades também vem do conjunto de dados aberto de Brandon Himpfen, distribuído sob a licença MIT.",
+            "linkText": "Ver a fonte: github.com/brandonhimpfen/cities-canada"
+        }
+    },
+    "usageRules": {
+        "headTitle": "Regras de uso",
+        "title": "Regras de uso",
+        "updatedAt": "20 de setembro de 2026",
+        "intro": "O Unebio.com é uma rede social de proximidade: aqui nos cruzamos, conversamos, às vezes nos encontramos pessoalmente. Estas regras complementam nossos termos gerais e explicam concretamente o que esperamos de você para que a comunidade permaneça agradável e segura para todos.",
+        "section1": {
+            "title": "1. Respeito e cortesia",
+            "lead": "O Unebio.com se baseia no respeito mútuo entre os membros. São proibidos a qualquer momento:",
+            "items": [
+                "Assédio, intimidação ou ameaças contra outro membro.",
+                "Discurso de ódio relacionado à origem, religião, orientação sexual, gênero, deficiência ou qualquer outra característica pessoal.",
+                "Insistir depois que uma pessoa pediu para você parar de contatá-la.",
+                "Difamação pública de um membro (nome, foto ou captura de tela) após uma experiência ruim."
+            ]
+        },
+        "section2": {
+            "title": "2. Autenticidade do perfil",
+            "lead": "Para que os encontros continuem baseados na confiança:",
+            "items": [
+                "Use seu nome verdadeiro e fotos recentes suas.",
+                "Não se passe por outra pessoa e não use fotos de outra pessoa.",
+                "Apenas um perfil por pessoa.",
+                "Indique honestamente sua cidade: ela serve para conectá-lo(a) com membros da sua região."
+            ]
+        },
+        "section3": {
+            "title": "3. Conteúdo compartilhado (publicações, fotos, vídeos)",
+            "body": "As publicações, fotos e vídeos devem permanecer apropriados para um espaço público compartilhado por adultos de todos os tipos. Conteúdo de caráter sexual explícito, violento ou chocante não tem lugar no feed principal, nos grupos ou nas notícias da vila. Publique conteúdo que você aceitaria ver exibido com seu nome ao lado."
+        },
+        "section4": {
+            "title": "4. Solicitação e comércio",
+            "body": "Os anúncios classificados são reservados aos membros para vender, doar ou alugar entre particulares. Solicitação comercial repetida, prospecção, spam em mensagens privadas ou publicações, bem como a promoção de outro site ou serviço sem relação com a vida da comunidade não são permitidos."
+        },
+        "section5": {
+            "title": "5. Encontrar outros membros pessoalmente",
+            "lead": "O Unebio.com facilita as conexões, mas o que acontece pessoalmente permanece sob sua responsabilidade. Alguns reflexos simples:",
+            "items": [
+                "Marque um encontro em um local público para um primeiro encontro.",
+                "Informe uma pessoa próxima sobre a hora e o local do seu encontro.",
+                "Confie no seu julgamento: você nunca precisa se justificar por encerrar uma conversa ou sair de um encontro que te deixa desconfortável(a).",
+                "Denuncie-nos qualquer comportamento inadequado, antes, durante ou depois de um encontro."
+            ]
+        },
+        "section6": {
+            "title": "6. Denunciar um problema",
+            "body": "Cada perfil e cada publicação pode ser denunciado diretamente pela plataforma. Analisamos todas as denúncias e podemos remover conteúdo, advertir ou suspender uma conta conforme a gravidade da situação, de acordo com nossos termos gerais."
+        },
+        "section7": {
+            "title": "7. Entre em contato",
+            "contactPrefix": "Para qualquer dúvida sobre estas regras, escreva para:"
+        }
+    }
+}

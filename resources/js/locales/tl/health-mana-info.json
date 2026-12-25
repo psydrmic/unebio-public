@@ -1,0 +1,20 @@
+{
+    "pageTitle": "Health at mana points",
+    "title": "Paano gumagana ang health at mana points?",
+    "intro": "Ang dalawang gauge na ito, na makikita sa sidebar, ay sumasalamin sa iyong presensya at aktibidad sa UneBio. Wala silang ibang layunin: walang ranking, walang lihim na parusa.",
+    "health": {
+        "title": "Health points",
+        "description": "Kumakatawan sa kamakailang presensya mo sa UneBio.",
+        "up": "Tumataas ng 5% sa unang pag-log in mo sa isang araw (hanggang 100%).",
+        "down": "Bumababa ng 10% bawat araw ng inaktibidad (hanggang 0%).",
+        "tip": "Ang tanging paraan para panatilihing puno ito: regular na pagbabalik."
+    },
+    "mana": {
+        "title": "Mana points",
+        "description": "Kumakatawan sa iyong available na social energy.",
+        "up": "Tumataas ng 2% bawat naglalathala ka ng kontribusyon: isang post sa feed, balita ng nayon, isang discovery o isang classified ad.",
+        "down": "Bumababa ng 1% bawat magsisimula ka ng bagong usapan.",
+        "tip": "Mag-ambag sa content ng komunidad para maibalik ang iyong mana."
+    },
+    "backToDashboard": "Bumalik sa feed"
+}

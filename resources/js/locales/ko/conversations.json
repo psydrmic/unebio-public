@@ -1,0 +1,46 @@
+{
+    "title": "대화",
+    "subtitle": "다른 회원들과 나눈 개인 대화.",
+    "tabs": {
+        "active": "진행 중 ({{count}})",
+        "undesirable": "원치 않음 ({{count}})"
+    },
+    "empty": {
+        "active": "아직 진행 중인 대화가 없습니다. 대시보드나 관계 찾기에서 누군가에게 메시지를 보내보세요.",
+        "undesirable": "제쳐둔 대화가 없습니다."
+    },
+    "defaultUser": "사용자",
+    "singleBadge": "싱글",
+    "mine": "나: ",
+    "viewProfile": {
+        "title": "프로필 보기",
+        "label": "Bio 보기"
+    },
+    "toggle": {
+        "titleWhenActive": "원치 않음으로 표시",
+        "titleWhenUndesirable": "다시 활성화",
+        "forget": "이 사람 잊기",
+        "restore": "다시 활성화"
+    },
+    "show": {
+        "headTitle": "{{name}}님과의 대화",
+        "headTitleFallback": "대화",
+        "defaultUser": "사용자",
+        "someone": "이 사람",
+        "changeBackground": "배경 사진",
+        "changeBackgroundTitle": "배경 사진 변경",
+        "markUndesirable": "원치 않음으로 표시",
+        "restore": "다시 활성화",
+        "emptyMessages": "아직 메시지가 없습니다. 인사를 건네보세요!",
+        "typingLabel": "입력 중:",
+        "messagePlaceholder": "메시지를 입력하세요...",
+        "quickReplies": [
+            "5~10분 정도 자리를 비울게요",
+            "나중에 답장할게요",
+            "정말 고마워요!!!",
+            "안녕히 가세요, 좋은 저녁 보내세요, 힘내요! 안녕",
+            "감사합니다"
+        ],
+        "quickRepliesLabel": "빠른 답장"
+    }
+}

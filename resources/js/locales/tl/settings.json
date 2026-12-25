@@ -1,0 +1,82 @@
+{
+    "layout": {
+        "title": "Mga setting",
+        "description": "Pamahalaan ang iyong profile at mga setting ng account",
+        "nav": {
+            "profile": "Profile",
+            "security": "Seguridad",
+            "appearance": "Hitsura"
+        }
+    },
+    "appearance": {
+        "title": "Mga setting ng hitsura",
+        "description": "Baguhin ang mga setting ng hitsura ng iyong account"
+    },
+    "profile": {
+        "pageTitle": "Mga setting ng profile",
+        "title": "Profile",
+        "description": "Baguhin ang iyong pangalan at email address",
+        "avatar": {
+            "label": "Avatar",
+            "previewAlt": "Preview ng avatar"
+        },
+        "name": {
+            "label": "Pangalan",
+            "placeholder": "Buong pangalan"
+        },
+        "username": {
+            "label": "Username",
+            "placeholder": "username"
+        },
+        "bio": {
+            "label": "Bio",
+            "placeholder": "Sabihin sa amin ang tungkol sa iyo"
+        },
+        "email": {
+            "label": "Email address",
+            "placeholder": "Email address",
+            "unverified": "Hindi pa na-verify ang iyong email address.",
+            "resendLink": "I-click dito para ipadala muli ang verification email.",
+            "verificationSent": "Ipinadala ang isang bagong verification link sa iyong email."
+        },
+        "visibility": {
+            "label": "Nakikita sa Web",
+            "help": "Kung naka-enable, maaaring ipakita ang iyong Bio page sa pampublikong direktoryo ng mga miyembro at ma-index ng mga search engine (Google, atbp.). Kung naka-disable, mananatiling para lamang sa mga naka-login na miyembro ang iyong bio."
+        }
+    },
+    "security": {
+        "pageTitle": "Mga setting ng seguridad",
+        "updatePassword": {
+            "title": "I-update ang password",
+            "description": "Tiyaking gumagamit ang iyong account ng mahaba at random na password upang manatiling ligtas"
+        },
+        "currentPassword": {
+            "label": "Kasalukuyang password"
+        },
+        "newPassword": {
+            "label": "Bagong password"
+        },
+        "confirmPassword": {
+            "label": "Kumpirmahin ang password"
+        }
+    },
+    "completeProfile": {
+        "title": "Kumpletuhin ang iyong profile",
+        "welcome": "Maligayang pagdating {{name}}! Bago magpatuloy, piliin ang iyong username at lungsod.",
+        "username": {
+            "label": "Username",
+            "placeholder": "pangalanko",
+            "help": "Mga titik, numero, gitling at underscore."
+        },
+        "city": {
+            "label": "Lungsod",
+            "placeholder": "Piliin ang iyong lungsod"
+        },
+        "submit": "Magpatuloy",
+        "avatar": {
+            "label": "Larawan ng profile *",
+            "help": "Kinakailangan — mapapalitan mo ito sa ibang pagkakataon.",
+            "previewAlt": "Preview ng larawan ng profile"
+        }
+    }
+}

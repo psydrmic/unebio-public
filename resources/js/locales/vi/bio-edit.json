@@ -1,0 +1,140 @@
+{
+    "pageTitle": "Chỉnh sửa hồ sơ của tôi",
+    "pageSubtitle": "Thông tin này sẽ xuất hiện trên trang hồ sơ công khai của bạn.",
+    "avatar": {
+        "previewAlt": "Ảnh đại diện",
+        "changeAlt": "Đổi ảnh đại diện",
+        "sectionLabel": "Ảnh đại diện",
+        "chooseImage": "Chọn ảnh",
+        "maxSize": "Tối đa 2 MB"
+    },
+    "bio": {
+        "label": "Giới thiệu",
+        "hint": "Mẹo: đừng đưa hết các chi tiết tiểu sử bên dưới vào đoạn văn này — hãy giữ sự kín đáo và hấp dẫn để nổi bật hơn các hồ sơ khác."
+    },
+    "city": {
+        "label": "Thành phố",
+        "placeholder": "Chọn thành phố của bạn"
+    },
+    "personality": {
+        "label": "Tính cách",
+        "options": {
+            "introvert": "Hướng nội",
+            "extrovert": "Hướng ngoại",
+            "ambivert": "Trung tính"
+        }
+    },
+    "languages": {
+        "label": "Ngôn ngữ sử dụng",
+        "hint": "Bạn có thể chọn nhiều ngôn ngữ."
+    },
+    "dailyRhythm": {
+        "label": "Bạn thiên về...",
+        "hint": "Bạn có thể chọn nhiều hơn một lựa chọn.",
+        "options": {
+            "morning": "Người của buổi sáng",
+            "evening": "Người của buổi tối",
+            "night": "Cú đêm"
+        }
+    },
+    "employmentStatus": {
+        "label": "Tình trạng nghề nghiệp",
+        "hint": "Bạn có thể chọn nhiều lựa chọn.",
+        "options": {
+            "unemployed": "Thất nghiệp",
+            "job_seeker": "Đang tìm việc",
+            "disability": "Khuyết tật về thể chất và/hoặc tâm lý",
+            "employed": "Đang đi làm",
+            "retired": "Đã nghỉ hưu",
+            "student": "Đang đi học",
+            "entrepreneur": "Doanh nhân",
+            "self_employed": "Tự kinh doanh"
+        }
+    },
+    "birthDate": {
+        "label": "Ngày sinh",
+        "hint": "Chỉ tuổi của bạn sẽ được hiển thị công khai, không bao giờ hiển thị ngày sinh."
+    },
+    "height": {
+        "label": "Chiều cao",
+        "feetUnit": "ft",
+        "inchUnit": "in"
+    },
+    "favorites": {
+        "meal": "Món ăn yêu thích",
+        "restaurant": "Nhà hàng yêu thích",
+        "musicGenre": "Thể loại nhạc yêu thích",
+        "movie": "Phim yêu thích",
+        "activity": "Hoạt động yêu thích",
+        "website": "Trang web yêu thích",
+        "videoGame": "Trò chơi điện tử yêu thích",
+        "artist": "Nghệ sĩ hoặc ban nhạc yêu thích",
+        "quebecPlace": "Địa điểm yêu thích ở Canada"
+    },
+    "pets": {
+        "sectionLabel": "Thú cưng ({{count}}/{{max}})",
+        "addButton": "Thêm thú cưng",
+        "speciesPlaceholder": "Loài (ví dụ: chó)",
+        "namePlaceholder": "Tên",
+        "removeAlt": "Xóa thú cưng này",
+        "empty": "Chưa có thú cưng nào được thêm."
+    },
+    "isSingle": {
+        "label": "Tôi đang độc thân"
+    },
+    "avoidTopics": {
+        "label": "Chủ đề cần tránh",
+        "hint": "Chọn những chủ đề bạn không muốn đề cập. Bạn có thể chọn nhiều chủ đề.",
+        "options": {
+            "climate": "Biến đổi khí hậu",
+            "politics": "Chính trị",
+            "religion": "Tôn giáo",
+            "sex": "Tình dục",
+            "money": "Tiền bạc",
+            "family": "Gia đình tôi",
+            "other": "Khác"
+        },
+        "otherPlaceholder": "Chỉ rõ chủ đề..."
+    },
+    "relationshipGoal": {
+        "label": "Điều bạn đang tìm kiếm",
+        "options": {
+            "new_relationships": "Tôi đang tìm kiếm những mối quan hệ bạn bè hoặc tình cảm mới",
+            "not_looking": "Tôi không muốn có thêm mối quan hệ nào vào lúc này"
+        }
+    },
+    "meetingPreference": {
+        "label": "Loại hình gặp gỡ ưa thích",
+        "options": {
+            "in_person": "Gặp trực tiếp",
+            "virtual": "Chỉ trực tuyến",
+            "both": "Cả hai"
+        }
+    },
+    "relationshipRadius": {
+        "label": "Bán kính địa lý mong muốn để hẹn hò",
+        "options": {
+            "1km": "1 km",
+            "2-4km": "2 đến 4 km",
+            "5-7km": "5 đến 7 km",
+            "7-10km": "7 đến 10 km",
+            "10km+": "10 km trở lên"
+        }
+    },
+    "portfolio": {
+        "sectionLabel": "Danh mục ({{count}}/{{max}})",
+        "addButton": "Thêm trang web",
+        "titlePlaceholder": "Tiêu đề trang web",
+        "descriptionPlaceholder": "Mô tả (không bắt buộc)",
+        "removeAlt": "Xóa liên kết này",
+        "empty": "Chưa có trang web nào được thêm."
+    },
+    "photoAlbums": {
+        "sectionLabel": "Album ảnh ({{count}}/{{max}})",
+        "addButton": "Thêm album",
+        "hint": "Liên kết đến một album bên ngoài (Google Photos, Flickr, v.v.), kèm tiêu đề.",
+        "titlePlaceholder": "Tiêu đề album",
+        "removeAlt": "Xóa album này",
+        "empty": "Chưa có album nào được thêm."
+    }
+}

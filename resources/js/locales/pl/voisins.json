@@ -1,0 +1,12 @@
+{
+    "title": "Osoby w pobliżu",
+    "noCity": {
+        "text": "Dodaj swoje miasto na stronie Bio, aby zobaczyć członków mieszkających blisko Ciebie.",
+        "editProfile": "Edytuj mój profil"
+    },
+    "membersIn": "Członkowie w {{city}}",
+    "findRelations": "Znajdź relacje",
+    "single": "Singiel",
+    "write": "Napisz",
+    "noOneInCity": "Nikt inny nie wskazał jeszcze {{city}} jako swojego miasta."
+}

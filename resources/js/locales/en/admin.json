@@ -1,0 +1,137 @@
+{
+    "nav": {
+        "dashboard": "Dashboard",
+        "users": "Users",
+        "posts": "Posts",
+        "comments": "Comments",
+        "classifiedAds": "Classified ads",
+        "reports": "Reports",
+        "groups": "Groups",
+        "groupPosts": "Group posts",
+        "videos": "Videos",
+        "conversations": "Conversations"
+    },
+    "dashboard": {
+        "pageTitle": "Admin — Dashboard",
+        "heading": "Dashboard",
+        "stats": {
+            "users": "Users",
+            "suspendedUsers": "Suspended accounts",
+            "newUsersLast7Days": "Signups (7d)",
+            "activeLast7Days": "Active (7d)",
+            "posts": "Posts",
+            "comments": "Comments",
+            "classifiedAds": "Classified ads",
+            "pendingReports": "Pending reports"
+        },
+        "signupsChart": {
+            "title": "Signups — last 14 days",
+            "tooltip": "{{day}}: {{count}}"
+        }
+    },
+    "classifiedAds": {
+        "pageTitle": "Admin — Classified ads",
+        "heading": "Classified ads",
+        "untitled": "Untitled",
+        "deletedAuthor": "Deleted author",
+        "viewAuthor": "View author",
+        "deleteConfirm": "Delete this ad?",
+        "empty": "No classified ads."
+    },
+    "comments": {
+        "pageTitle": "Admin — Comments",
+        "heading": "Comments",
+        "deletedAuthor": "Deleted author",
+        "onPost": "on post #{{id}}",
+        "viewAuthor": "View author",
+        "deleteConfirm": "Delete this comment?",
+        "empty": "No comments."
+    },
+    "conversationsIndex": {
+        "pageTitle": "Admin — Conversations",
+        "heading": "Private conversations",
+        "disclaimer": "For use only to investigate reports or prevent abuse — members' privacy must be respected outside of that context.",
+        "summary_one": "{{count}} message · last activity {{date}}",
+        "summary_other": "{{count}} messages · last activity {{date}}",
+        "view": "View",
+        "deleteConfirm": "Permanently delete this conversation and all its messages?",
+        "empty": "No conversations."
+    },
+    "conversationsShow": {
+        "pageTitle": "Admin — Conversation",
+        "backToConversations": "Back to conversations",
+        "deletedUser": "Deleted user",
+        "empty": "No messages."
+    },
+    "groupPosts": {
+        "pageTitle": "Admin — Group posts",
+        "heading": "Group posts",
+        "deletedGroup": "Deleted group",
+        "deletedAuthor": "Deleted author",
+        "byAuthor": "by {{name}} (@{{username}})",
+        "commentsCount_one": "{{count}} comment",
+        "commentsCount_other": "{{count}} comments",
+        "viewGroup": "View group",
+        "deleteConfirm": "Delete this post?",
+        "empty": "No posts."
+    },
+    "groups": {
+        "pageTitle": "Admin — Groups",
+        "heading": "Groups",
+        "byOwner": "by {{name}} (@{{username}})",
+        "deletedOwner": "Deleted owner",
+        "unspecifiedCity": "City not specified",
+        "createdOn": "created on {{date}}",
+        "postsCount_one": "{{count}} post",
+        "postsCount_other": "{{count}} posts",
+        "followersCount_one": "{{count}} follower",
+        "followersCount_other": "{{count}} followers",
+        "viewsCount_one": "{{count}} view",
+        "viewsCount_other": "{{count}} views",
+        "viewGroup": "View group",
+        "deleteConfirm": "Delete the group \"{{name}}\" and all its posts?",
+        "empty": "No groups."
+    },
+    "posts": {
+        "pageTitle": "Admin — Posts",
+        "heading": "Posts",
+        "deletedAuthor": "Deleted author",
+        "commentsCount_one": "{{count}} comment",
+        "commentsCount_other": "{{count}} comments",
+        "viewAuthor": "View author",
+        "deleteConfirm": "Delete this post?",
+        "empty": "No posts."
+    },
+    "users": {
+        "pageTitle": "Admin — Users",
+        "heading": "Users",
+        "searchPlaceholder": "Name, username or email...",
+        "searchButton": "Search",
+        "suspended": "Suspended",
+        "emailUnverified": "Email not verified",
+        "postsCount_one": "{{count}} post",
+        "postsCount_other": "{{count}} posts",
+        "reportsCount_one": "{{count}} report",
+        "reportsCount_other": "{{count}} reports",
+        "registeredOn": "joined on {{date}}",
+        "viewBio": "View bio",
+        "verifyEmail": "Verify email",
+        "verifyEmailConfirm": "Manually verify the address {{email}}?",
+        "reactivate": "Reactivate",
+        "suspend": "Suspend",
+        "reasonPlaceholder": "Reason (optional)",
+        "confirm": "Confirm",
+        "deleteConfirm": "Permanently delete {{name}}'s account? This action cannot be undone.",
+        "empty": "No users found."
+    },
+    "videos": {
+        "pageTitle": "Admin — Videos",
+        "heading": "Videos",
+        "deletedAuthor": "Deleted author",
+        "byAuthor": "by {{name}} (@{{username}})",
+        "durationInfo": "{{duration}}s · published on {{date}} · expires on {{expires}}",
+        "viewAuthor": "View author",
+        "deleteConfirm": "Delete this video?",
+        "empty": "No videos."
+    }
+}

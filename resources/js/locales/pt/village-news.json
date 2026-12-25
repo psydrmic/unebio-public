@@ -1,0 +1,24 @@
+{
+    "title": "Notícias da vila",
+    "description": "Notícias da vila: informe seus outros contatos sobre suas atividades na cidade, a descoberta de um buraco na rua, um incômodo na sua cidade ou qualquer coisa que anime sua vila. Conectado!",
+    "publishFor": "Publicar para {{city}}",
+    "searchPlaceholder": "Encontre uma cidade ou vila para acompanhar...",
+    "noCity": {
+        "text": "Adicione sua cidade na sua página de perfil para poder publicar notícias da sua vila.",
+        "editProfile": "Editar meu perfil"
+    },
+    "empty": "Nenhuma notícia foi publicada ainda. Seja o primeiro!",
+    "newsCount_one": "{{count}} notícia",
+    "newsCount_other": "{{count}} notícias",
+    "cityView": {
+        "pageTitle": "Notícias de {{city}}",
+        "newsCount_one": "{{count}} notícia",
+        "newsCount_other": "{{count}} notícias",
+        "contentPlaceholder": "Novidades em {{city}}?",
+        "addImage": "Adicionar uma imagem",
+        "previewAlt": "Pré-visualização",
+        "publish": "Publicar",
+        "empty": "Nenhuma notícia para {{city}} por enquanto. Seja o primeiro a publicar!",
+        "seoDescription": "Notícias, eventos e discussões locais em {{city}} no UneBio."
+    }
+}

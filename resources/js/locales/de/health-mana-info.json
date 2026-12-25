@@ -1,0 +1,20 @@
+{
+    "pageTitle": "Lebens- und Manapunkte",
+    "title": "Wie funktionieren Lebens- und Manapunkte?",
+    "intro": "Diese beiden Anzeigen in der Seitenleiste spiegeln deine Präsenz und Aktivität auf UneBio wider. Sie dienen nur diesem Zweck: kein Ranking, keine versteckte Strafe.",
+    "health": {
+        "title": "Lebenspunkte",
+        "description": "Spiegeln deine kürzliche Präsenz auf UneBio wider.",
+        "up": "Steigen um 5 %, wenn du dich das erste Mal an einem Tag anmeldest (bis zu 100 %).",
+        "down": "Sinken um 10 % pro inaktivem Tag (bis auf 0 %).",
+        "tip": "Der einzige Weg, sie voll zu halten: regelmäßig zurückkommen."
+    },
+    "mana": {
+        "title": "Manapunkte",
+        "description": "Spiegeln deine verfügbare soziale Energie wider.",
+        "up": "Steigen um 2 %, jedes Mal wenn du einen Beitrag veröffentlichst: einen Feed-Beitrag, eine Dorfneuigkeit, eine Entdeckung oder eine Kleinanzeige.",
+        "down": "Sinken um 1 %, jedes Mal wenn du eine neue Unterhaltung beginnst.",
+        "tip": "Trage zum Gemeinschaftsinhalt bei, um deine Mana wieder aufzufüllen."
+    },
+    "backToDashboard": "Zurück zum Feed"
+}

@@ -1,0 +1,33 @@
+{
+    "backHome": "Zurück zur Startseite",
+    "codes": {
+        "401": {
+            "title": "Nicht angemeldet",
+            "description": "Du musst angemeldet sein, um auf diese Seite zuzugreifen."
+        },
+        "403": {
+            "title": "Zugriff verweigert",
+            "description": "Du hast keine Berechtigung, auf diese Seite zuzugreifen."
+        },
+        "404": {
+            "title": "Seite nicht gefunden",
+            "description": "Diese Seite existiert nicht oder wurde verschoben."
+        },
+        "429": {
+            "title": "Zu viele Versuche",
+            "description": "Du hast es etwas zu oft versucht. Warte einen Moment, bevor du es erneut versuchst."
+        },
+        "500": {
+            "title": "Serverfehler",
+            "description": "Auf unserer Seite ist etwas schiefgelaufen. Versuche es gleich noch einmal."
+        },
+        "503": {
+            "title": "Wartungsarbeiten",
+            "description": "Die Website ist vorübergehend nicht verfügbar. Versuche es in ein paar Minuten erneut."
+        },
+        "default": {
+            "title": "Hoppla!",
+            "description": "Ein unerwarteter Fehler ist aufgetreten."
+        }
+    }
+}

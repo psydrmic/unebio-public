@@ -1,0 +1,65 @@
+{
+    "groups": {
+        "social": "सामाजिक",
+        "community": "समुदाय",
+        "content": "सामग्री",
+        "services": "सेवाएं",
+        "mySpace": "मेरी जगह"
+    },
+    "items": {
+        "feed": "फ़ीड",
+        "findRelations": "रिश्ते खोजें",
+        "onlineUsers": "ऑनलाइन लोग",
+        "conversations": "बातचीत",
+        "nearbyPeople": "आस-पास के लोग",
+        "discoveries": "खोजें",
+        "newMembers": "नए सदस्य",
+        "singles": "सिंगल सदस्य",
+        "groupFeed": "समूह फ़ीड",
+        "createGroup": "समूह बनाएं",
+        "villageNews": "गांव की खबरें",
+        "videos": "वीडियो",
+        "live": "लाइव",
+        "classifiedAds": "वर्गीकृत विज्ञापन",
+        "bio": "प्रोफ़ाइल",
+        "events": "कार्यक्रम",
+        "climat": "जलवायु",
+        "notifications": "सूचनाएं"
+    },
+    "stats": {
+        "title": "आंकड़े",
+        "level": "स्तर: {{level}}",
+        "levels": {
+            "zombie": "एक विद्रोही ज़ोंबी",
+            "apprentice": "एक जागृत शिष्य",
+            "cultured": "एक सुसंस्कृत मन",
+            "seasoned": "एक अनुभवी उत्साही",
+            "confirmed": "एक पुष्ट प्रतिभा",
+            "machine": "एक असली मशीन",
+            "beast": "सामग्री का एक दानव",
+            "legend": "एक स्थानीय किंवदंती",
+            "chosen": "मैट्रिक्स का एक चुना हुआ"
+        },
+        "conversations_one": "{{count}} चल रही बातचीत",
+        "conversations_other": "{{count}} चल रही बातचीत",
+        "classifiedAds_one": "{{count}} वर्गीकृत विज्ञापन",
+        "classifiedAds_other": "{{count}} वर्गीकृत विज्ञापन",
+        "posts_one": "{{count}} पोस्ट",
+        "posts_other": "{{count}} पोस्ट",
+        "discoveries_one": "{{count}} खोज",
+        "discoveries_other": "{{count}} खोजें"
+    },
+    "recentBioViews": {
+        "title": "हाल ही में देखी गई प्रोफाइलें ({{pinned}}/5 पिन की गईं)",
+        "unpin": "अनपिन करें",
+        "pinMax": "अधिकतम 5 पिन की गई प्रोफाइलें",
+        "pin": "पिन करें"
+    },
+    "header": {
+        "healthPoints": "जीवन बिंदु (निष्क्रियता से घटते हैं)",
+        "manaPoints": "मन बिंदु (नई बातचीत बढ़ाने पर घटते हैं)",
+        "unreadMessages_one": "{{count}} अपठित संदेश",
+        "unreadMessages_other": "{{count}} अपठित संदेश",
+        "levelsLinkTitle": "स्तरों के बारे में अधिक जानें"
+    }
+}

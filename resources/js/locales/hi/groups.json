@@ -1,0 +1,80 @@
+{
+    "feed": {
+        "title": "समूह फ़ीड",
+        "subtitle": "उन समूहों, व्यवसायों और संगठनों की पोस्ट जिन्हें आप फॉलो करते हैं — आपकी व्यक्तिगत फ़ीड से अलग।",
+        "emptyFollowText": "आप अभी तक किसी समूह को फॉलो नहीं करते।",
+        "emptyFollowCta": "समूह खोजें",
+        "emptyPosts": "जिन समूहों को आप फॉलो करते हैं उन्होंने अभी तक कुछ पोस्ट नहीं किया है।"
+    },
+    "create": {
+        "pageTitle": "एक समूह बनाएं",
+        "heading": "समूह",
+        "subtitle": "अपने समूह, व्यवसाय या संगठन के लिए एक पेज बनाएं, या पहले से मौजूद समूहों को फॉलो करें।",
+        "newGroupButton": "एक समूह बनाएं",
+        "form": {
+            "name": "समूह या व्यवसाय का नाम",
+            "city": "शहर",
+            "address": "पता",
+            "phone": "फोन",
+            "website": "वेबसाइट",
+            "openingHours": "खुलने का समय",
+            "openingHoursPlaceholder": "सोम-शुक्र 9बजे-17बजे",
+            "description": "विवरण",
+            "avatar": "अवतार",
+            "coverPhoto": "कवर फोटो",
+            "previewAlt": "पूर्वावलोकन",
+            "submit": "समूह बनाएं"
+        },
+        "existingGroups": {
+            "title": "मौजूदा समूह",
+            "empty": "अभी तक कोई समूह नहीं — एक बनाने वाले पहले व्यक्ति बनें!"
+        },
+        "followersCount_one": "{{count}} फॉलोअर",
+        "followersCount_other": "{{count}} फॉलोअर",
+        "follow": "फॉलो करें",
+        "unfollow": "अनफॉलो करें"
+    },
+    "edit": {
+        "title": "समूह संपादित करें",
+        "headTitle": "{{name}} संपादित करें",
+        "form": {
+            "name": "नाम",
+            "city": "शहर",
+            "address": "पता",
+            "phone": "फोन",
+            "website": "वेबसाइट",
+            "openingHours": "खुलने का समय",
+            "description": "विवरण",
+            "avatarNew": "नया अवतार (वर्तमान रखने के लिए खाली छोड़ें)",
+            "coverNew": "नया कवर (वर्तमान रखने के लिए खाली छोड़ें)"
+        }
+    },
+    "show": {
+        "breadcrumb": "समूह",
+        "edit": "संपादित करें",
+        "follow": "फॉलो करें",
+        "unfollow": "अनफॉलो करें",
+        "followersCount_one": "{{count}} फॉलोअर",
+        "followersCount_other": "{{count}} फॉलोअर",
+        "viewsCount_one": "{{count}} व्यू",
+        "viewsCount_other": "{{count}} व्यूज़",
+        "newPostPlaceholder": "{{name}} में क्या नया है?",
+        "submitPost": "पोस्ट करें",
+        "emptyPosts": "अभी तक कोई पोस्ट नहीं।",
+        "chooseImage": "एक छवि चुनें",
+        "imagePreviewAlt": "पूर्वावलोकन"
+    },
+    "post": {
+        "reactions": {
+            "like": "पसंद",
+            "dislike": "नापसंद",
+            "share": "साझा करें",
+            "notInterested": "दिलचस्पी नहीं"
+        },
+        "reply": "जवाब दें",
+        "replyPlaceholder": "{{name}} को जवाब दें...",
+        "confirmDelete": "क्या इस पोस्ट को हटाना है?",
+        "postImageAlt": "पोस्ट की छवि",
+        "commentPlaceholder": "टिप्पणी लिखें..."
+    }
+}

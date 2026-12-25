@@ -1,0 +1,17 @@
+{
+    "headTitle": "气候",
+    "title": "气候 — 全球气温异常",
+    "description": "基于ERA5 / Copernicus Climate Pulse数据，每日追踪相对于工业化前平均水平（1850-1900年）的全球气温异常。",
+    "lastUpdated": "数据更新于{{date}}",
+    "noData": "气候图像尚未生成。",
+    "empty": "目前没有可用的气候图像。",
+    "images": {
+        "averages": "按时段划分的全球平均气温",
+        "monthlyAverages": "每月气候平均值",
+        "dailyAnomalies": "每日气温异常的演变",
+        "movingAveragesComparison": "移动平均值比较",
+        "last15Days": "最近15天",
+        "records": "全球气温记录",
+        "monthlyEvolution": "每月平均气温的演变"
+    }
+}

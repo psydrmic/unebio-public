@@ -1,0 +1,21 @@
+{
+    "title": "Βίντεο",
+    "videoCount_one": "{{count}} βίντεο",
+    "videoCount_other": "{{count}} βίντεο",
+    "autoDeleteInfo": "διαγράφεται αυτόματα 2 μήνες μετά τη δημοσίευση.",
+    "remainingCount_one": "Σου απομένει {{remaining}}/{{count}} βίντεο αυτόν τον μήνα.",
+    "remainingCount_other": "Σου απομένουν {{remaining}}/{{count}} βίντεο αυτόν τον μήνα.",
+    "addVideo": "Πρόσθεσε βίντεο",
+    "videoLabel": "Βίντεο (30 δευτερόλεπτα το πολύ)",
+    "titleLabel": "Τίτλος",
+    "descriptionOptionalLabel": "Περιγραφή (προαιρετικό)",
+    "descriptionLabel": "Περιγραφή",
+    "replaceVideoLabel": "Αντικατάσταση βίντεο (προαιρετικό, άφησέ το κενό για να κρατήσεις το τρέχον)",
+    "publish": "Δημοσίευση βίντεο",
+    "empty": "Κανένα βίντεο προς το παρόν.",
+    "confirmDelete": "Διαγραφή αυτού του βίντεο;",
+    "createdExpires": "{{created}} · λήγει στις {{expires}}",
+    "seo": {
+        "description": "Βίντεο που μοιράζεται η κοινότητα UneBio."
+    }
+}

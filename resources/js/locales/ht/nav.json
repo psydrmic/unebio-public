@@ -1,0 +1,65 @@
+{
+    "groups": {
+        "social": "Sosyal",
+        "community": "Kominote",
+        "content": "Kontni",
+        "services": "Sèvis",
+        "mySpace": "Espas mwen"
+    },
+    "items": {
+        "feed": "Fil",
+        "findRelations": "Jwenn relasyon",
+        "onlineUsers": "Moun sou entènèt",
+        "conversations": "Konvèsasyon",
+        "nearbyPeople": "Moun toupre",
+        "discoveries": "Dekouvèt",
+        "newMembers": "Nouvo manm",
+        "singles": "Manm selibatè",
+        "groupFeed": "Fil gwoup",
+        "createGroup": "Lanse yon gwoup",
+        "villageNews": "Nouvèl bouk la",
+        "videos": "Videyo",
+        "live": "An dirèk",
+        "classifiedAds": "Anons klase",
+        "bio": "Pwofil",
+        "events": "Evènman",
+        "climat": "Klima",
+        "notifications": "Notifikasyon"
+    },
+    "stats": {
+        "title": "Estatistik",
+        "level": "Nivo: {{level}}",
+        "levels": {
+            "zombie": "yon zonbi rebèl",
+            "apprentice": "yon aprenti reveye",
+            "cultured": "yon lespri kiltive",
+            "seasoned": "yon pasyone eksperimante",
+            "confirmed": "yon talan konfime",
+            "machine": "yon vrè machin",
+            "beast": "yon bèt kontni",
+            "legend": "yon lejand lokal",
+            "chosen": "yon eli matris la"
+        },
+        "conversations_one": "{{count}} dyalòg an kou",
+        "conversations_other": "{{count}} dyalòg an kou",
+        "classifiedAds_one": "{{count}} anons klase",
+        "classifiedAds_other": "{{count}} anons klase",
+        "posts_one": "{{count}} piblikasyon",
+        "posts_other": "{{count}} piblikasyon",
+        "discoveries_one": "{{count}} dekouvèt",
+        "discoveries_other": "{{count}} dekouvèt"
+    },
+    "recentBioViews": {
+        "title": "Dènye pwofil gade yo ({{pinned}}/5 fikse)",
+        "unpin": "Dèfikse",
+        "pinMax": "Maksimòm 5 pwofil fikse",
+        "pin": "Fikse"
+    },
+    "header": {
+        "healthPoints": "Pwen lavi (bese ak inaktivite)",
+        "manaPoints": "Pwen mana (bese lè w miltipliye nouvo konvèsasyon)",
+        "unreadMessages_one": "{{count}} mesaj ou poko li",
+        "unreadMessages_other": "{{count}} mesaj ou poko li",
+        "levelsLinkTitle": "Aprann plis sou nivo yo"
+    }
+}

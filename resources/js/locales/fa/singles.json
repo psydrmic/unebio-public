@@ -1,0 +1,17 @@
+{
+    "title": "اعضای مجرد",
+    "subtitle": "اول شهر خودت، سپس تا {{count}} شهر دیگر به انتخاب خودت.",
+    "maxCitiesReached": "حداکثر تعداد شهرها پر شده است",
+    "addCityPlaceholder": "افزودن شهر دیگر...",
+    "memberCount_one": "{{count}} عضو",
+    "memberCount_other": "{{count}} عضو",
+    "removeCity": "حذف {{city}}",
+    "noCity": {
+        "text": "برای دیدن مجردهای نزدیک به خودت در ابتدا، شهرت را در صفحه پروفایلت اضافه کن.",
+        "editProfile": "ویرایش پروفایلم"
+    },
+    "yourCity": "شهر تو",
+    "emptyCity": "در حال حاضر عضو مجردی در {{city}} وجود ندارد.",
+    "loadMore": "نمایش بیشتر",
+    "write": "نوشتن پیام"
+}

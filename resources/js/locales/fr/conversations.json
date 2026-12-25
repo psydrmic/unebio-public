@@ -1,0 +1,46 @@
+{
+    "title": "Conversations",
+    "subtitle": "Tes échanges privés avec les autres membres.",
+    "tabs": {
+        "active": "Actives ({{count}})",
+        "undesirable": "Non désirées ({{count}})"
+    },
+    "empty": {
+        "active": "Tu n'as pas encore de conversation active. Écris à quelqu'un depuis le Dashboard ou Trouver des relations.",
+        "undesirable": "Aucune conversation mise de côté."
+    },
+    "defaultUser": "Utilisateur",
+    "singleBadge": "Célibataire",
+    "mine": "Toi : ",
+    "viewProfile": {
+        "title": "Voir le profil",
+        "label": "Voir la bio"
+    },
+    "toggle": {
+        "titleWhenActive": "Marquer comme non désirée",
+        "titleWhenUndesirable": "Remettre en actif",
+        "forget": "Oublier cette personne",
+        "restore": "Remettre en actif"
+    },
+    "show": {
+        "headTitle": "Conversation avec {{name}}",
+        "headTitleFallback": "Conversation",
+        "defaultUser": "Utilisateur",
+        "someone": "Cette personne",
+        "changeBackground": "Photo de fond",
+        "changeBackgroundTitle": "Changer la photo de fond",
+        "markUndesirable": "Marquer non désirée",
+        "restore": "Remettre en actif",
+        "emptyMessages": "Aucun message pour l'instant. Dis bonjour !",
+        "typingLabel": "écrit :",
+        "messagePlaceholder": "Écris un message...",
+        "quickRepliesLabel": "Réponses rapides",
+        "quickReplies": [
+            "Je ne suis pas disponible pour 5-10 minutes",
+            "Je vais te répondre plus tard",
+            "Merci beaucoup!!!",
+            "Au revoir et bonne soirée, lâches pas! Bye",
+            "Je te remercie"
+        ]
+    }
+}

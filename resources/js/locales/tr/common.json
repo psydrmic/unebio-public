@@ -1,0 +1,108 @@
+{
+    "footer": {
+        "privacy": "Gizlilik",
+        "terms": "Koşullar",
+        "cookies": "Çerezler",
+        "dataLicenses": "Veri lisansları",
+        "usageRules": "Kullanım Kuralları"
+    },
+    "actions": {
+        "save": "Kaydet",
+        "cancel": "İptal",
+        "delete": "Sil",
+        "edit": "Düzenle",
+        "close": "Kapat",
+        "send": "Gönder",
+        "back": "Geri",
+        "loading": "Yükleniyor...",
+        "readMore": "Devamını okumak istiyorum...",
+        "remove": "Kaldır"
+    },
+    "language": {
+        "label": "Dil"
+    },
+    "report": {
+        "button": "Bildir",
+        "chooseReason": "Bir neden seç...",
+        "reasons": {
+            "inappropriateBehavior": "Uygunsuz davranış",
+            "fakeProfile": "Sahte profil",
+            "harassment": "Taciz",
+            "offensiveContent": "Rahatsız edici içerik",
+            "spamOrScam": "Spam veya dolandırıcılık",
+            "other": "Diğer"
+        },
+        "detailsPlaceholder": "Ayrıntılar (isteğe bağlı)",
+        "submit": "Bildirimi gönder"
+    },
+    "emojiPicker": {
+        "addEmoji": "Emoji ekle"
+    },
+    "youtubeEmbed": {
+        "title": "YouTube videosu"
+    },
+    "notifications": {
+        "title": "Bildirimler",
+        "markAllRead": "Tümünü okundu işaretle",
+        "loading": "Yükleniyor...",
+        "empty": "Bildirim yok.",
+        "types": {
+            "message": "sana yazdı",
+            "comment": "paylaşımına yorum yaptı",
+            "reply": "yorumuna cevap verdi",
+            "groupComment": "grubuna yorum yaptı",
+            "groupReply": "yorumuna cevap verdi"
+        },
+        "viewAll": "Tüm bildirimleri gör"
+    },
+    "languageNames": {
+        "Français": "Fransızca",
+        "Anglais": "İngilizce",
+        "Espagnol": "İspanyolca",
+        "Mandarin": "Mandarin Çincesi",
+        "Arabe": "Arapça",
+        "Portugais": "Portekizce",
+        "Italien": "İtalyanca",
+        "Allemand": "Almanca",
+        "Russe": "Rusça",
+        "Vietnamien": "Vietnamca",
+        "Créole haïtien": "Haiti Kreyolü",
+        "Tagalog": "Tagalogca",
+        "Pendjabi": "Pencapça",
+        "Ourdou": "Urduca",
+        "Hindi": "Hintçe",
+        "Bengali": "Bengalce",
+        "Japonais": "Japonca",
+        "Coréen": "Korece",
+        "Polonais": "Lehçe",
+        "Roumain": "Rumence",
+        "Grec": "Yunanca",
+        "Turc": "Türkçe",
+        "Persan (Farsi)": "Farsça",
+        "Néerlandais": "Hollandaca",
+        "Ukrainien": "Ukraynaca"
+    },
+    "infiniteScroll": {
+        "loadingMore": "Sonraki paylaşımlar yükleniyor...",
+        "endOfFeed": "Her şeyi gördün, gösterilecek başka paylaşım yok.",
+        "loadMoreFailed": "Devamı yüklenemedi. Tekrar dene"
+    },
+    "badges": {
+        "titles": {
+            "discreet": "Sessiz ruh",
+            "newcomer": "Yeni yüz",
+            "active": "Aktif komşu",
+            "devoted": "Sadık komşu",
+            "pillar": "Köyün direği",
+            "legend": "Köyün efsanesi"
+        },
+        "description": {
+            "discreet": "Köyde henüz az görünüyor",
+            "newcomer": "Köyde yerini edinmeye başlıyor",
+            "active": "Düzenli ve takdir edilen bir varlık",
+            "devoted": "Köy hayatına sık sık ve olumlu katkıda bulunuyor",
+            "pillar": "Köyün çok aktif ve çok sevilen bir üyesi",
+            "legend": "Köyün en aktif ve cömert üyeleri arasında"
+        }
+    }
+}

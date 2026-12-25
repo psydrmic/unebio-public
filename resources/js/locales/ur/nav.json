@@ -1,0 +1,65 @@
+{
+    "groups": {
+        "social": "سماجی",
+        "community": "کمیونٹیز",
+        "content": "مواد",
+        "services": "خدمات",
+        "mySpace": "میری جگہ"
+    },
+    "items": {
+        "feed": "فیڈ",
+        "findRelations": "رشتے تلاش کریں",
+        "onlineUsers": "آن لائن لوگ",
+        "conversations": "گفتگو",
+        "nearbyPeople": "قریبی لوگ",
+        "discoveries": "دریافتیں",
+        "newMembers": "نئے ممبران",
+        "singles": "سنگل ممبران",
+        "groupFeed": "گروپ فیڈ",
+        "createGroup": "گروپ بنائیں",
+        "villageNews": "گاؤں کی خبریں",
+        "videos": "ویڈیوز",
+        "live": "لائیو",
+        "classifiedAds": "درجہ بند اشتہارات",
+        "bio": "پروفائل",
+        "events": "تقریبات",
+        "climat": "موسمیات",
+        "notifications": "اطلاعات"
+    },
+    "stats": {
+        "title": "اعداد و شمار",
+        "level": "سطح: {{level}}",
+        "levels": {
+            "zombie": "ایک باغی زومبی",
+            "apprentice": "ایک بیدار شاگرد",
+            "cultured": "ایک باشعور ذہن",
+            "seasoned": "ایک تجربہ کار شوقین",
+            "confirmed": "ایک تصدیق شدہ ٹیلنٹ",
+            "machine": "ایک حقیقی مشین",
+            "beast": "مواد کا ایک وحشی",
+            "legend": "ایک مقامی داستان",
+            "chosen": "میٹرکس کا ایک منتخب"
+        },
+        "conversations_one": "{{count}} جاری مکالمہ",
+        "conversations_other": "{{count}} جاری مکالمے",
+        "classifiedAds_one": "{{count}} درجہ بند اشتہار",
+        "classifiedAds_other": "{{count}} درجہ بند اشتہارات",
+        "posts_one": "{{count}} پوسٹ",
+        "posts_other": "{{count}} پوسٹس",
+        "discoveries_one": "{{count}} دریافت",
+        "discoveries_other": "{{count}} دریافتیں"
+    },
+    "recentBioViews": {
+        "title": "حال ہی میں دیکھی گئی پروفائلز ({{pinned}}/5 پن کی گئیں)",
+        "unpin": "ان پن کریں",
+        "pinMax": "زیادہ سے زیادہ 5 پن کی گئی پروفائلز",
+        "pin": "پن کریں"
+    },
+    "header": {
+        "healthPoints": "زندگی کے پوائنٹس (غیر فعالیت سے کم ہوتے ہیں)",
+        "manaPoints": "منا پوائنٹس (نئی گفتگو بڑھانے سے کم ہوتے ہیں)",
+        "unreadMessages_one": "{{count}} نہ پڑھا گیا پیغام",
+        "unreadMessages_other": "{{count}} نہ پڑھے گئے پیغامات",
+        "levelsLinkTitle": "سطحوں کے بارے میں مزید جانیں"
+    }
+}

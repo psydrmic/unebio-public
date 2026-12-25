@@ -1,0 +1,41 @@
+{
+    "title": "Feed di notizie",
+    "sort": {
+        "recent": "Recenti",
+        "trending": "Di tendenza"
+    },
+    "form": {
+        "placeholder": "Novità?",
+        "preview": "Anteprima",
+        "publish": "Pubblica",
+        "chooseImage": "Aggiungi un'immagine",
+        "noImageSelected": "Nessuna immagine selezionata",
+        "poll": {
+            "toggle": "Sondaggio",
+            "questionPlaceholder": "Fai la tua domanda...",
+            "optionPlaceholder": "Opzione {{number}}",
+            "addOption": "Aggiungi un'opzione",
+            "remove": "Rimuovi questa opzione"
+        }
+    },
+    "skipped_one": "{{count}} post non è stato visualizzato correttamente ed è stato ignorato.",
+    "skipped_other": "{{count}} post non sono stati visualizzati correttamente e sono stati ignorati.",
+    "empty": "Nessun post al momento.",
+    "item": {
+        "reactions": {
+            "like": "Mi piace",
+            "dislike": "Non mi piace",
+            "share": "Condividi sul mio profilo",
+            "notInterested": "Non ho interesse per questo post"
+        },
+        "replyToMessage": "Rispondi a questo messaggio",
+        "replyPlaceholder": "Rispondi a {{name}}...",
+        "commentPlaceholder": "Scrivi un commento...",
+        "postImageAlt": "Immagine del post",
+        "postImageFullscreenAlt": "Immagine del post a schermo intero",
+        "poll": {
+            "totalVotes_one": "{{count}} voto",
+            "totalVotes_other": "{{count}} voti"
+        }
+    }
+}

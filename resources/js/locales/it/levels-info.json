@@ -1,0 +1,12 @@
+{
+    "pageTitle": "Livelli",
+    "title": "A cosa servono i livelli?",
+    "intro": "Il tuo livello, visibile nella barra laterale, riflette semplicemente il tuo coinvolgimento nella comunità nel tempo. Non c'è nulla da sbloccare né da perdere: più pubblichi, più avanza.",
+    "postsExplanation": "Viene calcolato in base al numero totale di post che hai fatto: sia il tuo feed che le notizie del tuo villaggio contano.",
+    "threshold": {
+        "zero": "0 post",
+        "min_one": "a partire da {{count}} post",
+        "min_other": "a partire da {{count}} post"
+    },
+    "backToDashboard": "Torna al feed"
+}

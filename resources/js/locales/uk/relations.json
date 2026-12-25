@@ -1,0 +1,10 @@
+{
+    "title": "Знайти знайомства",
+    "subtitle": "Знайдіть місто, щоб знайти учасників поруч із собою.",
+    "searchPlaceholder": "Пошук міста...",
+    "memberCount_one": "{{count}} учасник",
+    "memberCount_other": "{{count}} учасників",
+    "noOneInCity": "Ще ніхто не вказав {{city}} своїм містом.",
+    "loadMore": "Показати більше",
+    "write": "Написати"
+}

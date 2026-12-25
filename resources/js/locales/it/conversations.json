@@ -1,0 +1,46 @@
+{
+    "title": "Conversazioni",
+    "subtitle": "I tuoi scambi privati con gli altri membri.",
+    "tabs": {
+        "active": "Attive ({{count}})",
+        "undesirable": "Indesiderate ({{count}})"
+    },
+    "empty": {
+        "active": "Non hai ancora nessuna conversazione attiva. Scrivi a qualcuno dalla Bacheca o da Trova relazioni.",
+        "undesirable": "Nessuna conversazione archiviata."
+    },
+    "defaultUser": "Utente",
+    "singleBadge": "Single",
+    "mine": "Tu: ",
+    "viewProfile": {
+        "title": "Vedi il profilo",
+        "label": "Vedi la bio"
+    },
+    "toggle": {
+        "titleWhenActive": "Segna come indesiderata",
+        "titleWhenUndesirable": "Riattiva",
+        "forget": "Ignora questa persona",
+        "restore": "Riattiva"
+    },
+    "show": {
+        "headTitle": "Conversazione con {{name}}",
+        "headTitleFallback": "Conversazione",
+        "defaultUser": "Utente",
+        "someone": "Questa persona",
+        "changeBackground": "Foto di sfondo",
+        "changeBackgroundTitle": "Cambia la foto di sfondo",
+        "markUndesirable": "Segna come indesiderata",
+        "restore": "Riattiva",
+        "emptyMessages": "Nessun messaggio finora. Di' ciao!",
+        "typingLabel": "sta scrivendo:",
+        "messagePlaceholder": "Scrivi un messaggio...",
+        "quickReplies": [
+            "Non sono disponibile per 5-10 minuti",
+            "Ti risponderò più tardi",
+            "Grazie mille!!!",
+            "Ciao e buona serata, non mollare! Bye",
+            "Ti ringrazio"
+        ],
+        "quickRepliesLabel": "Risposte rapide"
+    }
+}

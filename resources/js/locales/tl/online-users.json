@@ -1,0 +1,7 @@
+{
+    "title": "Mga taong online",
+    "onlineCount_one": "{{count}} taong online ngayon.",
+    "onlineCount_other": "{{count}} mga taong online ngayon.",
+    "empty": "Walang online sa ngayon.",
+    "single": "Single"
+}

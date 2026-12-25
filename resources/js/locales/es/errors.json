@@ -1,0 +1,33 @@
+{
+    "backHome": "Volver al inicio",
+    "codes": {
+        "401": {
+            "title": "No conectado",
+            "description": "Debes iniciar sesión para acceder a esta página."
+        },
+        "403": {
+            "title": "Acceso denegado",
+            "description": "No tienes permiso para acceder a esta página."
+        },
+        "404": {
+            "title": "Página no encontrada",
+            "description": "Esta página no existe o ha sido movida."
+        },
+        "429": {
+            "title": "Demasiados intentos",
+            "description": "Lo intentaste un poco demasiado seguido. Espera un momento antes de volver a intentarlo."
+        },
+        "500": {
+            "title": "Error del servidor",
+            "description": "Algo salió mal de nuestro lado. Vuelve a intentarlo en un momento."
+        },
+        "503": {
+            "title": "Mantenimiento en curso",
+            "description": "El sitio no está disponible temporalmente. Vuelve a intentarlo en unos minutos."
+        },
+        "default": {
+            "title": "¡Ups!",
+            "description": "Ocurrió un error inesperado."
+        }
+    }
+}

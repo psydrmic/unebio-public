@@ -1,0 +1,41 @@
+{
+    "title": "न्यूज़ फ़ीड",
+    "sort": {
+        "recent": "हाल ही में",
+        "trending": "ट्रेंडिंग"
+    },
+    "form": {
+        "placeholder": "क्या नया है?",
+        "preview": "पूर्वावलोकन",
+        "publish": "प्रकाशित करें",
+        "chooseImage": "एक छवि जोड़ें",
+        "noImageSelected": "कोई छवि चयनित नहीं",
+        "poll": {
+            "toggle": "पोल",
+            "questionPlaceholder": "अपना सवाल पूछें...",
+            "optionPlaceholder": "विकल्प {{number}}",
+            "addOption": "एक विकल्प जोड़ें",
+            "remove": "यह विकल्प हटाएं"
+        }
+    },
+    "skipped_one": "{{count}} पोस्ट ठीक से प्रदर्शित नहीं हो सकी और छोड़ दी गई।",
+    "skipped_other": "{{count}} पोस्ट ठीक से प्रदर्शित नहीं हो सकीं और छोड़ दी गईं।",
+    "empty": "फिलहाल कोई पोस्ट नहीं।",
+    "item": {
+        "reactions": {
+            "like": "पसंद",
+            "dislike": "नापसंद",
+            "share": "मेरी प्रोफ़ाइल पर साझा करें",
+            "notInterested": "मुझे इस पोस्ट में दिलचस्पी नहीं"
+        },
+        "replyToMessage": "इस संदेश का जवाब दें",
+        "replyPlaceholder": "{{name}} को जवाब दें...",
+        "commentPlaceholder": "टिप्पणी लिखें...",
+        "postImageAlt": "पोस्ट की छवि",
+        "postImageFullscreenAlt": "पोस्ट की छवि पूर्ण स्क्रीन में",
+        "poll": {
+            "totalVotes_one": "{{count}} वोट",
+            "totalVotes_other": "{{count}} वोट"
+        }
+    }
+}

@@ -1,0 +1,12 @@
+{
+    "pageTitle": "Niveaux",
+    "title": "À quoi servent les niveaux ?",
+    "intro": "Ton niveau, visible dans la barre latérale, reflète simplement ton implication dans la communauté au fil du temps. Il n'y a rien à débloquer ni à perdre : plus tu publies, plus il progresse.",
+    "postsExplanation": "Il est calculé à partir du nombre total de publications que tu as faites : ton fil d'actualité et tes nouvelles du village comptent toutes les deux.",
+    "threshold": {
+        "zero": "0 publication",
+        "min_one": "à partir de {{count}} publication",
+        "min_other": "à partir de {{count}} publications"
+    },
+    "backToDashboard": "Retour au fil d'actualité"
+}

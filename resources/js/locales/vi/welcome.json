@@ -1,0 +1,69 @@
+{
+    "meta": {
+        "title": "Unebio.com",
+        "ogTitle": "Unebio.com — Mạng xã hội 100% Canada để luôn kết nối với những người xung quanh bạn",
+        "ogDescription": "Khám phá những người trong khu vực của bạn, tạo hồ sơ, chia sẻ ý tưởng và dễ dàng giao lưu với cộng đồng của bạn."
+    },
+    "nav": {
+        "goToApp": "Truy cập Unebio.com",
+        "login": "Đăng nhập",
+        "register": "Tạo tài khoản"
+    },
+    "hero": {
+        "badge": "Mạng xã hội được thiết kế tại Canada",
+        "titleLine1": "Những người gần bạn,",
+        "titleLine2": "cùng một nơi.",
+        "subtitle": "Tạo hồ sơ của bạn, khám phá những người trong khu vực, chia sẻ ý tưởng và dễ dàng giao lưu với cộng đồng.",
+        "createProfile": "Tạo hồ sơ của tôi",
+        "alreadyHaveAccount": "Tôi đã có tài khoản",
+        "imageAlt": "Xem trước mạng xã hội Unebio.com"
+    },
+    "intro": {
+        "eyebrow": "Unebio.com",
+        "title": "Mọi thứ bạn cần để luôn kết nối",
+        "subtitle": "Một mạng xã hội được thiết kế để tạo ra những kết nối thật sự thay vì tiêu thụ thụ động."
+    },
+    "features": {
+        "profile": {
+            "title": "Tạo hồ sơ của bạn",
+            "description": "Giới thiệu bản thân với phần giới thiệu, thành phố, ảnh và sở thích của bạn."
+        },
+        "relations": {
+            "title": "Tìm mối quan hệ",
+            "description": "Khám phá những người gần bạn và mở rộng mạng lưới của bạn."
+        },
+        "chat": {
+            "title": "Trò chuyện theo thời gian thực",
+            "description": "Cuộc trò chuyện riêng tư tức thì, với chỉ báo «đang nhập»."
+        },
+        "feed": {
+            "title": "Chia sẻ trên bảng tin của bạn",
+            "description": "Đăng ý tưởng, ảnh và liên kết của bạn. Phản ứng và bình luận."
+        },
+        "discoveries": {
+            "title": "Thực hiện khám phá",
+            "description": "Sự kiện, ưu đãi và hoạt động được chia sẻ bởi cộng đồng."
+        },
+        "live": {
+            "title": "Video trực tiếp",
+            "description": "Lướt qua các video ngắn của cộng đồng ở chế độ toàn màn hình.",
+            "badge": "TRỰC TIẾP"
+        },
+        "classifiedAds": {
+            "title": "Rao vặt",
+            "description": "Mua, bán hoặc trao đổi với các thành viên trong cộng đồng địa phương của bạn."
+        },
+        "singles": {
+            "title": "Thành viên độc thân",
+            "description": "Một khu vực dành riêng để dễ dàng tìm những người độc thân trong khu vực của bạn."
+        }
+    },
+    "cta": {
+        "title": "Đơn giản. Địa phương. 100% Canada.",
+        "subtitle": "Unebio.com — mạng xã hội được tạo ra để xây dựng những kết nối thật sự.",
+        "join": "Tham gia Unebio.com"
+    },
+    "footer": {
+        "tagline": "Mạng xã hội 100% Canada"
+    }
+}

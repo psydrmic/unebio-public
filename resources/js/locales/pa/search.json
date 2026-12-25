@@ -1,0 +1,19 @@
+{
+    "title": "ਖੋਜ",
+    "description": "ਮੈਂਬਰਾਂ, ਇਸ਼ਤਿਹਾਰਾਂ, ਖੋਜਾਂ ਅਤੇ ਪਿੰਡ ਦੀਆਂ ਖ਼ਬਰਾਂ ਵਿੱਚ ਖੋਜ ਕਰੋ।",
+    "queryPlaceholder": "ਇੱਕ ਨਾਮ, ਸਿਰਲੇਖ, ਕੀਵਰਡ ਖੋਜੋ...",
+    "cityPlaceholder": "ਸ਼ਹਿਰ ਦੁਆਰਾ ਫਿਲਟਰ ਕਰੋ",
+    "submit": "ਖੋਜੋ",
+    "prompt": "ਖੋਜ ਸ਼ੁਰੂ ਕਰਨ ਲਈ ਇੱਕ ਕੀਵਰਡ ਦਰਜ ਕਰੋ ਜਾਂ ਇੱਕ ਸ਼ਹਿਰ ਚੁਣੋ।",
+    "empty": "ਕੋਈ ਨਤੀਜਾ ਨਹੀਂ।",
+    "sections": {
+        "members_one": "{{count}} ਮੈਂਬਰ",
+        "members_other": "{{count}} ਮੈਂਬਰ",
+        "classifiedAds_one": "{{count}} ਇਸ਼ਤਿਹਾਰ",
+        "classifiedAds_other": "{{count}} ਇਸ਼ਤਿਹਾਰ",
+        "discoveries_one": "{{count}} ਖੋਜ",
+        "discoveries_other": "{{count}} ਖੋਜਾਂ",
+        "villageNews_one": "{{count}} ਪਿੰਡ ਦੀ ਖ਼ਬਰ",
+        "villageNews_other": "{{count}} ਪਿੰਡ ਦੀਆਂ ਖ਼ਬਰਾਂ"
+    }
+}

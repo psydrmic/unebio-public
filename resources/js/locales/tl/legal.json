@@ -1,0 +1,290 @@
+{
+    "layout": {
+        "backToHome": "Bumalik sa home",
+        "lastUpdated": "Huling na-update: {{date}}"
+    },
+    "cookies": {
+        "headTitle": "Cookies",
+        "title": "Patakaran sa Cookies",
+        "updatedAt": "Setyembre 15, 2026",
+        "intro": "Gumagamit ang Unebio.com ng mga cookies na kailangan lamang para sa paggana ng site. Hindi kami gumagamit ng anumang advertising o tracking cookies para sa komersyal na layunin.",
+        "section1": {
+            "title": "1. Ano ang cookie?",
+            "body": "Ang cookie ay isang maliit na text file na naka-store sa iyong device kapag bumisita ka sa isang website. Nagbibigay-daan ito sa site na tandaan ang ilang impormasyon sa pagitan ng iyong mga pagbisita o sa panahon ng iyong session."
+        },
+        "section2": {
+            "title": "2. Ang mga cookies na aming ginagamit",
+            "table": {
+                "headers": {
+                    "name": "Pangalan",
+                    "purpose": "Layunin",
+                    "duration": "Tagal"
+                },
+                "rows": [
+                    {
+                        "name": "unebiocom-session",
+                        "purpose": "Pinapanatiling aktibo ang iyong session habang naka-log in ka.",
+                        "duration": "Session"
+                    },
+                    {
+                        "name": "XSRF-TOKEN",
+                        "purpose": "Pinoprotektahan ang site laban sa mga cross-site request forgery attack (seguridad).",
+                        "duration": "Session"
+                    },
+                    {
+                        "name": "remember_web_*",
+                        "purpose": "Pinapanatili kang naka-log in sa pagitan ng dalawang pagbisita kung pipiliin mo ang opsyong «Tandaan ako».",
+                        "duration": "Hanggang 5 taon (o pag-log out)"
+                    },
+                    {
+                        "name": "appearance",
+                        "purpose": "Tinatandaan ang iyong preference sa display (light, dark, o automatic).",
+                        "duration": "1 taon"
+                    },
+                    {
+                        "name": "sidebar_state",
+                        "purpose": "Tinatandaan kung bukas o nakatiklop ang side menu.",
+                        "duration": "1 taon"
+                    }
+                ]
+            }
+        },
+        "section3": {
+            "title": "3. Mga cookies ng third-party",
+            "body": "Hindi kami gumagamit ng anumang advertising, analytics, o social network cookies ng third-party."
+        },
+        "section4": {
+            "title": "4. Pamamahala ng mga cookies",
+            "body": "Dahil ang mga cookies na aming ginagamit ay mahalaga para sa paggana ng site (login, seguridad), ang pag-block sa mga ito ay magiging sanhi ng hindi tamang paggana ng Unebio.com. Maaari mong pamahalaan o tanggalin ang mga cookies nang direkta sa settings ng iyong browser."
+        },
+        "section5": {
+            "title": "5. Makipag-ugnayan sa amin",
+            "contactPrefix": "Para sa anumang tanong tungkol sa patakarang ito, sumulat sa:"
+        }
+    },
+    "cookieBanner": {
+        "title": "Cookies",
+        "message": "Gumagamit lang kami ng cookies na mahalaga para gumana ang site. Wala kaming ginagamit na advertising o tracking cookies.",
+        "learnMore": "Alamin pa",
+        "accept": "Tanggapin",
+        "reject": "Tanggihan"
+    },
+    "privacyPolicy": {
+        "headTitle": "Patakaran sa Privacy",
+        "title": "Patakaran sa Privacy",
+        "updatedAt": "Setyembre 15, 2026",
+        "introBeforeEm": "Ang Unebio.com («kami») ay nagpapatakbo ng isang social network na naglalayong ikonekta ang mga miyembro ng parehong rehiyon. Ipinapaliwanag ng patakarang ito kung anong personal na impormasyon ang aming kinokolekta, kung bakit, at kung paano namin ito pinoprotektahan, alinsunod sa",
+        "introEm": "Batas sa Proteksyon ng Personal na Impormasyon sa Pribadong Sektor",
+        "introAfterEm": "ng Quebec (Batas 25).",
+        "section1": {
+            "title": "1. Impormasyong kinokolekta namin",
+            "lead": "Kapag ginagamit mo ang Unebio.com, kinokolekta namin ang:",
+            "items": {
+                "signup": {
+                    "strong": "Sa pagrehistro:",
+                    "text": "pangalan, email address, username, password (na-encrypt)."
+                },
+                "profile": {
+                    "strong": "Sa iyong profile (opsyonal):",
+                    "text": "bio, lungsod, petsa ng kapanganakan, mga larawan, personal na kagustuhan (aktibidad, musika, pelikula, wika, atbp.), katayuan sa relasyon."
+                },
+                "content": {
+                    "strong": "Nilalamang iyong pino-post:",
+                    "text": "mga post, komento, reaksyon, discovery, classified ad, video."
+                },
+                "messages": {
+                    "strong": "Mga pribadong mensahe",
+                    "text": "na ipinagpapalitan sa ibang mga miyembro."
+                },
+                "technical": {
+                    "strong": "Teknikal na data:",
+                    "text": "IP address, uri ng browser, mga log ng koneksyon, para sa seguridad at tamang paggana ng site."
+                }
+            }
+        },
+        "section2": {
+            "title": "2. Kung bakit namin kinokolekta ang impormasyong ito",
+            "items": [
+                "Gumawa at pamahalaan ang iyong account at pampublikong profile.",
+                "Payagan kang makipag-interact sa ibang mga miyembro (mensahe, post, reaksyon).",
+                "Tiyakin ang seguridad ng platform at pigilan ang pang-aabuso.",
+                "Iproseso ang mga report na isinumite ng mga miyembro at ipatupad ang aming pangkalahatang mga tuntunin.",
+                "Makipag-ugnayan sa iyo tungkol sa iyong account."
+            ],
+            "footer": "Hindi namin kailanman ibinebenta ang iyong personal na impormasyon sa mga third party."
+        },
+        "section3": {
+            "title": "3. Pag-iingat ng data",
+            "items": {
+                "activeProfile": "Ang iyong profile at nilalaman ay iniingatan habang aktibo ang iyong account.",
+                "videosBefore": "Ang mga maikling video ay awtomatikong tinatanggal",
+                "videosStrong": "2 buwan",
+                "videosAfter": "matapos itong i-post.",
+                "deletion": "Kung tatanggalin mo ang iyong account, ang iyong personal na impormasyon ay tatanggalin mula sa aming aktibong mga sistema, alinsunod sa mga naaangkop na legal na obligasyon sa pag-iingat."
+            }
+        },
+        "section4": {
+            "title": "4. Pagbabahagi ng impormasyon",
+            "body1": "Ang iyong pangalan, username, bio, at impormasyong pinili mong gawing pampubliko ay nakikita ng ibang mga miyembro. Hindi namin ibinabahagi ang iyong impormasyon sa mga third party para sa mga layuning pang-advertising. Maaari naming ihayag ang impormasyon kung hinihiling ito ng batas.",
+            "body2": "Para sa mga layunin ng seguridad at upang mapigilan ang mga ilegal na aktibidad (panliligalig, pandaraya, kriminal na nilalaman), nakalaan sa amin ang karapatang suriin ang mga pribadong mensaheng ipinagpapalitan sa platform, bilang tugon sa isang report o bilang bahagi ng isang internal na imbestigasyon."
+        },
+        "section5": {
+            "title": "5. Hosting at seguridad",
+            "body": "Ang site ay naka-host sa isang pribadong server. Ang mga password ay naka-encrypt. Gumagawa kami ng makatwirang mga hakbang upang protektahan ang iyong impormasyon laban sa hindi awtorisadong pag-access, ngunit walang sistemang 100% na hindi mapapalpak."
+        },
+        "section6": {
+            "title": "6. Ang iyong mga karapatan",
+            "body1": "Alinsunod sa Batas 25, may karapatan kang ma-access ang iyong personal na impormasyon, ipatama ito, at hilingin ang pagtanggal nito. Maaari mo ring bawiin ang iyong pahintulot sa pagproseso nito anumang oras (na maaaring humantong sa pagsara ng iyong account).",
+            "body2Before": "Upang gamitin ang mga karapatang ito, makipag-ugnayan sa amin sa address sa ibaba. May karapatan ka ring maghain ng reklamo sa",
+            "body2LinkText": "Commission d'accès à l'information ng Quebec (CAI)"
+        },
+        "section7": {
+            "title": "7. Pinakamababang edad",
+            "body": "Ang Unebio.com ay para lamang sa mga taong 18 taong gulang pataas."
+        },
+        "section8": {
+            "title": "8. Makipag-ugnayan sa amin",
+            "contactPrefix": "Para sa anumang tanong tungkol sa patakarang ito o sa iyong personal na impormasyon, sumulat sa:"
+        },
+        "section9": {
+            "title": "9. Mga pagbabago",
+            "body": "Ang patakarang ito ay maaaring i-update paminsan-minsan. Ang petsa ng huling update ay ipinapakita sa itaas ng pahinang ito."
+        }
+    },
+    "terms": {
+        "headTitle": "Pangkalahatang Tuntunin",
+        "title": "Pangkalahatang Tuntunin ng Paggamit",
+        "updatedAt": "Setyembre 15, 2026",
+        "intro": "Sa paggawa ng account sa Unebio.com, sumasang-ayon ka sa mga sumusunod na tuntunin. Mangyaring basahin ang mga ito nang mabuti.",
+        "section1": {
+            "title": "1. Kwalipikasyon",
+            "body": "Dapat kang may edad na 18 taon o mas matanda para gumawa ng account sa Unebio.com. Sa pagrehistro, kinukumpirma mong tama ang impormasyong ibinigay at mayroon kang legal na karapatang pumasok sa kasunduang ito."
+        },
+        "section2": {
+            "title": "2. Ang iyong account",
+            "items": [
+                "Responsable ka sa pagpapanatiling kumpidensyal ang iyong password at para sa anumang aktibidad na isinagawa sa ilalim ng iyong account.",
+                "Isang account lamang bawat tao. Ipinagbabawal ang mga pekeng profile.",
+                "Nakalaan sa amin ang karapatang i-suspend o tanggalin ang anumang account na lumalabag sa mga tuntuning ito."
+            ]
+        },
+        "section3": {
+            "title": "3. Nilalamang iyong pino-post",
+            "body1": "Pinapanatili mo ang lahat ng karapatan sa nilalamang iyong pino-post (mga post, larawan, video, komento). Sa pag-post nito sa Unebio.com, binibigyan mo kami ng limitado, hindi eksklusibong lisensya upang ipakita at ipamahagi ito sa platform sa loob ng normal na operasyon nito.",
+            "body2": "Ikaw lamang ang may pananagutan sa nilalamang iyong pino-post. Ipinagbabawal ang pag-post ng nilalamang:",
+            "items": [
+                "Ilegal, mapanirang-puri, nanliligalig, o nagbabanta.",
+                "May sekswal na katangian na kinasasangkutan ng mga menor de edad, sa anumang anyo.",
+                "Lumalabag sa copyright o intellectual property ng iba.",
+                "Nagpapanggap na ibang tao.",
+                "Bumubuo ng spam, pandaraya, o scam."
+            ]
+        },
+        "section4": {
+            "title": "4. Mga maikling video",
+            "body": "Ang mga na-post na video ay limitado sa 30 segundo at maximum na 15 video bawat buwan para sa bawat miyembro. Ang bawat video ay awtomatikong tinatanggal 2 buwan matapos itong i-post."
+        },
+        "section5": {
+            "title": "5. Mga report at moderasyon",
+            "body": "Kung saksi ka sa hindi angkop na pag-uugali, maaari kang mag-report ng isang profile o nilalaman. Nakalaan sa amin ang karapatang tanggalin ang anumang nilalaman o i-suspend ang anumang account na lumalabag sa mga tuntuning ito, sa aming sariling pagpapasya."
+        },
+        "section6": {
+            "title": "6. Ipinagbabawal na paggamit",
+            "lead": "Ipinagbabawal:",
+            "items": [
+                "Ang paggamit ng mga bot o automated script upang ma-access ang site.",
+                "Ang pagtatangkang ma-access ang mga account ng ibang mga miyembro.",
+                "Ang pag-iwas sa mga hakbang sa seguridad ng site.",
+                "Ang paggamit ng platform para sa mga hindi awtorisadong komersyal na layunin."
+            ]
+        },
+        "section7": {
+            "title": "7. Pagwawakas",
+            "body": "Maaari mong isara ang iyong account anumang oras. Maaari rin naming i-suspend o wakasan ang iyong access kung lumalabag ka sa mga tuntuning ito, nang walang paunang abiso sa mga malubhang kaso."
+        },
+        "section8": {
+            "title": "8. Limitasyon sa pananagutan",
+            "body": "Ibinibigay ang Unebio.com nang «as is», nang walang anumang uri ng garantiya. Hindi kami mananagot sa mga interaksyon sa pagitan ng mga miyembro, online man o personal. Gamitin ang iyong sariling pagpapasya at gumawa ng makatwirang pag-iingat kapag nakikipagkita sa ibang mga miyembro."
+        },
+        "section9": {
+            "title": "9. Mga pagbabago",
+            "body": "Maaari naming baguhin ang mga tuntuning ito paminsan-minsan. Ang mga mahahalagang pagbabago ay ipapahayag sa site. Ang patuloy na paggamit ng Unebio.com matapos ang isang pagbabago ay bumubuo ng iyong pagtanggap sa mga bagong tuntunin."
+        },
+        "section10": {
+            "title": "10. Naaangkop na batas",
+            "body": "Ang mga tuntuning ito ay pinamamahalaan ng mga batas ng lalawigan ng Quebec at ng mga naaangkop na batas ng Canada."
+        },
+        "section11": {
+            "title": "11. Makipag-ugnayan sa amin",
+            "contactPrefix": "Para sa anumang tanong tungkol sa mga tuntuning ito, sumulat sa:"
+        }
+    },
+    "dataLicenses": {
+        "headTitle": "Mga lisensya ng data",
+        "title": "Mga lisensya ng data",
+        "updatedAt": "Setyembre 18, 2026",
+        "intro": "Ginagamit ng Unebio.com ang open data tungkol sa mga lungsod ng Canada mula sa mga sumusunod na pinagmulan, na pinasasalamatan namin ang mga may-akda.",
+        "section1": {
+            "title": "1. Simplemaps — Canada Cities Database",
+            "body": "Ang listahan ng mga lungsod ng Canada na ginagamit para sa paghahanap ng lungsod sa site ay bahagyang nagmula sa libreng Canada Cities database ng Simplemaps.com.",
+            "linkText": "Tingnan ang pinagmulan: simplemaps.com/data/canada-cities"
+        },
+        "section2": {
+            "title": "2. Brandon Himpfen — Canadian Cities and Municipalities Dataset",
+            "body": "Ang ilan sa data ng lungsod ay nagmula rin sa open dataset ni Brandon Himpfen, na ipinamamahagi sa ilalim ng MIT license.",
+            "linkText": "Tingnan ang pinagmulan: github.com/brandonhimpfen/cities-canada"
+        }
+    },
+    "usageRules": {
+        "headTitle": "Mga Panuntunan sa Paggamit",
+        "title": "Mga Panuntunan sa Paggamit",
+        "updatedAt": "Setyembre 20, 2026",
+        "intro": "Ang Unebio.com ay isang social network na malapit sa iyo: dito ka nakikisalamuha, nakikipag-usap, at kung minsan ay nagkikita nang personal. Dinadagdagan ng mga panuntunang ito ang aming pangkalahatang mga tuntunin at ipinapaliwanag kung ano ang aming inaasahan sa iyo upang manatiling kaaya-aya at ligtas ang komunidad para sa lahat.",
+        "section1": {
+            "title": "1. Paggalang at kagandahang-asal",
+            "lead": "Ang Unebio.com ay nakabatay sa magkaparehong paggalang sa pagitan ng mga miyembro. Palaging ipinagbabawal ang:",
+            "items": [
+                "Panliligalig, pananakot, o pagbabanta sa ibang miyembro.",
+                "Mga puna na may pagkamuhi na may kinalaman sa pinagmulan, relihiyon, sekswal na oryentasyon, kasarian, kapansanan, o anumang iba pang personal na katangian.",
+                "Patuloy na pakikipag-ugnayan matapos hilingin ng isang tao na itigil mo na ito.",
+                "Pampublikong panlalait sa isang miyembro (pangalan, larawan, o screenshot) matapos ang isang masamang karanasan."
+            ]
+        },
+        "section2": {
+            "title": "2. Pagiging tunay ng profile",
+            "lead": "Upang manatiling batay sa tiwala ang mga pagkikita:",
+            "items": [
+                "Gamitin ang iyong tunay na pangalan at mga kamakailang larawan ng iyong sarili.",
+                "Huwag magpanggap na ibang tao at huwag gumamit ng mga larawan ng ibang tao.",
+                "Isang profile lamang bawat tao.",
+                "Ibigay nang tapat ang iyong lungsod: ginagamit ito upang ikonekta ka sa mga miyembro ng iyong rehiyon."
+            ]
+        },
+        "section3": {
+            "title": "3. Nilalamang ibinabahagi (mga post, larawan, video)",
+            "body": "Ang mga post, larawan, at video ay dapat manatiling angkop para sa isang pampublikong espasyo na ginagamit ng mga matatanda mula sa lahat ng uri ng pinagmulan. Ang malaswang sekswal, marahas, o nakakagulat na nilalaman ay walang lugar sa pangunahing feed, mga grupo, o mga balita ng nayon. Mag-post lamang ng nilalamang handa mong makitang lumalabas kasama ang iyong pangalan."
+        },
+        "section4": {
+            "title": "4. Panunuya at kalakalan",
+            "body": "Ang mga classified ad ay para lamang sa mga miyembro na nagbebenta, nagbibigay, o nagpapaupa sa isa't isa. Hindi pinahihintulutan ang paulit-ulit na komersyal na panunuya, agresibong marketing, spam sa mga pribadong mensahe o post, gayundin ang pag-promote ng ibang site o serbisyong walang kinalaman sa buhay ng komunidad."
+        },
+        "section5": {
+            "title": "5. Pagkikita ng ibang miyembro nang personal",
+            "lead": "Pinapadali ng Unebio.com ang pagkokonekta, ngunit ang nangyayari sa personal na pagkikita ay nananatiling responsibilidad mo. Ilang simpleng payo:",
+            "items": [
+                "Magtakda ng unang pagkikita sa isang pampublikong lugar.",
+                "Ipaalam sa isang malapit na tao ang oras at lugar ng iyong pagkikita.",
+                "Magtiwala sa iyong sariling paghusga: hindi mo kailanman kailangang ipaliwanag kung bakit mo tatapusin ang isang usapan o aalis sa isang pagkikita na hindi ka komportable.",
+                "I-report sa amin ang anumang hindi angkop na pag-uugali, bago, habang, o matapos ang isang pagkikita."
+            ]
+        },
+        "section6": {
+            "title": "6. Mag-report ng problema",
+            "body": "Ang bawat profile at bawat post ay maaaring i-report nang direkta mula sa platform. Sinusuri namin ang lahat ng report at maaaring alisin ang nilalaman, bigyan ng babala, o i-suspend ang isang account depende sa bigat ng sitwasyon, alinsunod sa aming pangkalahatang mga tuntunin."
+        },
+        "section7": {
+            "title": "7. Makipag-ugnayan sa amin",
+            "contactPrefix": "Para sa anumang tanong tungkol sa mga panuntunang ito, sumulat sa:"
+        }
+    }
+}

@@ -1,0 +1,17 @@
+User-agent: *
+Disallow: /
+Allow: /$
+Allow: /sitemap.xml
+Allow: /sitemap.xsl
+Allow: /politique-de-confidentialite
+Allow: /conditions-generales
+Allow: /cookies
+Allow: /licences-donnees
+Allow: /regles-utilisation
+Allow: /climat
+Allow: /login
+Allow: /register
+Allow: /bio/
+Allow: /groupes/
+
+Sitemap: https://unebio.com/sitemap.xml

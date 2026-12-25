@@ -1,0 +1,140 @@
+{
+    "pageTitle": "プロフィールを編集",
+    "pageSubtitle": "この情報は公開Bioページに表示されます。",
+    "avatar": {
+        "previewAlt": "アバター",
+        "changeAlt": "プロフィール写真を変更する",
+        "sectionLabel": "プロフィール写真",
+        "chooseImage": "画像を選ぶ",
+        "maxSize": "最大2MB"
+    },
+    "bio": {
+        "label": "自己紹介",
+        "hint": "ヒント：ここに下の項目をすべて書き込まないようにしよう。控えめで、それでいて気になる内容にすることで、他の人のBioとの差をつけられるよ。"
+    },
+    "city": {
+        "label": "街",
+        "placeholder": "街を選択してください"
+    },
+    "personality": {
+        "label": "性格",
+        "options": {
+            "introvert": "内向的",
+            "extrovert": "外向的",
+            "ambivert": "両方"
+        }
+    },
+    "languages": {
+        "label": "話せる言語",
+        "hint": "複数選択できます。"
+    },
+    "dailyRhythm": {
+        "label": "あなたはどちらかというと...",
+        "hint": "複数選択できます。",
+        "options": {
+            "morning": "朝型",
+            "evening": "夜型",
+            "night": "深夜型"
+        }
+    },
+    "employmentStatus": {
+        "label": "職業状況",
+        "hint": "複数選択できます。",
+        "options": {
+            "unemployed": "無職",
+            "job_seeker": "求職中",
+            "disability": "身体的・精神的な障がい",
+            "employed": "会社員",
+            "retired": "退職済み",
+            "student": "学生",
+            "entrepreneur": "起業家",
+            "self_employed": "自営業"
+        }
+    },
+    "birthDate": {
+        "label": "生年月日",
+        "hint": "公開されるのは年齢のみで、生年月日が表示されることはありません。"
+    },
+    "height": {
+        "label": "身長",
+        "feetUnit": "フィート",
+        "inchUnit": "インチ"
+    },
+    "favorites": {
+        "meal": "好きな料理",
+        "restaurant": "お気に入りのレストラン",
+        "musicGenre": "好きな音楽のジャンル",
+        "movie": "好きな映画",
+        "activity": "好きなアクティビティ",
+        "website": "お気に入りのウェブサイト",
+        "videoGame": "好きなビデオゲーム",
+        "artist": "好きなアーティストやバンド",
+        "quebecPlace": "カナダで好きな場所"
+    },
+    "pets": {
+        "sectionLabel": "ペット（{{count}}/{{max}}）",
+        "addButton": "ペットを追加",
+        "speciesPlaceholder": "種類（例：犬）",
+        "namePlaceholder": "名前",
+        "removeAlt": "このペットを削除する",
+        "empty": "まだペットが登録されていません。"
+    },
+    "isSingle": {
+        "label": "独身です"
+    },
+    "avoidTopics": {
+        "label": "避けたい話題",
+        "hint": "話したくない話題を選んでください。複数選択できます。",
+        "options": {
+            "climate": "気候変動",
+            "politics": "政治",
+            "religion": "宗教",
+            "sex": "性の話題",
+            "money": "お金",
+            "family": "私の家族",
+            "other": "その他"
+        },
+        "otherPlaceholder": "話題を入力してください..."
+    },
+    "relationshipGoal": {
+        "label": "探しているもの",
+        "options": {
+            "new_relationships": "新しい友情や恋愛関係を探している",
+            "not_looking": "今は他の関係を求めていない"
+        }
+    },
+    "meetingPreference": {
+        "label": "希望する出会い方",
+        "options": {
+            "in_person": "対面のみ",
+            "virtual": "オンラインのみ",
+            "both": "対面とオンラインの両方"
+        }
+    },
+    "relationshipRadius": {
+        "label": "交際相手を探す際の希望する範囲",
+        "options": {
+            "1km": "1km",
+            "2-4km": "2〜4km",
+            "5-7km": "5〜7km",
+            "7-10km": "7〜10km",
+            "10km+": "10km以上"
+        }
+    },
+    "portfolio": {
+        "sectionLabel": "ポートフォリオ（{{count}}/{{max}}）",
+        "addButton": "サイトを追加",
+        "titlePlaceholder": "サイトのタイトル",
+        "descriptionPlaceholder": "説明（任意）",
+        "removeAlt": "このリンクを削除する",
+        "empty": "まだサイトが追加されていません。"
+    },
+    "photoAlbums": {
+        "sectionLabel": "写真アルバム（{{count}}/{{max}}）",
+        "addButton": "アルバムを追加",
+        "hint": "外部アルバム（Google フォト、Flickrなど）へのリンクと、タイトルを設定してください。",
+        "titlePlaceholder": "アルバムのタイトル",
+        "removeAlt": "このアルバムを削除する",
+        "empty": "まだアルバムが追加されていません。"
+    }
+}

@@ -1,0 +1,34 @@
+{
+    "title": "Keşifler",
+    "summary_one": "Toplulukla paylaşılan {{count}} keşif.",
+    "summary_other": "Toplulukla paylaşılan {{count}} keşif.",
+    "newDiscovery": "Keşif paylaş",
+    "empty": "Henüz hiç keşif paylaşılmadı.",
+    "categoryCount_one": "{{count}} keşif",
+    "categoryCount_other": "{{count}} keşif",
+    "form": {
+        "titleLabel": "Başlık",
+        "category": "Kategori",
+        "url": "Web adresi",
+        "location": "Konum",
+        "locationPlaceholder": "Bir adres veya yer adı",
+        "scheduledAt": "Tarih ve saat",
+        "designated": "Belirtilen kişi(ler) veya kurum",
+        "designatedPlaceholder": "Bir kişinin, grubun veya kurumun adı",
+        "description": "Açıklama (isteğe bağlı)",
+        "descriptionEdit": "Açıklama",
+        "image": "Görsel (isteğe bağlı, otomatik sıkıştırılır)",
+        "imageEdit": "Yeni görsel (mevcut görseli korumak için boş bırak)",
+        "previewAlt": "Önizleme",
+        "submit": "Keşfi yayınla"
+    },
+    "card": {
+        "deleteConfirm": "Bu keşif silinsin mi?",
+        "edit": "Düzenle",
+        "delete": "Sil",
+        "view": "Görüntüle"
+    },
+    "seo": {
+        "description": "UneBio topluluğunun paylaştığı iyi fırsatları, aktiviteleri ve yerleri keşfet."
+    }
+}

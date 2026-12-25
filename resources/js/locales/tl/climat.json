@@ -1,0 +1,17 @@
+{
+    "headTitle": "Klima",
+    "title": "Klima — Mga anomalya ng pandaigdigang temperatura",
+    "description": "Araw-araw na pagsubaybay sa mga anomalya ng pandaigdigang temperatura kumpara sa pre-industriyal na average (1850-1900), batay sa datos ng ERA5 / Copernicus Climate Pulse.",
+    "lastUpdated": "Na-update ang datos noong {{date}}",
+    "noData": "Hindi pa nabubuo ang mga larawan ng klima.",
+    "empty": "Walang available na larawan ng klima sa ngayon.",
+    "images": {
+        "averages": "Mga average ng pandaigdigang temperatura ayon sa panahon",
+        "monthlyAverages": "Buwanang average ng klima",
+        "dailyAnomalies": "Ebolusyon ng araw-araw na anomalya ng temperatura",
+        "movingAveragesComparison": "Paghahambing ng mga moving average",
+        "last15Days": "Ang huling 15 araw",
+        "records": "Mga rekord ng pandaigdigang temperatura",
+        "monthlyEvolution": "Ebolusyon ng buwanang average na temperatura"
+    }
+}

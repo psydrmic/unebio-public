@@ -1,0 +1,20 @@
+{
+    "pageTitle": "Puncte de viață și de mana",
+    "title": "Cum funcționează punctele de viață și de mana?",
+    "intro": "Acești doi indicatori, vizibili în bara laterală, reflectă prezența și activitatea ta pe UneBio. Nu servesc la altceva: fără clasament, fără penalizare ascunsă.",
+    "health": {
+        "title": "Puncte de viață",
+        "description": "Reprezintă prezența ta recentă pe UneBio.",
+        "up": "Cresc cu 5% la prima conectare din zi (până la 100%).",
+        "down": "Scad cu 10% pentru fiecare zi de inactivitate (până la 0%).",
+        "tip": "Singura modalitate de a le menține pline: să revii în mod regulat."
+    },
+    "mana": {
+        "title": "Puncte de mana",
+        "description": "Reprezintă energia ta socială disponibilă.",
+        "up": "Cresc cu 2% de fiecare dată când publici o contribuție: o postare pe feed, o veste din sat, o descoperire sau un anunț.",
+        "down": "Scad cu 1% de fiecare dată când începi o conversație nouă.",
+        "tip": "Contribuie la conținutul comunității pentru a-ți reface mana."
+    },
+    "backToDashboard": "Înapoi la feed"
+}

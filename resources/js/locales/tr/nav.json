@@ -1,0 +1,65 @@
+{
+    "groups": {
+        "social": "Sosyal",
+        "community": "Topluluklar",
+        "content": "İçerik",
+        "services": "Hizmetler",
+        "mySpace": "Alanım"
+    },
+    "items": {
+        "feed": "Akış",
+        "findRelations": "İlişki bul",
+        "onlineUsers": "Çevrimiçi kişiler",
+        "conversations": "Konuşmalar",
+        "nearbyPeople": "Yakınındaki kişiler",
+        "discoveries": "Keşifler",
+        "newMembers": "Yeni üyeler",
+        "singles": "Bekar üyeler",
+        "groupFeed": "Grup akışı",
+        "createGroup": "Grup oluştur",
+        "villageNews": "Köy haberleri",
+        "videos": "Videolar",
+        "live": "Live",
+        "classifiedAds": "Küçük ilanlar",
+        "bio": "Profil",
+        "events": "Etkinlikler",
+        "climat": "İklim",
+        "notifications": "Bildirimler"
+    },
+    "stats": {
+        "title": "İstatistikler",
+        "level": "Seviye: {{level}}",
+        "levels": {
+            "zombie": "asi bir zombi",
+            "apprentice": "uyanmış bir çırak",
+            "cultured": "kültürlü bir ruh",
+            "seasoned": "deneyimli bir tutkun",
+            "confirmed": "kanıtlanmış bir yetenek",
+            "machine": "gerçek bir makine",
+            "beast": "bir içerik canavarı",
+            "legend": "yerel bir efsane",
+            "chosen": "matriksin seçilmişi"
+        },
+        "conversations_one": "{{count}} devam eden konuşma",
+        "conversations_other": "{{count}} devam eden konuşma",
+        "classifiedAds_one": "{{count}} küçük ilan",
+        "classifiedAds_other": "{{count}} küçük ilan",
+        "posts_one": "{{count}} paylaşım",
+        "posts_other": "{{count}} paylaşım",
+        "discoveries_one": "{{count}} keşif",
+        "discoveries_other": "{{count}} keşif"
+    },
+    "recentBioViews": {
+        "title": "Son görüntülenen profiller ({{pinned}}/5 sabitlendi)",
+        "unpin": "Sabitlemeyi kaldır",
+        "pinMax": "En fazla 5 profil sabitlenebilir",
+        "pin": "Sabitle"
+    },
+    "header": {
+        "healthPoints": "Yaşam puanı (hareketsizlikte azalır)",
+        "manaPoints": "Mana puanı (yeni konuşmalar açtıkça azalır)",
+        "unreadMessages_one": "{{count}} okunmamış mesaj",
+        "unreadMessages_other": "{{count}} okunmamış mesaj",
+        "levelsLinkTitle": "Seviyeler hakkında daha fazla bilgi al"
+    }
+}

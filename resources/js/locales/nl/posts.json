@@ -1,0 +1,41 @@
+{
+    "title": "Nieuwsfeed",
+    "sort": {
+        "recent": "Recent",
+        "trending": "Trending"
+    },
+    "form": {
+        "placeholder": "Wat is er nieuw?",
+        "preview": "Voorbeeld",
+        "publish": "Publiceren",
+        "chooseImage": "Afbeelding toevoegen",
+        "noImageSelected": "Geen afbeelding geselecteerd",
+        "poll": {
+            "toggle": "Poll",
+            "questionPlaceholder": "Stel je vraag...",
+            "optionPlaceholder": "Optie {{number}}",
+            "addOption": "Optie toevoegen",
+            "remove": "Deze optie verwijderen"
+        }
+    },
+    "skipped_one": "{{count}} publicatie kon niet correct worden weergegeven en werd overgeslagen.",
+    "skipped_other": "{{count}} publicaties konden niet correct worden weergegeven en werden overgeslagen.",
+    "empty": "Op dit moment geen publicatie.",
+    "item": {
+        "reactions": {
+            "like": "Vind ik leuk",
+            "dislike": "Vind ik niet leuk",
+            "share": "Ik deel dit op mijn bio",
+            "notInterested": "Ik heb geen interesse in deze publicatie"
+        },
+        "replyToMessage": "Op dit bericht antwoorden",
+        "replyPlaceholder": "Antwoord aan {{name}}...",
+        "commentPlaceholder": "Schrijf een reactie...",
+        "postImageAlt": "Afbeelding van de publicatie",
+        "postImageFullscreenAlt": "Afbeelding van de publicatie op volledig scherm",
+        "poll": {
+            "totalVotes_one": "{{count}} stem",
+            "totalVotes_other": "{{count}} stemmen"
+        }
+    }
+}

@@ -1,0 +1,34 @@
+{
+    "title": "Discoveries",
+    "seo": {
+        "description": "Discover tips, activities and places shared by the UneBio community."
+    },
+    "summary_one": "{{count}} discovery shared by the community.",
+    "summary_other": "{{count}} discoveries shared by the community.",
+    "newDiscovery": "Post a discovery",
+    "empty": "No discovery has been shared yet.",
+    "categoryCount_one": "{{count}} discovery",
+    "categoryCount_other": "{{count}} discoveries",
+    "form": {
+        "titleLabel": "Title",
+        "category": "Category",
+        "url": "Web address",
+        "location": "Location",
+        "locationPlaceholder": "Address or name of a place",
+        "scheduledAt": "Date and time",
+        "designated": "Designated person(s) or organization",
+        "designatedPlaceholder": "Name of a person, group or organization",
+        "description": "Description (optional)",
+        "descriptionEdit": "Description",
+        "image": "Image (optional, automatically compressed)",
+        "imageEdit": "New image (leave empty to keep the current one)",
+        "previewAlt": "Preview",
+        "submit": "Post the discovery"
+    },
+    "card": {
+        "deleteConfirm": "Delete this discovery?",
+        "edit": "Edit",
+        "delete": "Delete",
+        "view": "View"
+    }
+}

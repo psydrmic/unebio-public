@@ -1,0 +1,24 @@
+{
+    "title": "Dorpsnieuws",
+    "description": "Dorpsnieuws — breng je andere relaties op de hoogte van je activiteiten in de stad, van een ontdekt gat in de weg, van een ongemak in je stad of van iets dat je stad wat leven inblaast. Aangesloten!",
+    "publishFor": "Publiceren voor {{city}}",
+    "searchPlaceholder": "Zoek een stad of dorp om te volgen...",
+    "noCity": {
+        "text": "Voeg je stad toe op je Bio-pagina om nieuws voor je dorp te kunnen publiceren.",
+        "editProfile": "Mijn profiel bewerken"
+    },
+    "empty": "Er is nog geen nieuws gepubliceerd. Wees de eerste!",
+    "newsCount_one": "{{count}} nieuwsbericht",
+    "newsCount_other": "{{count}} nieuwsberichten",
+    "cityView": {
+        "pageTitle": "Nieuws van {{city}}",
+        "newsCount_one": "{{count}} nieuwsbericht",
+        "newsCount_other": "{{count}} nieuwsberichten",
+        "contentPlaceholder": "Wat is er nieuw in {{city}}?",
+        "addImage": "Afbeelding toevoegen",
+        "previewAlt": "Voorbeeld",
+        "publish": "Publiceren",
+        "empty": "Nog geen nieuws voor {{city}}. Wees de eerste om te publiceren!",
+        "seoDescription": "Nieuws, evenementen en lokale discussies in {{city}} op UneBio."
+    }
+}

@@ -1,0 +1,46 @@
+{
+    "title": "Gesprekken",
+    "subtitle": "Je privégesprekken met andere leden.",
+    "tabs": {
+        "active": "Actief ({{count}})",
+        "undesirable": "Ongewenst ({{count}})"
+    },
+    "empty": {
+        "active": "Je hebt nog geen actief gesprek. Schrijf iemand vanaf het Dashboard of Relaties zoeken.",
+        "undesirable": "Geen gesprek opzijgezet."
+    },
+    "defaultUser": "Gebruiker",
+    "singleBadge": "Single",
+    "mine": "Jij: ",
+    "viewProfile": {
+        "title": "Profiel bekijken",
+        "label": "Bio bekijken"
+    },
+    "toggle": {
+        "titleWhenActive": "Markeren als ongewenst",
+        "titleWhenUndesirable": "Terug naar actief zetten",
+        "forget": "Deze persoon vergeten",
+        "restore": "Terug naar actief zetten"
+    },
+    "show": {
+        "headTitle": "Gesprek met {{name}}",
+        "headTitleFallback": "Gesprek",
+        "defaultUser": "Gebruiker",
+        "someone": "Deze persoon",
+        "changeBackground": "Achtergrondfoto",
+        "changeBackgroundTitle": "Achtergrondfoto wijzigen",
+        "markUndesirable": "Als ongewenst markeren",
+        "restore": "Terug naar actief zetten",
+        "emptyMessages": "Nog geen berichten. Zeg hallo!",
+        "typingLabel": "typt:",
+        "messagePlaceholder": "Schrijf een bericht...",
+        "quickReplies": [
+            "Ik ben 5-10 minuten niet beschikbaar",
+            "Ik antwoord je later",
+            "Heel erg bedankt!!!",
+            "Tot ziens en fijne avond, hou vol! Doei",
+            "Ik dank je"
+        ],
+        "quickRepliesLabel": "Snelle antwoorden"
+    }
+}

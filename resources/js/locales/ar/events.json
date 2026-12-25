@@ -1,0 +1,33 @@
+{
+    "title": "الفعاليات",
+    "description": "نظّم أو انضم إلى لقاءات واقعية بالقرب منك: قهوة بين الجيران، حملة تنظيف، حفلة حي. اختر مدينتك لترى ما يُحضّر هناك.",
+    "organizeFor": "تنظيم في {{city}}",
+    "searchPlaceholder": "ابحث عن مدينة أو قرية لمشاهدتها...",
+    "noCity": {
+        "text": "أضف مدينتك في صفحة ملفك الشخصي لتتمكن من تنظيم فعاليات لقريتك.",
+        "editProfile": "تعديل ملفي الشخصي"
+    },
+    "empty": "لا توجد فعاليات قادمة في الوقت الحالي.",
+    "eventsCount_one": "{{count}} فعالية قادمة",
+    "eventsCount_other": "{{count}} فعاليات قادمة",
+    "cityView": {
+        "pageTitle": "فعاليات في {{city}}",
+        "eventsCount_one": "{{count}} فعالية قادمة",
+        "eventsCount_other": "{{count}} فعاليات قادمة",
+        "titlePlaceholder": "عنوان الفعالية",
+        "descriptionPlaceholder": "التفاصيل، ما هو مخطط له، ما يجب إحضاره...",
+        "locationPlaceholder": "المكان الدقيق (عنوان، حديقة، مقهى...)",
+        "startsAt": "البداية",
+        "endsAt": "النهاية (اختياري)",
+        "publish": "تنظيم الفعالية",
+        "empty": "لا توجد فعاليات قادمة في {{city}} حاليًا. كن أول من ينظّم واحدة!",
+        "seoDescription": "لقاءات وفعاليات محلية في {{city}} على UneBio.",
+        "organizedBy": "نظّمها {{name}}",
+        "going_one": "{{count}} حاضر",
+        "going_other": "{{count}} حاضرون",
+        "interested_one": "{{count}} مهتم",
+        "interested_other": "{{count}} مهتمون",
+        "cancel": "إلغاء الفعالية",
+        "confirmCancel": "إلغاء هذه الفعالية؟ هذا الإجراء نهائي."
+    }
+}

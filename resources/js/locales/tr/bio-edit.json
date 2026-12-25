@@ -1,0 +1,140 @@
+{
+    "pageTitle": "Profilimi düzenle",
+    "pageSubtitle": "Bu bilgiler herkese açık Bio sayfanda görünür.",
+    "avatar": {
+        "previewAlt": "Avatar",
+        "changeAlt": "Profil fotoğrafını değiştir",
+        "sectionLabel": "Profil fotoğrafı",
+        "chooseImage": "Bir görsel seç",
+        "maxSize": "En fazla 2 Mo"
+    },
+    "bio": {
+        "label": "Bio",
+        "hint": "İpucu: biyografik özelliklerinin hepsini bu metne ekleme — diğer bio'lardan sıyrılmak için ketum ve merak uyandırıcı kal."
+    },
+    "city": {
+        "label": "Şehir",
+        "placeholder": "Şehrini seç"
+    },
+    "personality": {
+        "label": "Kişilik",
+        "options": {
+            "introvert": "İçe dönük",
+            "extrovert": "Dışa dönük",
+            "ambivert": "Ambivert"
+        }
+    },
+    "languages": {
+        "label": "Konuşulan diller",
+        "hint": "Birden fazla dil seçebilirsin."
+    },
+    "dailyRhythm": {
+        "label": "Sen daha çok...",
+        "hint": "Birden fazla seçenek seçebilirsin.",
+        "options": {
+            "morning": "Sabahçı",
+            "evening": "Akşamcı",
+            "night": "Gececi"
+        }
+    },
+    "employmentStatus": {
+        "label": "Mesleki durum",
+        "hint": "Birden fazla seçenek seçebilirsin.",
+        "options": {
+            "unemployed": "İşsiz",
+            "job_seeker": "İş arıyor",
+            "disability": "Fiziksel ve/veya psikolojik engelli",
+            "employed": "Çalışıyor",
+            "retired": "Emekli",
+            "student": "Öğrenci",
+            "entrepreneur": "Girişimci",
+            "self_employed": "Serbest çalışan"
+        }
+    },
+    "birthDate": {
+        "label": "Doğum tarihi",
+        "hint": "Sadece yaşın herkese açık şekilde gösterilecek, doğum tarihin asla gösterilmeyecek."
+    },
+    "height": {
+        "label": "Boy",
+        "feetUnit": "ft",
+        "inchUnit": "inç"
+    },
+    "favorites": {
+        "meal": "En sevdiğin yemek",
+        "restaurant": "En sevdiğin restoran",
+        "musicGenre": "En sevdiğin müzik türü",
+        "movie": "En sevdiğin film",
+        "activity": "En sevdiğin aktivite",
+        "website": "En sevdiğin web sitesi",
+        "videoGame": "En sevdiğin video oyunu",
+        "artist": "En sevdiğin sanatçı veya grup",
+        "quebecPlace": "Kanada'da en sevdiğin yer"
+    },
+    "pets": {
+        "sectionLabel": "Evcil hayvanlar ({{count}}/{{max}})",
+        "addButton": "Evcil hayvan ekle",
+        "speciesPlaceholder": "Tür (örn. köpek)",
+        "namePlaceholder": "İsim",
+        "removeAlt": "Bu hayvanı sil",
+        "empty": "Henüz eklenmiş bir evcil hayvan yok."
+    },
+    "isSingle": {
+        "label": "Bekarım"
+    },
+    "avoidTopics": {
+        "label": "Kaçınılacak konular",
+        "hint": "Değinmemeyi tercih ettiğin konuları seç. Birden fazla seçebilirsin.",
+        "options": {
+            "climate": "İklim değişiklikleri",
+            "politics": "Siyaset",
+            "religion": "Din",
+            "sex": "Cinsellik",
+            "money": "Para",
+            "family": "Ailem",
+            "other": "Diğer"
+        },
+        "otherPlaceholder": "Konuyu belirt..."
+    },
+    "relationshipGoal": {
+        "label": "Aradığın şey",
+        "options": {
+            "new_relationships": "Yeni arkadaşlık veya aşk ilişkileri arıyorum",
+            "not_looking": "Şu an başka ilişkiler istemiyorum"
+        }
+    },
+    "meetingPreference": {
+        "label": "Tercih ettiğin buluşma türü",
+        "options": {
+            "in_person": "Yüz yüze",
+            "virtual": "Sadece sanal",
+            "both": "İkisi de"
+        }
+    },
+    "relationshipRadius": {
+        "label": "Bir ilişkiye başlamak için istenen coğrafi yarıçap",
+        "options": {
+            "1km": "1 km",
+            "2-4km": "2-4 km",
+            "5-7km": "5-7 km",
+            "7-10km": "7-10 km",
+            "10km+": "10 km ve üzeri"
+        }
+    },
+    "portfolio": {
+        "sectionLabel": "Portfolyo ({{count}}/{{max}})",
+        "addButton": "Site ekle",
+        "titlePlaceholder": "Site başlığı",
+        "descriptionPlaceholder": "Açıklama (isteğe bağlı)",
+        "removeAlt": "Bu bağlantıyı sil",
+        "empty": "Henüz eklenmiş bir site yok."
+    },
+    "photoAlbums": {
+        "sectionLabel": "Fotoğraf albümleri ({{count}}/{{max}})",
+        "addButton": "Albüm ekle",
+        "hint": "Bir başlıkla birlikte harici bir albüme bağlantı (Google Photos, Flickr, vb.).",
+        "titlePlaceholder": "Albüm başlığı",
+        "removeAlt": "Bu albümü sil",
+        "empty": "Henüz eklenmiş bir albüm yok."
+    }
+}

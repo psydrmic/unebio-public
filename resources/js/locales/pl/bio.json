@@ -1,0 +1,124 @@
+{
+    "title": "Profil",
+    "identity": {
+        "editCover": "Zmień zdjęcie w tle",
+        "editProfile": "Edytuj moje bio",
+        "writeMessage": "Napisz",
+        "single": "Singiel",
+        "inRelationship": "W związku",
+        "age_one": "{{count}} rok",
+        "age_other": "{{count}} lat"
+    },
+    "stats": {
+        "relations_one": "{{count}} relacja w toku",
+        "relations_other": "{{count}} relacji w toku",
+        "discoveries_one": "{{count}} dodane odkrycie",
+        "discoveries_other": "{{count}} dodanych odkryć",
+        "classifiedAds_one": "{{count}} ogłoszenie drobne",
+        "classifiedAds_other": "{{count}} ogłoszeń drobnych",
+        "posts_one": "{{count}} post",
+        "posts_other": "{{count}} postów",
+        "groups_one": "{{count}} otwarta strona grupy",
+        "groups_other": "{{count}} otwartych stron grupy",
+        "villageNews_one": "{{count}} opublikowana wieść z okolicy",
+        "villageNews_other": "{{count}} opublikowanych wieści z okolicy",
+        "videos_one": "{{count}} film",
+        "videos_other": "{{count}} filmów",
+        "healthPoints": "Punkty życia (maleją wraz z brakiem aktywności)",
+        "manaPoints": "Punkty many (maleją, gdy rozpoczynasz wiele nowych konwersacji)"
+    },
+    "facts": {
+        "personality": "Osobowość",
+        "favoriteMeal": "Ulubiony posiłek",
+        "favoriteRestaurant": "Ulubiona restauracja",
+        "favoriteMusicGenre": "Ulubiony gatunek muzyczny",
+        "favoriteMovie": "Ulubiony film",
+        "favoriteActivity": "Ulubiona aktywność",
+        "favoriteWebsite": "Ulubiona strona internetowa",
+        "favoriteVideoGame": "Ulubiona gra wideo",
+        "favoriteArtist": "Ulubiony artysta lub zespół",
+        "favoriteQuebecPlace": "Ulubione miejsce w Kanadzie",
+        "relationshipGoal": "Czego szukam",
+        "meetingPreference": "Preferowany typ spotkań",
+        "relationshipRadius": "Preferowany promień"
+    },
+    "personalityLabels": {
+        "introvert": "Introwertyk(-yczka)",
+        "extrovert": "Ekstrawertyk(-yczka)",
+        "ambivert": "Ambiwertyk(-yczka)"
+    },
+    "relationshipGoalLabels": {
+        "new_relationships": "Szuka nowych relacji przyjacielskich lub romantycznych",
+        "not_looking": "Nie chce nowych relacji w tej chwili"
+    },
+    "meetingPreferenceLabels": {
+        "in_person": "Spotkania osobiste",
+        "virtual": "Tylko wirtualnie",
+        "both": "Osobiście i wirtualnie"
+    },
+    "avoidTopicLabels": {
+        "climate": "Zmiany klimatyczne",
+        "politics": "Polityka",
+        "religion": "Religia",
+        "sex": "Seks",
+        "money": "Pieniądze",
+        "family": "Moja rodzina",
+        "other": "Inne"
+    },
+    "employmentStatusLabels": {
+        "unemployed": "Bezrobotny(-a)",
+        "job_seeker": "Poszukujący(-a) pracy",
+        "disability": "Niepełnosprawność fizyczna i/lub psychiczna",
+        "employed": "Zatrudniony(-a)",
+        "retired": "Emeryt(ka)",
+        "student": "Student(ka)",
+        "entrepreneur": "Przedsiębiorca",
+        "self_employed": "Samozatrudniony(-a)"
+    },
+    "dailyRhythmLabels": {
+        "morning": "Ranny ptaszek",
+        "evening": "Nocny typ wieczorny",
+        "night": "Nocny marek"
+    },
+    "relationshipRadiusLabels": {
+        "1km": "1 km",
+        "2-4km": "2 do 4 km",
+        "5-7km": "5 do 7 km",
+        "7-10km": "7 do 10 km",
+        "10km+": "10 km i więcej"
+    },
+    "sections": {
+        "avoidTopics": "Tematy do unikania",
+        "employmentStatus": "Sytuacja zawodowa",
+        "dailyRhythm": "Jesteś raczej...",
+        "languages": "Znane języki",
+        "pets": "Zwierzęta",
+        "photoAlbums": "Albumy ze zdjęciami",
+        "portfolio": "Portfolio",
+        "photos": "Zdjęcia",
+        "whatsNew": "Co nowego?",
+        "publications": "Posty"
+    },
+    "memberSince": "Profil członka od {{year}}",
+    "photos": {
+        "enlargeAlt": "Powiększ zdjęcie",
+        "removeAlt": "Usuń to zdjęcie",
+        "add": "Dodaj",
+        "countLabel": "{{current}}/{{max}} zdjęć · maksymalnie 12 MB na zdjęcie"
+    },
+    "lightbox": {
+        "previous": "Poprzednie zdjęcie",
+        "next": "Następne zdjęcie",
+        "counter": "{{current}} / {{total}}"
+    },
+    "postForm": {
+        "placeholder": "Podziel się czymś ze swoimi relacjami...",
+        "imagePreviewAlt": "Podgląd",
+        "chooseImage": "Wybierz obraz",
+        "publish": "Opublikuj"
+    },
+    "seo": {
+        "description": "Odkryj profil {{name}} na UneBio, w 100% kanadyjskiej sieci społecznościowej.",
+        "descriptionWithCity": "Odkryj profil {{name}} ({{city}}) na UneBio, w 100% kanadyjskiej sieci społecznościowej."
+    }
+}

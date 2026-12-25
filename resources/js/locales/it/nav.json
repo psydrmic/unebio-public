@@ -1,0 +1,65 @@
+{
+    "groups": {
+        "social": "Social",
+        "community": "Community",
+        "content": "Contenuti",
+        "services": "Servizi",
+        "mySpace": "Il mio spazio"
+    },
+    "items": {
+        "feed": "Feed",
+        "findRelations": "Trova relazioni",
+        "onlineUsers": "Persone online",
+        "conversations": "Conversazioni",
+        "nearbyPeople": "Persone vicine",
+        "discoveries": "Scoperte",
+        "newMembers": "Nuovi membri",
+        "singles": "Membri single",
+        "groupFeed": "Feed dei gruppi",
+        "createGroup": "Crea un gruppo",
+        "villageNews": "Notizie del paese",
+        "videos": "Video",
+        "live": "Live",
+        "classifiedAds": "Annunci",
+        "bio": "Profilo",
+        "events": "Eventi",
+        "climat": "Clima",
+        "notifications": "Notifiche"
+    },
+    "stats": {
+        "title": "Statistiche",
+        "level": "Livello: {{level}}",
+        "levels": {
+            "zombie": "uno zombie ribelle",
+            "apprentice": "un apprendista risvegliato",
+            "cultured": "una mente colta",
+            "seasoned": "un appassionato esperto",
+            "confirmed": "un talento confermato",
+            "machine": "una vera macchina",
+            "beast": "una belva di contenuti",
+            "legend": "una leggenda locale",
+            "chosen": "un eletto della matrice"
+        },
+        "conversations_one": "{{count}} dialogo in corso",
+        "conversations_other": "{{count}} dialoghi in corso",
+        "classifiedAds_one": "{{count}} annuncio",
+        "classifiedAds_other": "{{count}} annunci",
+        "posts_one": "{{count}} post",
+        "posts_other": "{{count}} post",
+        "discoveries_one": "{{count}} scoperta",
+        "discoveries_other": "{{count}} scoperte"
+    },
+    "recentBioViews": {
+        "title": "Ultimi profili visti ({{pinned}}/5 fissati)",
+        "unpin": "Rimuovi fissaggio",
+        "pinMax": "Massimo 5 profili fissati",
+        "pin": "Fissa"
+    },
+    "header": {
+        "healthPoints": "Punti vita (diminuiscono con l'inattività)",
+        "manaPoints": "Punti mana (diminuiscono moltiplicando le nuove conversazioni)",
+        "unreadMessages_one": "{{count}} messaggio non letto",
+        "unreadMessages_other": "{{count}} messaggi non letti",
+        "levelsLinkTitle": "Scopri di più sui livelli"
+    }
+}

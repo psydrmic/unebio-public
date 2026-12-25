@@ -1,0 +1,21 @@
+{
+    "title": "ਵੀਡੀਓ",
+    "videoCount_one": "{{count}} ਵੀਡੀਓ",
+    "videoCount_other": "{{count}} ਵੀਡੀਓ",
+    "autoDeleteInfo": "ਪੋਸਟ ਹੋਣ ਦੇ 2 ਮਹੀਨਿਆਂ ਬਾਅਦ ਆਪਣੇ ਆਪ ਹਟ ਜਾਂਦੀ ਹੈ।",
+    "remainingCount_one": "ਇਸ ਮਹੀਨੇ ਤੁਹਾਡੇ ਕੋਲ {{remaining}}/{{count}} ਵੀਡੀਓ ਬਾਕੀ ਹੈ।",
+    "remainingCount_other": "ਇਸ ਮਹੀਨੇ ਤੁਹਾਡੇ ਕੋਲ {{remaining}}/{{count}} ਵੀਡੀਓ ਬਾਕੀ ਹਨ।",
+    "addVideo": "ਵੀਡੀਓ ਸ਼ਾਮਲ ਕਰੋ",
+    "videoLabel": "ਵੀਡੀਓ (ਵੱਧ ਤੋਂ ਵੱਧ 30 ਸਕਿੰਟ)",
+    "titleLabel": "ਸਿਰਲੇਖ",
+    "descriptionOptionalLabel": "ਵੇਰਵਾ (ਵਿਕਲਪਿਕ)",
+    "descriptionLabel": "ਵੇਰਵਾ",
+    "replaceVideoLabel": "ਵੀਡੀਓ ਬਦਲੋ (ਵਿਕਲਪਿਕ, ਮੌਜੂਦਾ ਰੱਖਣ ਲਈ ਖਾਲੀ ਛੱਡੋ)",
+    "publish": "ਵੀਡੀਓ ਪ੍ਰਕਾਸ਼ਿਤ ਕਰੋ",
+    "empty": "ਹਾਲੇ ਕੋਈ ਵੀਡੀਓ ਨਹੀਂ।",
+    "confirmDelete": "ਇਹ ਵੀਡੀਓ ਹਟਾਉਣਾ ਹੈ?",
+    "createdExpires": "{{created}} · {{expires}} ਨੂੰ ਸਮਾਪਤ",
+    "seo": {
+        "description": "UneBio ਭਾਈਚਾਰੇ ਦੁਆਰਾ ਸਾਂਝੇ ਕੀਤੇ ਵੀਡੀਓ।"
+    }
+}

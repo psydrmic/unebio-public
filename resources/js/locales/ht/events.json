@@ -1,0 +1,33 @@
+{
+    "title": "Evènman",
+    "description": "Òganize oswa rejwenn rankont an pèsòn tou pre ou: yon kafe ant vwazen, yon ranmase fatra, yon fèt katye. Chwazi vil ou pou wè sa k ap prepare la.",
+    "organizeFor": "Òganize nan {{city}}",
+    "searchPlaceholder": "Jwenn yon vil oswa yon vilaj pou gade...",
+    "noCity": {
+        "text": "Ajoute vil ou sou paj Bio ou pou ka òganize evènman pou vilaj ou.",
+        "editProfile": "Modifye pwofil mwen"
+    },
+    "empty": "Pa gen evènman k ap vini pou kounye a.",
+    "eventsCount_one": "{{count}} evènman k ap vini",
+    "eventsCount_other": "{{count}} evènman k ap vini",
+    "cityView": {
+        "pageTitle": "Evènman nan {{city}}",
+        "eventsCount_one": "{{count}} evènman k ap vini",
+        "eventsCount_other": "{{count}} evènman k ap vini",
+        "titlePlaceholder": "Tit evènman an",
+        "descriptionPlaceholder": "Detay, sa k planifye, sa pou pote...",
+        "locationPlaceholder": "Kote presi (adrès, pak, kafe...)",
+        "startsAt": "Kòmansman",
+        "endsAt": "Fen (opsyonèl)",
+        "publish": "Òganize evènman an",
+        "empty": "Pa gen evènman k ap vini nan {{city}} pou kounye a. Se ou ki pou lanse premye a!",
+        "seoDescription": "Rankont ak evènman lokal nan {{city}} sou UneBio.",
+        "organizedBy": "Òganize pa {{name}}",
+        "going_one": "{{count}} moun prezan",
+        "going_other": "{{count}} moun prezan",
+        "interested_one": "{{count}} moun enterese",
+        "interested_other": "{{count}} moun enterese",
+        "cancel": "Anile evènman an",
+        "confirmCancel": "Anile evènman sa a? Aksyon sa a definitif."
+    }
+}

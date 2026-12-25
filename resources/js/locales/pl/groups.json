@@ -1,0 +1,80 @@
+{
+    "feed": {
+        "title": "Tablica grup",
+        "subtitle": "Posty grup, firm i organizacji, które obserwujesz — oddzielone od Twojej osobistej tablicy.",
+        "emptyFollowText": "Nie obserwujesz jeszcze żadnej grupy.",
+        "emptyFollowCta": "Odkryj grupy",
+        "emptyPosts": "Grupy, które obserwujesz, nie opublikowały jeszcze niczego."
+    },
+    "create": {
+        "pageTitle": "Załóż grupę",
+        "heading": "Grupy",
+        "subtitle": "Załóż stronę dla swojej grupy, firmy lub organizacji, albo obserwuj te, które już istnieją.",
+        "newGroupButton": "Załóż grupę",
+        "form": {
+            "name": "Nazwa grupy lub firmy",
+            "city": "Miasto",
+            "address": "Adres",
+            "phone": "Telefon",
+            "website": "Strona internetowa",
+            "openingHours": "Godziny otwarcia",
+            "openingHoursPlaceholder": "Pon-Pt 9:00-17:00",
+            "description": "Opis",
+            "avatar": "Awatar",
+            "coverPhoto": "Zdjęcie w tle",
+            "previewAlt": "Podgląd",
+            "submit": "Utwórz grupę"
+        },
+        "existingGroups": {
+            "title": "Istniejące grupy",
+            "empty": "Na razie brak grup — bądź pierwszym, który ją założy!"
+        },
+        "followersCount_one": "{{count}} obserwujący",
+        "followersCount_other": "{{count}} obserwujących",
+        "follow": "Obserwuj",
+        "unfollow": "Przestań obserwować"
+    },
+    "edit": {
+        "title": "Edytuj grupę",
+        "headTitle": "Edytuj {{name}}",
+        "form": {
+            "name": "Nazwa",
+            "city": "Miasto",
+            "address": "Adres",
+            "phone": "Telefon",
+            "website": "Strona internetowa",
+            "openingHours": "Godziny otwarcia",
+            "description": "Opis",
+            "avatarNew": "Nowy awatar (zostaw puste, aby zachować obecny)",
+            "coverNew": "Nowe zdjęcie w tle (zostaw puste, aby zachować obecne)"
+        }
+    },
+    "show": {
+        "breadcrumb": "Grupy",
+        "edit": "Edytuj",
+        "follow": "Obserwuj",
+        "unfollow": "Przestań obserwować",
+        "followersCount_one": "{{count}} obserwujący",
+        "followersCount_other": "{{count}} obserwujących",
+        "viewsCount_one": "{{count}} wyświetlenie",
+        "viewsCount_other": "{{count}} wyświetleń",
+        "newPostPlaceholder": "Co nowego w {{name}}?",
+        "submitPost": "Opublikuj",
+        "emptyPosts": "Na razie brak postów.",
+        "chooseImage": "Wybierz obraz",
+        "imagePreviewAlt": "Podgląd"
+    },
+    "post": {
+        "reactions": {
+            "like": "Lubię to",
+            "dislike": "Nie lubię tego",
+            "share": "Udostępniam",
+            "notInterested": "Brak zainteresowania"
+        },
+        "reply": "Odpowiedz",
+        "replyPlaceholder": "Odpowiedz {{name}}...",
+        "confirmDelete": "Usunąć ten post?",
+        "postImageAlt": "Zdjęcie posta",
+        "commentPlaceholder": "Napisz komentarz..."
+    }
+}

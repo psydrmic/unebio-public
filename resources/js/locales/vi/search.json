@@ -1,0 +1,19 @@
+{
+    "title": "Tìm kiếm",
+    "description": "Tìm kiếm trong số các thành viên, rao vặt, khám phá và tin tức làng.",
+    "queryPlaceholder": "Tìm một tên, tiêu đề, từ khóa...",
+    "cityPlaceholder": "Lọc theo thành phố",
+    "submit": "Tìm kiếm",
+    "prompt": "Nhập một từ khóa hoặc chọn một thành phố để bắt đầu tìm kiếm.",
+    "empty": "Không có kết quả.",
+    "sections": {
+        "members_one": "{{count}} thành viên",
+        "members_other": "{{count}} thành viên",
+        "classifiedAds_one": "{{count}} tin rao vặt",
+        "classifiedAds_other": "{{count}} tin rao vặt",
+        "discoveries_one": "{{count}} khám phá",
+        "discoveries_other": "{{count}} khám phá",
+        "villageNews_one": "{{count}} tin tức làng",
+        "villageNews_other": "{{count}} tin tức làng"
+    }
+}

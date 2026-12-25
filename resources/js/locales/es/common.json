@@ -1,0 +1,108 @@
+{
+    "footer": {
+        "privacy": "Privacidad",
+        "terms": "Condiciones",
+        "cookies": "Cookies",
+        "dataLicenses": "Licencias de datos",
+        "usageRules": "Reglas de uso"
+    },
+    "actions": {
+        "save": "Guardar",
+        "cancel": "Cancelar",
+        "delete": "Eliminar",
+        "edit": "Editar",
+        "close": "Cerrar",
+        "send": "Enviar",
+        "back": "Volver",
+        "loading": "Cargando...",
+        "readMore": "Quiero seguir leyendo...",
+        "remove": "Quitar"
+    },
+    "language": {
+        "label": "Idioma"
+    },
+    "report": {
+        "button": "Reportar",
+        "chooseReason": "Elige una razón...",
+        "reasons": {
+            "inappropriateBehavior": "Comportamiento inapropiado",
+            "fakeProfile": "Perfil falso",
+            "harassment": "Acoso",
+            "offensiveContent": "Contenido ofensivo",
+            "spamOrScam": "Spam o estafa",
+            "other": "Otro"
+        },
+        "detailsPlaceholder": "Detalles (opcional)",
+        "submit": "Enviar el reporte"
+    },
+    "emojiPicker": {
+        "addEmoji": "Agregar un emoticono"
+    },
+    "youtubeEmbed": {
+        "title": "Video de YouTube"
+    },
+    "notifications": {
+        "title": "Notificaciones",
+        "markAllRead": "Marcar todo como leído",
+        "loading": "Cargando...",
+        "empty": "Ninguna notificación.",
+        "types": {
+            "message": "te escribió",
+            "comment": "comentó tu publicación",
+            "reply": "respondió a tu comentario",
+            "groupComment": "comentó tu grupo",
+            "groupReply": "respondió a tu comentario"
+        },
+        "viewAll": "Ver todas las notificaciones"
+    },
+    "languageNames": {
+        "Français": "Francés",
+        "Anglais": "Inglés",
+        "Espagnol": "Español",
+        "Mandarin": "Mandarín",
+        "Arabe": "Árabe",
+        "Portugais": "Portugués",
+        "Italien": "Italiano",
+        "Allemand": "Alemán",
+        "Russe": "Ruso",
+        "Vietnamien": "Vietnamita",
+        "Créole haïtien": "Criollo haitiano",
+        "Tagalog": "Tagalo",
+        "Pendjabi": "Panyabí",
+        "Ourdou": "Urdu",
+        "Hindi": "Hindi",
+        "Bengali": "Bengalí",
+        "Japonais": "Japonés",
+        "Coréen": "Coreano",
+        "Polonais": "Polaco",
+        "Roumain": "Rumano",
+        "Grec": "Griego",
+        "Turc": "Turco",
+        "Persan (Farsi)": "Persa (Farsi)",
+        "Néerlandais": "Neerlandés",
+        "Ukrainien": "Ucraniano"
+    },
+    "infiniteScroll": {
+        "loadingMore": "Cargando las siguientes publicaciones...",
+        "endOfFeed": "Ya viste todo, no hay más publicaciones para mostrar.",
+        "loadMoreFailed": "No se pudo cargar más contenido. Reintentar"
+    },
+    "badges": {
+        "titles": {
+            "discreet": "Espíritu discreto",
+            "newcomer": "Cara nueva",
+            "active": "Vecino activo",
+            "devoted": "Vecino dedicado",
+            "pillar": "Pilar del pueblo",
+            "legend": "Leyenda del pueblo"
+        },
+        "description": {
+            "discreet": "Todavía poco presente en el pueblo",
+            "newcomer": "Empieza a hacerse un lugar en el pueblo",
+            "active": "Presencia regular y apreciada",
+            "devoted": "Contribuye seguido y positivamente a la vida del pueblo",
+            "pillar": "Miembro muy activo y muy apreciado del pueblo",
+            "legend": "Entre los miembros más presentes y generosos del pueblo"
+        }
+    }
+}

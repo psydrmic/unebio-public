@@ -1,0 +1,21 @@
+{
+    "title": "動画",
+    "videoCount_one": "動画{{count}}本",
+    "videoCount_other": "動画{{count}}本",
+    "autoDeleteInfo": "投稿から2か月後に自動的に削除されます。",
+    "remainingCount_one": "今月、あと{{remaining}}/{{count}}本投稿できます。",
+    "remainingCount_other": "今月、あと{{remaining}}/{{count}}本投稿できます。",
+    "addVideo": "動画を追加",
+    "videoLabel": "動画（最大30秒）",
+    "titleLabel": "タイトル",
+    "descriptionOptionalLabel": "説明（任意）",
+    "descriptionLabel": "説明",
+    "replaceVideoLabel": "動画を差し替える（任意、空欄のままなら現在の動画を維持）",
+    "publish": "動画を公開する",
+    "empty": "まだ動画がありません。",
+    "confirmDelete": "この動画を削除しますか？",
+    "createdExpires": "{{created}} ・ 有効期限 {{expires}}",
+    "seo": {
+        "description": "UneBioコミュニティがシェアした動画。"
+    }
+}

@@ -1,0 +1,7 @@
+{
+    "title": "Pessoas online",
+    "onlineCount_one": "{{count}} pessoa online no momento.",
+    "onlineCount_other": "{{count}} pessoas online no momento.",
+    "empty": "Ninguém está online no momento.",
+    "single": "Solteiro(a)"
+}

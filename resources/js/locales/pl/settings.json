@@ -1,0 +1,82 @@
+{
+    "layout": {
+        "title": "Ustawienia",
+        "description": "Zarządzaj swoim profilem i ustawieniami konta",
+        "nav": {
+            "profile": "Profil",
+            "security": "Bezpieczeństwo",
+            "appearance": "Wygląd"
+        }
+    },
+    "appearance": {
+        "title": "Ustawienia wyglądu",
+        "description": "Zmień ustawienia wyglądu swojego konta"
+    },
+    "profile": {
+        "pageTitle": "Ustawienia profilu",
+        "title": "Profil",
+        "description": "Zmień swoje imię i adres e-mail",
+        "avatar": {
+            "label": "Awatar",
+            "previewAlt": "Podgląd awatara"
+        },
+        "name": {
+            "label": "Imię i nazwisko",
+            "placeholder": "Imię i nazwisko"
+        },
+        "username": {
+            "label": "Nazwa użytkownika",
+            "placeholder": "nazwa użytkownika"
+        },
+        "bio": {
+            "label": "Bio",
+            "placeholder": "Opowiedz nam o sobie"
+        },
+        "email": {
+            "label": "Adres e-mail",
+            "placeholder": "Adres e-mail",
+            "unverified": "Twój adres e-mail nie jest zweryfikowany.",
+            "resendLink": "Kliknij tutaj, aby ponownie wysłać e-mail weryfikacyjny.",
+            "verificationSent": "Nowy link weryfikacyjny został wysłany na Twój adres e-mail."
+        },
+        "visibility": {
+            "label": "Widoczny w internecie",
+            "help": "Jeśli włączone, Twoja strona Bio może być wyświetlana w publicznym katalogu członków i indeksowana przez wyszukiwarki (Google itp.). Jeśli wyłączone, Twoje bio pozostaje dostępne tylko dla zalogowanych członków."
+        }
+    },
+    "security": {
+        "pageTitle": "Ustawienia bezpieczeństwa",
+        "updatePassword": {
+            "title": "Zmień hasło",
+            "description": "Upewnij się, że Twoje konto używa długiego i losowego hasła, aby pozostać bezpiecznym"
+        },
+        "currentPassword": {
+            "label": "Obecne hasło"
+        },
+        "newPassword": {
+            "label": "Nowe hasło"
+        },
+        "confirmPassword": {
+            "label": "Potwierdź hasło"
+        }
+    },
+    "completeProfile": {
+        "title": "Uzupełnij swój profil",
+        "welcome": "Witaj, {{name}}! Zanim przejdziesz dalej, wybierz swoją nazwę użytkownika i miasto.",
+        "username": {
+            "label": "Nazwa użytkownika",
+            "placeholder": "mojanazwa",
+            "help": "Litery, cyfry, myślniki i podkreślenia."
+        },
+        "city": {
+            "label": "Miasto",
+            "placeholder": "Wybierz swoje miasto"
+        },
+        "submit": "Kontynuuj",
+        "avatar": {
+            "label": "Zdjęcie profilowe *",
+            "help": "Wymagane — będziesz mógł(-a) je później zmienić.",
+            "previewAlt": "Podgląd zdjęcia profilowego"
+        }
+    }
+}

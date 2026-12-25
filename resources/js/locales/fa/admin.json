@@ -1,0 +1,137 @@
+{
+    "nav": {
+        "dashboard": "داشبورد",
+        "users": "کاربران",
+        "posts": "پست‌ها",
+        "comments": "نظرات",
+        "classifiedAds": "آگهی‌های طبقه‌بندی‌شده",
+        "reports": "گزارش‌ها",
+        "groups": "گروه‌ها",
+        "groupPosts": "پست‌های گروه",
+        "videos": "ویدیوها",
+        "conversations": "گفتگوها"
+    },
+    "dashboard": {
+        "pageTitle": "مدیریت — داشبورد",
+        "heading": "داشبورد",
+        "stats": {
+            "users": "کاربران",
+            "suspendedUsers": "حساب‌های معلق",
+            "newUsersLast7Days": "ثبت‌نام‌ها (۷ روز)",
+            "activeLast7Days": "فعال (۷ روز)",
+            "posts": "پست‌ها",
+            "comments": "نظرات",
+            "classifiedAds": "آگهی‌های طبقه‌بندی‌شده",
+            "pendingReports": "گزارش‌های در انتظار"
+        },
+        "signupsChart": {
+            "title": "ثبت‌نام‌ها — ۱۴ روز گذشته",
+            "tooltip": "{{day}} : {{count}}"
+        }
+    },
+    "classifiedAds": {
+        "pageTitle": "مدیریت — آگهی‌های طبقه‌بندی‌شده",
+        "heading": "آگهی‌های طبقه‌بندی‌شده",
+        "untitled": "بدون عنوان",
+        "deletedAuthor": "نویسنده حذف‌شده",
+        "viewAuthor": "مشاهده نویسنده",
+        "deleteConfirm": "این آگهی حذف شود؟",
+        "empty": "هیچ آگهی‌ای وجود ندارد."
+    },
+    "comments": {
+        "pageTitle": "مدیریت — نظرات",
+        "heading": "نظرات",
+        "deletedAuthor": "نویسنده حذف‌شده",
+        "onPost": "در پست شماره {{id}}",
+        "viewAuthor": "مشاهده نویسنده",
+        "deleteConfirm": "این نظر حذف شود؟",
+        "empty": "هیچ نظری وجود ندارد."
+    },
+    "conversationsIndex": {
+        "pageTitle": "مدیریت — گفتگوها",
+        "heading": "گفتگوهای خصوصی",
+        "disclaimer": "فقط برای بررسی گزارش‌ها یا جلوگیری از سوءاستفاده استفاده شود — خارج از این زمینه، باید به حریم خصوصی اعضا احترام گذاشته شود.",
+        "summary_one": "{{count}} پیام · آخرین فعالیت {{date}}",
+        "summary_other": "{{count}} پیام · آخرین فعالیت {{date}}",
+        "view": "مشاهده",
+        "deleteConfirm": "این گفتگو و تمام پیام‌های آن برای همیشه حذف شود؟",
+        "empty": "هیچ گفتگویی وجود ندارد."
+    },
+    "conversationsShow": {
+        "pageTitle": "مدیریت — گفتگو",
+        "backToConversations": "بازگشت به گفتگوها",
+        "deletedUser": "کاربر حذف‌شده",
+        "empty": "هیچ پیامی وجود ندارد."
+    },
+    "groupPosts": {
+        "pageTitle": "مدیریت — پست‌های گروه",
+        "heading": "پست‌های گروه",
+        "deletedGroup": "گروه حذف‌شده",
+        "deletedAuthor": "نویسنده حذف‌شده",
+        "byAuthor": "توسط {{name}} (@{{username}})",
+        "commentsCount_one": "{{count}} نظر",
+        "commentsCount_other": "{{count}} نظر",
+        "viewGroup": "مشاهده گروه",
+        "deleteConfirm": "این پست حذف شود؟",
+        "empty": "هیچ پستی وجود ندارد."
+    },
+    "groups": {
+        "pageTitle": "مدیریت — گروه‌ها",
+        "heading": "گروه‌ها",
+        "byOwner": "توسط {{name}} (@{{username}})",
+        "deletedOwner": "مالک حذف‌شده",
+        "unspecifiedCity": "شهر مشخص نشده",
+        "createdOn": "ایجادشده در {{date}}",
+        "postsCount_one": "{{count}} پست",
+        "postsCount_other": "{{count}} پست",
+        "followersCount_one": "{{count}} دنبال‌کننده",
+        "followersCount_other": "{{count}} دنبال‌کننده",
+        "viewsCount_one": "{{count}} بازدید",
+        "viewsCount_other": "{{count}} بازدید",
+        "viewGroup": "مشاهده گروه",
+        "deleteConfirm": "گروه «{{name}}» و تمام پست‌های آن حذف شود؟",
+        "empty": "هیچ گروهی وجود ندارد."
+    },
+    "posts": {
+        "pageTitle": "مدیریت — پست‌ها",
+        "heading": "پست‌ها",
+        "deletedAuthor": "نویسنده حذف‌شده",
+        "commentsCount_one": "{{count}} نظر",
+        "commentsCount_other": "{{count}} نظر",
+        "viewAuthor": "مشاهده نویسنده",
+        "deleteConfirm": "این پست حذف شود؟",
+        "empty": "هیچ پستی وجود ندارد."
+    },
+    "users": {
+        "pageTitle": "مدیریت — کاربران",
+        "heading": "کاربران",
+        "searchPlaceholder": "نام، نام کاربری یا ایمیل...",
+        "searchButton": "جستجو",
+        "suspended": "معلق",
+        "emailUnverified": "ایمیل تأیید نشده",
+        "postsCount_one": "{{count}} پست",
+        "postsCount_other": "{{count}} پست",
+        "reportsCount_one": "{{count}} گزارش",
+        "reportsCount_other": "{{count}} گزارش",
+        "registeredOn": "ثبت‌نام در {{date}}",
+        "viewBio": "مشاهده بیو",
+        "verifyEmail": "تأیید ایمیل",
+        "verifyEmailConfirm": "آدرس {{email}} به‌صورت دستی تأیید شود؟",
+        "reactivate": "فعال‌سازی مجدد",
+        "suspend": "معلق کردن",
+        "reasonPlaceholder": "دلیل (اختیاری)",
+        "confirm": "تأیید",
+        "deleteConfirm": "حساب {{name}} برای همیشه حذف شود؟ این عمل غیرقابل بازگشت است.",
+        "empty": "هیچ کاربری یافت نشد."
+    },
+    "videos": {
+        "pageTitle": "مدیریت — ویدیوها",
+        "heading": "ویدیوها",
+        "deletedAuthor": "نویسنده حذف‌شده",
+        "byAuthor": "توسط {{name}} (@{{username}})",
+        "durationInfo": "{{duration}} ثانیه · منتشرشده در {{date}} · انقضا در {{expires}}",
+        "viewAuthor": "مشاهده نویسنده",
+        "deleteConfirm": "این ویدیو حذف شود؟",
+        "empty": "هیچ ویدیویی وجود ندارد."
+    }
+}

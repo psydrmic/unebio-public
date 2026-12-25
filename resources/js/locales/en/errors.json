@@ -1,0 +1,33 @@
+{
+    "backHome": "Back to home",
+    "codes": {
+        "401": {
+            "title": "Not signed in",
+            "description": "You need to be signed in to access this page."
+        },
+        "403": {
+            "title": "Access denied",
+            "description": "You don't have permission to access this page."
+        },
+        "404": {
+            "title": "Page not found",
+            "description": "This page doesn't exist or has been moved."
+        },
+        "429": {
+            "title": "Too many attempts",
+            "description": "You've tried a bit too often. Please wait a moment before trying again."
+        },
+        "500": {
+            "title": "Server error",
+            "description": "Something went wrong on our end. Please try again shortly."
+        },
+        "503": {
+            "title": "Under maintenance",
+            "description": "The site is temporarily unavailable. Please try again in a few minutes."
+        },
+        "default": {
+            "title": "Oops!",
+            "description": "An unexpected error occurred."
+        }
+    }
+}

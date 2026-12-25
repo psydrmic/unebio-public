@@ -1,0 +1,47 @@
+{
+    "title": "Mga classified ad",
+    "summary_one": "{{count}} ad na ibinahagi ng komunidad.",
+    "summary_other": "{{count}} mga ad na ibinahagi ng komunidad.",
+    "newAd": "Mag-post ng ad",
+    "empty": "Wala pang ad na naibahagi.",
+    "categoryCount_one": "{{count}} ad",
+    "categoryCount_other": "{{count}} mga ad",
+    "form": {
+        "titleLabel": "Pamagat",
+        "category": "Kategorya",
+        "priceType": "Uri ng presyo",
+        "priceTypeUnspecified": "Hindi tinukoy",
+        "priceTypes": {
+            "monthly": "Buwanan",
+            "weekly": "Lingguhan",
+            "one_time": "Isang beses na bayad",
+            "free": "Libre",
+            "other": "Iba pa"
+        },
+        "price": "Presyo ($)",
+        "priceOther": "Tukuyin ang presyo",
+        "city": "Lungsod",
+        "selectCity": "Piliin ang iyong lungsod",
+        "phone": "Telepono para sa pakikipag-ugnayan",
+        "email": "Email para sa pakikipag-ugnayan",
+        "description": "Deskripsyon (opsyonal)",
+        "photos": "Mga larawan ({{current}}/{{max}}, 2 MB pinakamataas kada isa)",
+        "removePhoto": "Alisin ang larawang ito",
+        "submit": "I-post ang ad"
+    },
+    "card": {
+        "settledBadge": "Nakumpleto ang deal",
+        "settleConfirm": "Markahan ang ad na ito bilang tapos na? Mananatili itong nakikita sa loob ng 30 araw, naka-blur at walang detalye ng contact.",
+        "deleteSettled": "Tanggalin ang ad (nakumpleto ang deal)",
+        "settledNotice": "Tapos na ang ad na ito at malapit nang matanggal.",
+        "writePrivate": "Magsulat nang pribado"
+    },
+    "lightbox": {
+        "close": "Isara",
+        "prev": "Nakaraang larawan",
+        "next": "Susunod na larawan"
+    },
+    "seo": {
+        "description": "Mga classified ad sa pagitan ng mga miyembro ng komunidad ng UneBio."
+    }
+}

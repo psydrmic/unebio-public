@@ -1,0 +1,124 @@
+{
+    "title": "Profil",
+    "identity": {
+        "editCover": "Schimbă coperta",
+        "editProfile": "Modifică-mi bio-ul",
+        "writeMessage": "Scrie",
+        "single": "Celibatar(ă)",
+        "inRelationship": "Într-o relație",
+        "age_one": "{{count}} an",
+        "age_other": "{{count}} ani"
+    },
+    "stats": {
+        "relations_one": "{{count}} relație în curs",
+        "relations_other": "{{count}} relații în curs",
+        "discoveries_one": "{{count}} descoperire adăugată",
+        "discoveries_other": "{{count}} descoperiri adăugate",
+        "classifiedAds_one": "{{count}} anunț mic",
+        "classifiedAds_other": "{{count}} anunțuri mici",
+        "posts_one": "{{count}} publicație",
+        "posts_other": "{{count}} publicații",
+        "groups_one": "{{count}} pagină de grup deschisă",
+        "groups_other": "{{count}} pagini de grup deschise",
+        "villageNews_one": "{{count}} știre din sat publicată",
+        "villageNews_other": "{{count}} știri din sat publicate",
+        "videos_one": "{{count}} videoclip",
+        "videos_other": "{{count}} videoclipuri",
+        "healthPoints": "Puncte de viață (scad odată cu inactivitatea)",
+        "manaPoints": "Puncte de mana (scad când începi multe conversații noi)"
+    },
+    "facts": {
+        "personality": "Personalitate",
+        "favoriteMeal": "Masă preferată",
+        "favoriteRestaurant": "Restaurant preferat",
+        "favoriteMusicGenre": "Stil muzical preferat",
+        "favoriteMovie": "Film preferat",
+        "favoriteActivity": "Activitate preferată",
+        "favoriteWebsite": "Site web preferat",
+        "favoriteVideoGame": "Joc video preferat",
+        "favoriteArtist": "Artist sau trupă preferată",
+        "favoriteQuebecPlace": "Loc preferat din Canada",
+        "relationshipGoal": "Ce caut",
+        "meetingPreference": "Tip de întâlniri",
+        "relationshipRadius": "Raza dorită"
+    },
+    "personalityLabels": {
+        "introvert": "Introvertit",
+        "extrovert": "Extrovertit",
+        "ambivert": "Ambivertit"
+    },
+    "relationshipGoalLabels": {
+        "new_relationships": "Caută relații noi, de prietenie sau amoroase",
+        "not_looking": "Nu vrea alte relații pentru moment"
+    },
+    "meetingPreferenceLabels": {
+        "in_person": "Față în față",
+        "virtual": "Doar virtuale",
+        "both": "Față în față și virtual"
+    },
+    "avoidTopicLabels": {
+        "climate": "Schimbări climatice",
+        "politics": "Politică",
+        "religion": "Religie",
+        "sex": "Sex",
+        "money": "Bani",
+        "family": "Familia mea",
+        "other": "Altele"
+    },
+    "employmentStatusLabels": {
+        "unemployed": "Fără loc de muncă",
+        "job_seeker": "Șomer",
+        "disability": "Dizabilitate fizică și/sau psihologică",
+        "employed": "Angajat",
+        "retired": "Pensionar",
+        "student": "Student",
+        "entrepreneur": "Antreprenor",
+        "self_employed": "Lucrător independent"
+    },
+    "dailyRhythmLabels": {
+        "morning": "Matinal",
+        "evening": "De seară",
+        "night": "Nocturn"
+    },
+    "relationshipRadiusLabels": {
+        "1km": "1 km",
+        "2-4km": "2 până la 4 km",
+        "5-7km": "5 până la 7 km",
+        "7-10km": "7 până la 10 km",
+        "10km+": "10 km și peste"
+    },
+    "sections": {
+        "avoidTopics": "Subiecte de evitat",
+        "employmentStatus": "Situație profesională",
+        "dailyRhythm": "Ești mai degrabă...",
+        "languages": "Limbi vorbite",
+        "pets": "Animale de companie",
+        "photoAlbums": "Albume foto",
+        "portfolio": "Portofoliu",
+        "photos": "Fotografii",
+        "whatsNew": "Ce mai e nou?",
+        "publications": "Publicații"
+    },
+    "memberSince": "Membru din {{year}}",
+    "photos": {
+        "enlargeAlt": "Mărește fotografia",
+        "removeAlt": "Șterge această fotografie",
+        "add": "Adaugă",
+        "countLabel": "{{current}}/{{max}} fotografii · 12 Mo maximum per fotografie"
+    },
+    "lightbox": {
+        "previous": "Fotografia precedentă",
+        "next": "Fotografia următoare",
+        "counter": "{{current}} / {{total}}"
+    },
+    "postForm": {
+        "placeholder": "Împărtășește ceva cu relațiile tale...",
+        "imagePreviewAlt": "Previzualizare",
+        "chooseImage": "Alege o imagine",
+        "publish": "Publică"
+    },
+    "seo": {
+        "description": "Descoperă profilul {{name}} pe UneBio, rețeaua socială 100% canadiană.",
+        "descriptionWithCity": "Descoperă profilul {{name}} ({{city}}) pe UneBio, rețeaua socială 100% canadiană."
+    }
+}

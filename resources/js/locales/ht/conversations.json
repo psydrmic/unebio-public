@@ -1,0 +1,46 @@
+{
+    "title": "Konvèsasyon",
+    "subtitle": "Echanj prive ou ak lòt manm yo.",
+    "tabs": {
+        "active": "Aktif ({{count}})",
+        "undesirable": "Pa dezirab ({{count}})"
+    },
+    "empty": {
+        "active": "Ou poko gen okenn konvèsasyon aktif. Ekri yon moun apati Tablo bò a oswa Jwenn relasyon.",
+        "undesirable": "Pa gen konvèsasyon mete sou kote."
+    },
+    "defaultUser": "Itilizatè",
+    "singleBadge": "Selibatè",
+    "mine": "Ou: ",
+    "viewProfile": {
+        "title": "Gade pwofil la",
+        "label": "Gade byografi a"
+    },
+    "toggle": {
+        "titleWhenActive": "Make kòm pa dezirab",
+        "titleWhenUndesirable": "Remete an aktif",
+        "forget": "Bliye moun sa a",
+        "restore": "Remete an aktif"
+    },
+    "show": {
+        "headTitle": "Konvèsasyon ak {{name}}",
+        "headTitleFallback": "Konvèsasyon",
+        "defaultUser": "Itilizatè",
+        "someone": "Moun sa a",
+        "changeBackground": "Foto fon",
+        "changeBackgroundTitle": "Chanje foto fon an",
+        "markUndesirable": "Make kòm pa dezirab",
+        "restore": "Remete an aktif",
+        "emptyMessages": "Poko gen mesaj. Di bonjou!",
+        "typingLabel": "ap ekri:",
+        "messagePlaceholder": "Ekri yon mesaj...",
+        "quickReplies": [
+            "Mwen pa disponib pou 5-10 minit",
+            "M ap reponn ou pita",
+            "Mèsi anpil!!!",
+            "Babay epi bòn aswè, pa lage! Bye",
+            "Mèsi anpil"
+        ],
+        "quickRepliesLabel": "Repons rapid"
+    }
+}

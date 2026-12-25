@@ -1,0 +1,34 @@
+{
+    "title": "खोजें",
+    "summary_one": "समुदाय द्वारा {{count}} खोज साझा की गई।",
+    "summary_other": "समुदाय द्वारा {{count}} खोजें साझा की गईं।",
+    "newDiscovery": "एक खोज पोस्ट करें",
+    "empty": "अभी तक कोई खोज साझा नहीं की गई।",
+    "categoryCount_one": "{{count}} खोज",
+    "categoryCount_other": "{{count}} खोजें",
+    "form": {
+        "titleLabel": "शीर्षक",
+        "category": "श्रेणी",
+        "url": "वेब पता",
+        "location": "स्थान",
+        "locationPlaceholder": "पता या किसी स्थान का नाम",
+        "scheduledAt": "तिथि और समय",
+        "designated": "नामित व्यक्ति या संगठन",
+        "designatedPlaceholder": "किसी व्यक्ति, समूह या संगठन का नाम",
+        "description": "विवरण (वैकल्पिक)",
+        "descriptionEdit": "विवरण",
+        "image": "छवि (वैकल्पिक, स्वतः संकुचित)",
+        "imageEdit": "नई छवि (वर्तमान रखने के लिए खाली छोड़ें)",
+        "previewAlt": "पूर्वावलोकन",
+        "submit": "खोज पोस्ट करें"
+    },
+    "card": {
+        "deleteConfirm": "क्या इस खोज को हटाना है?",
+        "edit": "संपादित करें",
+        "delete": "हटाएं",
+        "view": "देखें"
+    },
+    "seo": {
+        "description": "UneBio समुदाय द्वारा साझा किए गए अच्छे सुझाव, गतिविधियां और स्थान।"
+    }
+}

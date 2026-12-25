@@ -1,0 +1,51 @@
+{
+    "title": "Fil d'actualité",
+    "sort": {
+        "recent": "Récent",
+        "trending": "Tendance"
+    },
+    "form": {
+        "placeholder": "Quoi de neuf ?",
+        "preview": "Aperçu",
+        "chooseImage": "Ajouter une image",
+        "noImageSelected": "Aucune image sélectionnée",
+        "publish": "Publier",
+        "editor": {
+            "bold": "Gras",
+            "italic": "Italique",
+            "strike": "Barré",
+            "bulletList": "Liste à puces",
+            "orderedList": "Liste numérotée",
+            "quote": "Citation"
+        },
+        "poll": {
+            "toggle": "Sondage",
+            "questionPlaceholder": "Pose ta question...",
+            "optionPlaceholder": "Option {{number}}",
+            "addOption": "Ajouter une option",
+            "remove": "Retirer cette option",
+            "title": "Sondage",
+            "back": "Retour à la publication"
+        }
+    },
+    "skipped_one": "{{count}} publication n'a pas pu s'afficher correctement et a été ignorée.",
+    "skipped_other": "{{count}} publications n'ont pas pu s'afficher correctement et ont été ignorées.",
+    "empty": "Aucune publication pour le moment.",
+    "item": {
+        "reactions": {
+            "like": "J'aime",
+            "dislike": "Je n'aime pas",
+            "share": "Je le partage sur ma bio",
+            "notInterested": "J'ai aucun intérêt pour cette publication"
+        },
+        "replyToMessage": "Répondre à ce message",
+        "replyPlaceholder": "Répondre à {{name}}...",
+        "commentPlaceholder": "Écrire un commentaire...",
+        "postImageAlt": "Image du post",
+        "postImageFullscreenAlt": "Image du post en plein écran",
+        "poll": {
+            "totalVotes_one": "{{count}} vote",
+            "totalVotes_other": "{{count}} votes"
+        }
+    }
+}

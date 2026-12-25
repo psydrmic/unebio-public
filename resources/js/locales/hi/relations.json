@@ -1,0 +1,10 @@
+{
+    "title": "रिश्ते खोजें",
+    "subtitle": "अपने पास सदस्य खोजने के लिए एक शहर खोजें।",
+    "searchPlaceholder": "एक शहर खोजें...",
+    "memberCount_one": "{{count}} सदस्य",
+    "memberCount_other": "{{count}} सदस्य",
+    "noOneInCity": "अभी तक किसी ने {{city}} को अपना शहर नहीं बताया है।",
+    "loadMore": "और देखें",
+    "write": "लिखें"
+}

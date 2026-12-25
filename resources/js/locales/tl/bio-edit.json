@@ -1,0 +1,140 @@
+{
+    "pageTitle": "I-edit ang aking profile",
+    "pageSubtitle": "Ang impormasyong ito ay lalabas sa iyong pampublikong profile page.",
+    "avatar": {
+        "previewAlt": "Avatar",
+        "changeAlt": "Palitan ang profile photo",
+        "sectionLabel": "Profile photo",
+        "chooseImage": "Pumili ng larawan",
+        "maxSize": "2 MB pinakamataas"
+    },
+    "bio": {
+        "label": "Bio",
+        "hint": "Tip: huwag ilagay lahat ng detalye sa ibaba dito sa tekstong ito — manatiling discreet at kaakit-akit para mapansin sa iba pang mga bio."
+    },
+    "city": {
+        "label": "Lungsod",
+        "placeholder": "Piliin ang iyong lungsod"
+    },
+    "personality": {
+        "label": "Personalidad",
+        "options": {
+            "introvert": "Introvert",
+            "extrovert": "Extrovert",
+            "ambivert": "Ambivert"
+        }
+    },
+    "languages": {
+        "label": "Mga wikang sinasalita",
+        "hint": "Maaari kang pumili ng maraming wika."
+    },
+    "dailyRhythm": {
+        "label": "Ikaw ay mas...",
+        "hint": "Maaari kang pumili nang higit sa isang opsyon.",
+        "options": {
+            "morning": "Maagang gumigising",
+            "evening": "Taong gabi",
+            "night": "Taong madaling araw"
+        }
+    },
+    "employmentStatus": {
+        "label": "Katayuan sa trabaho",
+        "hint": "Maaari kang pumili ng maraming opsyon.",
+        "options": {
+            "unemployed": "Walang trabaho",
+            "job_seeker": "Naghahanap ng trabaho",
+            "disability": "Pisikal at/o sikolohikal na kapansanan",
+            "employed": "May trabaho",
+            "retired": "Retirado",
+            "student": "Nag-aaral",
+            "entrepreneur": "Negosyante",
+            "self_employed": "Nagsasariling hanapbuhay"
+        }
+    },
+    "birthDate": {
+        "label": "Petsa ng kapanganakan",
+        "hint": "Ang iyong edad lang ang ipapakita nang pampubliko, hindi kailanman ang iyong petsa ng kapanganakan."
+    },
+    "height": {
+        "label": "Tangkad",
+        "feetUnit": "ft",
+        "inchUnit": "in"
+    },
+    "favorites": {
+        "meal": "Paboritong pagkain",
+        "restaurant": "Paboritong restaurant",
+        "musicGenre": "Paboritong genre ng musika",
+        "movie": "Paboritong pelikula",
+        "activity": "Paboritong aktibidad",
+        "website": "Paboritong website",
+        "videoGame": "Paboritong video game",
+        "artist": "Paboritong artista o banda",
+        "quebecPlace": "Paboritong lugar sa Canada"
+    },
+    "pets": {
+        "sectionLabel": "Mga alagang hayop ({{count}}/{{max}})",
+        "addButton": "Magdagdag ng alagang hayop",
+        "speciesPlaceholder": "Uri (hal. aso)",
+        "namePlaceholder": "Pangalan",
+        "removeAlt": "Alisin ang alagang hayop na ito",
+        "empty": "Wala pang idinagdag na alagang hayop."
+    },
+    "isSingle": {
+        "label": "Ako ay single"
+    },
+    "avoidTopics": {
+        "label": "Mga paksang iiwasan",
+        "hint": "Piliin ang mga paksang mas gusto mong iwasan. Maaari kang pumili ng marami.",
+        "options": {
+            "climate": "Pagbabago ng klima",
+            "politics": "Politika",
+            "religion": "Relihiyon",
+            "sex": "Sex",
+            "money": "Pera",
+            "family": "Aking pamilya",
+            "other": "Iba pa"
+        },
+        "otherPlaceholder": "Tukuyin ang paksa..."
+    },
+    "relationshipGoal": {
+        "label": "Ang hinahanap mo",
+        "options": {
+            "new_relationships": "Naghahanap ako ng bagong pakikipagkaibigan o relasyon",
+            "not_looking": "Ayaw ko ng iba pang relasyon sa ngayon"
+        }
+    },
+    "meetingPreference": {
+        "label": "Uri ng pagkikita na mas gusto",
+        "options": {
+            "in_person": "Personal",
+            "virtual": "Virtual lamang",
+            "both": "Pareho"
+        }
+    },
+    "relationshipRadius": {
+        "label": "Nais na heograpikong radius para sa relasyon",
+        "options": {
+            "1km": "1 km",
+            "2-4km": "2 hanggang 4 km",
+            "5-7km": "5 hanggang 7 km",
+            "7-10km": "7 hanggang 10 km",
+            "10km+": "10 km pataas"
+        }
+    },
+    "portfolio": {
+        "sectionLabel": "Portfolio ({{count}}/{{max}})",
+        "addButton": "Magdagdag ng website",
+        "titlePlaceholder": "Pamagat ng website",
+        "descriptionPlaceholder": "Deskripsyon (opsyonal)",
+        "removeAlt": "Alisin ang link na ito",
+        "empty": "Wala pang idinagdag na website."
+    },
+    "photoAlbums": {
+        "sectionLabel": "Mga photo album ({{count}}/{{max}})",
+        "addButton": "Magdagdag ng album",
+        "hint": "Link sa isang panlabas na album (Google Photos, Flickr, atbp.), na may pamagat.",
+        "titlePlaceholder": "Pamagat ng album",
+        "removeAlt": "Alisin ang album na ito",
+        "empty": "Wala pang idinagdag na album."
+    }
+}

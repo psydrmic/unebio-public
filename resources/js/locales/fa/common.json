@@ -1,0 +1,108 @@
+{
+    "footer": {
+        "privacy": "حریم خصوصی",
+        "terms": "شرایط",
+        "cookies": "کوکی‌ها",
+        "dataLicenses": "مجوزهای داده",
+        "usageRules": "قوانین استفاده"
+    },
+    "actions": {
+        "save": "ذخیره",
+        "cancel": "لغو",
+        "delete": "حذف",
+        "edit": "ویرایش",
+        "close": "بستن",
+        "send": "ارسال",
+        "back": "بازگشت",
+        "loading": "در حال بارگذاری...",
+        "readMore": "می‌خوام بیشتر بخونم...",
+        "remove": "برداشتن"
+    },
+    "language": {
+        "label": "زبان"
+    },
+    "report": {
+        "button": "گزارش",
+        "chooseReason": "یک دلیل انتخاب کن...",
+        "reasons": {
+            "inappropriateBehavior": "رفتار نامناسب",
+            "fakeProfile": "پروفایل جعلی",
+            "harassment": "آزار و اذیت",
+            "offensiveContent": "محتوای توهین‌آمیز",
+            "spamOrScam": "هرزنامه یا کلاهبرداری",
+            "other": "سایر"
+        },
+        "detailsPlaceholder": "جزئیات (اختیاری)",
+        "submit": "ارسال گزارش"
+    },
+    "emojiPicker": {
+        "addEmoji": "افزودن ایموجی"
+    },
+    "youtubeEmbed": {
+        "title": "ویدیوی یوتیوب"
+    },
+    "notifications": {
+        "title": "اعلان‌ها",
+        "markAllRead": "علامت‌گذاری همه به‌عنوان خوانده‌شده",
+        "loading": "در حال بارگذاری...",
+        "empty": "اعلانی وجود ندارد.",
+        "types": {
+            "message": "برات پیام فرستاد",
+            "comment": "روی پستت نظر گذاشت",
+            "reply": "به نظرت پاسخ داد",
+            "groupComment": "روی گروهت نظر گذاشت",
+            "groupReply": "به نظرت پاسخ داد"
+        },
+        "viewAll": "مشاهده همه‌ی اعلان‌ها"
+    },
+    "languageNames": {
+        "Français": "فرانسوی",
+        "Anglais": "انگلیسی",
+        "Espagnol": "اسپانیایی",
+        "Mandarin": "ماندارین",
+        "Arabe": "عربی",
+        "Portugais": "پرتغالی",
+        "Italien": "ایتالیایی",
+        "Allemand": "آلمانی",
+        "Russe": "روسی",
+        "Vietnamien": "ویتنامی",
+        "Créole haïtien": "کریول هائیتی",
+        "Tagalog": "تاگالوگ",
+        "Pendjabi": "پنجابی",
+        "Ourdou": "اردو",
+        "Hindi": "هندی",
+        "Bengali": "بنگالی",
+        "Japonais": "ژاپنی",
+        "Coréen": "کره‌ای",
+        "Polonais": "لهستانی",
+        "Roumain": "رومانیایی",
+        "Grec": "یونانی",
+        "Turc": "ترکی",
+        "Persan (Farsi)": "فارسی",
+        "Néerlandais": "هلندی",
+        "Ukrainien": "اوکراینی"
+    },
+    "infiniteScroll": {
+        "loadingMore": "در حال بارگذاری پست‌های بعدی...",
+        "endOfFeed": "همه چیز رو دیدی، پست دیگه‌ای برای نمایش نیست.",
+        "loadMoreFailed": "بارگذاری ادامه ممکن نشد. تلاش دوباره"
+    },
+    "badges": {
+        "titles": {
+            "discreet": "روح آرام",
+            "newcomer": "چهره‌ی تازه",
+            "active": "همسایه‌ی فعال",
+            "devoted": "همسایه‌ی سرسپرده",
+            "pillar": "ستون روستا",
+            "legend": "افسانه‌ی روستا"
+        },
+        "description": {
+            "discreet": "هنوز خیلی کم توی روستا حضور داره",
+            "newcomer": "داره کم‌کم جاش رو توی روستا پیدا می‌کنه",
+            "active": "حضوری منظم و محبوب",
+            "devoted": "اغلب و به‌طور مثبت توی زندگی روستا مشارکت می‌کنه",
+            "pillar": "عضوی بسیار فعال و محبوب روستا",
+            "legend": "جزو حاضرترین و بخشنده‌ترین اعضای روستا"
+        }
+    }
+}

@@ -1,0 +1,33 @@
+{
+    "title": "Wydarzenia",
+    "description": "Organizuj lub dołączaj do prawdziwych spotkań w Twojej okolicy: kawa wśród sąsiadów, zbiórka śmieci, impreza sąsiedzka. Wybierz swoje miasto, aby zobaczyć, co się tam szykuje.",
+    "organizeFor": "Zorganizuj w {{city}}",
+    "searchPlaceholder": "Znajdź miasto lub wieś do obejrzenia...",
+    "noCity": {
+        "text": "Dodaj swoje miasto na stronie profilu, aby móc organizować wydarzenia dla swojej wioski.",
+        "editProfile": "Edytuj mój profil"
+    },
+    "empty": "Obecnie brak nadchodzących wydarzeń.",
+    "eventsCount_one": "{{count}} nadchodzące wydarzenie",
+    "eventsCount_other": "{{count}} nadchodzących wydarzeń",
+    "cityView": {
+        "pageTitle": "Wydarzenia w {{city}}",
+        "eventsCount_one": "{{count}} nadchodzące wydarzenie",
+        "eventsCount_other": "{{count}} nadchodzących wydarzeń",
+        "titlePlaceholder": "Tytuł wydarzenia",
+        "descriptionPlaceholder": "Szczegóły, co jest zaplanowane, co przynieść...",
+        "locationPlaceholder": "Dokładne miejsce (adres, park, kawiarnia...)",
+        "startsAt": "Początek",
+        "endsAt": "Koniec (opcjonalnie)",
+        "publish": "Zorganizuj wydarzenie",
+        "empty": "Obecnie brak nadchodzących wydarzeń w {{city}}. Zorganizuj pierwsze!",
+        "seoDescription": "Lokalne spotkania i wydarzenia w {{city}} na UneBio.",
+        "organizedBy": "Zorganizowane przez {{name}}",
+        "going_one": "{{count}} obecny",
+        "going_other": "{{count}} obecnych",
+        "interested_one": "{{count}} zainteresowany",
+        "interested_other": "{{count}} zainteresowanych",
+        "cancel": "Anuluj wydarzenie",
+        "confirmCancel": "Anulować to wydarzenie? Ta czynność jest ostateczna."
+    }
+}

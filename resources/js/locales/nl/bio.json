@@ -1,0 +1,124 @@
+{
+    "title": "Profiel",
+    "identity": {
+        "editCover": "Omslagfoto wijzigen",
+        "editProfile": "Mijn bio bewerken",
+        "writeMessage": "Schrijven",
+        "single": "Single",
+        "inRelationship": "In een relatie",
+        "age_one": "{{count}} jaar",
+        "age_other": "{{count}} jaar"
+    },
+    "stats": {
+        "relations_one": "{{count}} lopende relatie",
+        "relations_other": "{{count}} lopende relaties",
+        "discoveries_one": "{{count}} ontdekking toegevoegd",
+        "discoveries_other": "{{count}} ontdekkingen toegevoegd",
+        "classifiedAds_one": "{{count}} kleine advertentie",
+        "classifiedAds_other": "{{count}} kleine advertenties",
+        "posts_one": "{{count}} publicatie",
+        "posts_other": "{{count}} publicaties",
+        "groups_one": "{{count}} geopende groepspagina",
+        "groups_other": "{{count}} geopende groepspagina's",
+        "villageNews_one": "{{count}} dorpsnieuwsbericht gepubliceerd",
+        "villageNews_other": "{{count}} dorpsnieuwsberichten gepubliceerd",
+        "videos_one": "{{count}} video",
+        "videos_other": "{{count}} video's",
+        "healthPoints": "Levenspunten (dalen bij inactiviteit)",
+        "manaPoints": "Manapunten (dalen als je veel nieuwe gesprekken start)"
+    },
+    "facts": {
+        "personality": "Persoonlijkheid",
+        "favoriteMeal": "Favoriete maaltijd",
+        "favoriteRestaurant": "Favoriete restaurant",
+        "favoriteMusicGenre": "Favoriete muziekstijl",
+        "favoriteMovie": "Favoriete film",
+        "favoriteActivity": "Favoriete activiteit",
+        "favoriteWebsite": "Favoriete website",
+        "favoriteVideoGame": "Favoriete videogame",
+        "favoriteArtist": "Favoriete artiest of band",
+        "favoriteQuebecPlace": "Favoriete plek in Canada",
+        "relationshipGoal": "Wat ik zoek",
+        "meetingPreference": "Type ontmoetingen",
+        "relationshipRadius": "Gewenste straal"
+    },
+    "personalityLabels": {
+        "introvert": "Introvert",
+        "extrovert": "Extravert",
+        "ambivert": "Ambivert"
+    },
+    "relationshipGoalLabels": {
+        "new_relationships": "Op zoek naar nieuwe vriendschappelijke of romantische relaties",
+        "not_looking": "Wil op dit moment geen andere relaties"
+    },
+    "meetingPreferenceLabels": {
+        "in_person": "Persoonlijk",
+        "virtual": "Alleen virtueel",
+        "both": "Persoonlijk en virtueel"
+    },
+    "avoidTopicLabels": {
+        "climate": "Klimaatverandering",
+        "politics": "Politiek",
+        "religion": "Religie",
+        "sex": "Seks",
+        "money": "Geld",
+        "family": "Mijn familie",
+        "other": "Andere"
+    },
+    "employmentStatusLabels": {
+        "unemployed": "Werkloos",
+        "job_seeker": "Werkzoekend",
+        "disability": "Fysieke en/of psychische beperking",
+        "employed": "In loondienst",
+        "retired": "Gepensioneerd",
+        "student": "Student",
+        "entrepreneur": "Ondernemer",
+        "self_employed": "Zelfstandige"
+    },
+    "dailyRhythmLabels": {
+        "morning": "Een ochtendmens",
+        "evening": "Een avondmens",
+        "night": "Een nachtmens"
+    },
+    "relationshipRadiusLabels": {
+        "1km": "1 km",
+        "2-4km": "2 tot 4 km",
+        "5-7km": "5 tot 7 km",
+        "7-10km": "7 tot 10 km",
+        "10km+": "10 km en meer"
+    },
+    "sections": {
+        "avoidTopics": "Onderwerpen om te vermijden",
+        "employmentStatus": "Werksituatie",
+        "dailyRhythm": "Je bent eerder...",
+        "languages": "Gesproken talen",
+        "pets": "Huisdieren",
+        "photoAlbums": "Fotoalbums",
+        "portfolio": "Portfolio",
+        "photos": "Foto's",
+        "whatsNew": "Wat is er nieuw?",
+        "publications": "Publicaties"
+    },
+    "memberSince": "Lid sinds {{year}}",
+    "photos": {
+        "enlargeAlt": "Foto vergroten",
+        "removeAlt": "Deze foto verwijderen",
+        "add": "Toevoegen",
+        "countLabel": "{{current}}/{{max}} foto's · maximaal 12 MB per foto"
+    },
+    "lightbox": {
+        "previous": "Vorige foto",
+        "next": "Volgende foto",
+        "counter": "{{current}} / {{total}}"
+    },
+    "postForm": {
+        "placeholder": "Deel iets met je relaties...",
+        "imagePreviewAlt": "Voorbeeld",
+        "chooseImage": "Afbeelding kiezen",
+        "publish": "Publiceren"
+    },
+    "seo": {
+        "description": "Ontdek het profiel van {{name}} op UneBio, het 100% Canadese sociale netwerk.",
+        "descriptionWithCity": "Ontdek het profiel van {{name}} ({{city}}) op UneBio, het 100% Canadese sociale netwerk."
+    }
+}

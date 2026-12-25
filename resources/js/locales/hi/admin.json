@@ -1,0 +1,137 @@
+{
+    "nav": {
+        "dashboard": "डैशबोर्ड",
+        "users": "उपयोगकर्ता",
+        "posts": "पोस्ट",
+        "comments": "टिप्पणियाँ",
+        "classifiedAds": "वर्गीकृत विज्ञापन",
+        "reports": "रिपोर्ट",
+        "groups": "समूह",
+        "groupPosts": "समूह पोस्ट",
+        "videos": "वीडियो",
+        "conversations": "बातचीत"
+    },
+    "dashboard": {
+        "pageTitle": "एडमिन — डैशबोर्ड",
+        "heading": "डैशबोर्ड",
+        "stats": {
+            "users": "उपयोगकर्ता",
+            "suspendedUsers": "निलंबित खाते",
+            "newUsersLast7Days": "पंजीकरण (7 दिन)",
+            "activeLast7Days": "सक्रिय (7 दिन)",
+            "posts": "पोस्ट",
+            "comments": "टिप्पणियाँ",
+            "classifiedAds": "वर्गीकृत विज्ञापन",
+            "pendingReports": "लंबित रिपोर्ट"
+        },
+        "signupsChart": {
+            "title": "पंजीकरण — पिछले 14 दिन",
+            "tooltip": "{{day}}: {{count}}"
+        }
+    },
+    "classifiedAds": {
+        "pageTitle": "एडमिन — वर्गीकृत विज्ञापन",
+        "heading": "वर्गीकृत विज्ञापन",
+        "untitled": "बिना शीर्षक",
+        "deletedAuthor": "लेखक हटा दिया गया",
+        "viewAuthor": "लेखक देखें",
+        "deleteConfirm": "क्या इस विज्ञापन को हटाना है?",
+        "empty": "कोई विज्ञापन नहीं।"
+    },
+    "comments": {
+        "pageTitle": "एडमिन — टिप्पणियाँ",
+        "heading": "टिप्पणियाँ",
+        "deletedAuthor": "लेखक हटा दिया गया",
+        "onPost": "पोस्ट #{{id}} पर",
+        "viewAuthor": "लेखक देखें",
+        "deleteConfirm": "क्या इस टिप्पणी को हटाना है?",
+        "empty": "कोई टिप्पणी नहीं।"
+    },
+    "conversationsIndex": {
+        "pageTitle": "एडमिन — बातचीत",
+        "heading": "निजी बातचीत",
+        "disclaimer": "केवल रिपोर्ट की जांच या दुरुपयोग रोकने के लिए उपयोग करें — इस संदर्भ के बाहर सदस्यों की गोपनीयता का सम्मान किया जाना चाहिए।",
+        "summary_one": "{{count}} संदेश · अंतिम गतिविधि {{date}}",
+        "summary_other": "{{count}} संदेश · अंतिम गतिविधि {{date}}",
+        "view": "देखें",
+        "deleteConfirm": "क्या इस बातचीत और इसके सभी संदेशों को स्थायी रूप से हटाना है?",
+        "empty": "कोई बातचीत नहीं।"
+    },
+    "conversationsShow": {
+        "pageTitle": "एडमिन — बातचीत",
+        "backToConversations": "बातचीत पर वापस जाएं",
+        "deletedUser": "उपयोगकर्ता हटा दिया गया",
+        "empty": "कोई संदेश नहीं।"
+    },
+    "groupPosts": {
+        "pageTitle": "एडमिन — समूह पोस्ट",
+        "heading": "समूह पोस्ट",
+        "deletedGroup": "समूह हटा दिया गया",
+        "deletedAuthor": "लेखक हटा दिया गया",
+        "byAuthor": "{{name}} (@{{username}}) द्वारा",
+        "commentsCount_one": "{{count}} टिप्पणी",
+        "commentsCount_other": "{{count}} टिप्पणियाँ",
+        "viewGroup": "समूह देखें",
+        "deleteConfirm": "क्या इस पोस्ट को हटाना है?",
+        "empty": "कोई पोस्ट नहीं।"
+    },
+    "groups": {
+        "pageTitle": "एडमिन — समूह",
+        "heading": "समूह",
+        "byOwner": "{{name}} (@{{username}}) द्वारा",
+        "deletedOwner": "मालिक हटा दिया गया",
+        "unspecifiedCity": "शहर निर्दिष्ट नहीं",
+        "createdOn": "{{date}} को बनाया गया",
+        "postsCount_one": "{{count}} पोस्ट",
+        "postsCount_other": "{{count}} पोस्ट",
+        "followersCount_one": "{{count}} फॉलोअर",
+        "followersCount_other": "{{count}} फॉलोअर",
+        "viewsCount_one": "{{count}} व्यू",
+        "viewsCount_other": "{{count}} व्यूज़",
+        "viewGroup": "समूह देखें",
+        "deleteConfirm": "क्या \"{{name}}\" समूह और उसकी सभी पोस्ट हटानी हैं?",
+        "empty": "कोई समूह नहीं।"
+    },
+    "posts": {
+        "pageTitle": "एडमिन — पोस्ट",
+        "heading": "पोस्ट",
+        "deletedAuthor": "लेखक हटा दिया गया",
+        "commentsCount_one": "{{count}} टिप्पणी",
+        "commentsCount_other": "{{count}} टिप्पणियाँ",
+        "viewAuthor": "लेखक देखें",
+        "deleteConfirm": "क्या इस पोस्ट को हटाना है?",
+        "empty": "कोई पोस्ट नहीं।"
+    },
+    "users": {
+        "pageTitle": "एडमिन — उपयोगकर्ता",
+        "heading": "उपयोगकर्ता",
+        "searchPlaceholder": "नाम, यूज़रनेम या ईमेल...",
+        "searchButton": "खोजें",
+        "suspended": "निलंबित",
+        "emailUnverified": "ईमेल सत्यापित नहीं",
+        "postsCount_one": "{{count}} पोस्ट",
+        "postsCount_other": "{{count}} पोस्ट",
+        "reportsCount_one": "{{count}} रिपोर्ट",
+        "reportsCount_other": "{{count}} रिपोर्ट",
+        "registeredOn": "{{date}} को पंजीकृत",
+        "viewBio": "प्रोफ़ाइल देखें",
+        "verifyEmail": "ईमेल सत्यापित करें",
+        "verifyEmailConfirm": "{{email}} पते को मैन्युअल रूप से सत्यापित करें?",
+        "reactivate": "पुनः सक्रिय करें",
+        "suspend": "निलंबित करें",
+        "reasonPlaceholder": "कारण (वैकल्पिक)",
+        "confirm": "पुष्टि करें",
+        "deleteConfirm": "क्या {{name}} का खाता स्थायी रूप से हटाना है? यह कार्रवाई वापस नहीं ली जा सकती।",
+        "empty": "कोई उपयोगकर्ता नहीं मिला।"
+    },
+    "videos": {
+        "pageTitle": "एडमिन — वीडियो",
+        "heading": "वीडियो",
+        "deletedAuthor": "लेखक हटा दिया गया",
+        "byAuthor": "{{name}} (@{{username}}) द्वारा",
+        "durationInfo": "{{duration}}सेकंड · {{date}} को पोस्ट किया गया · {{expires}} को समाप्त होगा",
+        "viewAuthor": "लेखक देखें",
+        "deleteConfirm": "क्या इस वीडियो को हटाना है?",
+        "empty": "कोई वीडियो नहीं।"
+    }
+}

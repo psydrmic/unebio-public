@@ -1,0 +1,124 @@
+{
+    "title": "Profil",
+    "identity": {
+        "editCover": "Kapak fotoğrafını değiştir",
+        "editProfile": "Profilimi düzenle",
+        "writeMessage": "Yaz",
+        "single": "Bekar",
+        "inRelationship": "İlişkisi var",
+        "age_one": "{{count}} yaşında",
+        "age_other": "{{count}} yaşında"
+    },
+    "stats": {
+        "relations_one": "{{count}} devam eden ilişki",
+        "relations_other": "{{count}} devam eden ilişki",
+        "discoveries_one": "{{count}} eklenen keşif",
+        "discoveries_other": "{{count}} eklenen keşif",
+        "classifiedAds_one": "{{count}} küçük ilan",
+        "classifiedAds_other": "{{count}} küçük ilan",
+        "posts_one": "{{count}} paylaşım",
+        "posts_other": "{{count}} paylaşım",
+        "groups_one": "{{count}} açık grup sayfası",
+        "groups_other": "{{count}} açık grup sayfası",
+        "villageNews_one": "{{count}} yayınlanan köy haberi",
+        "villageNews_other": "{{count}} yayınlanan köy haberi",
+        "videos_one": "{{count}} video",
+        "videos_other": "{{count}} video",
+        "healthPoints": "Yaşam puanı (hareketsizlikte azalır)",
+        "manaPoints": "Mana puanı (yeni konuşmalar açtıkça azalır)"
+    },
+    "facts": {
+        "personality": "Kişilik",
+        "favoriteMeal": "En sevdiğin yemek",
+        "favoriteRestaurant": "En sevdiğin restoran",
+        "favoriteMusicGenre": "En sevdiğin müzik türü",
+        "favoriteMovie": "En sevdiğin film",
+        "favoriteActivity": "En sevdiğin aktivite",
+        "favoriteWebsite": "En sevdiğin web sitesi",
+        "favoriteVideoGame": "En sevdiğin video oyunu",
+        "favoriteArtist": "En sevdiğin sanatçı veya grup",
+        "favoriteQuebecPlace": "Kanada'da en sevdiğin yer",
+        "relationshipGoal": "Aradığın şey",
+        "meetingPreference": "Buluşma tercihi",
+        "relationshipRadius": "İstenen mesafe"
+    },
+    "personalityLabels": {
+        "introvert": "İçe dönük",
+        "extrovert": "Dışa dönük",
+        "ambivert": "Ambivert"
+    },
+    "relationshipGoalLabels": {
+        "new_relationships": "Yeni arkadaşlıklar veya aşk ilişkileri arıyor",
+        "not_looking": "Şu anda başka ilişkiler istemiyor"
+    },
+    "meetingPreferenceLabels": {
+        "in_person": "Yüz yüze",
+        "virtual": "Sadece sanal",
+        "both": "Yüz yüze ve sanal"
+    },
+    "avoidTopicLabels": {
+        "climate": "İklim değişikliği",
+        "politics": "Siyaset",
+        "religion": "Din",
+        "sex": "Cinsellik",
+        "money": "Para",
+        "family": "Ailem",
+        "other": "Diğer"
+    },
+    "employmentStatusLabels": {
+        "unemployed": "İşsiz",
+        "job_seeker": "İş arıyor",
+        "disability": "Fiziksel ve/veya zihinsel engelli",
+        "employed": "Çalışıyor",
+        "retired": "Emekli",
+        "student": "Öğrenci",
+        "entrepreneur": "Girişimci",
+        "self_employed": "Serbest çalışan"
+    },
+    "dailyRhythmLabels": {
+        "morning": "Sabahçı",
+        "evening": "Akşamcı",
+        "night": "Gececi"
+    },
+    "relationshipRadiusLabels": {
+        "1km": "1 km",
+        "2-4km": "2-4 km",
+        "5-7km": "5-7 km",
+        "7-10km": "7-10 km",
+        "10km+": "10 km ve üzeri"
+    },
+    "sections": {
+        "avoidTopics": "Kaçınılması gereken konular",
+        "employmentStatus": "Meslek durumu",
+        "dailyRhythm": "Sen daha çok...",
+        "languages": "Konuşulan diller",
+        "pets": "Evcil hayvanlar",
+        "photoAlbums": "Fotoğraf albümleri",
+        "portfolio": "Portfolyo",
+        "photos": "Fotoğraflar",
+        "whatsNew": "Ne var ne yok?",
+        "publications": "Paylaşımlar"
+    },
+    "memberSince": "{{year}} yılından beri üye",
+    "photos": {
+        "enlargeAlt": "Fotoğrafı büyüt",
+        "removeAlt": "Bu fotoğrafı sil",
+        "add": "Ekle",
+        "countLabel": "{{current}}/{{max}} fotoğraf · fotoğraf başına maksimum 12 MB"
+    },
+    "lightbox": {
+        "previous": "Önceki fotoğraf",
+        "next": "Sonraki fotoğraf",
+        "counter": "{{current}} / {{total}}"
+    },
+    "postForm": {
+        "placeholder": "İlişkilerinle bir şey paylaş...",
+        "imagePreviewAlt": "Önizleme",
+        "chooseImage": "Görsel seç",
+        "publish": "Paylaş"
+    },
+    "seo": {
+        "description": "UneBio'da {{name}} adlı kişinin profilini keşfet, %100 Kanadalı sosyal ağ.",
+        "descriptionWithCity": "UneBio'da {{name}} ({{city}}) adlı kişinin profilini keşfet, %100 Kanadalı sosyal ağ."
+    }
+}

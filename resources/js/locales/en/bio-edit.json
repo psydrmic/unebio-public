@@ -1,0 +1,140 @@
+{
+    "pageTitle": "Edit my profile",
+    "pageSubtitle": "This information appears on your public Bio page.",
+    "avatar": {
+        "previewAlt": "Avatar",
+        "changeAlt": "Change profile picture",
+        "sectionLabel": "Profile picture",
+        "chooseImage": "Choose an image",
+        "maxSize": "2 MB max"
+    },
+    "bio": {
+        "label": "Bio",
+        "hint": "Tip: don't cram every biographical detail below into this text — stay a bit mysterious and let it stand out from other bios."
+    },
+    "city": {
+        "label": "City",
+        "placeholder": "Select your city"
+    },
+    "personality": {
+        "label": "Personality",
+        "options": {
+            "introvert": "Introvert",
+            "extrovert": "Extrovert",
+            "ambivert": "Ambivert"
+        }
+    },
+    "languages": {
+        "label": "Languages spoken",
+        "hint": "You can select several languages."
+    },
+    "dailyRhythm": {
+        "label": "You're more of a...",
+        "hint": "You can select more than one option.",
+        "options": {
+            "morning": "Morning person",
+            "evening": "Evening person",
+            "night": "Night owl"
+        }
+    },
+    "employmentStatus": {
+        "label": "Employment situation",
+        "hint": "You can select several options.",
+        "options": {
+            "unemployed": "Unemployed",
+            "job_seeker": "Job seeker",
+            "disability": "Physical and/or psychological disability",
+            "employed": "Employed",
+            "retired": "Retired",
+            "student": "Student",
+            "entrepreneur": "Entrepreneur",
+            "self_employed": "Self-employed"
+        }
+    },
+    "birthDate": {
+        "label": "Date of birth",
+        "hint": "Only your age will be shown publicly, never your date of birth."
+    },
+    "height": {
+        "label": "Height",
+        "feetUnit": "ft",
+        "inchUnit": "in"
+    },
+    "favorites": {
+        "meal": "Favorite meal",
+        "restaurant": "Favorite restaurant",
+        "musicGenre": "Favorite music genre",
+        "movie": "Favorite movie",
+        "activity": "Favorite activity",
+        "website": "Favorite website",
+        "videoGame": "Favorite video game",
+        "artist": "Favorite artist or band",
+        "quebecPlace": "Favorite place in Canada"
+    },
+    "pets": {
+        "sectionLabel": "Pets ({{count}}/{{max}})",
+        "addButton": "Add a pet",
+        "speciesPlaceholder": "Species (e.g. dog)",
+        "namePlaceholder": "Name",
+        "removeAlt": "Remove this pet",
+        "empty": "No pets added yet."
+    },
+    "isSingle": {
+        "label": "I'm single"
+    },
+    "avoidTopics": {
+        "label": "Topics to avoid",
+        "hint": "Choose the topics you'd rather not discuss. You can select several.",
+        "options": {
+            "climate": "Climate change",
+            "politics": "Politics",
+            "religion": "Religion",
+            "sex": "Sex",
+            "money": "Money",
+            "family": "My family",
+            "other": "Other"
+        },
+        "otherPlaceholder": "Specify the topic..."
+    },
+    "relationshipGoal": {
+        "label": "What you're looking for",
+        "options": {
+            "new_relationships": "I'm looking for new friendships or relationships",
+            "not_looking": "I don't want other relationships right now"
+        }
+    },
+    "meetingPreference": {
+        "label": "Preferred way to meet",
+        "options": {
+            "in_person": "In person",
+            "virtual": "Virtual only",
+            "both": "Both"
+        }
+    },
+    "relationshipRadius": {
+        "label": "Desired radius for a relationship",
+        "options": {
+            "1km": "1 km",
+            "2-4km": "2 to 4 km",
+            "5-7km": "5 to 7 km",
+            "7-10km": "7 to 10 km",
+            "10km+": "10 km and beyond"
+        }
+    },
+    "portfolio": {
+        "sectionLabel": "Portfolio ({{count}}/{{max}})",
+        "addButton": "Add a site",
+        "titlePlaceholder": "Site title",
+        "descriptionPlaceholder": "Description (optional)",
+        "removeAlt": "Remove this link",
+        "empty": "No sites added yet."
+    },
+    "photoAlbums": {
+        "sectionLabel": "Photo albums ({{count}}/{{max}})",
+        "addButton": "Add an album",
+        "hint": "Link to an external album (Google Photos, Flickr, etc.), with a title.",
+        "titlePlaceholder": "Album title",
+        "removeAlt": "Remove this album",
+        "empty": "No albums added yet."
+    }
+}

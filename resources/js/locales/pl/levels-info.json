@@ -1,0 +1,12 @@
+{
+    "pageTitle": "Poziomy",
+    "title": "Do czego służą poziomy?",
+    "intro": "Twój poziom, widoczny na pasku bocznym, po prostu odzwierciedla Twoje zaangażowanie w społeczność w czasie. Nie ma nic do odblokowania ani do stracenia: im więcej publikujesz, tym bardziej postępuje.",
+    "postsExplanation": "Jest obliczany na podstawie całkowitej liczby Twoich postów: liczy się zarówno Twój feed, jak i wiadomości z wioski.",
+    "threshold": {
+        "zero": "0 postów",
+        "min_one": "od {{count}} posta",
+        "min_other": "od {{count}} postów"
+    },
+    "backToDashboard": "Powrót do feedu"
+}

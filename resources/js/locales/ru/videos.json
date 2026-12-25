@@ -1,0 +1,21 @@
+{
+    "title": "Видео",
+    "videoCount_one": "{{count}} видео",
+    "videoCount_other": "{{count}} видео",
+    "autoDeleteInfo": "автоматически удаляется через 2 месяца после публикации.",
+    "remainingCount_one": "У вас осталось {{remaining}}/{{count}} видео в этом месяце.",
+    "remainingCount_other": "У вас осталось {{remaining}}/{{count}} видео в этом месяце.",
+    "addVideo": "Добавить видео",
+    "videoLabel": "Видео (максимум 30 секунд)",
+    "titleLabel": "Заголовок",
+    "descriptionOptionalLabel": "Описание (необязательно)",
+    "descriptionLabel": "Описание",
+    "replaceVideoLabel": "Заменить видео (необязательно, оставьте пустым, чтобы сохранить текущее)",
+    "publish": "Опубликовать видео",
+    "empty": "Пока нет видео.",
+    "confirmDelete": "Удалить это видео?",
+    "createdExpires": "{{created}} · истекает {{expires}}",
+    "seo": {
+        "description": "Видео, которыми делится сообщество UneBio."
+    }
+}

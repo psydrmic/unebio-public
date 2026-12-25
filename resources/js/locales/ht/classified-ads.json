@@ -1,0 +1,47 @@
+{
+    "title": "Anons klase",
+    "summary_one": "{{count}} anons kominote a pataje.",
+    "summary_other": "{{count}} anons kominote a pataje.",
+    "newAd": "Lanse yon anons",
+    "empty": "Poko gen anons pataje.",
+    "categoryCount_one": "{{count}} anons",
+    "categoryCount_other": "{{count}} anons",
+    "form": {
+        "titleLabel": "Tit",
+        "category": "Kategori",
+        "priceType": "Kalite pri",
+        "priceTypeUnspecified": "Pa presize",
+        "priceTypes": {
+            "monthly": "Pa mwa",
+            "weekly": "Pa semèn",
+            "one_time": "Yon sèl peman",
+            "free": "Gratis",
+            "other": "Lòt"
+        },
+        "price": "Pri ($)",
+        "priceOther": "Presize pri a",
+        "city": "Vil",
+        "selectCity": "Chwazi vil ou",
+        "phone": "Telefòn pou kontakte",
+        "email": "Imèl pou kontakte",
+        "description": "Deskripsyon (opsyonèl)",
+        "photos": "Foto ({{current}}/{{max}}, maksimòm 2 Mo chak)",
+        "removePhoto": "Retire foto sa a",
+        "submit": "Pibliye anons lan"
+    },
+    "card": {
+        "settledBadge": "Antant fèt",
+        "settleConfirm": "Make anons sa a kòm fini? L ap rete vizib pou 30 jou, flou epi san detay kontak.",
+        "deleteSettled": "Efase anons lan (antant fèt)",
+        "settledNotice": "Anons sa a fini epi l ap retire byento.",
+        "writePrivate": "Ekri an prive"
+    },
+    "lightbox": {
+        "close": "Fèmen",
+        "prev": "Foto anvan",
+        "next": "Foto apre"
+    },
+    "seo": {
+        "description": "Anons klase ant manm kominote UneBio."
+    }
+}

@@ -1,0 +1,91 @@
+{
+    "layout": {
+        "title": "Settings",
+        "description": "Manage your profile and account settings",
+        "nav": {
+            "profile": "Profile",
+            "security": "Security",
+            "notifications": "Notifications",
+            "appearance": "Appearance"
+        }
+    },
+    "appearance": {
+        "title": "Appearance settings",
+        "description": "Customize your account's appearance settings"
+    },
+    "notifications": {
+        "title": "Notifications",
+        "description": "Get notified on your phone even when the app is closed (new messages, comments, replies).",
+        "enable": "Enable notifications",
+        "disable": "Disable notifications",
+        "blocked": "Notifications are blocked for this site in your browser. Open your browser settings (the lock icon in the address bar) to allow them.",
+        "unsupported": "Notifications aren't available in this browser. Try Chrome on Android."
+    },
+    "profile": {
+        "pageTitle": "Profile settings",
+        "title": "Profile",
+        "description": "Update your name and email address",
+        "avatar": {
+            "label": "Avatar",
+            "previewAlt": "Avatar preview"
+        },
+        "name": {
+            "label": "Name",
+            "placeholder": "Full name"
+        },
+        "username": {
+            "label": "Username",
+            "placeholder": "username"
+        },
+        "bio": {
+            "label": "Bio",
+            "placeholder": "Tell us about yourself"
+        },
+        "email": {
+            "label": "Email address",
+            "placeholder": "Email address",
+            "unverified": "Your email address is unverified.",
+            "resendLink": "Click here to resend the verification email.",
+            "verificationSent": "A new verification link has been sent to your email address."
+        },
+        "visibility": {
+            "label": "Visible on the Web",
+            "help": "When enabled, your Bio page can appear in the public member directory and be indexed by search engines (Google, etc.). When disabled, your bio stays visible to logged-in members only."
+        }
+    },
+    "security": {
+        "pageTitle": "Security settings",
+        "updatePassword": {
+            "title": "Update password",
+            "description": "Make sure your account is using a long, random password to stay secure"
+        },
+        "currentPassword": {
+            "label": "Current password"
+        },
+        "newPassword": {
+            "label": "New password"
+        },
+        "confirmPassword": {
+            "label": "Confirm password"
+        }
+    },
+    "completeProfile": {
+        "title": "Complete your profile",
+        "welcome": "Welcome {{name}}! Before continuing, choose your username, city and a profile photo.",
+        "avatar": {
+            "label": "Profile photo *",
+            "help": "Required — you can change it later.",
+            "previewAlt": "Profile photo preview"
+        },
+        "username": {
+            "label": "Username *",
+            "placeholder": "yourname",
+            "help": "Letters, numbers, hyphens and underscores."
+        },
+        "city": {
+            "label": "City",
+            "placeholder": "Select your city"
+        },
+        "submit": "Continue"
+    }
+}

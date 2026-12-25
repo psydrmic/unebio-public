@@ -1,0 +1,12 @@
+{
+    "pageTitle": "Cấp độ",
+    "title": "Cấp độ dùng để làm gì?",
+    "intro": "Cấp độ của bạn, hiển thị trong thanh bên, đơn giản phản ánh sự tham gia của bạn vào cộng đồng theo thời gian. Không có gì để mở khóa hay mất đi: bạn càng đăng nhiều, cấp độ càng tiến bộ.",
+    "postsExplanation": "Nó được tính dựa trên tổng số bài đăng của bạn: cả bảng tin và tin tức làng của bạn đều được tính.",
+    "threshold": {
+        "zero": "0 bài đăng",
+        "min_one": "từ {{count}} bài đăng",
+        "min_other": "từ {{count}} bài đăng"
+    },
+    "backToDashboard": "Quay lại bảng tin"
+}

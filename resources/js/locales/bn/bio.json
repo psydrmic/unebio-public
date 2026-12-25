@@ -1,0 +1,124 @@
+{
+    "title": "প্রোফাইল",
+    "identity": {
+        "editCover": "কভার পরিবর্তন করো",
+        "editProfile": "আমার বায়ো সম্পাদনা করো",
+        "writeMessage": "লেখো",
+        "single": "সিঙ্গেল",
+        "inRelationship": "সম্পর্কে আছেন",
+        "age_one": "{{count}} বছর",
+        "age_other": "{{count}} বছর"
+    },
+    "stats": {
+        "relations_one": "{{count}}টি চলমান সম্পর্ক",
+        "relations_other": "{{count}}টি চলমান সম্পর্ক",
+        "discoveries_one": "{{count}}টি আবিষ্কার যোগ করা হয়েছে",
+        "discoveries_other": "{{count}}টি আবিষ্কার যোগ করা হয়েছে",
+        "classifiedAds_one": "{{count}}টি শ্রেণীবদ্ধ বিজ্ঞাপন",
+        "classifiedAds_other": "{{count}}টি শ্রেণীবদ্ধ বিজ্ঞাপন",
+        "posts_one": "{{count}}টি পোস্ট",
+        "posts_other": "{{count}}টি পোস্ট",
+        "groups_one": "{{count}}টি গ্রুপ পেজ খোলা",
+        "groups_other": "{{count}}টি গ্রুপ পেজ খোলা",
+        "villageNews_one": "{{count}}টি গ্রামের খবর প্রকাশিত",
+        "villageNews_other": "{{count}}টি গ্রামের খবর প্রকাশিত",
+        "videos_one": "{{count}}টি ভিডিও",
+        "videos_other": "{{count}}টি ভিডিও",
+        "healthPoints": "স্বাস্থ্য পয়েন্ট (নিষ্ক্রিয়তায় কমে যায়)",
+        "manaPoints": "মানা পয়েন্ট (তুমি নতুন কথোপকথন বাড়ালে কমে যায়)"
+    },
+    "facts": {
+        "personality": "ব্যক্তিত্ব",
+        "favoriteMeal": "প্রিয় খাবার",
+        "favoriteRestaurant": "প্রিয় রেস্তোরাঁ",
+        "favoriteMusicGenre": "প্রিয় সঙ্গীতের ধরন",
+        "favoriteMovie": "প্রিয় চলচ্চিত্র",
+        "favoriteActivity": "প্রিয় কার্যকলাপ",
+        "favoriteWebsite": "প্রিয় ওয়েবসাইট",
+        "favoriteVideoGame": "প্রিয় ভিডিও গেম",
+        "favoriteArtist": "প্রিয় শিল্পী বা ব্যান্ড",
+        "favoriteQuebecPlace": "কানাডায় প্রিয় স্থান",
+        "relationshipGoal": "আমি যা খুঁজছি",
+        "meetingPreference": "পছন্দের সাক্ষাতের ধরন",
+        "relationshipRadius": "কাঙ্ক্ষিত পরিধি"
+    },
+    "personalityLabels": {
+        "introvert": "অন্তর্মুখী",
+        "extrovert": "বহির্মুখী",
+        "ambivert": "উভয়মুখী"
+    },
+    "relationshipGoalLabels": {
+        "new_relationships": "নতুন বন্ধুত্বপূর্ণ বা প্রণয়মূলক সম্পর্ক খুঁজছেন",
+        "not_looking": "এই মুহূর্তে অন্য কোনো সম্পর্ক চান না"
+    },
+    "meetingPreferenceLabels": {
+        "in_person": "সরাসরি সাক্ষাৎ",
+        "virtual": "শুধু ভার্চুয়াল",
+        "both": "সরাসরি এবং ভার্চুয়াল উভয়ই"
+    },
+    "avoidTopicLabels": {
+        "climate": "জলবায়ু পরিবর্তন",
+        "politics": "রাজনীতি",
+        "religion": "ধর্ম",
+        "sex": "যৌনতা",
+        "money": "অর্থ",
+        "family": "আমার পরিবার",
+        "other": "অন্যান্য"
+    },
+    "employmentStatusLabels": {
+        "unemployed": "বেকার",
+        "job_seeker": "কর্মসন্ধানী",
+        "disability": "শারীরিক এবং/অথবা মানসিক প্রতিবন্ধিতা",
+        "employed": "কর্মরত",
+        "retired": "অবসরপ্রাপ্ত",
+        "student": "শিক্ষার্থী",
+        "entrepreneur": "উদ্যোক্তা",
+        "self_employed": "স্বনিযুক্ত"
+    },
+    "dailyRhythmLabels": {
+        "morning": "সকালের মানুষ",
+        "evening": "সন্ধ্যার মানুষ",
+        "night": "রাতের মানুষ"
+    },
+    "relationshipRadiusLabels": {
+        "1km": "১ কিমি",
+        "2-4km": "২ থেকে ৪ কিমি",
+        "5-7km": "৫ থেকে ৭ কিমি",
+        "7-10km": "৭ থেকে ১০ কিমি",
+        "10km+": "১০ কিমি এবং তার বেশি"
+    },
+    "sections": {
+        "avoidTopics": "এড়িয়ে চলা বিষয়সমূহ",
+        "employmentStatus": "কর্মসংস্থানের অবস্থা",
+        "dailyRhythm": "তুমি সাধারণত...",
+        "languages": "কথ্য ভাষা",
+        "pets": "পোষা প্রাণী",
+        "photoAlbums": "ফটো অ্যালবাম",
+        "portfolio": "পোর্টফোলিও",
+        "photos": "ছবিসমূহ",
+        "whatsNew": "নতুন কী?",
+        "publications": "পোস্টসমূহ"
+    },
+    "memberSince": "{{year}} থেকে সদস্য",
+    "photos": {
+        "enlargeAlt": "ছবি বড় করো",
+        "removeAlt": "এই ছবি মুছে ফেলো",
+        "add": "যোগ করো",
+        "countLabel": "{{current}}/{{max}} ছবি · প্রতি ছবিতে সর্বোচ্চ ১২ MB"
+    },
+    "lightbox": {
+        "previous": "আগের ছবি",
+        "next": "পরের ছবি",
+        "counter": "{{current}} / {{total}}"
+    },
+    "postForm": {
+        "placeholder": "তোমার সম্পর্কের মানুষদের সাথে কিছু শেয়ার করো...",
+        "imagePreviewAlt": "প্রিভিউ",
+        "chooseImage": "একটি ছবি বেছে নিন",
+        "publish": "প্রকাশ করো"
+    },
+    "seo": {
+        "description": "UneBio-তে {{name}}-এর প্রোফাইল আবিষ্কার করো, ১০০% কানাডীয় সামাজিক নেটওয়ার্ক।",
+        "descriptionWithCity": "UneBio-তে {{name}}-এর ({{city}}) প্রোফাইল আবিষ্কার করো, ১০০% কানাডীয় সামাজিক নেটওয়ার্ক।"
+    }
+}

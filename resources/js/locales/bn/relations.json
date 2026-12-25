@@ -1,0 +1,10 @@
+{
+    "title": "সম্পর্ক খুঁজুন",
+    "subtitle": "তোমার কাছাকাছি সদস্যদের খুঁজে পেতে একটি শহর খুঁজুন।",
+    "searchPlaceholder": "একটি শহর খুঁজুন...",
+    "memberCount_one": "{{count}} জন সদস্য",
+    "memberCount_other": "{{count}} জন সদস্য",
+    "noOneInCity": "এখনো কেউ {{city}}-কে তাদের শহর হিসেবে উল্লেখ করেননি।",
+    "loadMore": "আরও দেখো",
+    "write": "লেখো"
+}

@@ -1,0 +1,80 @@
+{
+    "feed": {
+        "title": "그룹 피드",
+        "subtitle": "팔로우한 그룹, 기업, 단체의 게시물 — 개인 피드와는 별도로 표시됩니다.",
+        "emptyFollowText": "아직 팔로우한 그룹이 없습니다.",
+        "emptyFollowCta": "그룹 둘러보기",
+        "emptyPosts": "팔로우한 그룹이 아직 게시물을 올리지 않았습니다."
+    },
+    "create": {
+        "pageTitle": "그룹 만들기",
+        "heading": "그룹",
+        "subtitle": "그룹, 기업 또는 단체를 위한 페이지를 만들거나 기존 페이지를 팔로우하세요.",
+        "newGroupButton": "그룹 만들기",
+        "form": {
+            "name": "그룹 또는 기업 이름",
+            "city": "도시",
+            "address": "주소",
+            "phone": "전화번호",
+            "website": "웹사이트",
+            "openingHours": "영업시간",
+            "openingHoursPlaceholder": "월-금 9시-17시",
+            "description": "설명",
+            "avatar": "아바타",
+            "coverPhoto": "커버 사진",
+            "previewAlt": "미리보기",
+            "submit": "그룹 만들기"
+        },
+        "existingGroups": {
+            "title": "기존 그룹",
+            "empty": "아직 그룹이 없습니다 — 첫 번째로 만들어보세요!"
+        },
+        "followersCount_one": "팔로워 {{count}}명",
+        "followersCount_other": "팔로워 {{count}}명",
+        "follow": "팔로우",
+        "unfollow": "팔로우 취소"
+    },
+    "edit": {
+        "title": "그룹 수정",
+        "headTitle": "{{name}} 수정",
+        "form": {
+            "name": "이름",
+            "city": "도시",
+            "address": "주소",
+            "phone": "전화번호",
+            "website": "웹사이트",
+            "openingHours": "영업시간",
+            "description": "설명",
+            "avatarNew": "새 아바타 (기존 아바타를 유지하려면 비워두세요)",
+            "coverNew": "새 커버 사진 (기존 사진을 유지하려면 비워두세요)"
+        }
+    },
+    "show": {
+        "breadcrumb": "그룹",
+        "edit": "수정",
+        "follow": "팔로우",
+        "unfollow": "팔로우 취소",
+        "followersCount_one": "팔로워 {{count}}명",
+        "followersCount_other": "팔로워 {{count}}명",
+        "viewsCount_one": "조회 {{count}}회",
+        "viewsCount_other": "조회 {{count}}회",
+        "newPostPlaceholder": "{{name}}에 새로운 소식이 있나요?",
+        "submitPost": "게시",
+        "emptyPosts": "아직 게시물이 없습니다.",
+        "chooseImage": "이미지 선택",
+        "imagePreviewAlt": "미리보기"
+    },
+    "post": {
+        "reactions": {
+            "like": "좋아요",
+            "dislike": "싫어요",
+            "share": "공유하기",
+            "notInterested": "관심 없음"
+        },
+        "reply": "답글",
+        "replyPlaceholder": "{{name}}님에게 답글...",
+        "confirmDelete": "이 게시물을 삭제할까요?",
+        "postImageAlt": "게시물 이미지",
+        "commentPlaceholder": "댓글을 입력하세요..."
+    }
+}

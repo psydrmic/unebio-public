@@ -1,0 +1,124 @@
+{
+    "title": "الملف الشخصي",
+    "identity": {
+        "editCover": "تغيير الغلاف",
+        "editProfile": "تعديل سيرتي",
+        "writeMessage": "كتابة رسالة",
+        "single": "أعزب/عزباء",
+        "inRelationship": "في علاقة",
+        "age_one": "{{count}} سنة",
+        "age_other": "{{count}} سنة"
+    },
+    "stats": {
+        "relations_one": "{{count}} علاقة جارية",
+        "relations_other": "{{count}} علاقات جارية",
+        "discoveries_one": "{{count}} اكتشاف مُضاف",
+        "discoveries_other": "{{count}} اكتشافات مُضافة",
+        "classifiedAds_one": "{{count}} إعلان مبوب",
+        "classifiedAds_other": "{{count}} إعلانات مبوبة",
+        "posts_one": "{{count}} منشور",
+        "posts_other": "{{count}} منشورات",
+        "groups_one": "{{count}} صفحة مجموعة مفتوحة",
+        "groups_other": "{{count}} صفحات مجموعة مفتوحة",
+        "villageNews_one": "{{count}} خبر من أخبار القرية منشور",
+        "villageNews_other": "{{count}} أخبار من أخبار القرية منشورة",
+        "videos_one": "{{count}} فيديو",
+        "videos_other": "{{count}} فيديوهات",
+        "healthPoints": "نقاط الحياة (تنخفض مع عدم النشاط)",
+        "manaPoints": "نقاط الطاقة (تنخفض عند مضاعفة المحادثات الجديدة)"
+    },
+    "facts": {
+        "personality": "الشخصية",
+        "favoriteMeal": "الوجبة المفضلة",
+        "favoriteRestaurant": "المطعم المفضل",
+        "favoriteMusicGenre": "نوع الموسيقى المفضل",
+        "favoriteMovie": "الفيلم المفضل",
+        "favoriteActivity": "النشاط المفضل",
+        "favoriteWebsite": "الموقع المفضل",
+        "favoriteVideoGame": "لعبة الفيديو المفضلة",
+        "favoriteArtist": "الفنان أو الفرقة المفضلة",
+        "favoriteQuebecPlace": "المكان المفضل في كندا",
+        "relationshipGoal": "ما أبحث عنه",
+        "meetingPreference": "نوع اللقاءات",
+        "relationshipRadius": "النطاق المرغوب"
+    },
+    "personalityLabels": {
+        "introvert": "منطوٍ",
+        "extrovert": "منفتح",
+        "ambivert": "بين المنطوي والمنفتح"
+    },
+    "relationshipGoalLabels": {
+        "new_relationships": "يبحث عن علاقات صداقة أو حب جديدة",
+        "not_looking": "لا يريد علاقات أخرى في الوقت الحالي"
+    },
+    "meetingPreferenceLabels": {
+        "in_person": "شخصيًا",
+        "virtual": "افتراضيًا فقط",
+        "both": "شخصيًا وافتراضيًا"
+    },
+    "avoidTopicLabels": {
+        "climate": "تغير المناخ",
+        "politics": "السياسة",
+        "religion": "الدين",
+        "sex": "الجنس",
+        "money": "المال",
+        "family": "عائلتي",
+        "other": "أخرى"
+    },
+    "employmentStatusLabels": {
+        "unemployed": "عاطل عن العمل",
+        "job_seeker": "باحث عن عمل",
+        "disability": "إعاقة جسدية و/أو نفسية",
+        "employed": "موظف",
+        "retired": "متقاعد",
+        "student": "طالب",
+        "entrepreneur": "رائد أعمال",
+        "self_employed": "عامل مستقل"
+    },
+    "dailyRhythmLabels": {
+        "morning": "شخص صباحي",
+        "evening": "شخص مسائي",
+        "night": "شخص ليلي"
+    },
+    "relationshipRadiusLabels": {
+        "1km": "1 كم",
+        "2-4km": "2 إلى 4 كم",
+        "5-7km": "5 إلى 7 كم",
+        "7-10km": "7 إلى 10 كم",
+        "10km+": "10 كم وأكثر"
+    },
+    "sections": {
+        "avoidTopics": "مواضيع يريد تجنبها",
+        "employmentStatus": "الوضع المهني",
+        "dailyRhythm": "أنت أكثر من نوع...",
+        "languages": "اللغات المتحدثة",
+        "pets": "الحيوانات الأليفة",
+        "photoAlbums": "ألبومات الصور",
+        "portfolio": "معرض الأعمال",
+        "photos": "الصور",
+        "whatsNew": "ما الجديد؟",
+        "publications": "المنشورات"
+    },
+    "memberSince": "عضو منذ {{year}}",
+    "photos": {
+        "enlargeAlt": "تكبير الصورة",
+        "removeAlt": "حذف هذه الصورة",
+        "add": "إضافة",
+        "countLabel": "{{current}}/{{max}} صور · الحد الأقصى 12 ميغابايت لكل صورة"
+    },
+    "lightbox": {
+        "previous": "الصورة السابقة",
+        "next": "الصورة التالية",
+        "counter": "{{current}} / {{total}}"
+    },
+    "postForm": {
+        "placeholder": "شارك شيئًا مع معارفك...",
+        "imagePreviewAlt": "معاينة",
+        "chooseImage": "اختر صورة",
+        "publish": "نشر"
+    },
+    "seo": {
+        "description": "اكتشف ملف {{name}} الشخصي على UneBio، الشبكة الاجتماعية الكندية 100%.",
+        "descriptionWithCity": "اكتشف ملف {{name}} ({{city}}) الشخصي على UneBio، الشبكة الاجتماعية الكندية 100%."
+    }
+}

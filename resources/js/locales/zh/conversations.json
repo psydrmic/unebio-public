@@ -1,0 +1,46 @@
+{
+    "title": "对话",
+    "subtitle": "您与其他会员的私人交流。",
+    "tabs": {
+        "active": "活跃 ({{count}})",
+        "undesirable": "已屏蔽 ({{count}})"
+    },
+    "empty": {
+        "active": "您还没有活跃的对话。从仪表板或寻找朋友页面给某人写信吧。",
+        "undesirable": "没有被屏蔽的对话。"
+    },
+    "defaultUser": "用户",
+    "singleBadge": "单身",
+    "mine": "你：",
+    "viewProfile": {
+        "title": "查看个人主页",
+        "label": "查看主页"
+    },
+    "toggle": {
+        "titleWhenActive": "标记为不想收到消息",
+        "titleWhenUndesirable": "重新设为活跃",
+        "forget": "忽略此人",
+        "restore": "重新设为活跃"
+    },
+    "show": {
+        "headTitle": "与 {{name}} 的对话",
+        "headTitleFallback": "对话",
+        "defaultUser": "用户",
+        "someone": "此人",
+        "changeBackground": "背景图片",
+        "changeBackgroundTitle": "更换背景图片",
+        "markUndesirable": "标记为不想收到消息",
+        "restore": "重新设为活跃",
+        "emptyMessages": "还没有消息，打个招呼吧！",
+        "typingLabel": "正在输入：",
+        "messagePlaceholder": "输入消息...",
+        "quickReplies": [
+            "我5-10分钟内不方便回复",
+            "我稍后回复你",
+            "非常感谢！！！",
+            "再见，晚安，加油！拜拜",
+            "谢谢你"
+        ],
+        "quickRepliesLabel": "快捷回复"
+    }
+}

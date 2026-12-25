@@ -1,0 +1,17 @@
+{
+    "title": "الأعضاء العزاب",
+    "subtitle": "مدينتك أولاً، وحتى {{count}} مدن أخرى من اختيارك.",
+    "maxCitiesReached": "تم بلوغ الحد الأقصى للمدن",
+    "addCityPlaceholder": "إضافة مدينة أخرى...",
+    "memberCount_one": "{{count}} عضو",
+    "memberCount_other": "{{count}} أعضاء",
+    "removeCity": "إزالة {{city}}",
+    "noCity": {
+        "text": "أضف مدينتك في صفحة ملفك الشخصي لرؤية العزاب بالقرب منك أولاً.",
+        "editProfile": "تعديل ملفي الشخصي"
+    },
+    "yourCity": "مدينتك",
+    "emptyCity": "لا يوجد أعضاء عزاب في {{city}} حتى الآن.",
+    "loadMore": "عرض المزيد",
+    "write": "كتابة رسالة"
+}

@@ -1,0 +1,19 @@
+{
+    "title": "Recherche",
+    "description": "Cherche parmi les membres, les petites annonces, les découvertes et les nouvelles du village.",
+    "queryPlaceholder": "Rechercher un nom, un titre, un mot-clé...",
+    "cityPlaceholder": "Filtrer par ville",
+    "submit": "Rechercher",
+    "prompt": "Entre un mot-clé ou choisis une ville pour lancer la recherche.",
+    "empty": "Aucun résultat.",
+    "sections": {
+        "members_one": "{{count}} membre",
+        "members_other": "{{count}} membres",
+        "classifiedAds_one": "{{count}} petite annonce",
+        "classifiedAds_other": "{{count}} petites annonces",
+        "discoveries_one": "{{count}} découverte",
+        "discoveries_other": "{{count}} découvertes",
+        "villageNews_one": "{{count}} nouvelle du village",
+        "villageNews_other": "{{count}} nouvelles du village"
+    }
+}

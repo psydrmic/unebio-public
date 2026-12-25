@@ -1,0 +1,12 @@
+{
+    "pageTitle": "Niveaus",
+    "title": "Waar dienen niveaus voor?",
+    "intro": "Je niveau, zichtbaar in de zijbalk, weerspiegelt eenvoudigweg je betrokkenheid bij de community in de loop van de tijd. Er is niets te ontgrendelen of te verliezen: hoe meer je publiceert, hoe meer het vordert.",
+    "postsExplanation": "Het wordt berekend op basis van het totale aantal berichten dat je hebt geplaatst: zowel je feed als je dorpsnieuws tellen mee.",
+    "threshold": {
+        "zero": "0 berichten",
+        "min_one": "vanaf {{count}} bericht",
+        "min_other": "vanaf {{count}} berichten"
+    },
+    "backToDashboard": "Terug naar de feed"
+}

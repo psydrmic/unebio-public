@@ -1,0 +1,17 @@
+{
+    "title": "싱글 회원",
+    "subtitle": "내 도시가 먼저 표시되고, 원하는 다른 도시를 최대 {{count}}개까지 추가할 수 있어요.",
+    "maxCitiesReached": "도시 추가 한도에 도달했습니다",
+    "addCityPlaceholder": "다른 도시 추가...",
+    "memberCount_one": "회원 {{count}}명",
+    "memberCount_other": "회원 {{count}}명",
+    "removeCity": "{{city}} 삭제",
+    "noCity": {
+        "text": "내 Bio 페이지에 도시를 추가하면 근처의 싱글 회원을 먼저 볼 수 있어요.",
+        "editProfile": "내 프로필 수정"
+    },
+    "yourCity": "내 도시",
+    "emptyCity": "아직 {{city}}에는 싱글 회원이 없습니다.",
+    "loadMore": "더 보기",
+    "write": "메시지 쓰기"
+}

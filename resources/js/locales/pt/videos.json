@@ -1,0 +1,21 @@
+{
+    "title": "Vídeos",
+    "videoCount_one": "{{count}} vídeo",
+    "videoCount_other": "{{count}} vídeos",
+    "autoDeleteInfo": "é excluído automaticamente 2 meses após sua publicação.",
+    "remainingCount_one": "Você tem {{remaining}}/{{count}} vídeo restante este mês.",
+    "remainingCount_other": "Você tem {{remaining}}/{{count}} vídeos restantes este mês.",
+    "addVideo": "Adicionar um vídeo",
+    "videoLabel": "Vídeo (máximo de 30 segundos)",
+    "titleLabel": "Título",
+    "descriptionOptionalLabel": "Descrição (opcional)",
+    "descriptionLabel": "Descrição",
+    "replaceVideoLabel": "Substituir o vídeo (opcional, deixe em branco para manter o atual)",
+    "publish": "Publicar o vídeo",
+    "empty": "Nenhum vídeo por enquanto.",
+    "confirmDelete": "Excluir este vídeo?",
+    "createdExpires": "{{created}} · expira em {{expires}}",
+    "seo": {
+        "description": "Vídeos compartilhados pela comunidade UneBio."
+    }
+}

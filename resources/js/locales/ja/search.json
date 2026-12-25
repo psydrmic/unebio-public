@@ -1,0 +1,19 @@
+{
+    "title": "検索",
+    "description": "メンバー、クラシファイド広告、発見、村のニュースを検索します。",
+    "queryPlaceholder": "名前、タイトル、キーワードを検索...",
+    "cityPlaceholder": "都市で絞り込む",
+    "submit": "検索",
+    "prompt": "検索を開始するには、キーワードを入力するか都市を選択してください。",
+    "empty": "結果がありません。",
+    "sections": {
+        "members_one": "メンバー{{count}}人",
+        "members_other": "メンバー{{count}}人",
+        "classifiedAds_one": "クラシファイド広告{{count}}件",
+        "classifiedAds_other": "クラシファイド広告{{count}}件",
+        "discoveries_one": "発見{{count}}件",
+        "discoveries_other": "発見{{count}}件",
+        "villageNews_one": "村のニュース{{count}}件",
+        "villageNews_other": "村のニュース{{count}}件"
+    }
+}

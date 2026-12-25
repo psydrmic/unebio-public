@@ -1,0 +1,82 @@
+{
+    "layout": {
+        "title": "Paramèt",
+        "description": "Jere pwofil ou ak paramèt kont ou",
+        "nav": {
+            "profile": "Pwofil",
+            "security": "Sekirite",
+            "appearance": "Aparans"
+        }
+    },
+    "appearance": {
+        "title": "Paramèt aparans",
+        "description": "Modifye paramèt aparans kont ou"
+    },
+    "profile": {
+        "pageTitle": "Paramèt pwofil",
+        "title": "Pwofil",
+        "description": "Modifye non ou ak adrès imèl ou",
+        "avatar": {
+            "label": "Avata",
+            "previewAlt": "Apèsi avata a"
+        },
+        "name": {
+            "label": "Non",
+            "placeholder": "Non konplè"
+        },
+        "username": {
+            "label": "Non itilizatè",
+            "placeholder": "non itilizatè"
+        },
+        "bio": {
+            "label": "Byografi",
+            "placeholder": "Pale n de tèt ou"
+        },
+        "email": {
+            "label": "Adrès imèl",
+            "placeholder": "Adrès imèl",
+            "unverified": "Adrès imèl ou pa verifye.",
+            "resendLink": "Klike la a pou voye imèl verifikasyon an ankò.",
+            "verificationSent": "Yo voye yon nouvo lyen verifikasyon nan imèl ou."
+        },
+        "visibility": {
+            "label": "Vizib sou Entènèt",
+            "help": "Si aktive, paj Byografi w ka afiche nan anyè piblik manm yo epi motè rechèch yo (Google, elatriye) ka endekse l. Si dezaktive, byografi w rete rezève sèlman pou manm ki konekte."
+        }
+    },
+    "security": {
+        "pageTitle": "Paramèt sekirite",
+        "updatePassword": {
+            "title": "Mete ajou modpas la",
+            "description": "Asire kont ou itilize yon modpas long e o aza pou rete an sekirite"
+        },
+        "currentPassword": {
+            "label": "Modpas aktyèl"
+        },
+        "newPassword": {
+            "label": "Nouvo modpas"
+        },
+        "confirmPassword": {
+            "label": "Konfime modpas la"
+        }
+    },
+    "completeProfile": {
+        "title": "Konplete pwofil ou",
+        "welcome": "Byenveni {{name}}! Anvan w kontinye, chwazi non itilizatè w ak vil ou.",
+        "username": {
+            "label": "Non itilizatè",
+            "placeholder": "nonmwen",
+            "help": "Lèt, chif, tirè ak tirè anba."
+        },
+        "city": {
+            "label": "Vil",
+            "placeholder": "Chwazi vil ou"
+        },
+        "submit": "Kontinye",
+        "avatar": {
+            "label": "Foto pwofil *",
+            "help": "Obligatwa — ou ka chanje l pita.",
+            "previewAlt": "Apèsi foto pwofil la"
+        }
+    }
+}

@@ -1,0 +1,108 @@
+{
+    "footer": {
+        "privacy": "الخصوصية",
+        "terms": "الشروط",
+        "cookies": "ملفات تعريف الارتباط",
+        "dataLicenses": "تراخيص البيانات",
+        "usageRules": "قواعد الاستخدام"
+    },
+    "actions": {
+        "save": "حفظ",
+        "cancel": "إلغاء",
+        "delete": "حذف",
+        "edit": "تعديل",
+        "close": "إغلاق",
+        "send": "إرسال",
+        "back": "رجوع",
+        "loading": "جارٍ التحميل...",
+        "readMore": "أريد قراءة المزيد...",
+        "remove": "إزالة"
+    },
+    "language": {
+        "label": "اللغة"
+    },
+    "report": {
+        "button": "إبلاغ",
+        "chooseReason": "اختر سببًا...",
+        "reasons": {
+            "inappropriateBehavior": "سلوك غير لائق",
+            "fakeProfile": "ملف شخصي مزيف",
+            "harassment": "تحرش",
+            "offensiveContent": "محتوى مسيء",
+            "spamOrScam": "رسائل مزعجة أو احتيال",
+            "other": "أخرى"
+        },
+        "detailsPlaceholder": "التفاصيل (اختياري)",
+        "submit": "إرسال البلاغ"
+    },
+    "emojiPicker": {
+        "addEmoji": "إضافة رمز تعبيري"
+    },
+    "youtubeEmbed": {
+        "title": "فيديو يوتيوب"
+    },
+    "notifications": {
+        "title": "الإشعارات",
+        "markAllRead": "وضع علامة مقروء على الكل",
+        "loading": "جارٍ التحميل...",
+        "empty": "لا توجد إشعارات.",
+        "types": {
+            "message": "كتب لك",
+            "comment": "علّق على منشورك",
+            "reply": "ردّ على تعليقك",
+            "groupComment": "علّق على مجموعتك",
+            "groupReply": "ردّ على تعليقك"
+        },
+        "viewAll": "عرض جميع الإشعارات"
+    },
+    "languageNames": {
+        "Français": "الفرنسية",
+        "Anglais": "الإنجليزية",
+        "Espagnol": "الإسبانية",
+        "Mandarin": "الماندرين",
+        "Arabe": "العربية",
+        "Portugais": "البرتغالية",
+        "Italien": "الإيطالية",
+        "Allemand": "الألمانية",
+        "Russe": "الروسية",
+        "Vietnamien": "الفيتنامية",
+        "Créole haïtien": "الكريولية الهايتية",
+        "Tagalog": "التاغالوغية",
+        "Pendjabi": "البنجابية",
+        "Ourdou": "الأردية",
+        "Hindi": "الهندية",
+        "Bengali": "البنغالية",
+        "Japonais": "اليابانية",
+        "Coréen": "الكورية",
+        "Polonais": "البولندية",
+        "Roumain": "الرومانية",
+        "Grec": "اليونانية",
+        "Turc": "التركية",
+        "Persan (Farsi)": "الفارسية",
+        "Néerlandais": "الهولندية",
+        "Ukrainien": "الأوكرانية"
+    },
+    "infiniteScroll": {
+        "loadingMore": "جارٍ تحميل المزيد من المنشورات...",
+        "endOfFeed": "لقد شاهدت كل شيء، لا مزيد من المنشورات لعرضها.",
+        "loadMoreFailed": "تعذّر تحميل المزيد. أعد المحاولة"
+    },
+    "badges": {
+        "titles": {
+            "discreet": "روح متكتمة",
+            "newcomer": "وجه جديد",
+            "active": "جار نشيط",
+            "devoted": "جار مخلص",
+            "pillar": "ركيزة القرية",
+            "legend": "أسطورة القرية"
+        },
+        "description": {
+            "discreet": "لا يزال حضوره قليلاً في القرية",
+            "newcomer": "بدأ للتو بترك بصمته في القرية",
+            "active": "حضور منتظم ومحبوب",
+            "devoted": "يساهم غالبًا وبإيجابية في حياة القرية",
+            "pillar": "عضو نشيط جدًا ومحبوب جدًا في القرية",
+            "legend": "من بين أكثر الأعضاء حضورًا وكرمًا في القرية"
+        }
+    }
+}

@@ -1,0 +1,82 @@
+{
+    "layout": {
+        "title": "設定",
+        "description": "プロフィールとアカウントの設定を管理する",
+        "nav": {
+            "profile": "プロフィール",
+            "security": "セキュリティ",
+            "appearance": "外観"
+        }
+    },
+    "appearance": {
+        "title": "外観設定",
+        "description": "アカウントの表示設定を変更する"
+    },
+    "profile": {
+        "pageTitle": "プロフィール設定",
+        "title": "プロフィール",
+        "description": "名前とメールアドレスを変更する",
+        "avatar": {
+            "label": "アバター",
+            "previewAlt": "アバターのプレビュー"
+        },
+        "name": {
+            "label": "名前",
+            "placeholder": "フルネーム"
+        },
+        "username": {
+            "label": "ユーザー名",
+            "placeholder": "ユーザー名"
+        },
+        "bio": {
+            "label": "自己紹介",
+            "placeholder": "あなたのことを教えてください"
+        },
+        "email": {
+            "label": "メールアドレス",
+            "placeholder": "メールアドレス",
+            "unverified": "メールアドレスがまだ確認されていません。",
+            "resendLink": "確認メールを再送信するにはこちらをクリック。",
+            "verificationSent": "新しい確認リンクをメールアドレス宛に送信しました。"
+        },
+        "visibility": {
+            "label": "Web上で公開する",
+            "help": "オンにすると、あなたのBioページが会員の公開ディレクトリに表示され、検索エンジン（Googleなど）にインデックスされることがあります。オフにすると、あなたのbioはログイン中の会員だけに公開されます。"
+        }
+    },
+    "security": {
+        "pageTitle": "セキュリティ設定",
+        "updatePassword": {
+            "title": "パスワードを更新する",
+            "description": "安全に保つために、長くてランダムなパスワードを使用しているか確認しましょう"
+        },
+        "currentPassword": {
+            "label": "現在のパスワード"
+        },
+        "newPassword": {
+            "label": "新しいパスワード"
+        },
+        "confirmPassword": {
+            "label": "パスワードの確認"
+        }
+    },
+    "completeProfile": {
+        "title": "プロフィールを完成させる",
+        "welcome": "ようこそ、{{name}}さん！続ける前に、ユーザー名と街を選んでください。",
+        "username": {
+            "label": "ユーザー名",
+            "placeholder": "myusername",
+            "help": "使えるのは文字、数字、ハイフン、アンダースコアです。"
+        },
+        "city": {
+            "label": "街",
+            "placeholder": "街を選択"
+        },
+        "submit": "次へ進む",
+        "avatar": {
+            "label": "プロフィール写真 *",
+            "help": "必須項目です — あとで変更できます。",
+            "previewAlt": "プロフィール写真のプレビュー"
+        }
+    }
+}

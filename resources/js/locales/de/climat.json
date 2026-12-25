@@ -1,0 +1,17 @@
+{
+    "headTitle": "Klima",
+    "title": "Klima — Globale Temperaturanomalien",
+    "description": "Tägliche Verfolgung der globalen Temperaturanomalien im Vergleich zum vorindustriellen Mittel (1850-1900), basierend auf ERA5 / Copernicus Climate Pulse-Daten.",
+    "lastUpdated": "Daten aktualisiert am {{date}}",
+    "noData": "Die Klimabilder wurden noch nicht erstellt.",
+    "empty": "Momentan ist kein Klimabild verfügbar.",
+    "images": {
+        "averages": "Globale Temperaturmittel nach Zeitraum",
+        "monthlyAverages": "Monatliche Klimamittel",
+        "dailyAnomalies": "Entwicklung der täglichen Temperaturanomalie",
+        "movingAveragesComparison": "Vergleich der gleitenden Mittelwerte",
+        "last15Days": "Die letzten 15 Tage",
+        "records": "Globale Temperaturrekorde",
+        "monthlyEvolution": "Entwicklung der monatlichen Durchschnittstemperaturen"
+    }
+}

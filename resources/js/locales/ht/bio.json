@@ -1,0 +1,124 @@
+{
+    "title": "Pwofil",
+    "identity": {
+        "editCover": "Chanje kouvèti a",
+        "editProfile": "Modifye byografi mwen",
+        "writeMessage": "Ekri",
+        "single": "Selibatè",
+        "inRelationship": "Nan yon relasyon",
+        "age_one": "{{count}} an",
+        "age_other": "{{count}} an"
+    },
+    "stats": {
+        "relations_one": "{{count}} relasyon k ap kontinye",
+        "relations_other": "{{count}} relasyon k ap kontinye",
+        "discoveries_one": "{{count}} dekouvèt ajoute",
+        "discoveries_other": "{{count}} dekouvèt ajoute",
+        "classifiedAds_one": "{{count}} anons klase",
+        "classifiedAds_other": "{{count}} anons klase",
+        "posts_one": "{{count}} piblikasyon",
+        "posts_other": "{{count}} piblikasyon",
+        "groups_one": "{{count}} paj gwoup ouvè",
+        "groups_other": "{{count}} paj gwoup ouvè",
+        "villageNews_one": "{{count}} nouvèl bouk pibliye",
+        "villageNews_other": "{{count}} nouvèl bouk pibliye",
+        "videos_one": "{{count}} videyo",
+        "videos_other": "{{count}} videyo",
+        "healthPoints": "Pwen lavi (bese ak inaktivite)",
+        "manaPoints": "Pwen mana (bese lè w miltipliye nouvo konvèsasyon)"
+    },
+    "facts": {
+        "personality": "Pèsonalite",
+        "favoriteMeal": "Manje pi renmen",
+        "favoriteRestaurant": "Restoran pi renmen",
+        "favoriteMusicGenre": "Style mizik pi renmen",
+        "favoriteMovie": "Fim pi renmen",
+        "favoriteActivity": "Aktivite pi renmen",
+        "favoriteWebsite": "Sit wèb pi renmen",
+        "favoriteVideoGame": "Jwèt videyo pi renmen",
+        "favoriteArtist": "Atis oswa gwoup pi renmen",
+        "favoriteQuebecPlace": "Kote pi renmen nan Kanada",
+        "relationshipGoal": "Sa m ap chèche",
+        "meetingPreference": "Kalite rankont",
+        "relationshipRadius": "Rayon vle"
+    },
+    "personalityLabels": {
+        "introvert": "Entwovèti",
+        "extrovert": "Ekstwovèti",
+        "ambivert": "Anbivèti"
+    },
+    "relationshipGoalLabels": {
+        "new_relationships": "L ap chèche nouvo relasyon amikal oswa amou",
+        "not_looking": "Li pa vle lòt relasyon kounye a"
+    },
+    "meetingPreferenceLabels": {
+        "in_person": "An pèsòn",
+        "virtual": "Sèlman vityèl",
+        "both": "An pèsòn ak vityèl"
+    },
+    "avoidTopicLabels": {
+        "climate": "Chanjman klimatik",
+        "politics": "Politik",
+        "religion": "Relijyon",
+        "sex": "Sèks",
+        "money": "Lajan",
+        "family": "Fanmi m",
+        "other": "Lòt"
+    },
+    "employmentStatusLabels": {
+        "unemployed": "San travay",
+        "job_seeker": "N ap chèche travay",
+        "disability": "Andikap fizik e/oswa sikolojik",
+        "employed": "Anplwaye",
+        "retired": "Retrete",
+        "student": "Etidyan",
+        "entrepreneur": "Antreprenè",
+        "self_employed": "Travayè endepandan"
+    },
+    "dailyRhythmLabels": {
+        "morning": "Moun maten",
+        "evening": "Moun aswè",
+        "night": "Moun lannwit"
+    },
+    "relationshipRadiusLabels": {
+        "1km": "1 km",
+        "2-4km": "2 a 4 km",
+        "5-7km": "5 a 7 km",
+        "7-10km": "7 a 10 km",
+        "10km+": "10 km oswa plis"
+    },
+    "sections": {
+        "avoidTopics": "Sijè pou evite",
+        "employmentStatus": "Sitiyasyon pwofesyonèl",
+        "dailyRhythm": "Ou pito...",
+        "languages": "Lang ou pale",
+        "pets": "Bèt kay",
+        "photoAlbums": "Albòm foto",
+        "portfolio": "Pòtfolyo",
+        "photos": "Foto",
+        "whatsNew": "Ki sa k nouvo?",
+        "publications": "Piblikasyon"
+    },
+    "memberSince": "Manm depi {{year}}",
+    "photos": {
+        "enlargeAlt": "Agrandi foto a",
+        "removeAlt": "Retire foto sa a",
+        "add": "Ajoute",
+        "countLabel": "{{current}}/{{max}} foto · maksimòm 12 Mo pou chak foto"
+    },
+    "lightbox": {
+        "previous": "Foto anvan",
+        "next": "Foto apre",
+        "counter": "{{current}} / {{total}}"
+    },
+    "postForm": {
+        "placeholder": "Pataje yon bagay ak relasyon ou yo...",
+        "imagePreviewAlt": "Apèsi",
+        "chooseImage": "Chwazi yon imaj",
+        "publish": "Pibliye"
+    },
+    "seo": {
+        "description": "Dekouvri pwofil {{name}} sou UneBio, rezo sosyal 100% Kanadyen an.",
+        "descriptionWithCity": "Dekouvri pwofil {{name}} ({{city}}) sou UneBio, rezo sosyal 100% Kanadyen an."
+    }
+}

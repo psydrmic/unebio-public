@@ -1,0 +1,108 @@
+{
+    "footer": {
+        "privacy": "Konfidansyalite",
+        "terms": "Kondisyon",
+        "cookies": "Cookie",
+        "dataLicenses": "Lisans done",
+        "usageRules": "Règ itilizasyon"
+    },
+    "actions": {
+        "save": "Anrejistre",
+        "cancel": "Anile",
+        "delete": "Efase",
+        "edit": "Modifye",
+        "close": "Fèmen",
+        "send": "Voye",
+        "back": "Retounen",
+        "loading": "N ap chaje...",
+        "readMore": "Mwen vle li plis...",
+        "remove": "Retire"
+    },
+    "language": {
+        "label": "Lang"
+    },
+    "report": {
+        "button": "Rapòte",
+        "chooseReason": "Chwazi yon rezon...",
+        "reasons": {
+            "inappropriateBehavior": "Konpòtman inapwopriye",
+            "fakeProfile": "Fo pwofil",
+            "harassment": "Arasman",
+            "offensiveContent": "Kontni ofansif",
+            "spamOrScam": "Spam oswa fwod",
+            "other": "Lòt"
+        },
+        "detailsPlaceholder": "Detay (opsyonèl)",
+        "submit": "Voye rapò a"
+    },
+    "emojiPicker": {
+        "addEmoji": "Ajoute yon emoji"
+    },
+    "youtubeEmbed": {
+        "title": "Videyo YouTube"
+    },
+    "notifications": {
+        "title": "Notifikasyon",
+        "markAllRead": "Make tout kòm li",
+        "loading": "N ap chaje...",
+        "empty": "Pa gen notifikasyon.",
+        "types": {
+            "message": "ekri w",
+            "comment": "kòmante piblikasyon w lan",
+            "reply": "reponn kòmantè w lan",
+            "groupComment": "kòmante gwoup ou a",
+            "groupReply": "reponn kòmantè w lan"
+        },
+        "viewAll": "Gade tout notifikasyon yo"
+    },
+    "languageNames": {
+        "Français": "Fransè",
+        "Anglais": "Anglè",
+        "Espagnol": "Panyòl",
+        "Mandarin": "Mandaren",
+        "Arabe": "Arab",
+        "Portugais": "Pòtigè",
+        "Italien": "Italyen",
+        "Allemand": "Alman",
+        "Russe": "Ris",
+        "Vietnamien": "Vyetnamyen",
+        "Créole haïtien": "Kreyòl ayisyen",
+        "Tagalog": "Tagalòg",
+        "Pendjabi": "Pendjabi",
+        "Ourdou": "Oudou",
+        "Hindi": "Endi",
+        "Bengali": "Bengali",
+        "Japonais": "Japonè",
+        "Coréen": "Koreyen",
+        "Polonais": "Polonè",
+        "Roumain": "Woumen",
+        "Grec": "Grèk",
+        "Turc": "Tik",
+        "Persan (Farsi)": "Pèsan (Farsi)",
+        "Néerlandais": "Neyèlandè",
+        "Ukrainien": "Ikrenyen"
+    },
+    "infiniteScroll": {
+        "loadingMore": "N ap chaje pwochen piblikasyon yo...",
+        "endOfFeed": "Ou wè tout bagay, pa gen lòt piblikasyon pou afiche.",
+        "loadMoreFailed": "Nou pa t kapab chaje plis. Eseye ankò"
+    },
+    "badges": {
+        "titles": {
+            "discreet": "Lespri diskrè",
+            "newcomer": "Nouvo figi",
+            "active": "Vwazen aktif",
+            "devoted": "Vwazen devwe",
+            "pillar": "Pilye bouk la",
+            "legend": "Lejand bouk la"
+        },
+        "description": {
+            "discreet": "Poko gen anpil prezans nan bouk la",
+            "newcomer": "Ap kòmanse jwenn plas li nan bouk la",
+            "active": "Prezans regilye epi moun renmen l",
+            "devoted": "Kontribye souvan e pozitivman nan lavi bouk la",
+            "pillar": "Manm ki trè aktif e trè apresye nan bouk la",
+            "legend": "Pami manm ki pi prezan e pi jenere nan bouk la"
+        }
+    }
+}

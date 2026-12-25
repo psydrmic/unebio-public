@@ -1,0 +1,80 @@
+{
+    "feed": {
+        "title": "فید گروه",
+        "subtitle": "پست‌های گروه‌ها، کسب‌وکارها و سازمان‌هایی که دنبال می‌کنی — جدا از فید شخصی‌ات.",
+        "emptyFollowText": "هنوز هیچ گروهی را دنبال نمی‌کنی.",
+        "emptyFollowCta": "کشف گروه‌ها",
+        "emptyPosts": "گروه‌هایی که دنبال می‌کنی هنوز چیزی منتشر نکرده‌اند."
+    },
+    "create": {
+        "pageTitle": "ساخت گروه",
+        "heading": "گروه‌ها",
+        "subtitle": "یک صفحه برای گروه، کسب‌وکار یا سازمانت بساز، یا گروه‌های موجود را دنبال کن.",
+        "newGroupButton": "ساخت گروه",
+        "form": {
+            "name": "نام گروه یا کسب‌وکار",
+            "city": "شهر",
+            "address": "آدرس",
+            "phone": "تلفن",
+            "website": "وب‌سایت",
+            "openingHours": "ساعات کاری",
+            "openingHoursPlaceholder": "دوشنبه تا جمعه، 9 تا 17",
+            "description": "توضیحات",
+            "avatar": "آواتار",
+            "coverPhoto": "عکس کاور",
+            "previewAlt": "پیش‌نمایش",
+            "submit": "ساخت گروه"
+        },
+        "existingGroups": {
+            "title": "گروه‌های موجود",
+            "empty": "هنوز هیچ گروهی وجود ندارد — اولین نفری باش که یکی می‌سازد!"
+        },
+        "followersCount_one": "{{count}} دنبال‌کننده",
+        "followersCount_other": "{{count}} دنبال‌کننده",
+        "follow": "دنبال کردن",
+        "unfollow": "لغو دنبال کردن"
+    },
+    "edit": {
+        "title": "ویرایش گروه",
+        "headTitle": "ویرایش {{name}}",
+        "form": {
+            "name": "نام",
+            "city": "شهر",
+            "address": "آدرس",
+            "phone": "تلفن",
+            "website": "وب‌سایت",
+            "openingHours": "ساعات کاری",
+            "description": "توضیحات",
+            "avatarNew": "آواتار جدید (برای حفظ آواتار فعلی خالی بگذار)",
+            "coverNew": "کاور جدید (برای حفظ کاور فعلی خالی بگذار)"
+        }
+    },
+    "show": {
+        "breadcrumb": "گروه‌ها",
+        "edit": "ویرایش",
+        "follow": "دنبال کردن",
+        "unfollow": "لغو دنبال کردن",
+        "followersCount_one": "{{count}} دنبال‌کننده",
+        "followersCount_other": "{{count}} دنبال‌کننده",
+        "viewsCount_one": "{{count}} بازدید",
+        "viewsCount_other": "{{count}} بازدید",
+        "newPostPlaceholder": "چه خبر از {{name}}؟",
+        "submitPost": "انتشار",
+        "emptyPosts": "هنوز پستی وجود ندارد.",
+        "chooseImage": "انتخاب تصویر",
+        "imagePreviewAlt": "پیش‌نمایش"
+    },
+    "post": {
+        "reactions": {
+            "like": "پسندیدم",
+            "dislike": "نپسندیدم",
+            "share": "به اشتراک می‌گذارم",
+            "notInterested": "علاقه‌ای ندارم"
+        },
+        "reply": "پاسخ",
+        "replyPlaceholder": "پاسخ به {{name}}...",
+        "confirmDelete": "این پست حذف شود؟",
+        "postImageAlt": "تصویر پست",
+        "commentPlaceholder": "نظری بنویس..."
+    }
+}

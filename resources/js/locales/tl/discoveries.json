@@ -1,0 +1,34 @@
+{
+    "title": "Mga discovery",
+    "summary_one": "{{count}} discovery na ibinahagi ng komunidad.",
+    "summary_other": "{{count}} mga discovery na ibinahagi ng komunidad.",
+    "newDiscovery": "Mag-post ng discovery",
+    "empty": "Wala pang discovery na naibahagi.",
+    "categoryCount_one": "{{count}} discovery",
+    "categoryCount_other": "{{count}} mga discovery",
+    "form": {
+        "titleLabel": "Pamagat",
+        "category": "Kategorya",
+        "url": "Web address",
+        "location": "Lokasyon",
+        "locationPlaceholder": "Address o pangalan ng isang lugar",
+        "scheduledAt": "Petsa at oras",
+        "designated": "Itinalagang tao o organisasyon",
+        "designatedPlaceholder": "Pangalan ng isang tao, grupo o organisasyon",
+        "description": "Deskripsyon (opsyonal)",
+        "descriptionEdit": "Deskripsyon",
+        "image": "Larawan (opsyonal, awtomatikong nakokompress)",
+        "imageEdit": "Bagong larawan (iwanan blangko para panatilihin ang kasalukuyan)",
+        "previewAlt": "Preview",
+        "submit": "I-post ang discovery"
+    },
+    "card": {
+        "deleteConfirm": "Tanggalin ang discovery na ito?",
+        "edit": "I-edit",
+        "delete": "Tanggalin",
+        "view": "Tingnan"
+    },
+    "seo": {
+        "description": "Tuklasin ang mga magagandang alok, aktibidad, at lugar na ibinabahagi ng komunidad ng UneBio."
+    }
+}

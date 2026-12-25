@@ -1,0 +1,46 @@
+{
+    "title": "Unterhaltungen",
+    "subtitle": "Dein privater Austausch mit anderen Mitgliedern.",
+    "tabs": {
+        "active": "Aktiv ({{count}})",
+        "undesirable": "Unerwünscht ({{count}})"
+    },
+    "empty": {
+        "active": "Du hast noch keine aktive Unterhaltung. Schreibe jemandem über die Übersicht oder Beziehungen finden.",
+        "undesirable": "Keine zurückgestellten Unterhaltungen."
+    },
+    "defaultUser": "Benutzer",
+    "singleBadge": "Single",
+    "mine": "Du: ",
+    "viewProfile": {
+        "title": "Profil ansehen",
+        "label": "Bio ansehen"
+    },
+    "toggle": {
+        "titleWhenActive": "Als unerwünscht markieren",
+        "titleWhenUndesirable": "Wieder aktivieren",
+        "forget": "Diese Person ignorieren",
+        "restore": "Wieder aktivieren"
+    },
+    "show": {
+        "headTitle": "Unterhaltung mit {{name}}",
+        "headTitleFallback": "Unterhaltung",
+        "defaultUser": "Benutzer",
+        "someone": "Diese Person",
+        "changeBackground": "Hintergrundbild",
+        "changeBackgroundTitle": "Hintergrundbild ändern",
+        "markUndesirable": "Als unerwünscht markieren",
+        "restore": "Wieder aktivieren",
+        "emptyMessages": "Noch keine Nachrichten. Sag Hallo!",
+        "typingLabel": "schreibt gerade:",
+        "messagePlaceholder": "Schreibe eine Nachricht...",
+        "quickReplies": [
+            "Ich bin für 5-10 Minuten nicht verfügbar",
+            "Ich antworte dir später",
+            "Vielen Dank!!!",
+            "Tschüss und einen schönen Abend, gib nicht auf! Bye",
+            "Ich danke dir"
+        ],
+        "quickRepliesLabel": "Schnellantworten"
+    }
+}

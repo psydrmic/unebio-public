@@ -1,0 +1,33 @@
+{
+    "title": "ਸਮਾਗਮ",
+    "description": "ਆਪਣੇ ਨੇੜੇ ਅਸਲ ਮੁਲਾਕਾਤਾਂ ਦਾ ਆਯੋਜਨ ਕਰੋ ਜਾਂ ਸ਼ਾਮਲ ਹੋਵੋ: ਗੁਆਂਢੀਆਂ ਵਿਚਕਾਰ ਕੌਫੀ, ਕੂੜਾ ਇਕੱਠਾ ਕਰਨਾ, ਇੱਕ ਮੁਹੱਲਾ ਪਾਰਟੀ। ਇਹ ਦੇਖਣ ਲਈ ਆਪਣਾ ਸ਼ਹਿਰ ਚੁਣੋ ਕਿ ਉੱਥੇ ਕੀ ਤਿਆਰ ਹੋ ਰਿਹਾ ਹੈ।",
+    "organizeFor": "{{city}} ਵਿੱਚ ਆਯੋਜਨ ਕਰੋ",
+    "searchPlaceholder": "ਦੇਖਣ ਲਈ ਇੱਕ ਸ਼ਹਿਰ ਜਾਂ ਪਿੰਡ ਲੱਭੋ...",
+    "noCity": {
+        "text": "ਆਪਣੇ ਪਿੰਡ ਲਈ ਸਮਾਗਮਾਂ ਦਾ ਆਯੋਜਨ ਕਰਨ ਲਈ ਆਪਣੇ ਬਾਇਓ ਪੰਨੇ 'ਤੇ ਆਪਣਾ ਸ਼ਹਿਰ ਸ਼ਾਮਲ ਕਰੋ।",
+        "editProfile": "ਮੇਰਾ ਪ੍ਰੋਫਾਈਲ ਸੋਧੋ"
+    },
+    "empty": "ਇਸ ਵੇਲੇ ਕੋਈ ਆਉਣ ਵਾਲਾ ਸਮਾਗਮ ਨਹੀਂ ਹੈ।",
+    "eventsCount_one": "{{count}} ਆਉਣ ਵਾਲਾ ਸਮਾਗਮ",
+    "eventsCount_other": "{{count}} ਆਉਣ ਵਾਲੇ ਸਮਾਗਮ",
+    "cityView": {
+        "pageTitle": "{{city}} ਵਿੱਚ ਸਮਾਗਮ",
+        "eventsCount_one": "{{count}} ਆਉਣ ਵਾਲਾ ਸਮਾਗਮ",
+        "eventsCount_other": "{{count}} ਆਉਣ ਵਾਲੇ ਸਮਾਗਮ",
+        "titlePlaceholder": "ਸਮਾਗਮ ਦਾ ਸਿਰਲੇਖ",
+        "descriptionPlaceholder": "ਵੇਰਵੇ, ਯੋਜਨਾ, ਕੀ ਲਿਆਉਣਾ ਹੈ...",
+        "locationPlaceholder": "ਸਹੀ ਥਾਂ (ਪਤਾ, ਪਾਰਕ, ਕੈਫੇ...)",
+        "startsAt": "ਸ਼ੁਰੂਆਤ",
+        "endsAt": "ਸਮਾਪਤੀ (ਵਿਕਲਪਿਕ)",
+        "publish": "ਸਮਾਗਮ ਦਾ ਆਯੋਜਨ ਕਰੋ",
+        "empty": "ਇਸ ਵੇਲੇ {{city}} ਵਿੱਚ ਕੋਈ ਆਉਣ ਵਾਲਾ ਸਮਾਗਮ ਨਹੀਂ ਹੈ। ਪਹਿਲਾ ਸ਼ੁਰੂ ਕਰੋ!",
+        "seoDescription": "UneBio 'ਤੇ {{city}} ਵਿੱਚ ਸਥਾਨਕ ਮੁਲਾਕਾਤਾਂ ਅਤੇ ਸਮਾਗਮ।",
+        "organizedBy": "{{name}} ਦੁਆਰਾ ਆਯੋਜਿਤ",
+        "going_one": "{{count}} ਹਾਜ਼ਰ",
+        "going_other": "{{count}} ਹਾਜ਼ਰ",
+        "interested_one": "{{count}} ਦਿਲਚਸਪੀ ਰੱਖਣ ਵਾਲਾ",
+        "interested_other": "{{count}} ਦਿਲਚਸਪੀ ਰੱਖਣ ਵਾਲੇ",
+        "cancel": "ਸਮਾਗਮ ਰੱਦ ਕਰੋ",
+        "confirmCancel": "ਇਸ ਸਮਾਗਮ ਨੂੰ ਰੱਦ ਕਰਨਾ ਹੈ? ਇਹ ਕਾਰਵਾਈ ਅੰਤਿਮ ਹੈ।"
+    }
+}

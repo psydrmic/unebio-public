@@ -1,0 +1,19 @@
+{
+    "title": "Ricerca",
+    "description": "Cerca tra i membri, gli annunci, le scoperte e le notizie del villaggio.",
+    "queryPlaceholder": "Cerca un nome, un titolo, una parola chiave...",
+    "cityPlaceholder": "Filtra per città",
+    "submit": "Cerca",
+    "prompt": "Inserisci una parola chiave o scegli una città per avviare la ricerca.",
+    "empty": "Nessun risultato.",
+    "sections": {
+        "members_one": "{{count}} membro",
+        "members_other": "{{count}} membri",
+        "classifiedAds_one": "{{count}} annuncio",
+        "classifiedAds_other": "{{count}} annunci",
+        "discoveries_one": "{{count}} scoperta",
+        "discoveries_other": "{{count}} scoperte",
+        "villageNews_one": "{{count}} notizia del villaggio",
+        "villageNews_other": "{{count}} notizie del villaggio"
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "title": "独身のメンバー",
+    "subtitle": "まずあなたの街、そして好きな街を最大{{count}}件まで追加できます。",
+    "maxCitiesReached": "追加できる都市の上限に達しました",
+    "addCityPlaceholder": "別の都市を追加...",
+    "memberCount_one": "{{count}}人のメンバー",
+    "memberCount_other": "{{count}}人のメンバー",
+    "removeCity": "{{city}}を削除",
+    "noCity": {
+        "text": "近くの独身メンバーを先に表示するには、Bioページで自分の街を登録しよう。",
+        "editProfile": "プロフィールを編集"
+    },
+    "yourCity": "あなたの街",
+    "emptyCity": "今のところ{{city}}に独身のメンバーはいません。",
+    "loadMore": "もっと見る",
+    "write": "メッセージを送る"
+}

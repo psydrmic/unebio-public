@@ -1,0 +1,19 @@
+{
+    "title": "검색",
+    "description": "회원, 벼룩시장 광고, 발견, 마을 소식을 검색하세요.",
+    "queryPlaceholder": "이름, 제목, 키워드 검색...",
+    "cityPlaceholder": "도시별 필터링",
+    "submit": "검색",
+    "prompt": "키워드를 입력하거나 도시를 선택하여 검색을 시작하세요.",
+    "empty": "결과가 없습니다.",
+    "sections": {
+        "members_one": "회원 {{count}}명",
+        "members_other": "회원 {{count}}명",
+        "classifiedAds_one": "벼룩시장 광고 {{count}}건",
+        "classifiedAds_other": "벼룩시장 광고 {{count}}건",
+        "discoveries_one": "발견 {{count}}건",
+        "discoveries_other": "발견 {{count}}건",
+        "villageNews_one": "마을 소식 {{count}}건",
+        "villageNews_other": "마을 소식 {{count}}건"
+    }
+}

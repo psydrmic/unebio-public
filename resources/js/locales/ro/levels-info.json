@@ -1,0 +1,12 @@
+{
+    "pageTitle": "Niveluri",
+    "title": "La ce folosesc nivelurile?",
+    "intro": "Nivelul tău, vizibil în bara laterală, reflectă pur și simplu implicarea ta în comunitate de-a lungul timpului. Nu este nimic de deblocat sau de pierdut: cu cât publici mai mult, cu atât avansează mai mult.",
+    "postsExplanation": "Este calculat pe baza numărului total de postări pe care le-ai făcut: atât feedul tău, cât și veștile din satul tău contează.",
+    "threshold": {
+        "zero": "0 postări",
+        "min_one": "de la {{count}} postare",
+        "min_other": "de la {{count}} postări"
+    },
+    "backToDashboard": "Înapoi la feed"
+}

@@ -1,0 +1,65 @@
+{
+    "groups": {
+        "social": "Soziales",
+        "community": "Gemeinschaften",
+        "content": "Inhalte",
+        "services": "Dienste",
+        "mySpace": "Mein Bereich"
+    },
+    "items": {
+        "feed": "Feed",
+        "findRelations": "Beziehungen finden",
+        "onlineUsers": "Personen online",
+        "conversations": "Unterhaltungen",
+        "nearbyPeople": "Personen in der Nähe",
+        "discoveries": "Entdeckungen",
+        "newMembers": "Neue Mitglieder",
+        "singles": "Single-Mitglieder",
+        "groupFeed": "Gruppen-Feed",
+        "createGroup": "Gruppe erstellen",
+        "villageNews": "Dorfnachrichten",
+        "videos": "Videos",
+        "live": "Live",
+        "classifiedAds": "Kleinanzeigen",
+        "bio": "Profil",
+        "events": "Veranstaltungen",
+        "climat": "Klima",
+        "notifications": "Benachrichtigungen"
+    },
+    "stats": {
+        "title": "Statistiken",
+        "level": "Stufe: {{level}}",
+        "levels": {
+            "zombie": "ein rebellischer Zombie",
+            "apprentice": "ein erwachter Lehrling",
+            "cultured": "ein kultivierter Geist",
+            "seasoned": "ein erfahrener Enthusiast",
+            "confirmed": "ein bestätigtes Talent",
+            "machine": "eine echte Maschine",
+            "beast": "eine Content-Bestie",
+            "legend": "eine lokale Legende",
+            "chosen": "ein Auserwählter der Matrix"
+        },
+        "conversations_one": "{{count}} laufender Dialog",
+        "conversations_other": "{{count}} laufende Dialoge",
+        "classifiedAds_one": "{{count}} Kleinanzeige",
+        "classifiedAds_other": "{{count}} Kleinanzeigen",
+        "posts_one": "{{count}} Beitrag",
+        "posts_other": "{{count}} Beiträge",
+        "discoveries_one": "{{count}} Entdeckung",
+        "discoveries_other": "{{count}} Entdeckungen"
+    },
+    "recentBioViews": {
+        "title": "Zuletzt angesehene Profile ({{pinned}}/5 angeheftet)",
+        "unpin": "Lösen",
+        "pinMax": "Maximal 5 angeheftete Profile",
+        "pin": "Anheften"
+    },
+    "header": {
+        "healthPoints": "Lebenspunkte (sinken bei Inaktivität)",
+        "manaPoints": "Manapunkte (sinken bei vielen neuen Unterhaltungen)",
+        "unreadMessages_one": "{{count}} ungelesene Nachricht",
+        "unreadMessages_other": "{{count}} ungelesene Nachrichten",
+        "levelsLinkTitle": "Mehr über die Stufen erfahren"
+    }
+}

@@ -1,0 +1,11 @@
+{
+    "title": "Mensen in de buurt",
+    "noCity": {
+        "text": "Voeg je stad toe op je Bio-pagina om leden te zien die dicht bij jou wonen.",
+        "editProfile": "Mijn profiel bewerken"
+    },
+    "membersIn": "Leden in {{city}}",
+    "findRelations": "Relaties zoeken",
+    "write": "Schrijven",
+    "noOneInCity": "Nog niemand anders heeft {{city}} als zijn stad opgegeven."
+}

@@ -1,0 +1,21 @@
+{
+    "title": "视频",
+    "videoCount_one": "{{count}} 个视频",
+    "videoCount_other": "{{count}} 个视频",
+    "autoDeleteInfo": "发布2个月后自动删除。",
+    "remainingCount_one": "本月您还剩 {{remaining}}/{{count}} 个视频。",
+    "remainingCount_other": "本月您还剩 {{remaining}}/{{count}} 个视频。",
+    "addVideo": "添加视频",
+    "videoLabel": "视频（最长30秒）",
+    "titleLabel": "标题",
+    "descriptionOptionalLabel": "描述（可选）",
+    "descriptionLabel": "描述",
+    "replaceVideoLabel": "替换视频（可选，留空以保留当前视频）",
+    "publish": "发布视频",
+    "empty": "暂时还没有视频。",
+    "confirmDelete": "删除这个视频？",
+    "createdExpires": "{{created}} · 过期于 {{expires}}",
+    "seo": {
+        "description": "UneBio 社区分享的视频。"
+    }
+}

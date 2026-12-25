@@ -1,0 +1,65 @@
+{
+    "groups": {
+        "social": "Κοινωνικά",
+        "community": "Κοινότητες",
+        "content": "Περιεχόμενο",
+        "services": "Υπηρεσίες",
+        "mySpace": "Ο χώρος μου"
+    },
+    "items": {
+        "feed": "Ροή",
+        "findRelations": "Βρες σχέσεις",
+        "onlineUsers": "Άτομα συνδεδεμένα",
+        "conversations": "Συνομιλίες",
+        "nearbyPeople": "Άτομα κοντά σου",
+        "discoveries": "Ανακαλύψεις",
+        "newMembers": "Νέα μέλη",
+        "singles": "Ανύπαντρα μέλη",
+        "groupFeed": "Ροή ομάδων",
+        "createGroup": "Δημιούργησε ομάδα",
+        "villageNews": "Νέα του χωριού",
+        "videos": "Βίντεο",
+        "live": "Live",
+        "classifiedAds": "Μικρές αγγελίες",
+        "bio": "Bio",
+        "events": "Εκδηλώσεις",
+        "climat": "Κλίμα",
+        "notifications": "Ειδοποιήσεις"
+    },
+    "stats": {
+        "title": "Στατιστικά",
+        "level": "Επίπεδο: {{level}}",
+        "levels": {
+            "zombie": "ένας επαναστάτης ζόμπι",
+            "apprentice": "ένας μαθητευόμενος που ξύπνησε",
+            "cultured": "ένα καλλιεργημένο πνεύμα",
+            "seasoned": "ένας έμπειρος λάτρης",
+            "confirmed": "ένα καταξιωμένο ταλέντο",
+            "machine": "μια πραγματική μηχανή",
+            "beast": "ένα τέρας περιεχομένου",
+            "legend": "ένας τοπικός θρύλος",
+            "chosen": "ένας εκλεκτός της μήτρας"
+        },
+        "conversations_one": "{{count}} συνομιλία σε εξέλιξη",
+        "conversations_other": "{{count}} συνομιλίες σε εξέλιξη",
+        "classifiedAds_one": "{{count}} μικρή αγγελία",
+        "classifiedAds_other": "{{count}} μικρές αγγελίες",
+        "posts_one": "{{count}} δημοσίευση",
+        "posts_other": "{{count}} δημοσιεύσεις",
+        "discoveries_one": "{{count}} ανακάλυψη",
+        "discoveries_other": "{{count}} ανακαλύψεις"
+    },
+    "recentBioViews": {
+        "title": "Τελευταία προφίλ που είδες ({{pinned}}/5 καρφιτσωμένα)",
+        "unpin": "Ξεκαρφίτσωμα",
+        "pinMax": "Μέγιστο 5 καρφιτσωμένα προφίλ",
+        "pin": "Καρφίτσωμα"
+    },
+    "header": {
+        "healthPoints": "Πόντοι ζωής (μειώνονται με την αδράνεια)",
+        "manaPoints": "Πόντοι μάνα (μειώνονται όταν ξεκινάς πολλές νέες συνομιλίες)",
+        "unreadMessages_one": "{{count}} μη αναγνωσμένο μήνυμα",
+        "unreadMessages_other": "{{count}} μη αναγνωσμένα μηνύματα",
+        "levelsLinkTitle": "Μάθε περισσότερα για τα επίπεδα"
+    }
+}

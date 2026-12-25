@@ -1,0 +1,140 @@
+{
+    "pageTitle": "프로필 수정",
+    "pageSubtitle": "이 정보는 공개 Bio 페이지에 표시됩니다.",
+    "avatar": {
+        "previewAlt": "아바타",
+        "changeAlt": "프로필 사진 변경",
+        "sectionLabel": "프로필 사진",
+        "chooseImage": "이미지 선택",
+        "maxSize": "최대 2MB"
+    },
+    "bio": {
+        "label": "Bio",
+        "hint": "팁: 아래 항목을 이 소개글에 전부 담지 마세요 — 적당히 궁금증을 남겨야 다른 프로필과 차별화됩니다."
+    },
+    "city": {
+        "label": "도시",
+        "placeholder": "거주 도시를 선택하세요"
+    },
+    "personality": {
+        "label": "성격",
+        "options": {
+            "introvert": "내향적",
+            "extrovert": "외향적",
+            "ambivert": "양향적"
+        }
+    },
+    "languages": {
+        "label": "구사 언어",
+        "hint": "여러 언어를 선택할 수 있습니다."
+    },
+    "dailyRhythm": {
+        "label": "당신은 주로...",
+        "hint": "하나 이상 선택할 수 있습니다.",
+        "options": {
+            "morning": "아침형",
+            "evening": "저녁형",
+            "night": "야행성"
+        }
+    },
+    "employmentStatus": {
+        "label": "직업 상태",
+        "hint": "여러 항목을 선택할 수 있습니다.",
+        "options": {
+            "unemployed": "무직",
+            "job_seeker": "구직 중",
+            "disability": "신체적 및/또는 정신적 장애",
+            "employed": "재직 중",
+            "retired": "은퇴",
+            "student": "학생",
+            "entrepreneur": "사업가",
+            "self_employed": "자영업"
+        }
+    },
+    "birthDate": {
+        "label": "생년월일",
+        "hint": "나이만 공개되며 생년월일은 절대 공개되지 않습니다."
+    },
+    "height": {
+        "label": "키",
+        "feetUnit": "피트",
+        "inchUnit": "인치"
+    },
+    "favorites": {
+        "meal": "좋아하는 음식",
+        "restaurant": "좋아하는 식당",
+        "musicGenre": "좋아하는 음악 장르",
+        "movie": "좋아하는 영화",
+        "activity": "좋아하는 활동",
+        "website": "좋아하는 웹사이트",
+        "videoGame": "좋아하는 비디오 게임",
+        "artist": "좋아하는 아티스트 또는 그룹",
+        "quebecPlace": "캐나다에서 좋아하는 장소"
+    },
+    "pets": {
+        "sectionLabel": "반려동물 ({{count}}/{{max}})",
+        "addButton": "반려동물 추가",
+        "speciesPlaceholder": "종류 (예: 개)",
+        "namePlaceholder": "이름",
+        "removeAlt": "이 반려동물 삭제",
+        "empty": "아직 등록된 반려동물이 없습니다."
+    },
+    "isSingle": {
+        "label": "저는 싱글입니다"
+    },
+    "avoidTopics": {
+        "label": "피하고 싶은 주제",
+        "hint": "이야기하고 싶지 않은 주제를 선택하세요. 여러 개 선택할 수 있습니다.",
+        "options": {
+            "climate": "기후 변화",
+            "politics": "정치",
+            "religion": "종교",
+            "sex": "성(性)",
+            "money": "돈",
+            "family": "내 가족",
+            "other": "기타"
+        },
+        "otherPlaceholder": "주제를 입력하세요..."
+    },
+    "relationshipGoal": {
+        "label": "찾고 있는 것",
+        "options": {
+            "new_relationships": "새로운 우정 또는 연애 관계를 찾고 있어요",
+            "not_looking": "지금은 새로운 관계를 원하지 않아요"
+        }
+    },
+    "meetingPreference": {
+        "label": "선호하는 만남 유형",
+        "options": {
+            "in_person": "직접 만남",
+            "virtual": "온라인 만남만",
+            "both": "둘 다"
+        }
+    },
+    "relationshipRadius": {
+        "label": "연인을 찾을 때 원하는 지리적 반경",
+        "options": {
+            "1km": "1km",
+            "2-4km": "2~4km",
+            "5-7km": "5~7km",
+            "7-10km": "7~10km",
+            "10km+": "10km 이상"
+        }
+    },
+    "portfolio": {
+        "sectionLabel": "포트폴리오 ({{count}}/{{max}})",
+        "addButton": "사이트 추가",
+        "titlePlaceholder": "사이트 제목",
+        "descriptionPlaceholder": "설명 (선택 사항)",
+        "removeAlt": "이 링크 삭제",
+        "empty": "아직 등록된 사이트가 없습니다."
+    },
+    "photoAlbums": {
+        "sectionLabel": "사진 앨범 ({{count}}/{{max}})",
+        "addButton": "앨범 추가",
+        "hint": "외부 앨범 링크(Google 포토, Flickr 등)와 제목을 입력하세요.",
+        "titlePlaceholder": "앨범 제목",
+        "removeAlt": "이 앨범 삭제",
+        "empty": "아직 등록된 앨범이 없습니다."
+    }
+}

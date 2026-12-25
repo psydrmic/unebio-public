@@ -1,0 +1,41 @@
+{
+    "title": "Feed de notícias",
+    "sort": {
+        "recent": "Recente",
+        "trending": "Em alta"
+    },
+    "form": {
+        "placeholder": "Novidades?",
+        "preview": "Pré-visualização",
+        "publish": "Publicar",
+        "chooseImage": "Adicionar uma imagem",
+        "noImageSelected": "Nenhuma imagem selecionada",
+        "poll": {
+            "toggle": "Enquete",
+            "questionPlaceholder": "Faça sua pergunta...",
+            "optionPlaceholder": "Opção {{number}}",
+            "addOption": "Adicionar uma opção",
+            "remove": "Remover esta opção"
+        }
+    },
+    "skipped_one": "{{count}} publicação não pôde ser exibida corretamente e foi ignorada.",
+    "skipped_other": "{{count}} publicações não puderam ser exibidas corretamente e foram ignoradas.",
+    "empty": "Nenhuma publicação no momento.",
+    "item": {
+        "reactions": {
+            "like": "Curti",
+            "dislike": "Não curti",
+            "share": "Compartilhar no meu perfil",
+            "notInterested": "Não tenho interesse nesta publicação"
+        },
+        "replyToMessage": "Responder a esta mensagem",
+        "replyPlaceholder": "Responder a {{name}}...",
+        "commentPlaceholder": "Escrever um comentário...",
+        "postImageAlt": "Imagem da publicação",
+        "postImageFullscreenAlt": "Imagem da publicação em tela cheia",
+        "poll": {
+            "totalVotes_one": "{{count}} voto",
+            "totalVotes_other": "{{count}} votos"
+        }
+    }
+}

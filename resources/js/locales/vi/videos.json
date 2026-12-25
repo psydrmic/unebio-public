@@ -1,0 +1,21 @@
+{
+    "title": "Video",
+    "videoCount_one": "{{count}} video",
+    "videoCount_other": "{{count}} video",
+    "autoDeleteInfo": "sẽ tự động bị xóa 2 tháng sau khi đăng.",
+    "remainingCount_one": "Bạn còn lại {{remaining}}/{{count}} video trong tháng này.",
+    "remainingCount_other": "Bạn còn lại {{remaining}}/{{count}} video trong tháng này.",
+    "addVideo": "Thêm video",
+    "videoLabel": "Video (tối đa 30 giây)",
+    "titleLabel": "Tiêu đề",
+    "descriptionOptionalLabel": "Mô tả (không bắt buộc)",
+    "descriptionLabel": "Mô tả",
+    "replaceVideoLabel": "Thay thế video (không bắt buộc, để trống để giữ video hiện tại)",
+    "publish": "Đăng video",
+    "empty": "Chưa có video nào.",
+    "confirmDelete": "Xóa video này?",
+    "createdExpires": "{{created}} · hết hạn ngày {{expires}}",
+    "seo": {
+        "description": "Video được cộng đồng UneBio chia sẻ."
+    }
+}

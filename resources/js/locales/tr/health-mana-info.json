@@ -1,0 +1,20 @@
+{
+    "pageTitle": "Can ve mana puanları",
+    "title": "Can ve mana puanları nasıl çalışır?",
+    "intro": "Kenar çubuğunda görünen bu iki gösterge, UneBio'daki varlığını ve etkinliğini yansıtır. Başka hiçbir işe yaramazlar: sıralama yok, gizli ceza yok.",
+    "health": {
+        "title": "Can puanları",
+        "description": "UneBio'daki son varlığını temsil eder.",
+        "up": "Bir gün içinde ilk kez giriş yaptığında %5 artar (100%'e kadar).",
+        "down": "Her hareketsiz gün için %10 azalır (0%'a kadar).",
+        "tip": "Onları dolu tutmanın tek yolu: düzenli olarak geri gelmek."
+    },
+    "mana": {
+        "title": "Mana puanları",
+        "description": "Mevcut sosyal enerjini temsil eder.",
+        "up": "Her katkı yayınladığında %2 artar: akışta bir gönderi, köy haberi, bir keşif veya bir ilan.",
+        "down": "Her yeni bir sohbet başlattığında %1 azalır.",
+        "tip": "Manani yenilemek için topluluk içeriğine katkıda bulun."
+    },
+    "backToDashboard": "Akışa dön"
+}

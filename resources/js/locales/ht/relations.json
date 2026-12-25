@@ -1,0 +1,10 @@
+{
+    "title": "Jwenn relasyon",
+    "subtitle": "Chèche yon vil pou jwenn manm toupre w.",
+    "searchPlaceholder": "Chèche yon vil...",
+    "memberCount_one": "{{count}} manm",
+    "memberCount_other": "{{count}} manm",
+    "noOneInCity": "Pèsonn poko endike {{city}} kòm vil yo.",
+    "loadMore": "Wè plis",
+    "write": "Ekri"
+}

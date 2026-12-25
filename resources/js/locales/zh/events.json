@@ -1,0 +1,33 @@
+{
+    "title": "活动",
+    "description": "组织或参加您附近的线下聚会：邻里咖啡时间、垃圾清理、社区派对。选择您的城市，看看那里正在筹备什么。",
+    "organizeFor": "在{{city}}组织",
+    "searchPlaceholder": "查找要查看的城市或村庄...",
+    "noCity": {
+        "text": "在您的Bio页面添加您的城市，以便为您的村庄组织活动。",
+        "editProfile": "编辑我的资料"
+    },
+    "empty": "目前没有即将举行的活动。",
+    "eventsCount_one": "{{count}}个即将举行的活动",
+    "eventsCount_other": "{{count}}个即将举行的活动",
+    "cityView": {
+        "pageTitle": "{{city}}的活动",
+        "eventsCount_one": "{{count}}个即将举行的活动",
+        "eventsCount_other": "{{count}}个即将举行的活动",
+        "titlePlaceholder": "活动标题",
+        "descriptionPlaceholder": "详情、计划内容、需要带什么...",
+        "locationPlaceholder": "确切地点（地址、公园、咖啡馆...）",
+        "startsAt": "开始",
+        "endsAt": "结束（可选）",
+        "publish": "组织活动",
+        "empty": "目前{{city}}没有即将举行的活动。成为第一个组织者吧！",
+        "seoDescription": "UneBio上{{city}}的本地聚会和活动。",
+        "organizedBy": "由{{name}}组织",
+        "going_one": "{{count}}人将参加",
+        "going_other": "{{count}}人将参加",
+        "interested_one": "{{count}}人感兴趣",
+        "interested_other": "{{count}}人感兴趣",
+        "cancel": "取消活动",
+        "confirmCancel": "取消此活动？此操作不可撤销。"
+    }
+}

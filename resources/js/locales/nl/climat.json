@@ -1,0 +1,17 @@
+{
+    "headTitle": "Klimaat",
+    "title": "Klimaat — Wereldwijde temperatuuranomalieën",
+    "description": "Dagelijkse opvolging van wereldwijde temperatuuranomalieën ten opzichte van het pre-industriële gemiddelde (1850-1900), op basis van ERA5 / Copernicus Climate Pulse-gegevens.",
+    "lastUpdated": "Gegevens bijgewerkt op {{date}}",
+    "noData": "De klimaatafbeeldingen zijn nog niet gegenereerd.",
+    "empty": "Momenteel geen klimaatafbeelding beschikbaar.",
+    "images": {
+        "averages": "Wereldwijde temperatuurgemiddelden per periode",
+        "monthlyAverages": "Maandelijkse klimaatgemiddelden",
+        "dailyAnomalies": "Evolutie van de dagelijkse temperatuuranomalie",
+        "movingAveragesComparison": "Vergelijking van voortschrijdende gemiddelden",
+        "last15Days": "De laatste 15 dagen",
+        "records": "Wereldwijde temperatuurrecords",
+        "monthlyEvolution": "Evolutie van de maandelijkse gemiddelde temperaturen"
+    }
+}

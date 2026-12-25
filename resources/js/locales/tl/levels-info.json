@@ -1,0 +1,12 @@
+{
+    "pageTitle": "Mga Level",
+    "title": "Ano ang silbi ng mga level?",
+    "intro": "Ang level mo, na makikita sa sidebar, ay simpleng sumasalamin sa iyong pakikilahok sa komunidad sa paglipas ng panahon. Walang i-a-unlock o mawawala: kung mas marami kang post, mas umuusad ito.",
+    "postsExplanation": "Kinakalkula ito batay sa kabuuang bilang ng mga post mo: parehong binibilang ang iyong feed at balita ng nayon.",
+    "threshold": {
+        "zero": "0 post",
+        "min_one": "mula sa {{count}} post",
+        "min_other": "mula sa {{count}} na post"
+    },
+    "backToDashboard": "Bumalik sa feed"
+}

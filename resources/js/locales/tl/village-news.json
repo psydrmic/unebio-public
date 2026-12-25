@@ -1,0 +1,24 @@
+{
+    "title": "Balita ng nayon",
+    "description": "Balita ng nayon, ipaalam sa iyong ibang kaibigan ang tungkol sa iyong mga aktibidad sa lungsod, sa pagkatuklas ng isang butas sa daan, isang abala sa iyong lungsod o anumang bagay na magpapasigla sa iyong nayon. Konektado!",
+    "publishFor": "I-publish para sa {{city}}",
+    "searchPlaceholder": "Maghanap ng lungsod o nayon na susundan...",
+    "noCity": {
+        "text": "Idagdag ang iyong lungsod sa iyong profile page upang makapag-post ng balita para sa iyong nayon.",
+        "editProfile": "I-edit ang aking profile"
+    },
+    "empty": "Wala pang na-post na balita. Maging una!",
+    "newsCount_one": "{{count}} balita",
+    "newsCount_other": "{{count}} mga balita",
+    "cityView": {
+        "pageTitle": "Balita ng {{city}}",
+        "newsCount_one": "{{count}} balita",
+        "newsCount_other": "{{count}} mga balita",
+        "contentPlaceholder": "Ano ang bago sa {{city}}?",
+        "addImage": "Magdagdag ng larawan",
+        "previewAlt": "Preview",
+        "publish": "I-publish",
+        "empty": "Wala pang balita para sa {{city}} sa ngayon. Maging una sa pag-post!",
+        "seoDescription": "Mga balita, kaganapan, at lokal na usapan sa {{city}} sa UneBio."
+    }
+}

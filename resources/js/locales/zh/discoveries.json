@@ -1,0 +1,34 @@
+{
+    "title": "发现",
+    "summary_one": "社区分享了 {{count}} 个发现。",
+    "summary_other": "社区分享了 {{count}} 个发现。",
+    "newDiscovery": "发布发现",
+    "empty": "还没有人分享发现。",
+    "categoryCount_one": "{{count}} 个发现",
+    "categoryCount_other": "{{count}} 个发现",
+    "form": {
+        "titleLabel": "标题",
+        "category": "类别",
+        "url": "网址",
+        "location": "地点",
+        "locationPlaceholder": "地址或地点名称",
+        "scheduledAt": "日期和时间",
+        "designated": "指定的人员或组织",
+        "designatedPlaceholder": "个人、团体或组织的名称",
+        "description": "描述（可选）",
+        "descriptionEdit": "描述",
+        "image": "图片（可选，自动压缩）",
+        "imageEdit": "新图片（留空以保留当前图片）",
+        "previewAlt": "预览",
+        "submit": "发布发现"
+    },
+    "card": {
+        "deleteConfirm": "删除这个发现？",
+        "edit": "编辑",
+        "delete": "删除",
+        "view": "查看"
+    },
+    "seo": {
+        "description": "发现 UneBio 社区分享的实用信息、活动和地点。"
+    }
+}

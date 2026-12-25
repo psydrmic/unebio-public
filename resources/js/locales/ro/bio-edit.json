@@ -1,0 +1,140 @@
+{
+    "pageTitle": "Modifică profilul meu",
+    "pageSubtitle": "Aceste informații apar pe pagina ta Bio publică.",
+    "avatar": {
+        "previewAlt": "Avatar",
+        "changeAlt": "Schimbă fotografia de profil",
+        "sectionLabel": "Fotografie de profil",
+        "chooseImage": "Alege o imagine",
+        "maxSize": "2 Mo maximum"
+    },
+    "bio": {
+        "label": "Bio",
+        "hint": "Sfat: nu adăuga toate detaliile biografice de mai jos în acest text — rămâi discret și sugestiv ca să te deosebești de celelalte profiluri."
+    },
+    "city": {
+        "label": "Oraș",
+        "placeholder": "Selectează orașul tău"
+    },
+    "personality": {
+        "label": "Personalitate",
+        "options": {
+            "introvert": "Introvertit",
+            "extrovert": "Extrovertit",
+            "ambivert": "Ambivertit"
+        }
+    },
+    "languages": {
+        "label": "Limbi vorbite",
+        "hint": "Poți selecta mai multe limbi."
+    },
+    "dailyRhythm": {
+        "label": "Ești mai degrabă...",
+        "hint": "Poți selecta mai multe opțiuni.",
+        "options": {
+            "morning": "Matinal",
+            "evening": "De seară",
+            "night": "Nocturn"
+        }
+    },
+    "employmentStatus": {
+        "label": "Situație profesională",
+        "hint": "Poți selecta mai multe opțiuni.",
+        "options": {
+            "unemployed": "Fără loc de muncă",
+            "job_seeker": "Șomer",
+            "disability": "Dizabilitate fizică și/sau psihologică",
+            "employed": "Angajat",
+            "retired": "Pensionar",
+            "student": "Student",
+            "entrepreneur": "Antreprenor",
+            "self_employed": "Lucrător independent"
+        }
+    },
+    "birthDate": {
+        "label": "Data nașterii",
+        "hint": "Doar vârsta ta va fi afișată public, niciodată data nașterii."
+    },
+    "height": {
+        "label": "Înălțime",
+        "feetUnit": "ft",
+        "inchUnit": "in"
+    },
+    "favorites": {
+        "meal": "Masă preferată",
+        "restaurant": "Restaurant preferat",
+        "musicGenre": "Stil muzical preferat",
+        "movie": "Film preferat",
+        "activity": "Activitate preferată",
+        "website": "Site web preferat",
+        "videoGame": "Joc video preferat",
+        "artist": "Artist sau trupă preferată",
+        "quebecPlace": "Loc preferat din Canada"
+    },
+    "pets": {
+        "sectionLabel": "Animale de companie ({{count}}/{{max}})",
+        "addButton": "Adaugă un animal",
+        "speciesPlaceholder": "Specie (ex. câine)",
+        "namePlaceholder": "Nume",
+        "removeAlt": "Șterge acest animal",
+        "empty": "Niciun animal adăugat deocamdată."
+    },
+    "isSingle": {
+        "label": "Sunt celibatar(ă)"
+    },
+    "avoidTopics": {
+        "label": "Subiecte de evitat",
+        "hint": "Alege subiectele pe care preferi să nu le abordezi. Poți selecta mai multe.",
+        "options": {
+            "climate": "Schimbări climatice",
+            "politics": "Politică",
+            "religion": "Religie",
+            "sex": "Sex",
+            "money": "Bani",
+            "family": "Familia mea",
+            "other": "Altele"
+        },
+        "otherPlaceholder": "Precizează subiectul..."
+    },
+    "relationshipGoal": {
+        "label": "Ce cauți",
+        "options": {
+            "new_relationships": "Caut relații noi, de prietenie sau amoroase",
+            "not_looking": "Nu vreau alte relații pentru moment"
+        }
+    },
+    "meetingPreference": {
+        "label": "Tip de întâlniri preferat",
+        "options": {
+            "in_person": "Față în față",
+            "virtual": "Doar virtuale",
+            "both": "Ambele"
+        }
+    },
+    "relationshipRadius": {
+        "label": "Raza geografică dorită pentru a forma un cuplu",
+        "options": {
+            "1km": "1 km",
+            "2-4km": "2 până la 4 km",
+            "5-7km": "5 până la 7 km",
+            "7-10km": "7 până la 10 km",
+            "10km+": "10 km și peste"
+        }
+    },
+    "portfolio": {
+        "sectionLabel": "Portofoliu ({{count}}/{{max}})",
+        "addButton": "Adaugă un site",
+        "titlePlaceholder": "Titlul site-ului",
+        "descriptionPlaceholder": "Descriere (opțional)",
+        "removeAlt": "Șterge acest link",
+        "empty": "Niciun site adăugat deocamdată."
+    },
+    "photoAlbums": {
+        "sectionLabel": "Albume foto ({{count}}/{{max}})",
+        "addButton": "Adaugă un album",
+        "hint": "Link către un album extern (Google Photos, Flickr etc.), cu un titlu.",
+        "titlePlaceholder": "Titlul albumului",
+        "removeAlt": "Șterge acest album",
+        "empty": "Niciun album adăugat deocamdată."
+    }
+}

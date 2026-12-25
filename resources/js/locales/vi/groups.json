@@ -1,0 +1,80 @@
+{
+    "feed": {
+        "title": "Bảng tin nhóm",
+        "subtitle": "Bài đăng của các nhóm, doanh nghiệp và tổ chức mà bạn theo dõi — tách biệt với bảng tin cá nhân của bạn.",
+        "emptyFollowText": "Bạn chưa theo dõi nhóm nào.",
+        "emptyFollowCta": "Khám phá các nhóm",
+        "emptyPosts": "Các nhóm bạn theo dõi chưa đăng gì cả."
+    },
+    "create": {
+        "pageTitle": "Tạo nhóm",
+        "heading": "Nhóm",
+        "subtitle": "Tạo một trang cho nhóm, doanh nghiệp hoặc tổ chức của bạn, hoặc theo dõi các nhóm đã có sẵn.",
+        "newGroupButton": "Tạo nhóm",
+        "form": {
+            "name": "Tên nhóm hoặc doanh nghiệp",
+            "city": "Thành phố",
+            "address": "Địa chỉ",
+            "phone": "Điện thoại",
+            "website": "Trang web",
+            "openingHours": "Giờ mở cửa",
+            "openingHoursPlaceholder": "Thứ 2-Thứ 6 9h-17h",
+            "description": "Mô tả",
+            "avatar": "Ảnh đại diện",
+            "coverPhoto": "Ảnh bìa",
+            "previewAlt": "Xem trước",
+            "submit": "Tạo nhóm"
+        },
+        "existingGroups": {
+            "title": "Các nhóm hiện có",
+            "empty": "Chưa có nhóm nào — hãy là người đầu tiên tạo một nhóm!"
+        },
+        "followersCount_one": "{{count}} người theo dõi",
+        "followersCount_other": "{{count}} người theo dõi",
+        "follow": "Theo dõi",
+        "unfollow": "Bỏ theo dõi"
+    },
+    "edit": {
+        "title": "Chỉnh sửa nhóm",
+        "headTitle": "Chỉnh sửa {{name}}",
+        "form": {
+            "name": "Tên",
+            "city": "Thành phố",
+            "address": "Địa chỉ",
+            "phone": "Điện thoại",
+            "website": "Trang web",
+            "openingHours": "Giờ mở cửa",
+            "description": "Mô tả",
+            "avatarNew": "Ảnh đại diện mới (để trống để giữ ảnh hiện tại)",
+            "coverNew": "Ảnh bìa mới (để trống để giữ ảnh hiện tại)"
+        }
+    },
+    "show": {
+        "breadcrumb": "Nhóm",
+        "edit": "Chỉnh sửa",
+        "follow": "Theo dõi",
+        "unfollow": "Bỏ theo dõi",
+        "followersCount_one": "{{count}} người theo dõi",
+        "followersCount_other": "{{count}} người theo dõi",
+        "viewsCount_one": "{{count}} lượt xem",
+        "viewsCount_other": "{{count}} lượt xem",
+        "newPostPlaceholder": "Có gì mới ở {{name}}?",
+        "submitPost": "Đăng",
+        "emptyPosts": "Chưa có bài đăng nào.",
+        "chooseImage": "Chọn hình ảnh",
+        "imagePreviewAlt": "Xem trước"
+    },
+    "post": {
+        "reactions": {
+            "like": "Thích",
+            "dislike": "Không thích",
+            "share": "Chia sẻ",
+            "notInterested": "Không quan tâm"
+        },
+        "reply": "Trả lời",
+        "replyPlaceholder": "Trả lời {{name}}...",
+        "confirmDelete": "Xóa bài đăng này?",
+        "postImageAlt": "Ảnh bài đăng",
+        "commentPlaceholder": "Viết bình luận..."
+    }
+}

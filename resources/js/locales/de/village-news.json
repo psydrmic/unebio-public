@@ -1,0 +1,24 @@
+{
+    "title": "Dorfnachrichten",
+    "description": "Dorfnachrichten: Informiere deine anderen Kontakte über deine Aktivitäten in der Stadt, das Entdecken eines Schlaglochs, ein kleines Ärgernis in deiner Stadt oder alles, was dein Dorf lebendig macht. Verbunden!",
+    "publishFor": "Für {{city}} veröffentlichen",
+    "searchPlaceholder": "Finde eine Stadt oder ein Dorf zum Verfolgen...",
+    "noCity": {
+        "text": "Füge deine Stadt auf deiner Profilseite hinzu, um Nachrichten für dein Dorf veröffentlichen zu können.",
+        "editProfile": "Mein Profil bearbeiten"
+    },
+    "empty": "Noch keine Nachricht veröffentlicht. Sei der Erste!",
+    "newsCount_one": "{{count}} Nachricht",
+    "newsCount_other": "{{count}} Nachrichten",
+    "cityView": {
+        "pageTitle": "Nachrichten aus {{city}}",
+        "newsCount_one": "{{count}} Nachricht",
+        "newsCount_other": "{{count}} Nachrichten",
+        "contentPlaceholder": "Was gibt's Neues in {{city}}?",
+        "addImage": "Bild hinzufügen",
+        "previewAlt": "Vorschau",
+        "publish": "Veröffentlichen",
+        "empty": "Derzeit keine Nachrichten für {{city}}. Sei der Erste, der veröffentlicht!",
+        "seoDescription": "Nachrichten, Veranstaltungen und lokale Diskussionen in {{city}} auf UneBio."
+    }
+}

@@ -1,0 +1,12 @@
+{
+    "pageTitle": "Seviyeler",
+    "title": "Seviyeler ne işe yarar?",
+    "intro": "Kenar çubuğunda görünen seviyen, zamanla topluluğa olan katılımını basitçe yansıtır. Açılacak ya da kaybedilecek bir şey yok: ne kadar çok paylaşım yaparsan, o kadar ilerler.",
+    "postsExplanation": "Toplam paylaşım sayına göre hesaplanır: hem akışın hem de köy haberlerin sayılır.",
+    "threshold": {
+        "zero": "0 paylaşım",
+        "min_one": "{{count}} paylaşımdan itibaren",
+        "min_other": "{{count}} paylaşımdan itibaren"
+    },
+    "backToDashboard": "Akışa dön"
+}

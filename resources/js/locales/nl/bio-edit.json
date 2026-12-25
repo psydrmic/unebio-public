@@ -1,0 +1,140 @@
+{
+    "pageTitle": "Mijn profiel bewerken",
+    "pageSubtitle": "Deze informatie verschijnt op je openbare Bio-pagina.",
+    "avatar": {
+        "previewAlt": "Avatar",
+        "changeAlt": "Profielfoto wijzigen",
+        "sectionLabel": "Profielfoto",
+        "chooseImage": "Kies een afbeelding",
+        "maxSize": "Maximaal 2 MB"
+    },
+    "bio": {
+        "label": "Bio",
+        "hint": "Tip: zet niet alle biografische gegevens hieronder ook in deze tekst — blijf discreet en veelzeggend om je te onderscheiden van andere bio's."
+    },
+    "city": {
+        "label": "Stad",
+        "placeholder": "Selecteer je stad"
+    },
+    "personality": {
+        "label": "Persoonlijkheid",
+        "options": {
+            "introvert": "Introvert",
+            "extrovert": "Extravert",
+            "ambivert": "Ambivert"
+        }
+    },
+    "languages": {
+        "label": "Gesproken talen",
+        "hint": "Je kan meerdere talen selecteren."
+    },
+    "dailyRhythm": {
+        "label": "Je bent eerder...",
+        "hint": "Je kan meer dan één optie selecteren.",
+        "options": {
+            "morning": "Een ochtendmens",
+            "evening": "Een avondmens",
+            "night": "Een nachtmens"
+        }
+    },
+    "employmentStatus": {
+        "label": "Werksituatie",
+        "hint": "Je kan meerdere opties selecteren.",
+        "options": {
+            "unemployed": "Werkloos",
+            "job_seeker": "Werkzoekend",
+            "disability": "Fysieke en/of psychische beperking",
+            "employed": "In loondienst",
+            "retired": "Gepensioneerd",
+            "student": "Student",
+            "entrepreneur": "Ondernemer",
+            "self_employed": "Zelfstandige"
+        }
+    },
+    "birthDate": {
+        "label": "Geboortedatum",
+        "hint": "Alleen je leeftijd wordt openbaar getoond, nooit je geboortedatum."
+    },
+    "height": {
+        "label": "Lengte",
+        "feetUnit": "ft",
+        "inchUnit": "in"
+    },
+    "favorites": {
+        "meal": "Favoriete maaltijd",
+        "restaurant": "Favoriete restaurant",
+        "musicGenre": "Favoriete muziekstijl",
+        "movie": "Favoriete film",
+        "activity": "Favoriete activiteit",
+        "website": "Favoriete website",
+        "videoGame": "Favoriete videogame",
+        "artist": "Favoriete artiest of band",
+        "quebecPlace": "Favoriete plek in Canada"
+    },
+    "pets": {
+        "sectionLabel": "Huisdieren ({{count}}/{{max}})",
+        "addButton": "Huisdier toevoegen",
+        "speciesPlaceholder": "Soort (bv. hond)",
+        "namePlaceholder": "Naam",
+        "removeAlt": "Dit huisdier verwijderen",
+        "empty": "Nog geen huisdier toegevoegd."
+    },
+    "isSingle": {
+        "label": "Ik ben single"
+    },
+    "avoidTopics": {
+        "label": "Onderwerpen om te vermijden",
+        "hint": "Kies de onderwerpen die je liever niet bespreekt. Je kan er meerdere selecteren.",
+        "options": {
+            "climate": "Klimaatverandering",
+            "politics": "Politiek",
+            "religion": "Religie",
+            "sex": "Seks",
+            "money": "Geld",
+            "family": "Mijn familie",
+            "other": "Andere"
+        },
+        "otherPlaceholder": "Geef het onderwerp aan..."
+    },
+    "relationshipGoal": {
+        "label": "Wat je zoekt",
+        "options": {
+            "new_relationships": "Ik zoek nieuwe vriendschappelijke of romantische relaties",
+            "not_looking": "Ik wil op dit moment geen andere relaties"
+        }
+    },
+    "meetingPreference": {
+        "label": "Gewenst type ontmoetingen",
+        "options": {
+            "in_person": "Persoonlijk",
+            "virtual": "Alleen virtueel",
+            "both": "Beide"
+        }
+    },
+    "relationshipRadius": {
+        "label": "Gewenste geografische straal om een relatie aan te gaan",
+        "options": {
+            "1km": "1 km",
+            "2-4km": "2 tot 4 km",
+            "5-7km": "5 tot 7 km",
+            "7-10km": "7 tot 10 km",
+            "10km+": "10 km en meer"
+        }
+    },
+    "portfolio": {
+        "sectionLabel": "Portfolio ({{count}}/{{max}})",
+        "addButton": "Site toevoegen",
+        "titlePlaceholder": "Titel van de site",
+        "descriptionPlaceholder": "Beschrijving (optioneel)",
+        "removeAlt": "Deze link verwijderen",
+        "empty": "Nog geen site toegevoegd."
+    },
+    "photoAlbums": {
+        "sectionLabel": "Fotoalbums ({{count}}/{{max}})",
+        "addButton": "Album toevoegen",
+        "hint": "Link naar een extern album (Google Photos, Flickr, enz.), met een titel.",
+        "titlePlaceholder": "Titel van het album",
+        "removeAlt": "Dit album verwijderen",
+        "empty": "Nog geen album toegevoegd."
+    }
+}

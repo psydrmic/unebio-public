@@ -1,0 +1,21 @@
+{
+    "title": "Mga video",
+    "videoCount_one": "{{count}} video",
+    "videoCount_other": "{{count}} mga video",
+    "autoDeleteInfo": "awtomatikong tinatanggal 2 buwan matapos ito i-post.",
+    "remainingCount_one": "Mayroon kang natitirang {{remaining}}/{{count}} video ngayong buwan.",
+    "remainingCount_other": "Mayroon kang natitirang {{remaining}}/{{count}} mga video ngayong buwan.",
+    "addVideo": "Magdagdag ng video",
+    "videoLabel": "Video (30 segundo pinakamataas)",
+    "titleLabel": "Pamagat",
+    "descriptionOptionalLabel": "Deskripsyon (opsyonal)",
+    "descriptionLabel": "Deskripsyon",
+    "replaceVideoLabel": "Palitan ang video (opsyonal, iwanan blangko para panatilihin ang kasalukuyan)",
+    "publish": "I-publish ang video",
+    "empty": "Wala pang video sa ngayon.",
+    "confirmDelete": "Tanggalin ang video na ito?",
+    "createdExpires": "{{created}} · mag-e-expire sa {{expires}}",
+    "seo": {
+        "description": "Mga video na ibinabahagi ng komunidad ng UneBio."
+    }
+}

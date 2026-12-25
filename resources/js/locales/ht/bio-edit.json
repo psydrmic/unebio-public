@@ -1,0 +1,140 @@
+{
+    "pageTitle": "Modifye pwofil mwen",
+    "pageSubtitle": "Enfòmasyon sa yo parèt sou paj pwofil piblik ou a.",
+    "avatar": {
+        "previewAlt": "Avata",
+        "changeAlt": "Chanje foto pwofil la",
+        "sectionLabel": "Foto pwofil",
+        "chooseImage": "Chwazi yon imaj",
+        "maxSize": "Maksimòm 2 Mo"
+    },
+    "bio": {
+        "label": "Byografi",
+        "hint": "Konsèy: pa mete tout eleman byografik anba yo nan tèks sa a — rete diskrè epi entrigan pou distenge tèt ou de lòt pwofil yo."
+    },
+    "city": {
+        "label": "Vil",
+        "placeholder": "Chwazi vil ou"
+    },
+    "personality": {
+        "label": "Pèsonalite",
+        "options": {
+            "introvert": "Entwovèti",
+            "extrovert": "Ekstwovèti",
+            "ambivert": "Anbivèti"
+        }
+    },
+    "languages": {
+        "label": "Lang ou pale",
+        "hint": "Ou ka chwazi plizyè lang."
+    },
+    "dailyRhythm": {
+        "label": "Ou pito...",
+        "hint": "Ou ka chwazi plis pase yon opsyon.",
+        "options": {
+            "morning": "Moun maten",
+            "evening": "Moun aswè",
+            "night": "Moun lannwit"
+        }
+    },
+    "employmentStatus": {
+        "label": "Sitiyasyon pwofesyonèl",
+        "hint": "Ou ka chwazi plizyè opsyon.",
+        "options": {
+            "unemployed": "San travay",
+            "job_seeker": "N ap chèche travay",
+            "disability": "Andikap fizik e/oswa sikolojik",
+            "employed": "Anplwaye",
+            "retired": "Retrete",
+            "student": "Etidyan",
+            "entrepreneur": "Antreprenè",
+            "self_employed": "Travayè endepandan"
+        }
+    },
+    "birthDate": {
+        "label": "Dat nesans",
+        "hint": "Se sèlman laj ou k ap afiche piblikman, jamè dat nesans ou."
+    },
+    "height": {
+        "label": "Wotè",
+        "feetUnit": "pye",
+        "inchUnit": "pous"
+    },
+    "favorites": {
+        "meal": "Manje pi renmen",
+        "restaurant": "Restoran pi renmen",
+        "musicGenre": "Style mizik pi renmen",
+        "movie": "Fim pi renmen",
+        "activity": "Aktivite pi renmen",
+        "website": "Sit wèb pi renmen",
+        "videoGame": "Jwèt videyo pi renmen",
+        "artist": "Atis oswa gwoup pi renmen",
+        "quebecPlace": "Kote pi renmen nan Kanada"
+    },
+    "pets": {
+        "sectionLabel": "Bèt kay ({{count}}/{{max}})",
+        "addButton": "Ajoute yon bèt",
+        "speciesPlaceholder": "Espès (egz. chen)",
+        "namePlaceholder": "Non",
+        "removeAlt": "Retire bèt sa a",
+        "empty": "Poko gen bèt ajoute."
+    },
+    "isSingle": {
+        "label": "Mwen selibatè"
+    },
+    "avoidTopics": {
+        "label": "Sijè pou evite",
+        "hint": "Chwazi sijè ou pito pa pale de yo. Ou ka chwazi plizyè.",
+        "options": {
+            "climate": "Chanjman klimatik",
+            "politics": "Politik",
+            "religion": "Relijyon",
+            "sex": "Sèks",
+            "money": "Lajan",
+            "family": "Fanmi m",
+            "other": "Lòt"
+        },
+        "otherPlaceholder": "Presize sijè a..."
+    },
+    "relationshipGoal": {
+        "label": "Sa w ap chèche",
+        "options": {
+            "new_relationships": "M ap chèche nouvo relasyon amikal oswa amou",
+            "not_looking": "Mwen pa vle lòt relasyon kounye a"
+        }
+    },
+    "meetingPreference": {
+        "label": "Kalite rankont ou pi pito",
+        "options": {
+            "in_person": "An pèsòn",
+            "virtual": "Sèlman vityèl",
+            "both": "De a"
+        }
+    },
+    "relationshipRadius": {
+        "label": "Rayon jewografik ou vle pou yon relasyon",
+        "options": {
+            "1km": "1 km",
+            "2-4km": "2 a 4 km",
+            "5-7km": "5 a 7 km",
+            "7-10km": "7 a 10 km",
+            "10km+": "10 km oswa plis"
+        }
+    },
+    "portfolio": {
+        "sectionLabel": "Pòtfolyo ({{count}}/{{max}})",
+        "addButton": "Ajoute yon sit",
+        "titlePlaceholder": "Tit sit la",
+        "descriptionPlaceholder": "Deskripsyon (opsyonèl)",
+        "removeAlt": "Retire lyen sa a",
+        "empty": "Poko gen sit ajoute."
+    },
+    "photoAlbums": {
+        "sectionLabel": "Albòm foto ({{count}}/{{max}})",
+        "addButton": "Ajoute yon albòm",
+        "hint": "Lyen pou yon albòm ekstèn (Google Photos, Flickr, elatriye), ak yon tit.",
+        "titlePlaceholder": "Tit albòm nan",
+        "removeAlt": "Retire albòm sa a",
+        "empty": "Poko gen albòm ajoute."
+    }
+}

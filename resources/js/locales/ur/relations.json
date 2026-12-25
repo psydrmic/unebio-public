@@ -1,0 +1,10 @@
+{
+    "title": "رشتے تلاش کریں",
+    "subtitle": "اپنے قریب ممبران تلاش کرنے کے لیے ایک شہر تلاش کریں۔",
+    "searchPlaceholder": "شہر تلاش کریں...",
+    "memberCount_one": "{{count}} ممبر",
+    "memberCount_other": "{{count}} ممبران",
+    "noOneInCity": "ابھی تک کسی نے {{city}} کو اپنا شہر نہیں بتایا۔",
+    "loadMore": "مزید دیکھیں",
+    "write": "لکھیں"
+}

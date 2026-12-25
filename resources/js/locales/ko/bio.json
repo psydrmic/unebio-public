@@ -1,0 +1,124 @@
+{
+    "title": "프로필",
+    "identity": {
+        "editCover": "커버 사진 변경",
+        "editProfile": "내 Bio 수정",
+        "writeMessage": "메시지 쓰기",
+        "single": "싱글",
+        "inRelationship": "연애 중",
+        "age_one": "{{count}}세",
+        "age_other": "{{count}}세"
+    },
+    "stats": {
+        "relations_one": "진행 중인 관계 {{count}}개",
+        "relations_other": "진행 중인 관계 {{count}}개",
+        "discoveries_one": "추가한 발견 {{count}}개",
+        "discoveries_other": "추가한 발견 {{count}}개",
+        "classifiedAds_one": "벼룩시장 게시물 {{count}}개",
+        "classifiedAds_other": "벼룩시장 게시물 {{count}}개",
+        "posts_one": "게시물 {{count}}개",
+        "posts_other": "게시물 {{count}}개",
+        "groups_one": "공개된 그룹 페이지 {{count}}개",
+        "groups_other": "공개된 그룹 페이지 {{count}}개",
+        "villageNews_one": "게시된 마을 소식 {{count}}개",
+        "villageNews_other": "게시된 마을 소식 {{count}}개",
+        "videos_one": "동영상 {{count}}개",
+        "videos_other": "동영상 {{count}}개",
+        "healthPoints": "체력 포인트 (비활동 시 감소)",
+        "manaPoints": "마나 포인트 (새 대화를 많이 시작하면 감소)"
+    },
+    "facts": {
+        "personality": "성격",
+        "favoriteMeal": "좋아하는 음식",
+        "favoriteRestaurant": "좋아하는 식당",
+        "favoriteMusicGenre": "좋아하는 음악 장르",
+        "favoriteMovie": "좋아하는 영화",
+        "favoriteActivity": "좋아하는 활동",
+        "favoriteWebsite": "좋아하는 웹사이트",
+        "favoriteVideoGame": "좋아하는 비디오 게임",
+        "favoriteArtist": "좋아하는 아티스트 또는 그룹",
+        "favoriteQuebecPlace": "캐나다에서 좋아하는 장소",
+        "relationshipGoal": "찾고 있는 것",
+        "meetingPreference": "만남 유형",
+        "relationshipRadius": "원하는 반경"
+    },
+    "personalityLabels": {
+        "introvert": "내향적",
+        "extrovert": "외향적",
+        "ambivert": "양향적"
+    },
+    "relationshipGoalLabels": {
+        "new_relationships": "새로운 우정 또는 연애 관계를 찾고 있음",
+        "not_looking": "지금은 새로운 관계를 원하지 않음"
+    },
+    "meetingPreferenceLabels": {
+        "in_person": "직접 만남",
+        "virtual": "온라인 만남만",
+        "both": "직접 만남과 온라인 만남 모두"
+    },
+    "avoidTopicLabels": {
+        "climate": "기후 변화",
+        "politics": "정치",
+        "religion": "종교",
+        "sex": "성(性)",
+        "money": "돈",
+        "family": "내 가족",
+        "other": "기타"
+    },
+    "employmentStatusLabels": {
+        "unemployed": "무직",
+        "job_seeker": "구직 중",
+        "disability": "신체적 및/또는 정신적 장애",
+        "employed": "재직 중",
+        "retired": "은퇴",
+        "student": "학생",
+        "entrepreneur": "사업가",
+        "self_employed": "자영업"
+    },
+    "dailyRhythmLabels": {
+        "morning": "아침형",
+        "evening": "저녁형",
+        "night": "야행성"
+    },
+    "relationshipRadiusLabels": {
+        "1km": "1km",
+        "2-4km": "2~4km",
+        "5-7km": "5~7km",
+        "7-10km": "7~10km",
+        "10km+": "10km 이상"
+    },
+    "sections": {
+        "avoidTopics": "피하고 싶은 주제",
+        "employmentStatus": "직업 상태",
+        "dailyRhythm": "생활 패턴",
+        "languages": "구사 언어",
+        "pets": "반려동물",
+        "photoAlbums": "사진 앨범",
+        "portfolio": "포트폴리오",
+        "photos": "사진",
+        "whatsNew": "새로운 소식",
+        "publications": "게시물"
+    },
+    "memberSince": "{{year}}년부터 회원",
+    "photos": {
+        "enlargeAlt": "사진 확대",
+        "removeAlt": "이 사진 삭제",
+        "add": "추가",
+        "countLabel": "사진 {{current}}/{{max}}장 · 사진당 최대 12MB"
+    },
+    "lightbox": {
+        "previous": "이전 사진",
+        "next": "다음 사진",
+        "counter": "{{current}} / {{total}}"
+    },
+    "postForm": {
+        "placeholder": "관계를 맺은 사람들과 소식을 나눠보세요...",
+        "imagePreviewAlt": "미리보기",
+        "chooseImage": "이미지 선택",
+        "publish": "게시"
+    },
+    "seo": {
+        "description": "UneBio에서 {{name}}님의 프로필을 확인해보세요. 100% 캐나다 소셜 네트워크.",
+        "descriptionWithCity": "UneBio에서 {{name}}님({{city}})의 프로필을 확인해보세요. 100% 캐나다 소셜 네트워크."
+    }
+}

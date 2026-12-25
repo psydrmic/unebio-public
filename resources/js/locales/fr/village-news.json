@@ -1,0 +1,24 @@
+{
+    "title": "Nouvelles du village",
+    "description": "Nouvelles du village, mettez au courant les autres relations de vos activités dans la ville, de la découverte d'un nid-de-poule, d'un désagrément dans votre ville ou quelques choses qui animera votre ville. Branché !",
+    "publishFor": "Publier pour {{city}}",
+    "searchPlaceholder": "Trouver une ville ou un village à regarder...",
+    "noCity": {
+        "text": "Ajoute ta ville sur ta page Bio pour pouvoir publier des nouvelles pour ton village.",
+        "editProfile": "Modifier mon profil"
+    },
+    "empty": "Aucune nouvelle n'a encore été publiée. Sois le premier !",
+    "newsCount_one": "{{count}} nouvelle",
+    "newsCount_other": "{{count}} nouvelles",
+    "cityView": {
+        "pageTitle": "Nouvelles de {{city}}",
+        "newsCount_one": "{{count}} nouvelle",
+        "newsCount_other": "{{count}} nouvelles",
+        "contentPlaceholder": "Quoi de neuf à {{city}} ?",
+        "addImage": "Ajouter une image",
+        "previewAlt": "Aperçu",
+        "publish": "Publier",
+        "empty": "Aucune nouvelle pour {{city}} pour l'instant. Sois le premier à publier !",
+        "seoDescription": "Nouvelles, événements et discussions locales à {{city}} sur UneBio."
+    }
+}

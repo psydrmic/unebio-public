@@ -1,0 +1,108 @@
+{
+    "footer": {
+        "privacy": "Quyền riêng tư",
+        "terms": "Điều khoản",
+        "cookies": "Cookie",
+        "dataLicenses": "Giấy phép dữ liệu",
+        "usageRules": "Quy tắc sử dụng"
+    },
+    "actions": {
+        "save": "Lưu",
+        "cancel": "Hủy",
+        "delete": "Xóa",
+        "edit": "Chỉnh sửa",
+        "close": "Đóng",
+        "send": "Gửi",
+        "back": "Quay lại",
+        "loading": "Đang tải...",
+        "readMore": "Tôi muốn đọc thêm...",
+        "remove": "Gỡ bỏ"
+    },
+    "language": {
+        "label": "Ngôn ngữ"
+    },
+    "report": {
+        "button": "Báo cáo",
+        "chooseReason": "Chọn lý do...",
+        "reasons": {
+            "inappropriateBehavior": "Hành vi không phù hợp",
+            "fakeProfile": "Hồ sơ giả",
+            "harassment": "Quấy rối",
+            "offensiveContent": "Nội dung xúc phạm",
+            "spamOrScam": "Spam hoặc lừa đảo",
+            "other": "Khác"
+        },
+        "detailsPlaceholder": "Chi tiết (không bắt buộc)",
+        "submit": "Gửi báo cáo"
+    },
+    "emojiPicker": {
+        "addEmoji": "Thêm biểu tượng cảm xúc"
+    },
+    "youtubeEmbed": {
+        "title": "Video YouTube"
+    },
+    "notifications": {
+        "title": "Thông báo",
+        "markAllRead": "Đánh dấu tất cả đã đọc",
+        "loading": "Đang tải...",
+        "empty": "Không có thông báo nào.",
+        "types": {
+            "message": "đã nhắn tin cho bạn",
+            "comment": "đã bình luận bài đăng của bạn",
+            "reply": "đã trả lời bình luận của bạn",
+            "groupComment": "đã bình luận nhóm của bạn",
+            "groupReply": "đã trả lời bình luận của bạn"
+        },
+        "viewAll": "Xem tất cả thông báo"
+    },
+    "languageNames": {
+        "Français": "Tiếng Pháp",
+        "Anglais": "Tiếng Anh",
+        "Espagnol": "Tiếng Tây Ban Nha",
+        "Mandarin": "Tiếng Quan Thoại",
+        "Arabe": "Tiếng Ả Rập",
+        "Portugais": "Tiếng Bồ Đào Nha",
+        "Italien": "Tiếng Ý",
+        "Allemand": "Tiếng Đức",
+        "Russe": "Tiếng Nga",
+        "Vietnamien": "Tiếng Việt",
+        "Créole haïtien": "Tiếng Creole Haiti",
+        "Tagalog": "Tiếng Tagalog",
+        "Pendjabi": "Tiếng Punjab",
+        "Ourdou": "Tiếng Urdu",
+        "Hindi": "Tiếng Hindi",
+        "Bengali": "Tiếng Bengal",
+        "Japonais": "Tiếng Nhật",
+        "Coréen": "Tiếng Hàn",
+        "Polonais": "Tiếng Ba Lan",
+        "Roumain": "Tiếng Romania",
+        "Grec": "Tiếng Hy Lạp",
+        "Turc": "Tiếng Thổ Nhĩ Kỳ",
+        "Persan (Farsi)": "Tiếng Ba Tư (Farsi)",
+        "Néerlandais": "Tiếng Hà Lan",
+        "Ukrainien": "Tiếng Ukraina"
+    },
+    "infiniteScroll": {
+        "loadingMore": "Đang tải thêm bài đăng...",
+        "endOfFeed": "Bạn đã xem hết rồi, không còn bài đăng nào khác để hiển thị.",
+        "loadMoreFailed": "Không thể tải thêm. Thử lại"
+    },
+    "badges": {
+        "titles": {
+            "discreet": "Tâm hồn kín đáo",
+            "newcomer": "Gương mặt mới",
+            "active": "Hàng xóm năng nổ",
+            "devoted": "Hàng xóm tận tâm",
+            "pillar": "Trụ cột của làng",
+            "legend": "Huyền thoại của làng"
+        },
+        "description": {
+            "discreet": "Vẫn còn ít hiện diện trong làng",
+            "newcomer": "Bắt đầu làm quen với làng",
+            "active": "Hiện diện đều đặn và được yêu mến",
+            "devoted": "Thường xuyên đóng góp tích cực cho đời sống làng xã",
+            "pillar": "Thành viên rất năng nổ và được yêu mến trong làng",
+            "legend": "Một trong những thành viên hiện diện và hào phóng nhất của làng"
+        }
+    }
+}

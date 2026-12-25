@@ -1,0 +1,17 @@
+{
+    "title": "Membros solteiros",
+    "subtitle": "Sua cidade primeiro, e até {{count}} outras cidades de sua escolha.",
+    "maxCitiesReached": "Número máximo de cidades atingido",
+    "addCityPlaceholder": "Adicionar outra cidade...",
+    "memberCount_one": "{{count}} membro",
+    "memberCount_other": "{{count}} membros",
+    "removeCity": "Remover {{city}}",
+    "noCity": {
+        "text": "Adicione sua cidade na sua página de perfil para ver os solteiros perto de você primeiro.",
+        "editProfile": "Editar meu perfil"
+    },
+    "yourCity": "Sua cidade",
+    "emptyCity": "Nenhum membro solteiro em {{city}} no momento.",
+    "loadMore": "Ver mais",
+    "write": "Escrever"
+}

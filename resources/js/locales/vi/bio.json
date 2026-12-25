@@ -1,0 +1,124 @@
+{
+    "title": "Hồ sơ",
+    "identity": {
+        "editCover": "Đổi ảnh bìa",
+        "editProfile": "Chỉnh sửa giới thiệu",
+        "writeMessage": "Nhắn tin",
+        "single": "Độc thân",
+        "inRelationship": "Đang hẹn hò",
+        "age_one": "{{count}} tuổi",
+        "age_other": "{{count}} tuổi"
+    },
+    "stats": {
+        "relations_one": "{{count}} mối quan hệ đang diễn ra",
+        "relations_other": "{{count}} mối quan hệ đang diễn ra",
+        "discoveries_one": "{{count}} khám phá đã thêm",
+        "discoveries_other": "{{count}} khám phá đã thêm",
+        "classifiedAds_one": "{{count}} tin rao vặt",
+        "classifiedAds_other": "{{count}} tin rao vặt",
+        "posts_one": "{{count}} bài đăng",
+        "posts_other": "{{count}} bài đăng",
+        "groups_one": "{{count}} trang nhóm đã tạo",
+        "groups_other": "{{count}} trang nhóm đã tạo",
+        "villageNews_one": "{{count}} tin tức làng xã đã đăng",
+        "villageNews_other": "{{count}} tin tức làng xã đã đăng",
+        "videos_one": "{{count}} video",
+        "videos_other": "{{count}} video",
+        "healthPoints": "Điểm sinh lực (giảm khi không hoạt động)",
+        "manaPoints": "Điểm phép lực (giảm khi mở nhiều cuộc trò chuyện mới)"
+    },
+    "facts": {
+        "personality": "Tính cách",
+        "favoriteMeal": "Món ăn yêu thích",
+        "favoriteRestaurant": "Nhà hàng yêu thích",
+        "favoriteMusicGenre": "Thể loại nhạc yêu thích",
+        "favoriteMovie": "Phim yêu thích",
+        "favoriteActivity": "Hoạt động yêu thích",
+        "favoriteWebsite": "Trang web yêu thích",
+        "favoriteVideoGame": "Trò chơi điện tử yêu thích",
+        "favoriteArtist": "Nghệ sĩ hoặc ban nhạc yêu thích",
+        "favoriteQuebecPlace": "Địa điểm yêu thích ở Canada",
+        "relationshipGoal": "Điều tôi đang tìm kiếm",
+        "meetingPreference": "Kiểu gặp gỡ",
+        "relationshipRadius": "Bán kính mong muốn"
+    },
+    "personalityLabels": {
+        "introvert": "Hướng nội",
+        "extrovert": "Hướng ngoại",
+        "ambivert": "Trung tính"
+    },
+    "relationshipGoalLabels": {
+        "new_relationships": "Đang tìm kiếm những mối quan hệ bạn bè hoặc tình cảm mới",
+        "not_looking": "Không muốn có thêm mối quan hệ nào vào lúc này"
+    },
+    "meetingPreferenceLabels": {
+        "in_person": "Gặp trực tiếp",
+        "virtual": "Chỉ trực tuyến",
+        "both": "Trực tiếp và trực tuyến"
+    },
+    "avoidTopicLabels": {
+        "climate": "Biến đổi khí hậu",
+        "politics": "Chính trị",
+        "religion": "Tôn giáo",
+        "sex": "Tình dục",
+        "money": "Tiền bạc",
+        "family": "Gia đình tôi",
+        "other": "Khác"
+    },
+    "employmentStatusLabels": {
+        "unemployed": "Thất nghiệp",
+        "job_seeker": "Đang tìm việc",
+        "disability": "Khuyết tật về thể chất và/hoặc tâm lý",
+        "employed": "Đang đi làm",
+        "retired": "Đã nghỉ hưu",
+        "student": "Đang đi học",
+        "entrepreneur": "Doanh nhân",
+        "self_employed": "Tự kinh doanh"
+    },
+    "dailyRhythmLabels": {
+        "morning": "Người của buổi sáng",
+        "evening": "Người của buổi tối",
+        "night": "Cú đêm"
+    },
+    "relationshipRadiusLabels": {
+        "1km": "1 km",
+        "2-4km": "2 đến 4 km",
+        "5-7km": "5 đến 7 km",
+        "7-10km": "7 đến 10 km",
+        "10km+": "10 km trở lên"
+    },
+    "sections": {
+        "avoidTopics": "Chủ đề cần tránh",
+        "employmentStatus": "Tình trạng nghề nghiệp",
+        "dailyRhythm": "Bạn thiên về...",
+        "languages": "Ngôn ngữ sử dụng",
+        "pets": "Thú cưng",
+        "photoAlbums": "Album ảnh",
+        "portfolio": "Danh mục",
+        "photos": "Ảnh",
+        "whatsNew": "Có gì mới?",
+        "publications": "Bài đăng"
+    },
+    "memberSince": "Thành viên từ năm {{year}}",
+    "photos": {
+        "enlargeAlt": "Phóng to ảnh",
+        "removeAlt": "Xóa ảnh này",
+        "add": "Thêm",
+        "countLabel": "{{current}}/{{max}} ảnh · tối đa 12 MB mỗi ảnh"
+    },
+    "lightbox": {
+        "previous": "Ảnh trước",
+        "next": "Ảnh tiếp theo",
+        "counter": "{{current}} / {{total}}"
+    },
+    "postForm": {
+        "placeholder": "Chia sẻ điều gì đó với bạn bè của bạn...",
+        "imagePreviewAlt": "Xem trước",
+        "chooseImage": "Chọn hình ảnh",
+        "publish": "Đăng"
+    },
+    "seo": {
+        "description": "Khám phá hồ sơ của {{name}} trên UneBio, mạng xã hội 100% Canada.",
+        "descriptionWithCity": "Khám phá hồ sơ của {{name}} ({{city}}) trên UneBio, mạng xã hội 100% Canada."
+    }
+}

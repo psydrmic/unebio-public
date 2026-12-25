@@ -1,0 +1,17 @@
+{
+    "title": "Miembros solteros",
+    "subtitle": "Tu ciudad primero, y hasta {{count}} otras ciudades de tu elección.",
+    "maxCitiesReached": "Máximo de ciudades alcanzado",
+    "addCityPlaceholder": "Agregar otra ciudad...",
+    "memberCount_one": "{{count}} miembro",
+    "memberCount_other": "{{count}} miembros",
+    "removeCity": "Quitar {{city}}",
+    "noCity": {
+        "text": "Agrega tu ciudad en tu página Bio para ver a los solteros cerca de ti primero.",
+        "editProfile": "Editar mi perfil"
+    },
+    "yourCity": "Tu ciudad",
+    "emptyCity": "Ningún miembro soltero en {{city}} por el momento.",
+    "loadMore": "Ver más",
+    "write": "Escribir"
+}

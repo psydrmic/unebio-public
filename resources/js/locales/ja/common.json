@@ -1,0 +1,108 @@
+{
+    "footer": {
+        "privacy": "プライバシー",
+        "terms": "利用規約",
+        "cookies": "クッキー",
+        "dataLicenses": "データライセンス",
+        "usageRules": "利用ルール"
+    },
+    "actions": {
+        "save": "保存",
+        "cancel": "キャンセル",
+        "delete": "削除",
+        "edit": "編集",
+        "close": "閉じる",
+        "send": "送信",
+        "back": "戻る",
+        "loading": "読み込み中...",
+        "readMore": "続きを読む...",
+        "remove": "削除"
+    },
+    "language": {
+        "label": "言語"
+    },
+    "report": {
+        "button": "通報する",
+        "chooseReason": "理由を選んでください...",
+        "reasons": {
+            "inappropriateBehavior": "不適切な行動",
+            "fakeProfile": "偽のプロフィール",
+            "harassment": "嫌がらせ",
+            "offensiveContent": "不快なコンテンツ",
+            "spamOrScam": "スパムまたは詐欺",
+            "other": "その他"
+        },
+        "detailsPlaceholder": "詳細（任意）",
+        "submit": "通報を送信"
+    },
+    "emojiPicker": {
+        "addEmoji": "絵文字を追加"
+    },
+    "youtubeEmbed": {
+        "title": "YouTube動画"
+    },
+    "notifications": {
+        "title": "通知",
+        "markAllRead": "すべて既読にする",
+        "loading": "読み込み中...",
+        "empty": "通知はありません。",
+        "types": {
+            "message": "があなたにメッセージを送りました",
+            "comment": "があなたの投稿にコメントしました",
+            "reply": "があなたのコメントに返信しました",
+            "groupComment": "があなたのグループにコメントしました",
+            "groupReply": "があなたのコメントに返信しました"
+        },
+        "viewAll": "すべての通知を見る"
+    },
+    "languageNames": {
+        "Français": "フランス語",
+        "Anglais": "英語",
+        "Espagnol": "スペイン語",
+        "Mandarin": "中国語（標準語）",
+        "Arabe": "アラビア語",
+        "Portugais": "ポルトガル語",
+        "Italien": "イタリア語",
+        "Allemand": "ドイツ語",
+        "Russe": "ロシア語",
+        "Vietnamien": "ベトナム語",
+        "Créole haïtien": "ハイチクレオール語",
+        "Tagalog": "タガログ語",
+        "Pendjabi": "パンジャブ語",
+        "Ourdou": "ウルドゥー語",
+        "Hindi": "ヒンディー語",
+        "Bengali": "ベンガル語",
+        "Japonais": "日本語",
+        "Coréen": "韓国語",
+        "Polonais": "ポーランド語",
+        "Roumain": "ルーマニア語",
+        "Grec": "ギリシャ語",
+        "Turc": "トルコ語",
+        "Persan (Farsi)": "ペルシア語（ファルシー）",
+        "Néerlandais": "オランダ語",
+        "Ukrainien": "ウクライナ語"
+    },
+    "infiniteScroll": {
+        "loadingMore": "次の投稿を読み込み中...",
+        "endOfFeed": "すべて見終わりました。表示する投稿はもうありません。",
+        "loadMoreFailed": "続きを読み込めませんでした。再試行"
+    },
+    "badges": {
+        "titles": {
+            "discreet": "控えめな人",
+            "newcomer": "新しい顔",
+            "active": "活発なご近所さん",
+            "devoted": "熱心なご近所さん",
+            "pillar": "村の柱",
+            "legend": "村の伝説"
+        },
+        "description": {
+            "discreet": "まだ村にあまり姿を見せていない",
+            "newcomer": "村での居場所を築き始めている",
+            "active": "定期的で好感度の高い活動をしている",
+            "devoted": "村の暮らしに頻繁かつ前向きに貢献している",
+            "pillar": "村でとても活発で人気のあるメンバー",
+            "legend": "村で最も活発で寛大なメンバーの一人"
+        }
+    }
+}

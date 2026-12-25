@@ -1,0 +1,126 @@
+{
+    "footer": {
+        "privacy": "Confidentialité",
+        "terms": "Conditions",
+        "cookies": "Cookies",
+        "dataLicenses": "Licences des données",
+        "usageRules": "Règles d'utilisation"
+    },
+    "actions": {
+        "save": "Enregistrer",
+        "cancel": "Annuler",
+        "delete": "Supprimer",
+        "remove": "Retirer",
+        "edit": "Modifier",
+        "close": "Fermer",
+        "send": "Envoyer",
+        "back": "Retour",
+        "loading": "Chargement...",
+        "readMore": "Je veux lire plus loin..."
+    },
+    "language": {
+        "label": "Langue"
+    },
+    "report": {
+        "button": "Signaler",
+        "chooseReason": "Choisis une raison...",
+        "reasons": {
+            "inappropriateBehavior": "Comportement inapproprié",
+            "fakeProfile": "Faux profil",
+            "harassment": "Harcèlement",
+            "offensiveContent": "Contenu offensant",
+            "spamOrScam": "Spam ou arnaque",
+            "other": "Autre"
+        },
+        "detailsPlaceholder": "Détails (optionnel)",
+        "submit": "Envoyer le signalement"
+    },
+    "emojiPicker": {
+        "addEmoji": "Ajouter un émoticône"
+    },
+    "youtubeEmbed": {
+        "title": "Vidéo YouTube"
+    },
+    "notifications": {
+        "title": "Notifications",
+        "markAllRead": "Tout marquer lu",
+        "loading": "Chargement...",
+        "empty": "Aucune notification.",
+        "types": {
+            "message": "vous a écrit",
+            "comment": "a commenté votre publication",
+            "reply": "a répondu à votre commentaire",
+            "groupComment": "a commenté votre groupe",
+            "groupReply": "a répondu à votre commentaire"
+        },
+        "viewAll": "Voir toutes les notifications"
+    },
+    "languageNames": {
+        "Français": "Français",
+        "Anglais": "Anglais",
+        "Espagnol": "Espagnol",
+        "Mandarin": "Mandarin",
+        "Arabe": "Arabe",
+        "Portugais": "Portugais",
+        "Italien": "Italien",
+        "Allemand": "Allemand",
+        "Russe": "Russe",
+        "Vietnamien": "Vietnamien",
+        "Créole haïtien": "Créole haïtien",
+        "Tagalog": "Tagalog",
+        "Pendjabi": "Pendjabi",
+        "Ourdou": "Ourdou",
+        "Hindi": "Hindi",
+        "Bengali": "Bengali",
+        "Japonais": "Japonais",
+        "Coréen": "Coréen",
+        "Polonais": "Polonais",
+        "Roumain": "Roumain",
+        "Grec": "Grec",
+        "Turc": "Turc",
+        "Persan (Farsi)": "Persan (Farsi)",
+        "Néerlandais": "Néerlandais",
+        "Ukrainien": "Ukrainien"
+    },
+    "infiniteScroll": {
+        "loadingMore": "Chargement des publications suivantes...",
+        "endOfFeed": "Tu as tout vu, aucune autre publication à afficher.",
+        "loadMoreFailed": "Impossible de charger la suite. Réessayer"
+    },
+    "badges": {
+        "titles": {
+            "discreet": "Esprit discret",
+            "newcomer": "Nouveau visage",
+            "active": "Voisin actif",
+            "devoted": "Voisin dévoué",
+            "pillar": "Pilier du village",
+            "legend": "Légende du village"
+        },
+        "description": {
+            "discreet": "Encore peu présent·e dans le village",
+            "newcomer": "Commence à prendre ses marques dans le village",
+            "active": "Présence régulière et appréciée",
+            "devoted": "Contribue souvent et positivement à la vie du village",
+            "pillar": "Membre très actif et très apprécié du village",
+            "legend": "Parmi les membres les plus présents et généreux du village"
+        }
+    },
+    "deletePost": {
+        "title": "Êtes-vous sûr de vouloir supprimer votre publication ?",
+        "description": "Cette action est irréversible : la publication, ses photos, ses réactions et ses commentaires seront supprimés.",
+        "confirm": "Oui, supprimer"
+    },
+    "imageCarousel": {
+        "previous": "Photo précédente",
+        "next": "Photo suivante",
+        "goTo": "Voir la photo {{number}}",
+        "counter": "{{current}} / {{total}}"
+    },
+    "imagePicker": {
+        "add": "Ajouter des photos",
+        "count": "{{current}} / {{max}} photos",
+        "remove": "Retirer cette photo",
+        "previewAlt": "Aperçu de la photo {{number}}",
+        "limitReached": "Maximum {{max}} photos par publication : les photos en trop n’ont pas été ajoutées."
+    }
+}

@@ -1,0 +1,41 @@
+{
+    "title": "Newsfeed",
+    "sort": {
+        "recent": "Neueste",
+        "trending": "Trend"
+    },
+    "form": {
+        "placeholder": "Was gibt's Neues?",
+        "preview": "Vorschau",
+        "publish": "Veröffentlichen",
+        "chooseImage": "Bild hinzufügen",
+        "noImageSelected": "Kein Bild ausgewählt",
+        "poll": {
+            "toggle": "Umfrage",
+            "questionPlaceholder": "Stelle deine Frage...",
+            "optionPlaceholder": "Option {{number}}",
+            "addOption": "Option hinzufügen",
+            "remove": "Diese Option entfernen"
+        }
+    },
+    "skipped_one": "{{count}} Beitrag konnte nicht korrekt angezeigt werden und wurde übersprungen.",
+    "skipped_other": "{{count}} Beiträge konnten nicht korrekt angezeigt werden und wurden übersprungen.",
+    "empty": "Derzeit keine Beiträge.",
+    "item": {
+        "reactions": {
+            "like": "Gefällt mir",
+            "dislike": "Gefällt mir nicht",
+            "share": "Auf meinem Profil teilen",
+            "notInterested": "Kein Interesse an diesem Beitrag"
+        },
+        "replyToMessage": "Auf diese Nachricht antworten",
+        "replyPlaceholder": "Antworten an {{name}}...",
+        "commentPlaceholder": "Kommentar schreiben...",
+        "postImageAlt": "Bild des Beitrags",
+        "postImageFullscreenAlt": "Bild des Beitrags im Vollbildmodus",
+        "poll": {
+            "totalVotes_one": "{{count}} Stimme",
+            "totalVotes_other": "{{count}} Stimmen"
+        }
+    }
+}

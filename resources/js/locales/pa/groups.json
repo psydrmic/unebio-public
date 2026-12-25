@@ -1,0 +1,80 @@
+{
+    "feed": {
+        "title": "ਸਮੂਹ ਫੀਡ",
+        "subtitle": "ਤੁਹਾਡੇ ਫਾਲੋ ਕੀਤੇ ਸਮੂਹਾਂ, ਕਾਰੋਬਾਰਾਂ ਅਤੇ ਸੰਸਥਾਵਾਂ ਦੀਆਂ ਪੋਸਟਾਂ — ਤੁਹਾਡੀ ਨਿੱਜੀ ਫੀਡ ਤੋਂ ਵੱਖ।",
+        "emptyFollowText": "ਤੁਸੀਂ ਹਾਲੇ ਤੱਕ ਕੋਈ ਸਮੂਹ ਫਾਲੋ ਨਹੀਂ ਕਰਦੇ।",
+        "emptyFollowCta": "ਸਮੂਹ ਖੋਜੋ",
+        "emptyPosts": "ਤੁਹਾਡੇ ਫਾਲੋ ਕੀਤੇ ਸਮੂਹਾਂ ਨੇ ਹਾਲੇ ਤੱਕ ਕੁਝ ਪੋਸਟ ਨਹੀਂ ਕੀਤਾ।"
+    },
+    "create": {
+        "pageTitle": "ਇੱਕ ਸਮੂਹ ਬਣਾਓ",
+        "heading": "ਸਮੂਹ",
+        "subtitle": "ਆਪਣੇ ਸਮੂਹ, ਕਾਰੋਬਾਰ ਜਾਂ ਸੰਸਥਾ ਲਈ ਇੱਕ ਪੇਜ ਬਣਾਓ, ਜਾਂ ਮੌਜੂਦਾ ਲੋਕਾਂ ਨੂੰ ਫਾਲੋ ਕਰੋ।",
+        "newGroupButton": "ਇੱਕ ਸਮੂਹ ਬਣਾਓ",
+        "form": {
+            "name": "ਸਮੂਹ ਜਾਂ ਕਾਰੋਬਾਰ ਦਾ ਨਾਮ",
+            "city": "ਸ਼ਹਿਰ",
+            "address": "ਪਤਾ",
+            "phone": "ਫ਼ੋਨ",
+            "website": "ਵੈੱਬਸਾਈਟ",
+            "openingHours": "ਖੁੱਲ੍ਹਣ ਦੇ ਘੰਟੇ",
+            "openingHoursPlaceholder": "ਸੋਮ-ਸ਼ੁੱਕਰ 9ਵਜੇ-17ਵਜੇ",
+            "description": "ਵੇਰਵਾ",
+            "avatar": "ਅਵਤਾਰ",
+            "coverPhoto": "ਕਵਰ ਫੋਟੋ",
+            "previewAlt": "ਝਲਕ",
+            "submit": "ਸਮੂਹ ਬਣਾਓ"
+        },
+        "existingGroups": {
+            "title": "ਮੌਜੂਦਾ ਸਮੂਹ",
+            "empty": "ਹਾਲੇ ਕੋਈ ਸਮੂਹ ਨਹੀਂ — ਇੱਕ ਬਣਾਉਣ ਵਾਲੇ ਪਹਿਲੇ ਬਣੋ!"
+        },
+        "followersCount_one": "{{count}} ਫਾਲੋਅਰ",
+        "followersCount_other": "{{count}} ਫਾਲੋਅਰ",
+        "follow": "ਫਾਲੋ ਕਰੋ",
+        "unfollow": "ਅਨਫਾਲੋ ਕਰੋ"
+    },
+    "edit": {
+        "title": "ਸਮੂਹ ਸੋਧੋ",
+        "headTitle": "{{name}} ਸੋਧੋ",
+        "form": {
+            "name": "ਨਾਮ",
+            "city": "ਸ਼ਹਿਰ",
+            "address": "ਪਤਾ",
+            "phone": "ਫ਼ੋਨ",
+            "website": "ਵੈੱਬਸਾਈਟ",
+            "openingHours": "ਖੁੱਲ੍ਹਣ ਦੇ ਘੰਟੇ",
+            "description": "ਵੇਰਵਾ",
+            "avatarNew": "ਨਵਾਂ ਅਵਤਾਰ (ਮੌਜੂਦਾ ਰੱਖਣ ਲਈ ਖਾਲੀ ਛੱਡੋ)",
+            "coverNew": "ਨਵਾਂ ਕਵਰ (ਮੌਜੂਦਾ ਰੱਖਣ ਲਈ ਖਾਲੀ ਛੱਡੋ)"
+        }
+    },
+    "show": {
+        "breadcrumb": "ਸਮੂਹ",
+        "edit": "ਸੋਧੋ",
+        "follow": "ਫਾਲੋ ਕਰੋ",
+        "unfollow": "ਅਨਫਾਲੋ ਕਰੋ",
+        "followersCount_one": "{{count}} ਫਾਲੋਅਰ",
+        "followersCount_other": "{{count}} ਫਾਲੋਅਰ",
+        "viewsCount_one": "{{count}} ਵਿਊ",
+        "viewsCount_other": "{{count}} ਵਿਊ",
+        "newPostPlaceholder": "{{name}} ਵਿੱਚ ਕੀ ਨਵਾਂ ਹੈ?",
+        "submitPost": "ਪੋਸਟ ਕਰੋ",
+        "emptyPosts": "ਹਾਲੇ ਕੋਈ ਪੋਸਟ ਨਹੀਂ।",
+        "chooseImage": "ਇੱਕ ਤਸਵੀਰ ਚੁਣੋ",
+        "imagePreviewAlt": "ਝਲਕ"
+    },
+    "post": {
+        "reactions": {
+            "like": "ਪਸੰਦ",
+            "dislike": "ਨਾਪਸੰਦ",
+            "share": "ਸਾਂਝਾ ਕਰੋ",
+            "notInterested": "ਦਿਲਚਸਪੀ ਨਹੀਂ"
+        },
+        "reply": "ਜਵਾਬ ਦਿਓ",
+        "replyPlaceholder": "{{name}} ਨੂੰ ਜਵਾਬ ਦਿਓ...",
+        "confirmDelete": "ਇਹ ਪੋਸਟ ਹਟਾਉਣੀ ਹੈ?",
+        "postImageAlt": "ਪੋਸਟ ਦੀ ਤਸਵੀਰ",
+        "commentPlaceholder": "ਟਿੱਪਣੀ ਲਿਖੋ..."
+    }
+}

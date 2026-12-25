@@ -1,0 +1,46 @@
+{
+    "title": "المحادثات",
+    "subtitle": "تبادلاتك الخاصة مع الأعضاء الآخرين.",
+    "tabs": {
+        "active": "نشطة ({{count}})",
+        "undesirable": "غير مرغوبة ({{count}})"
+    },
+    "empty": {
+        "active": "ليس لديك أي محادثة نشطة حتى الآن. اكتب لشخص من لوحة التحكم أو من صفحة البحث عن علاقات.",
+        "undesirable": "لا توجد محادثات موضوعة جانبًا."
+    },
+    "defaultUser": "مستخدم",
+    "singleBadge": "أعزب/عزباء",
+    "mine": "أنت: ",
+    "viewProfile": {
+        "title": "عرض الملف الشخصي",
+        "label": "عرض السيرة الشخصية"
+    },
+    "toggle": {
+        "titleWhenActive": "وضع علامة غير مرغوبة",
+        "titleWhenUndesirable": "إعادة تنشيطها",
+        "forget": "تجاهل هذا الشخص",
+        "restore": "إعادة تنشيطها"
+    },
+    "show": {
+        "headTitle": "محادثة مع {{name}}",
+        "headTitleFallback": "محادثة",
+        "defaultUser": "مستخدم",
+        "someone": "هذا الشخص",
+        "changeBackground": "صورة الخلفية",
+        "changeBackgroundTitle": "تغيير صورة الخلفية",
+        "markUndesirable": "وضع علامة غير مرغوبة",
+        "restore": "إعادة تنشيطها",
+        "emptyMessages": "لا توجد رسائل حتى الآن. قل مرحبًا!",
+        "typingLabel": "يكتب:",
+        "messagePlaceholder": "اكتب رسالة...",
+        "quickReplies": [
+            "لست متاحًا لمدة 5-10 دقائق",
+            "سأرد عليك لاحقًا",
+            "شكرًا جزيلاً!!!",
+            "إلى اللقاء وليلة سعيدة، لا تستسلم! باي",
+            "أشكرك"
+        ],
+        "quickRepliesLabel": "ردود سريعة"
+    }
+}

@@ -1,0 +1,34 @@
+{
+    "title": "الاكتشافات",
+    "summary_one": "{{count}} اكتشاف تمت مشاركته من المجتمع.",
+    "summary_other": "{{count}} اكتشافات تمت مشاركتها من المجتمع.",
+    "newDiscovery": "نشر اكتشاف",
+    "empty": "لم تتم مشاركة أي اكتشاف حتى الآن.",
+    "categoryCount_one": "{{count}} اكتشاف",
+    "categoryCount_other": "{{count}} اكتشافات",
+    "form": {
+        "titleLabel": "العنوان",
+        "category": "الفئة",
+        "url": "عنوان الموقع",
+        "location": "المكان",
+        "locationPlaceholder": "عنوان أو اسم مكان",
+        "scheduledAt": "التاريخ والوقت",
+        "designated": "شخص أو منظمة معنية",
+        "designatedPlaceholder": "اسم شخص أو مجموعة أو منظمة",
+        "description": "الوصف (اختياري)",
+        "descriptionEdit": "الوصف",
+        "image": "صورة (اختياري، تُضغط تلقائيًا)",
+        "imageEdit": "صورة جديدة (اتركه فارغًا للاحتفاظ بالحالية)",
+        "previewAlt": "معاينة",
+        "submit": "نشر الاكتشاف"
+    },
+    "card": {
+        "deleteConfirm": "حذف هذا الاكتشاف؟",
+        "edit": "تعديل",
+        "delete": "حذف",
+        "view": "عرض"
+    },
+    "seo": {
+        "description": "اكتشف العروض الجيدة والأنشطة والأماكن التي يشاركها مجتمع UneBio."
+    }
+}

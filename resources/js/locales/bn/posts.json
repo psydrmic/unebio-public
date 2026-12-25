@@ -1,0 +1,41 @@
+{
+    "title": "নিউজ ফিড",
+    "sort": {
+        "recent": "সাম্প্রতিক",
+        "trending": "ট্রেন্ডিং"
+    },
+    "form": {
+        "placeholder": "নতুন কী?",
+        "preview": "প্রিভিউ",
+        "publish": "প্রকাশ করো",
+        "chooseImage": "একটি ছবি যোগ করো",
+        "noImageSelected": "কোনো ছবি নির্বাচন করা হয়নি",
+        "poll": {
+            "toggle": "জরিপ",
+            "questionPlaceholder": "তোমার প্রশ্ন লেখো...",
+            "optionPlaceholder": "অপশন {{number}}",
+            "addOption": "একটি অপশন যোগ করো",
+            "remove": "এই অপশনটি সরাও"
+        }
+    },
+    "skipped_one": "{{count}}টি পোস্ট ঠিকভাবে দেখানো যায়নি এবং বাদ দেওয়া হয়েছে।",
+    "skipped_other": "{{count}}টি পোস্ট ঠিকভাবে দেখানো যায়নি এবং বাদ দেওয়া হয়েছে।",
+    "empty": "এখনো কোনো পোস্ট নেই।",
+    "item": {
+        "reactions": {
+            "like": "পছন্দ",
+            "dislike": "অপছন্দ",
+            "share": "আমি এটি আমার বায়োতে শেয়ার করছি",
+            "notInterested": "এই পোস্টে আমার কোনো আগ্রহ নেই"
+        },
+        "replyToMessage": "এই বার্তার জবাব দাও",
+        "replyPlaceholder": "{{name}}-কে উত্তর দাও...",
+        "commentPlaceholder": "একটি মন্তব্য লেখো...",
+        "postImageAlt": "পোস্টের ছবি",
+        "postImageFullscreenAlt": "পূর্ণ পর্দায় পোস্টের ছবি",
+        "poll": {
+            "totalVotes_one": "{{count}}টি ভোট",
+            "totalVotes_other": "{{count}}টি ভোট"
+        }
+    }
+}

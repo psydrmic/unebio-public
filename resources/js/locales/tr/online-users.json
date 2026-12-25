@@ -1,0 +1,7 @@
+{
+    "title": "Çevrimiçi kişiler",
+    "onlineCount_one": "Şu anda {{count}} kişi çevrimiçi.",
+    "onlineCount_other": "Şu anda {{count}} kişi çevrimiçi.",
+    "empty": "Şu anda kimse çevrimiçi değil.",
+    "single": "Bekar"
+}

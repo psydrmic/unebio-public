@@ -1,0 +1,108 @@
+{
+    "footer": {
+        "privacy": "Confidențialitate",
+        "terms": "Condiții",
+        "cookies": "Cookie-uri",
+        "dataLicenses": "Licențe de date",
+        "usageRules": "Reguli de utilizare"
+    },
+    "actions": {
+        "save": "Salvează",
+        "cancel": "Anulează",
+        "delete": "Șterge",
+        "edit": "Modifică",
+        "close": "Închide",
+        "send": "Trimite",
+        "back": "Înapoi",
+        "loading": "Se încarcă...",
+        "readMore": "Vreau să citesc mai departe...",
+        "remove": "Elimină"
+    },
+    "language": {
+        "label": "Limbă"
+    },
+    "report": {
+        "button": "Semnalează",
+        "chooseReason": "Alege un motiv...",
+        "reasons": {
+            "inappropriateBehavior": "Comportament necorespunzător",
+            "fakeProfile": "Profil fals",
+            "harassment": "Hărțuire",
+            "offensiveContent": "Conținut ofensator",
+            "spamOrScam": "Spam sau înșelătorie",
+            "other": "Altul"
+        },
+        "detailsPlaceholder": "Detalii (opțional)",
+        "submit": "Trimite semnalarea"
+    },
+    "emojiPicker": {
+        "addEmoji": "Adaugă un emoji"
+    },
+    "youtubeEmbed": {
+        "title": "Videoclip YouTube"
+    },
+    "notifications": {
+        "title": "Notificări",
+        "markAllRead": "Marchează tot ca citit",
+        "loading": "Se încarcă...",
+        "empty": "Nicio notificare.",
+        "types": {
+            "message": "ți-a scris",
+            "comment": "a comentat la publicația ta",
+            "reply": "a răspuns la comentariul tău",
+            "groupComment": "a comentat la grupul tău",
+            "groupReply": "a răspuns la comentariul tău"
+        },
+        "viewAll": "Vezi toate notificările"
+    },
+    "languageNames": {
+        "Français": "Franceză",
+        "Anglais": "Engleză",
+        "Espagnol": "Spaniolă",
+        "Mandarin": "Mandarină",
+        "Arabe": "Arabă",
+        "Portugais": "Portugheză",
+        "Italien": "Italiană",
+        "Allemand": "Germană",
+        "Russe": "Rusă",
+        "Vietnamien": "Vietnameză",
+        "Créole haïtien": "Creolă haitiană",
+        "Tagalog": "Tagalog",
+        "Pendjabi": "Punjabi",
+        "Ourdou": "Urdu",
+        "Hindi": "Hindi",
+        "Bengali": "Bengaleză",
+        "Japonais": "Japoneză",
+        "Coréen": "Coreeană",
+        "Polonais": "Poloneză",
+        "Roumain": "Română",
+        "Grec": "Greacă",
+        "Turc": "Turcă",
+        "Persan (Farsi)": "Persană (Farsi)",
+        "Néerlandais": "Neerlandeză",
+        "Ukrainien": "Ucraineană"
+    },
+    "infiniteScroll": {
+        "loadingMore": "Se încarcă publicațiile următoare...",
+        "endOfFeed": "Ai văzut tot, nicio altă publicație de afișat.",
+        "loadMoreFailed": "Nu s-a putut încărca continuarea. Încearcă din nou"
+    },
+    "badges": {
+        "titles": {
+            "discreet": "Spirit discret",
+            "newcomer": "Față nouă",
+            "active": "Vecin activ",
+            "devoted": "Vecin devotat",
+            "pillar": "Stâlpul satului",
+            "legend": "Legenda satului"
+        },
+        "description": {
+            "discreet": "Încă puțin prezent(ă) în sat",
+            "newcomer": "Începe să se acomodeze în sat",
+            "active": "Prezență constantă și apreciată",
+            "devoted": "Contribuie des și pozitiv la viața satului",
+            "pillar": "Membru foarte activ și foarte apreciat al satului",
+            "legend": "Printre cei mai prezenți și generoși membri ai satului"
+        }
+    }
+}

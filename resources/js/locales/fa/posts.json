@@ -1,0 +1,41 @@
+{
+    "title": "فید اخبار",
+    "sort": {
+        "recent": "اخیر",
+        "trending": "پرطرفدار"
+    },
+    "form": {
+        "placeholder": "چه خبر؟",
+        "preview": "پیش‌نمایش",
+        "publish": "انتشار",
+        "chooseImage": "افزودن تصویر",
+        "noImageSelected": "تصویری انتخاب نشده",
+        "poll": {
+            "toggle": "نظرسنجی",
+            "questionPlaceholder": "سوالت رو بپرس...",
+            "optionPlaceholder": "گزینه {{number}}",
+            "addOption": "افزودن گزینه",
+            "remove": "حذف این گزینه"
+        }
+    },
+    "skipped_one": "{{count}} پست به‌درستی نمایش داده نشد و نادیده گرفته شد.",
+    "skipped_other": "{{count}} پست به‌درستی نمایش داده نشدند و نادیده گرفته شدند.",
+    "empty": "هنوز پستی وجود ندارد.",
+    "item": {
+        "reactions": {
+            "like": "پسندیدم",
+            "dislike": "نپسندیدم",
+            "share": "در پروفایلم به اشتراک می‌گذارم",
+            "notInterested": "به این پست علاقه‌ای ندارم"
+        },
+        "replyToMessage": "پاسخ به این پیام",
+        "replyPlaceholder": "پاسخ به {{name}}...",
+        "commentPlaceholder": "نظری بنویس...",
+        "postImageAlt": "تصویر پست",
+        "postImageFullscreenAlt": "تصویر پست در حالت تمام‌صفحه",
+        "poll": {
+            "totalVotes_one": "{{count}} رأی",
+            "totalVotes_other": "{{count}} رأی"
+        }
+    }
+}

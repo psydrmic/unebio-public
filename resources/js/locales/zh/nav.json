@@ -1,0 +1,65 @@
+{
+    "groups": {
+        "social": "社交",
+        "community": "社区",
+        "content": "内容",
+        "services": "服务",
+        "mySpace": "我的空间"
+    },
+    "items": {
+        "feed": "动态",
+        "findRelations": "寻找朋友",
+        "onlineUsers": "在线用户",
+        "conversations": "对话",
+        "nearbyPeople": "附近的人",
+        "discoveries": "发现",
+        "newMembers": "新成员",
+        "singles": "单身会员",
+        "groupFeed": "群组动态",
+        "createGroup": "创建群组",
+        "villageNews": "小镇新闻",
+        "videos": "视频",
+        "live": "直播",
+        "classifiedAds": "分类广告",
+        "bio": "个人主页",
+        "events": "活动",
+        "climat": "气候",
+        "notifications": "通知"
+    },
+    "stats": {
+        "title": "统计",
+        "level": "等级：{{level}}",
+        "levels": {
+            "zombie": "反叛的僵尸",
+            "apprentice": "觉醒的学徒",
+            "cultured": "有涵养的人",
+            "seasoned": "经验丰富的爱好者",
+            "confirmed": "公认的达人",
+            "machine": "真正的高手",
+            "beast": "内容创作猛兽",
+            "legend": "本地传奇",
+            "chosen": "矩阵的选民"
+        },
+        "conversations_one": "{{count}} 个进行中的对话",
+        "conversations_other": "{{count}} 个进行中的对话",
+        "classifiedAds_one": "{{count}} 条分类广告",
+        "classifiedAds_other": "{{count}} 条分类广告",
+        "posts_one": "{{count}} 篇帖子",
+        "posts_other": "{{count}} 篇帖子",
+        "discoveries_one": "{{count}} 个发现",
+        "discoveries_other": "{{count}} 个发现"
+    },
+    "recentBioViews": {
+        "title": "最近浏览的资料（已置顶 {{pinned}}/5）",
+        "unpin": "取消置顶",
+        "pinMax": "最多可置顶5个资料",
+        "pin": "置顶"
+    },
+    "header": {
+        "healthPoints": "生命值（不活跃会下降）",
+        "manaPoints": "法力值（同时开启多个新对话会下降）",
+        "unreadMessages_one": "{{count}} 条未读消息",
+        "unreadMessages_other": "{{count}} 条未读消息",
+        "levelsLinkTitle": "了解更多关于等级的信息"
+    }
+}

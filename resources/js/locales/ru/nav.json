@@ -1,0 +1,65 @@
+{
+    "groups": {
+        "social": "Социальное",
+        "community": "Сообщества",
+        "content": "Контент",
+        "services": "Сервисы",
+        "mySpace": "Моё пространство"
+    },
+    "items": {
+        "feed": "Лента",
+        "findRelations": "Найти знакомства",
+        "onlineUsers": "Люди онлайн",
+        "conversations": "Беседы",
+        "nearbyPeople": "Люди рядом",
+        "discoveries": "Открытия",
+        "newMembers": "Новые участники",
+        "singles": "Свободные участники",
+        "groupFeed": "Лента групп",
+        "createGroup": "Создать группу",
+        "villageNews": "Новости деревни",
+        "videos": "Видео",
+        "live": "Прямой эфир",
+        "classifiedAds": "Объявления",
+        "bio": "Профиль",
+        "events": "События",
+        "climat": "Климат",
+        "notifications": "Уведомления"
+    },
+    "stats": {
+        "title": "Статистика",
+        "level": "Уровень: {{level}}",
+        "levels": {
+            "zombie": "зомби-бунтарь",
+            "apprentice": "пробуждённый ученик",
+            "cultured": "культурный ум",
+            "seasoned": "опытный энтузиаст",
+            "confirmed": "подтверждённый талант",
+            "machine": "настоящая машина",
+            "beast": "зверь контента",
+            "legend": "местная легенда",
+            "chosen": "избранный матрицы"
+        },
+        "conversations_one": "{{count}} текущий диалог",
+        "conversations_other": "{{count}} текущих диалогов",
+        "classifiedAds_one": "{{count}} объявление",
+        "classifiedAds_other": "{{count}} объявлений",
+        "posts_one": "{{count}} публикация",
+        "posts_other": "{{count}} публикаций",
+        "discoveries_one": "{{count}} открытие",
+        "discoveries_other": "{{count}} открытий"
+    },
+    "recentBioViews": {
+        "title": "Недавно просмотренные профили ({{pinned}}/5 закреплено)",
+        "unpin": "Открепить",
+        "pinMax": "Максимум 5 закреплённых профилей",
+        "pin": "Закрепить"
+    },
+    "header": {
+        "healthPoints": "Очки здоровья (снижаются при бездействии)",
+        "manaPoints": "Очки маны (снижаются при увеличении количества новых бесед)",
+        "unreadMessages_one": "{{count}} непрочитанное сообщение",
+        "unreadMessages_other": "{{count}} непрочитанных сообщений",
+        "levelsLinkTitle": "Узнать больше об уровнях"
+    }
+}

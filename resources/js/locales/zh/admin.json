@@ -1,0 +1,137 @@
+{
+    "nav": {
+        "dashboard": "仪表板",
+        "users": "用户",
+        "posts": "帖子",
+        "comments": "评论",
+        "classifiedAds": "分类广告",
+        "reports": "举报",
+        "groups": "群组",
+        "groupPosts": "群组帖子",
+        "videos": "视频",
+        "conversations": "对话"
+    },
+    "dashboard": {
+        "pageTitle": "管理 — 仪表板",
+        "heading": "仪表板",
+        "stats": {
+            "users": "用户",
+            "suspendedUsers": "已暂停账号",
+            "newUsersLast7Days": "新注册（7天）",
+            "activeLast7Days": "活跃用户（7天）",
+            "posts": "帖子",
+            "comments": "评论",
+            "classifiedAds": "分类广告",
+            "pendingReports": "待处理举报"
+        },
+        "signupsChart": {
+            "title": "注册人数 — 最近14天",
+            "tooltip": "{{day}}：{{count}}"
+        }
+    },
+    "classifiedAds": {
+        "pageTitle": "管理 — 分类广告",
+        "heading": "分类广告",
+        "untitled": "无标题",
+        "deletedAuthor": "已删除的作者",
+        "viewAuthor": "查看作者",
+        "deleteConfirm": "删除这条广告？",
+        "empty": "没有分类广告。"
+    },
+    "comments": {
+        "pageTitle": "管理 — 评论",
+        "heading": "评论",
+        "deletedAuthor": "已删除的作者",
+        "onPost": "在帖子 #{{id}} 上",
+        "viewAuthor": "查看作者",
+        "deleteConfirm": "删除这条评论？",
+        "empty": "没有评论。"
+    },
+    "conversationsIndex": {
+        "pageTitle": "管理 — 对话",
+        "heading": "私人对话",
+        "disclaimer": "仅用于调查举报或防止滥用 —— 在此范围之外必须尊重成员的隐私。",
+        "summary_one": "{{count}} 条消息 · 最后活动 {{date}}",
+        "summary_other": "{{count}} 条消息 · 最后活动 {{date}}",
+        "view": "查看",
+        "deleteConfirm": "永久删除此对话及其所有消息？",
+        "empty": "没有对话。"
+    },
+    "conversationsShow": {
+        "pageTitle": "管理 — 对话",
+        "backToConversations": "返回对话列表",
+        "deletedUser": "已删除的用户",
+        "empty": "没有消息。"
+    },
+    "groupPosts": {
+        "pageTitle": "管理 — 群组帖子",
+        "heading": "群组帖子",
+        "deletedGroup": "已删除的群组",
+        "deletedAuthor": "已删除的作者",
+        "byAuthor": "作者 {{name}}（@{{username}}）",
+        "commentsCount_one": "{{count}} 条评论",
+        "commentsCount_other": "{{count}} 条评论",
+        "viewGroup": "查看群组",
+        "deleteConfirm": "删除这条帖子？",
+        "empty": "没有帖子。"
+    },
+    "groups": {
+        "pageTitle": "管理 — 群组",
+        "heading": "群组",
+        "byOwner": "创建者 {{name}}（@{{username}}）",
+        "deletedOwner": "已删除的创建者",
+        "unspecifiedCity": "未指定城市",
+        "createdOn": "创建于 {{date}}",
+        "postsCount_one": "{{count}} 篇帖子",
+        "postsCount_other": "{{count}} 篇帖子",
+        "followersCount_one": "{{count}} 位关注者",
+        "followersCount_other": "{{count}} 位关注者",
+        "viewsCount_one": "{{count}} 次浏览",
+        "viewsCount_other": "{{count}} 次浏览",
+        "viewGroup": "查看群组",
+        "deleteConfirm": "删除群组\"{{name}}\"及其所有帖子？",
+        "empty": "没有群组。"
+    },
+    "posts": {
+        "pageTitle": "管理 — 帖子",
+        "heading": "帖子",
+        "deletedAuthor": "已删除的作者",
+        "commentsCount_one": "{{count}} 条评论",
+        "commentsCount_other": "{{count}} 条评论",
+        "viewAuthor": "查看作者",
+        "deleteConfirm": "删除这条帖子？",
+        "empty": "没有帖子。"
+    },
+    "users": {
+        "pageTitle": "管理 — 用户",
+        "heading": "用户",
+        "searchPlaceholder": "姓名、用户名或电子邮件...",
+        "searchButton": "搜索",
+        "suspended": "已暂停",
+        "emailUnverified": "邮箱未验证",
+        "postsCount_one": "{{count}} 篇帖子",
+        "postsCount_other": "{{count}} 篇帖子",
+        "reportsCount_one": "{{count}} 次举报",
+        "reportsCount_other": "{{count}} 次举报",
+        "registeredOn": "注册于 {{date}}",
+        "viewBio": "查看个人主页",
+        "verifyEmail": "验证邮箱",
+        "verifyEmailConfirm": "手动验证地址 {{email}}？",
+        "reactivate": "重新激活",
+        "suspend": "暂停",
+        "reasonPlaceholder": "原因（可选）",
+        "confirm": "确认",
+        "deleteConfirm": "永久删除 {{name}} 的账号？此操作不可撤销。",
+        "empty": "未找到用户。"
+    },
+    "videos": {
+        "pageTitle": "管理 — 视频",
+        "heading": "视频",
+        "deletedAuthor": "已删除的作者",
+        "byAuthor": "作者 {{name}}（@{{username}}）",
+        "durationInfo": "{{duration}} 秒 · 发布于 {{date}} · 过期于 {{expires}}",
+        "viewAuthor": "查看作者",
+        "deleteConfirm": "删除这条视频？",
+        "empty": "没有视频。"
+    }
+}

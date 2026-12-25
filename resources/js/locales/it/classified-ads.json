@@ -1,0 +1,47 @@
+{
+    "title": "Annunci",
+    "summary_one": "{{count}} annuncio condiviso dalla community.",
+    "summary_other": "{{count}} annunci condivisi dalla community.",
+    "newAd": "Pubblica un annuncio",
+    "empty": "Nessun annuncio è stato ancora condiviso.",
+    "categoryCount_one": "{{count}} annuncio",
+    "categoryCount_other": "{{count}} annunci",
+    "form": {
+        "titleLabel": "Titolo",
+        "category": "Categoria",
+        "priceType": "Tipo di prezzo",
+        "priceTypeUnspecified": "Non specificato",
+        "priceTypes": {
+            "monthly": "Al mese",
+            "weekly": "Alla settimana",
+            "one_time": "Pagamento unico",
+            "free": "Gratuito",
+            "other": "Altro"
+        },
+        "price": "Prezzo ($)",
+        "priceOther": "Specifica il prezzo",
+        "city": "Città",
+        "selectCity": "Seleziona la tua città",
+        "phone": "Telefono per contatti",
+        "email": "E-mail per contatti",
+        "description": "Descrizione (facoltativo)",
+        "photos": "Foto ({{current}}/{{max}}, massimo 2 MB ciascuna)",
+        "removePhoto": "Rimuovi questa foto",
+        "submit": "Pubblica l'annuncio"
+    },
+    "card": {
+        "settledBadge": "Accordo raggiunto",
+        "settleConfirm": "Contrassegnare questo annuncio come concluso? Rimarrà visibile per 30 giorni, sfocato e senza i dettagli di contatto.",
+        "deleteSettled": "Elimina l'annuncio (accordo raggiunto)",
+        "settledNotice": "Questo annuncio è concluso e verrà rimosso a breve.",
+        "writePrivate": "Scrivi in privato"
+    },
+    "lightbox": {
+        "close": "Chiudi",
+        "prev": "Foto precedente",
+        "next": "Foto successiva"
+    },
+    "seo": {
+        "description": "Piccoli annunci tra i membri della community UneBio."
+    }
+}

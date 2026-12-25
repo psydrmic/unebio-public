@@ -1,0 +1,17 @@
+{
+    "title": "Mga single na miyembro",
+    "subtitle": "Ang iyong lungsod muna, at hanggang {{count}} pang ibang lungsod na iyong pinili.",
+    "maxCitiesReached": "Naabot na ang maximum na bilang ng lungsod",
+    "addCityPlaceholder": "Magdagdag ng ibang lungsod...",
+    "memberCount_one": "{{count}} miyembro",
+    "memberCount_other": "{{count}} mga miyembro",
+    "removeCity": "Alisin ang {{city}}",
+    "noCity": {
+        "text": "Idagdag ang iyong lungsod sa iyong profile page upang makita muna ang mga single malapit sa iyo.",
+        "editProfile": "I-edit ang aking profile"
+    },
+    "yourCity": "Ang iyong lungsod",
+    "emptyCity": "Wala pang single na miyembro sa {{city}} sa ngayon.",
+    "loadMore": "Tingnan pa",
+    "write": "Magsulat"
+}

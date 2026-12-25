@@ -1,0 +1,41 @@
+{
+    "title": "Стрічка новин",
+    "sort": {
+        "recent": "Нещодавні",
+        "trending": "Популярні"
+    },
+    "form": {
+        "placeholder": "Що нового?",
+        "preview": "Прев'ю",
+        "publish": "Опублікувати",
+        "chooseImage": "Додати зображення",
+        "noImageSelected": "Зображення не вибрано",
+        "poll": {
+            "toggle": "Опитування",
+            "questionPlaceholder": "Постав своє запитання...",
+            "optionPlaceholder": "Варіант {{number}}",
+            "addOption": "Додати варіант",
+            "remove": "Прибрати цей варіант"
+        }
+    },
+    "skipped_one": "{{count}} публікацію не вдалося відобразити коректно, і її було пропущено.",
+    "skipped_other": "{{count}} публікацій не вдалося відобразити коректно, і їх було пропущено.",
+    "empty": "Поки що немає публікацій.",
+    "item": {
+        "reactions": {
+            "like": "Подобається",
+            "dislike": "Не подобається",
+            "share": "Поділюся у своєму bio",
+            "notInterested": "Мене не цікавить ця публікація"
+        },
+        "replyToMessage": "Відповісти на це повідомлення",
+        "replyPlaceholder": "Відповісти {{name}}...",
+        "commentPlaceholder": "Написати коментар...",
+        "postImageAlt": "Зображення публікації",
+        "postImageFullscreenAlt": "Зображення публікації на весь екран",
+        "poll": {
+            "totalVotes_one": "{{count}} голос",
+            "totalVotes_other": "{{count}} голосів"
+        }
+    }
+}

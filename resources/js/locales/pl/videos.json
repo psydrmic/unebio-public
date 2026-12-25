@@ -1,0 +1,21 @@
+{
+    "title": "Filmy",
+    "videoCount_one": "{{count}} film",
+    "videoCount_other": "{{count}} filmów",
+    "autoDeleteInfo": "usuwa się automatycznie 2 miesiące po publikacji.",
+    "remainingCount_one": "Zostało Ci {{remaining}}/{{count}} filmu w tym miesiącu.",
+    "remainingCount_other": "Zostało Ci {{remaining}}/{{count}} filmów w tym miesiącu.",
+    "addVideo": "Dodaj film",
+    "videoLabel": "Film (maksymalnie 30 sekund)",
+    "titleLabel": "Tytuł",
+    "descriptionOptionalLabel": "Opis (opcjonalnie)",
+    "descriptionLabel": "Opis",
+    "replaceVideoLabel": "Zamień film (opcjonalnie, zostaw puste, aby zachować obecny)",
+    "publish": "Opublikuj film",
+    "empty": "Na razie brak filmów.",
+    "confirmDelete": "Usunąć ten film?",
+    "createdExpires": "{{created}} · wygasa {{expires}}",
+    "seo": {
+        "description": "Filmy udostępnione przez społeczność UneBio."
+    }
+}

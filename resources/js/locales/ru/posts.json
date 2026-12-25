@@ -1,0 +1,41 @@
+{
+    "title": "Лента новостей",
+    "sort": {
+        "recent": "Недавние",
+        "trending": "Популярное"
+    },
+    "form": {
+        "placeholder": "Что нового?",
+        "preview": "Предпросмотр",
+        "publish": "Опубликовать",
+        "chooseImage": "Добавить изображение",
+        "noImageSelected": "Изображение не выбрано",
+        "poll": {
+            "toggle": "Опрос",
+            "questionPlaceholder": "Задайте свой вопрос...",
+            "optionPlaceholder": "Вариант {{number}}",
+            "addOption": "Добавить вариант",
+            "remove": "Удалить этот вариант"
+        }
+    },
+    "skipped_one": "{{count}} публикация не смогла корректно отобразиться и была пропущена.",
+    "skipped_other": "{{count}} публикаций не смогли корректно отобразиться и были пропущены.",
+    "empty": "Пока нет публикаций.",
+    "item": {
+        "reactions": {
+            "like": "Нравится",
+            "dislike": "Не нравится",
+            "share": "Поделиться в своём профиле",
+            "notInterested": "Мне это не интересно"
+        },
+        "replyToMessage": "Ответить на это сообщение",
+        "replyPlaceholder": "Ответить {{name}}...",
+        "commentPlaceholder": "Написать комментарий...",
+        "postImageAlt": "Изображение публикации",
+        "postImageFullscreenAlt": "Изображение публикации в полноэкранном режиме",
+        "poll": {
+            "totalVotes_one": "{{count}} голос",
+            "totalVotes_other": "{{count}} голосов"
+        }
+    }
+}

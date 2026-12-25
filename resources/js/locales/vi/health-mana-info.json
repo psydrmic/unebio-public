@@ -1,0 +1,20 @@
+{
+    "pageTitle": "Điểm sinh lực và điểm phép",
+    "title": "Điểm sinh lực và điểm phép hoạt động như thế nào?",
+    "intro": "Hai thước đo này, hiển thị trong thanh bên, phản ánh sự hiện diện và hoạt động của bạn trên UneBio. Chúng không dùng để làm gì khác: không xếp hạng, không phạt ẩn.",
+    "health": {
+        "title": "Điểm sinh lực",
+        "description": "Đại diện cho sự hiện diện gần đây của bạn trên UneBio.",
+        "up": "Tăng 5% vào lần đăng nhập đầu tiên trong ngày (tối đa 100%).",
+        "down": "Giảm 10% mỗi ngày không hoạt động (tối thiểu 0%).",
+        "tip": "Cách duy nhất để giữ chúng luôn đầy: quay lại thường xuyên."
+    },
+    "mana": {
+        "title": "Điểm phép",
+        "description": "Đại diện cho năng lượng xã hội sẵn có của bạn.",
+        "up": "Tăng 2% mỗi khi bạn đăng một đóng góp: một bài đăng trên bảng tin, tin tức làng, một khám phá hoặc một rao vặt.",
+        "down": "Giảm 1% mỗi khi bạn bắt đầu một cuộc trò chuyện mới.",
+        "tip": "Đóng góp vào nội dung cộng đồng để hồi phục điểm phép của bạn."
+    },
+    "backToDashboard": "Quay lại bảng tin"
+}

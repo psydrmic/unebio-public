@@ -1,0 +1,41 @@
+{
+    "title": "Akış",
+    "sort": {
+        "recent": "Yeni",
+        "trending": "Trend"
+    },
+    "form": {
+        "placeholder": "Ne var ne yok?",
+        "preview": "Önizleme",
+        "publish": "Paylaş",
+        "chooseImage": "Görsel ekle",
+        "noImageSelected": "Görsel seçilmedi",
+        "poll": {
+            "toggle": "Anket",
+            "questionPlaceholder": "Sorunu yaz...",
+            "optionPlaceholder": "Seçenek {{number}}",
+            "addOption": "Seçenek ekle",
+            "remove": "Bu seçeneği kaldır"
+        }
+    },
+    "skipped_one": "{{count}} paylaşım düzgün görüntülenemediği için atlandı.",
+    "skipped_other": "{{count}} paylaşım düzgün görüntülenemediği için atlandı.",
+    "empty": "Henüz bir paylaşım yok.",
+    "item": {
+        "reactions": {
+            "like": "Beğendim",
+            "dislike": "Beğenmedim",
+            "share": "Profilimde paylaşıyorum",
+            "notInterested": "Bu paylaşımla ilgilenmiyorum"
+        },
+        "replyToMessage": "Bu mesaja cevap ver",
+        "replyPlaceholder": "{{name}} kişisine cevap yaz...",
+        "commentPlaceholder": "Bir yorum yaz...",
+        "postImageAlt": "Paylaşım görseli",
+        "postImageFullscreenAlt": "Paylaşım görseli (tam ekran)",
+        "poll": {
+            "totalVotes_one": "{{count}} oy",
+            "totalVotes_other": "{{count}} oy"
+        }
+    }
+}

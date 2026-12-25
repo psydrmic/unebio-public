@@ -1,0 +1,65 @@
+{
+    "groups": {
+        "social": "Social",
+        "community": "Mga komunidad",
+        "content": "Nilalaman",
+        "services": "Mga serbisyo",
+        "mySpace": "Aking espasyo"
+    },
+    "items": {
+        "feed": "Feed",
+        "findRelations": "Maghanap ng relasyon",
+        "onlineUsers": "Mga taong online",
+        "conversations": "Mga usapan",
+        "nearbyPeople": "Malapit na mga tao",
+        "discoveries": "Mga discovery",
+        "newMembers": "Mga bagong miyembro",
+        "singles": "Mga single na miyembro",
+        "groupFeed": "Feed ng mga grupo",
+        "createGroup": "Gumawa ng grupo",
+        "villageNews": "Balita ng nayon",
+        "videos": "Mga video",
+        "live": "Live",
+        "classifiedAds": "Mga classified ad",
+        "bio": "Profile",
+        "events": "Mga Kaganapan",
+        "climat": "Klima",
+        "notifications": "Mga Notification"
+    },
+    "stats": {
+        "title": "Mga istatistika",
+        "level": "Antas: {{level}}",
+        "levels": {
+            "zombie": "isang rebeldeng zombie",
+            "apprentice": "isang gising na alagad",
+            "cultured": "isang sopistikadong isip",
+            "seasoned": "isang beteranong mahilig",
+            "confirmed": "isang kumpirmadong talento",
+            "machine": "isang totoong makina",
+            "beast": "isang halimaw ng nilalaman",
+            "legend": "isang lokal na alamat",
+            "chosen": "isang piniling anak ng matrix"
+        },
+        "conversations_one": "{{count}} kasalukuyang dialogo",
+        "conversations_other": "{{count}} kasalukuyang dialogo",
+        "classifiedAds_one": "{{count}} classified ad",
+        "classifiedAds_other": "{{count}} mga classified ad",
+        "posts_one": "{{count}} post",
+        "posts_other": "{{count}} mga post",
+        "discoveries_one": "{{count}} discovery",
+        "discoveries_other": "{{count}} mga discovery"
+    },
+    "recentBioViews": {
+        "title": "Mga kamakailang tiningnang profile ({{pinned}}/5 na-pin)",
+        "unpin": "Alisin ang pin",
+        "pinMax": "Maximum na 5 na-pin na profile",
+        "pin": "I-pin"
+    },
+    "header": {
+        "healthPoints": "Health points (bumababa sa hindi aktibidad)",
+        "manaPoints": "Mana points (bumababa kapag maraming bagong usapan)",
+        "unreadMessages_one": "{{count}} hindi nabasang mensahe",
+        "unreadMessages_other": "{{count}} hindi nabasang mga mensahe",
+        "levelsLinkTitle": "Alamin pa ang tungkol sa mga antas"
+    }
+}

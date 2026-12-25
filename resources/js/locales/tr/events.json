@@ -1,0 +1,33 @@
+{
+    "title": "Etkinlikler",
+    "description": "Yakınında yüz yüze buluşmalar düzenle veya katıl: komşular arası bir kahve, çöp toplama, mahalle partisi. Orada neler hazırlandığını görmek için şehrini seç.",
+    "organizeFor": "{{city}} şehrinde düzenle",
+    "searchPlaceholder": "Görüntülemek için bir şehir veya köy bul...",
+    "noCity": {
+        "text": "Köyün için etkinlikler düzenleyebilmek adına Bio sayfana şehrini ekle.",
+        "editProfile": "Profilimi düzenle"
+    },
+    "empty": "Şu anda yaklaşan etkinlik yok.",
+    "eventsCount_one": "{{count}} yaklaşan etkinlik",
+    "eventsCount_other": "{{count}} yaklaşan etkinlik",
+    "cityView": {
+        "pageTitle": "{{city}} şehrindeki etkinlikler",
+        "eventsCount_one": "{{count}} yaklaşan etkinlik",
+        "eventsCount_other": "{{count}} yaklaşan etkinlik",
+        "titlePlaceholder": "Etkinlik başlığı",
+        "descriptionPlaceholder": "Detaylar, planlananlar, ne getirileceği...",
+        "locationPlaceholder": "Kesin konum (adres, park, kafe...)",
+        "startsAt": "Başlangıç",
+        "endsAt": "Bitiş (isteğe bağlı)",
+        "publish": "Etkinliği düzenle",
+        "empty": "Şu anda {{city}} şehrinde yaklaşan etkinlik yok. İlkini sen düzenle!",
+        "seoDescription": "UneBio'da {{city}} şehrindeki yerel buluşmalar ve etkinlikler.",
+        "organizedBy": "{{name}} tarafından düzenlendi",
+        "going_one": "{{count}} katılımcı",
+        "going_other": "{{count}} katılımcı",
+        "interested_one": "{{count}} ilgilenen",
+        "interested_other": "{{count}} ilgilenen",
+        "cancel": "Etkinliği iptal et",
+        "confirmCancel": "Bu etkinlik iptal edilsin mi? Bu işlem kesindir."
+    }
+}

@@ -1,0 +1,47 @@
+{
+    "title": "Rao vặt",
+    "summary_one": "{{count}} tin rao vặt được cộng đồng chia sẻ.",
+    "summary_other": "{{count}} tin rao vặt được cộng đồng chia sẻ.",
+    "newAd": "Đăng tin rao vặt",
+    "empty": "Chưa có tin rao vặt nào được chia sẻ.",
+    "categoryCount_one": "{{count}} tin",
+    "categoryCount_other": "{{count}} tin",
+    "form": {
+        "titleLabel": "Tiêu đề",
+        "category": "Danh mục",
+        "priceType": "Loại giá",
+        "priceTypeUnspecified": "Không xác định",
+        "priceTypes": {
+            "monthly": "Theo tháng",
+            "weekly": "Theo tuần",
+            "one_time": "Thanh toán một lần",
+            "free": "Miễn phí",
+            "other": "Khác"
+        },
+        "price": "Giá ($)",
+        "priceOther": "Chỉ rõ giá",
+        "city": "Thành phố",
+        "selectCity": "Chọn thành phố của bạn",
+        "phone": "Điện thoại liên hệ",
+        "email": "Email liên hệ",
+        "description": "Mô tả (không bắt buộc)",
+        "photos": "Ảnh ({{current}}/{{max}}, tối đa 2 MB mỗi ảnh)",
+        "removePhoto": "Xóa ảnh này",
+        "submit": "Đăng tin"
+    },
+    "card": {
+        "settledBadge": "Đã thỏa thuận xong",
+        "settleConfirm": "Đánh dấu tin này là đã hoàn tất? Tin sẽ vẫn hiển thị trong 30 ngày, bị làm mờ và không có thông tin liên hệ.",
+        "deleteSettled": "Xóa tin (đã thỏa thuận xong)",
+        "settledNotice": "Tin này đã hoàn tất và sẽ sớm bị gỡ bỏ.",
+        "writePrivate": "Nhắn tin riêng"
+    },
+    "lightbox": {
+        "close": "Đóng",
+        "prev": "Ảnh trước",
+        "next": "Ảnh tiếp theo"
+    },
+    "seo": {
+        "description": "Rao vặt giữa các thành viên trong cộng đồng UneBio."
+    }
+}

@@ -1,0 +1,19 @@
+{
+    "title": "بحث",
+    "description": "ابحث بين الأعضاء، الإعلانات المبوبة، الاكتشافات وأخبار القرية.",
+    "queryPlaceholder": "ابحث عن اسم، عنوان، كلمة مفتاحية...",
+    "cityPlaceholder": "تصفية حسب المدينة",
+    "submit": "بحث",
+    "prompt": "أدخل كلمة مفتاحية أو اختر مدينة لبدء البحث.",
+    "empty": "لا توجد نتائج.",
+    "sections": {
+        "members_one": "{{count}} عضو",
+        "members_other": "{{count}} أعضاء",
+        "classifiedAds_one": "{{count}} إعلان مبوب",
+        "classifiedAds_other": "{{count}} إعلانات مبوبة",
+        "discoveries_one": "{{count}} اكتشاف",
+        "discoveries_other": "{{count}} اكتشافات",
+        "villageNews_one": "{{count}} خبر من القرية",
+        "villageNews_other": "{{count}} أخبار من القرية"
+    }
+}

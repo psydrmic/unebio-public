@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Autorise le trafic HTTP non chiffré uniquement dans les builds debug,
+    pour pouvoir pointer l'app vers `php artisan serve` en local via l'alias
+    10.0.2.2 de l'émulateur (voir API_BASE_URL dans app/build.gradle.kts).
+    Le build release pointe vers https://unebio.com et n'a pas besoin de ça.
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application
+        android:usesCleartextTraffic="true"
+        tools:targetApi="28" />
+
+</manifest>

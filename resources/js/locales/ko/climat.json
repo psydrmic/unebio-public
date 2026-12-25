@@ -1,0 +1,17 @@
+{
+    "headTitle": "기후",
+    "title": "기후 — 전 세계 기온 이상",
+    "description": "ERA5 / Copernicus Climate Pulse 데이터를 기반으로 산업화 이전 평균(1850-1900)과 비교한 전 세계 기온 이상의 일일 추적.",
+    "lastUpdated": "{{date}}에 데이터 업데이트됨",
+    "noData": "기후 이미지가 아직 생성되지 않았습니다.",
+    "empty": "현재 사용 가능한 기후 이미지가 없습니다.",
+    "images": {
+        "averages": "기간별 전 세계 기온 평균",
+        "monthlyAverages": "월별 기후 평균",
+        "dailyAnomalies": "일일 기온 이상 추이",
+        "movingAveragesComparison": "이동 평균 비교",
+        "last15Days": "지난 15일",
+        "records": "전 세계 기온 기록",
+        "monthlyEvolution": "월별 평균 기온 추이"
+    }
+}

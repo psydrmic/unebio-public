@@ -1,0 +1,33 @@
+{
+    "title": "Eventos",
+    "description": "Organize ou participe de encontros presenciais perto de você: um café entre vizinhos, uma coleta de lixo, uma festa de bairro. Escolha sua cidade para ver o que está sendo preparado.",
+    "organizeFor": "Organizar em {{city}}",
+    "searchPlaceholder": "Encontre uma cidade ou vila para ver...",
+    "noCity": {
+        "text": "Adicione sua cidade na sua página Bio para poder organizar eventos para sua aldeia.",
+        "editProfile": "Editar meu perfil"
+    },
+    "empty": "Nenhum evento próximo no momento.",
+    "eventsCount_one": "{{count}} evento próximo",
+    "eventsCount_other": "{{count}} eventos próximos",
+    "cityView": {
+        "pageTitle": "Eventos em {{city}}",
+        "eventsCount_one": "{{count}} evento próximo",
+        "eventsCount_other": "{{count}} eventos próximos",
+        "titlePlaceholder": "Título do evento",
+        "descriptionPlaceholder": "Detalhes, o que está planejado, o que trazer...",
+        "locationPlaceholder": "Local exato (endereço, parque, café...)",
+        "startsAt": "Início",
+        "endsAt": "Fim (opcional)",
+        "publish": "Organizar o evento",
+        "empty": "Nenhum evento próximo em {{city}} no momento. Organize o primeiro!",
+        "seoDescription": "Encontros e eventos locais em {{city}} no UneBio.",
+        "organizedBy": "Organizado por {{name}}",
+        "going_one": "{{count}} presente",
+        "going_other": "{{count}} presentes",
+        "interested_one": "{{count}} interessado",
+        "interested_other": "{{count}} interessados",
+        "cancel": "Cancelar o evento",
+        "confirmCancel": "Cancelar este evento? Esta ação é definitiva."
+    }
+}

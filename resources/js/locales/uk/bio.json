@@ -1,0 +1,124 @@
+{
+    "title": "Профіль",
+    "identity": {
+        "editCover": "Змінити обкладинку",
+        "editProfile": "Редагувати мій bio",
+        "writeMessage": "Написати",
+        "single": "Одинокий(-а)",
+        "inRelationship": "У стосунках",
+        "age_one": "{{count}} рік",
+        "age_other": "{{count}} років"
+    },
+    "stats": {
+        "relations_one": "{{count}} активний зв'язок",
+        "relations_other": "{{count}} активних зв'язків",
+        "discoveries_one": "{{count}} додане відкриття",
+        "discoveries_other": "{{count}} доданих відкриттів",
+        "classifiedAds_one": "{{count}} оголошення",
+        "classifiedAds_other": "{{count}} оголошень",
+        "posts_one": "{{count}} публікація",
+        "posts_other": "{{count}} публікацій",
+        "groups_one": "{{count}} відкрита групова сторінка",
+        "groups_other": "{{count}} відкритих групових сторінок",
+        "villageNews_one": "{{count}} опублікована новина селища",
+        "villageNews_other": "{{count}} опублікованих новин селища",
+        "videos_one": "{{count}} відео",
+        "videos_other": "{{count}} відео",
+        "healthPoints": "Очки життя (знижуються при бездіяльності)",
+        "manaPoints": "Очки мани (знижуються, коли ти починаєш багато нових розмов)"
+    },
+    "facts": {
+        "personality": "Особистість",
+        "favoriteMeal": "Улюблена страва",
+        "favoriteRestaurant": "Улюблений ресторан",
+        "favoriteMusicGenre": "Улюблений музичний жанр",
+        "favoriteMovie": "Улюблений фільм",
+        "favoriteActivity": "Улюблене заняття",
+        "favoriteWebsite": "Улюблений сайт",
+        "favoriteVideoGame": "Улюблена відеогра",
+        "favoriteArtist": "Улюблений артист чи гурт",
+        "favoriteQuebecPlace": "Улюблене місце в Канаді",
+        "relationshipGoal": "Що я шукаю",
+        "meetingPreference": "Тип зустрічей",
+        "relationshipRadius": "Бажаний радіус"
+    },
+    "personalityLabels": {
+        "introvert": "Інтроверт",
+        "extrovert": "Екстраверт",
+        "ambivert": "Амбіверт"
+    },
+    "relationshipGoalLabels": {
+        "new_relationships": "Шукає нові дружні або романтичні стосунки",
+        "not_looking": "Не хоче нових стосунків наразі"
+    },
+    "meetingPreferenceLabels": {
+        "in_person": "Особисто",
+        "virtual": "Лише онлайн",
+        "both": "Особисто та онлайн"
+    },
+    "avoidTopicLabels": {
+        "climate": "Кліматичні зміни",
+        "politics": "Політика",
+        "religion": "Релігія",
+        "sex": "Секс",
+        "money": "Гроші",
+        "family": "Моя сім'я",
+        "other": "Інше"
+    },
+    "employmentStatusLabels": {
+        "unemployed": "Безробітний(-а)",
+        "job_seeker": "У пошуку роботи",
+        "disability": "Фізична та/або психологічна інвалідність",
+        "employed": "Працевлаштований(-а)",
+        "retired": "На пенсії",
+        "student": "Навчається",
+        "entrepreneur": "Підприємець(-иця)",
+        "self_employed": "Самозайнятий(-а)"
+    },
+    "dailyRhythmLabels": {
+        "morning": "Ранкова людина",
+        "evening": "Вечірня людина",
+        "night": "Нічна людина"
+    },
+    "relationshipRadiusLabels": {
+        "1km": "1 км",
+        "2-4km": "2–4 км",
+        "5-7km": "5–7 км",
+        "7-10km": "7–10 км",
+        "10km+": "10 км і більше"
+    },
+    "sections": {
+        "avoidTopics": "Теми, яких варто уникати",
+        "employmentStatus": "Професійна ситуація",
+        "dailyRhythm": "Ти більше...",
+        "languages": "Мови, якими володіє",
+        "pets": "Домашні тварини",
+        "photoAlbums": "Фотоальбоми",
+        "portfolio": "Портфоліо",
+        "photos": "Фото",
+        "whatsNew": "Що нового?",
+        "publications": "Публікації"
+    },
+    "memberSince": "Учасник з {{year}}",
+    "photos": {
+        "enlargeAlt": "Збільшити фото",
+        "removeAlt": "Видалити це фото",
+        "add": "Додати",
+        "countLabel": "{{current}}/{{max}} фото · максимум 12 Мб на фото"
+    },
+    "lightbox": {
+        "previous": "Попереднє фото",
+        "next": "Наступне фото",
+        "counter": "{{current}} / {{total}}"
+    },
+    "postForm": {
+        "placeholder": "Поділись чимось зі своїми знайомствами...",
+        "imagePreviewAlt": "Прев'ю",
+        "chooseImage": "Вибрати зображення",
+        "publish": "Опублікувати"
+    },
+    "seo": {
+        "description": "Відкрий для себе профіль {{name}} на UneBio, стовідсотково канадській соціальній мережі.",
+        "descriptionWithCity": "Відкрий для себе профіль {{name}} ({{city}}) на UneBio, стовідсотково канадській соціальній мережі."
+    }
+}

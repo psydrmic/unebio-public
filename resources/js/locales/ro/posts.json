@@ -1,0 +1,41 @@
+{
+    "title": "Fluxul de știri",
+    "sort": {
+        "recent": "Recente",
+        "trending": "Populare"
+    },
+    "form": {
+        "placeholder": "Ce mai e nou?",
+        "preview": "Previzualizare",
+        "publish": "Publică",
+        "chooseImage": "Adaugă o imagine",
+        "noImageSelected": "Nicio imagine selectată",
+        "poll": {
+            "toggle": "Sondaj",
+            "questionPlaceholder": "Pune-ți întrebarea...",
+            "optionPlaceholder": "Opțiunea {{number}}",
+            "addOption": "Adaugă o opțiune",
+            "remove": "Elimină această opțiune"
+        }
+    },
+    "skipped_one": "{{count}} publicație nu a putut fi afișată corect și a fost ignorată.",
+    "skipped_other": "{{count}} publicații nu au putut fi afișate corect și au fost ignorate.",
+    "empty": "Nicio publicație pentru moment.",
+    "item": {
+        "reactions": {
+            "like": "Îmi place",
+            "dislike": "Nu îmi place",
+            "share": "Distribui pe bio-ul meu",
+            "notInterested": "Nu sunt interesat/ă de această publicație"
+        },
+        "replyToMessage": "Răspunde la acest mesaj",
+        "replyPlaceholder": "Răspunde-i lui {{name}}...",
+        "commentPlaceholder": "Scrie un comentariu...",
+        "postImageAlt": "Imaginea publicației",
+        "postImageFullscreenAlt": "Imaginea publicației pe tot ecranul",
+        "poll": {
+            "totalVotes_one": "{{count}} vot",
+            "totalVotes_other": "{{count}} voturi"
+        }
+    }
+}

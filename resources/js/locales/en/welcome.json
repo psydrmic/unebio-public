@@ -1,0 +1,70 @@
+{
+    "meta": {
+        "title": "Unebio.com",
+        "ogTitle": "Unebio.com — A 100% Canadian-made social network to stay connected with the people around you",
+        "ogDescription": "Discover people in your area, create your profile, share your ideas and easily connect with your community."
+    },
+    "nav": {
+        "goToApp": "Go to Unebio.com",
+        "install": "Install app",
+        "login": "Log in",
+        "register": "Create an account"
+    },
+    "hero": {
+        "badge": "A social network made in Canada",
+        "titleLine1": "The people near you,",
+        "titleLine2": "all in one place.",
+        "subtitle": "Create your profile, discover people in your area, share your ideas and easily connect with your community.",
+        "createProfile": "Create my profile",
+        "alreadyHaveAccount": "I already have an account",
+        "imageAlt": "Preview of the Unebio.com social network"
+    },
+    "intro": {
+        "eyebrow": "Unebio.com",
+        "title": "Everything you need to stay connected",
+        "subtitle": "A social network designed to build real connections rather than passive scrolling."
+    },
+    "features": {
+        "profile": {
+            "title": "Create your profile",
+            "description": "Introduce yourself with your bio, city, photos and interests."
+        },
+        "relations": {
+            "title": "Find connections",
+            "description": "Discover people near you and grow your network."
+        },
+        "chat": {
+            "title": "Chat in real time",
+            "description": "Instant private conversations, with a \"typing\" indicator."
+        },
+        "feed": {
+            "title": "Share on your feed",
+            "description": "Post your ideas, photos and links. React and comment."
+        },
+        "discoveries": {
+            "title": "Make discoveries",
+            "description": "Events, deals and activities shared by the community."
+        },
+        "live": {
+            "title": "Live videos",
+            "description": "Scroll through short community videos in fullscreen.",
+            "badge": "LIVE"
+        },
+        "classifiedAds": {
+            "title": "Classified ads",
+            "description": "Buy, sell or trade with members of your local community."
+        },
+        "singles": {
+            "title": "Single members",
+            "description": "A dedicated section to more easily find singles in your area."
+        }
+    },
+    "cta": {
+        "title": "Simple. Local. 100% Canadian.",
+        "subtitle": "Unebio.com — a social network built for real connections.",
+        "join": "Join Unebio.com"
+    },
+    "footer": {
+        "tagline": "A 100% Canadian-made social network"
+    }
+}

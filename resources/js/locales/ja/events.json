@@ -1,0 +1,33 @@
+{
+    "title": "イベント",
+    "description": "近くでの対面イベントを企画したり参加したりしましょう：ご近所同士のコーヒー、ゴミ拾い、地域パーティーなど。あなたの街を選んで、何が予定されているか見てみましょう。",
+    "organizeFor": "{{city}}で企画する",
+    "searchPlaceholder": "見たい街や村を探す...",
+    "noCity": {
+        "text": "村のイベントを企画できるように、プロフィールページに街を追加してください。",
+        "editProfile": "プロフィールを編集"
+    },
+    "empty": "現在、今後のイベントはありません。",
+    "eventsCount_one": "今後のイベント{{count}}件",
+    "eventsCount_other": "今後のイベント{{count}}件",
+    "cityView": {
+        "pageTitle": "{{city}}のイベント",
+        "eventsCount_one": "今後のイベント{{count}}件",
+        "eventsCount_other": "今後のイベント{{count}}件",
+        "titlePlaceholder": "イベントのタイトル",
+        "descriptionPlaceholder": "詳細、予定していること、持ち物など...",
+        "locationPlaceholder": "正確な場所（住所、公園、カフェなど）",
+        "startsAt": "開始",
+        "endsAt": "終了（任意）",
+        "publish": "イベントを企画する",
+        "empty": "現在、{{city}}での今後のイベントはありません。最初のイベントを企画しましょう！",
+        "seoDescription": "UneBioの{{city}}での地域の集まりとイベント。",
+        "organizedBy": "{{name}}主催",
+        "going_one": "参加予定{{count}}人",
+        "going_other": "参加予定{{count}}人",
+        "interested_one": "興味あり{{count}}人",
+        "interested_other": "興味あり{{count}}人",
+        "cancel": "イベントをキャンセル",
+        "confirmCancel": "このイベントをキャンセルしますか？この操作は元に戻せません。"
+    }
+}

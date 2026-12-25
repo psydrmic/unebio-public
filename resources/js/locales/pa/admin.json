@@ -1,0 +1,137 @@
+{
+    "nav": {
+        "dashboard": "ਡੈਸ਼ਬੋਰਡ",
+        "users": "ਵਰਤੋਂਕਾਰ",
+        "posts": "ਪੋਸਟਾਂ",
+        "comments": "ਟਿੱਪਣੀਆਂ",
+        "classifiedAds": "ਵਰਗੀਕ੍ਰਿਤ ਇਸ਼ਤਿਹਾਰ",
+        "reports": "ਰਿਪੋਰਟਾਂ",
+        "groups": "ਸਮੂਹ",
+        "groupPosts": "ਸਮੂਹ ਪੋਸਟਾਂ",
+        "videos": "ਵੀਡੀਓ",
+        "conversations": "ਗੱਲਬਾਤ"
+    },
+    "dashboard": {
+        "pageTitle": "ਐਡਮਿਨ — ਡੈਸ਼ਬੋਰਡ",
+        "heading": "ਡੈਸ਼ਬੋਰਡ",
+        "stats": {
+            "users": "ਵਰਤੋਂਕਾਰ",
+            "suspendedUsers": "ਮੁਅੱਤਲ ਖਾਤੇ",
+            "newUsersLast7Days": "ਰਜਿਸਟ੍ਰੇਸ਼ਨ (7 ਦਿਨ)",
+            "activeLast7Days": "ਸਰਗਰਮ (7 ਦਿਨ)",
+            "posts": "ਪੋਸਟਾਂ",
+            "comments": "ਟਿੱਪਣੀਆਂ",
+            "classifiedAds": "ਵਰਗੀਕ੍ਰਿਤ ਇਸ਼ਤਿਹਾਰ",
+            "pendingReports": "ਬਕਾਇਆ ਰਿਪੋਰਟਾਂ"
+        },
+        "signupsChart": {
+            "title": "ਰਜਿਸਟ੍ਰੇਸ਼ਨ — ਪਿਛਲੇ 14 ਦਿਨ",
+            "tooltip": "{{day}}: {{count}}"
+        }
+    },
+    "classifiedAds": {
+        "pageTitle": "ਐਡਮਿਨ — ਵਰਗੀਕ੍ਰਿਤ ਇਸ਼ਤਿਹਾਰ",
+        "heading": "ਵਰਗੀਕ੍ਰਿਤ ਇਸ਼ਤਿਹਾਰ",
+        "untitled": "ਬਿਨਾਂ ਸਿਰਲੇਖ",
+        "deletedAuthor": "ਲੇਖਕ ਹਟਾਇਆ ਗਿਆ",
+        "viewAuthor": "ਲੇਖਕ ਵੇਖੋ",
+        "deleteConfirm": "ਇਹ ਇਸ਼ਤਿਹਾਰ ਹਟਾਉਣਾ ਹੈ?",
+        "empty": "ਕੋਈ ਇਸ਼ਤਿਹਾਰ ਨਹੀਂ।"
+    },
+    "comments": {
+        "pageTitle": "ਐਡਮਿਨ — ਟਿੱਪਣੀਆਂ",
+        "heading": "ਟਿੱਪਣੀਆਂ",
+        "deletedAuthor": "ਲੇਖਕ ਹਟਾਇਆ ਗਿਆ",
+        "onPost": "ਪੋਸਟ #{{id}} 'ਤੇ",
+        "viewAuthor": "ਲੇਖਕ ਵੇਖੋ",
+        "deleteConfirm": "ਇਹ ਟਿੱਪਣੀ ਹਟਾਉਣੀ ਹੈ?",
+        "empty": "ਕੋਈ ਟਿੱਪਣੀ ਨਹੀਂ।"
+    },
+    "conversationsIndex": {
+        "pageTitle": "ਐਡਮਿਨ — ਗੱਲਬਾਤ",
+        "heading": "ਨਿੱਜੀ ਗੱਲਬਾਤ",
+        "disclaimer": "ਸਿਰਫ਼ ਰਿਪੋਰਟਾਂ ਦੀ ਜਾਂਚ ਜਾਂ ਦੁਰਵਰਤੋਂ ਰੋਕਣ ਲਈ ਵਰਤੋ — ਇਸ ਸੰਦਰਭ ਤੋਂ ਬਾਹਰ ਮੈਂਬਰਾਂ ਦੀ ਗੋਪਨੀਅਤਾ ਦਾ ਸਤਿਕਾਰ ਕੀਤਾ ਜਾਣਾ ਚਾਹੀਦਾ ਹੈ।",
+        "summary_one": "{{count}} ਸੁਨੇਹਾ · ਆਖਰੀ ਸਰਗਰਮੀ {{date}}",
+        "summary_other": "{{count}} ਸੁਨੇਹੇ · ਆਖਰੀ ਸਰਗਰਮੀ {{date}}",
+        "view": "ਵੇਖੋ",
+        "deleteConfirm": "ਇਹ ਗੱਲਬਾਤ ਅਤੇ ਇਸਦੇ ਸਾਰੇ ਸੁਨੇਹੇ ਸਥਾਈ ਤੌਰ 'ਤੇ ਹਟਾਉਣੇ ਹਨ?",
+        "empty": "ਕੋਈ ਗੱਲਬਾਤ ਨਹੀਂ।"
+    },
+    "conversationsShow": {
+        "pageTitle": "ਐਡਮਿਨ — ਗੱਲਬਾਤ",
+        "backToConversations": "ਗੱਲਬਾਤ 'ਤੇ ਵਾਪਸ ਜਾਓ",
+        "deletedUser": "ਵਰਤੋਂਕਾਰ ਹਟਾਇਆ ਗਿਆ",
+        "empty": "ਕੋਈ ਸੁਨੇਹਾ ਨਹੀਂ।"
+    },
+    "groupPosts": {
+        "pageTitle": "ਐਡਮਿਨ — ਸਮੂਹ ਪੋਸਟਾਂ",
+        "heading": "ਸਮੂਹ ਪੋਸਟਾਂ",
+        "deletedGroup": "ਸਮੂਹ ਹਟਾਇਆ ਗਿਆ",
+        "deletedAuthor": "ਲੇਖਕ ਹਟਾਇਆ ਗਿਆ",
+        "byAuthor": "{{name}} (@{{username}}) ਦੁਆਰਾ",
+        "commentsCount_one": "{{count}} ਟਿੱਪਣੀ",
+        "commentsCount_other": "{{count}} ਟਿੱਪਣੀਆਂ",
+        "viewGroup": "ਸਮੂਹ ਵੇਖੋ",
+        "deleteConfirm": "ਇਹ ਪੋਸਟ ਹਟਾਉਣੀ ਹੈ?",
+        "empty": "ਕੋਈ ਪੋਸਟ ਨਹੀਂ।"
+    },
+    "groups": {
+        "pageTitle": "ਐਡਮਿਨ — ਸਮੂਹ",
+        "heading": "ਸਮੂਹ",
+        "byOwner": "{{name}} (@{{username}}) ਦੁਆਰਾ",
+        "deletedOwner": "ਮਾਲਕ ਹਟਾਇਆ ਗਿਆ",
+        "unspecifiedCity": "ਸ਼ਹਿਰ ਨਿਰਧਾਰਤ ਨਹੀਂ",
+        "createdOn": "{{date}} ਨੂੰ ਬਣਾਇਆ ਗਿਆ",
+        "postsCount_one": "{{count}} ਪੋਸਟ",
+        "postsCount_other": "{{count}} ਪੋਸਟਾਂ",
+        "followersCount_one": "{{count}} ਫਾਲੋਅਰ",
+        "followersCount_other": "{{count}} ਫਾਲੋਅਰ",
+        "viewsCount_one": "{{count}} ਵਿਊ",
+        "viewsCount_other": "{{count}} ਵਿਊ",
+        "viewGroup": "ਸਮੂਹ ਵੇਖੋ",
+        "deleteConfirm": "\"{{name}}\" ਸਮੂਹ ਅਤੇ ਇਸਦੀਆਂ ਸਾਰੀਆਂ ਪੋਸਟਾਂ ਹਟਾਉਣੀਆਂ ਹਨ?",
+        "empty": "ਕੋਈ ਸਮੂਹ ਨਹੀਂ।"
+    },
+    "posts": {
+        "pageTitle": "ਐਡਮਿਨ — ਪੋਸਟਾਂ",
+        "heading": "ਪੋਸਟਾਂ",
+        "deletedAuthor": "ਲੇਖਕ ਹਟਾਇਆ ਗਿਆ",
+        "commentsCount_one": "{{count}} ਟਿੱਪਣੀ",
+        "commentsCount_other": "{{count}} ਟਿੱਪਣੀਆਂ",
+        "viewAuthor": "ਲੇਖਕ ਵੇਖੋ",
+        "deleteConfirm": "ਇਹ ਪੋਸਟ ਹਟਾਉਣੀ ਹੈ?",
+        "empty": "ਕੋਈ ਪੋਸਟ ਨਹੀਂ।"
+    },
+    "users": {
+        "pageTitle": "ਐਡਮਿਨ — ਵਰਤੋਂਕਾਰ",
+        "heading": "ਵਰਤੋਂਕਾਰ",
+        "searchPlaceholder": "ਨਾਮ, ਵਰਤੋਂਕਾਰ ਨਾਮ ਜਾਂ ਈਮੇਲ...",
+        "searchButton": "ਖੋਜ",
+        "suspended": "ਮੁਅੱਤਲ",
+        "emailUnverified": "ਈਮੇਲ ਪ੍ਰਮਾਣਿਤ ਨਹੀਂ",
+        "postsCount_one": "{{count}} ਪੋਸਟ",
+        "postsCount_other": "{{count}} ਪੋਸਟਾਂ",
+        "reportsCount_one": "{{count}} ਰਿਪੋਰਟ",
+        "reportsCount_other": "{{count}} ਰਿਪੋਰਟਾਂ",
+        "registeredOn": "{{date}} ਨੂੰ ਰਜਿਸਟਰ ਕੀਤਾ",
+        "viewBio": "ਪ੍ਰੋਫਾਈਲ ਵੇਖੋ",
+        "verifyEmail": "ਈਮੇਲ ਪ੍ਰਮਾਣਿਤ ਕਰੋ",
+        "verifyEmailConfirm": "ਕੀ {{email}} ਨੂੰ ਹੱਥੀਂ ਪ੍ਰਮਾਣਿਤ ਕਰਨਾ ਹੈ?",
+        "reactivate": "ਮੁੜ ਸਰਗਰਮ ਕਰੋ",
+        "suspend": "ਮੁਅੱਤਲ ਕਰੋ",
+        "reasonPlaceholder": "ਕਾਰਨ (ਵਿਕਲਪਿਕ)",
+        "confirm": "ਪੁਸ਼ਟੀ ਕਰੋ",
+        "deleteConfirm": "{{name}} ਦਾ ਖਾਤਾ ਸਥਾਈ ਤੌਰ 'ਤੇ ਹਟਾਉਣਾ ਹੈ? ਇਹ ਕਾਰਵਾਈ ਵਾਪਸ ਨਹੀਂ ਲਈ ਜਾ ਸਕਦੀ।",
+        "empty": "ਕੋਈ ਵਰਤੋਂਕਾਰ ਨਹੀਂ ਮਿਲਿਆ।"
+    },
+    "videos": {
+        "pageTitle": "ਐਡਮਿਨ — ਵੀਡੀਓ",
+        "heading": "ਵੀਡੀਓ",
+        "deletedAuthor": "ਲੇਖਕ ਹਟਾਇਆ ਗਿਆ",
+        "byAuthor": "{{name}} (@{{username}}) ਦੁਆਰਾ",
+        "durationInfo": "{{duration}}ਸ · {{date}} ਨੂੰ ਪੋਸਟ ਕੀਤਾ · {{expires}} ਨੂੰ ਸਮਾਪਤ",
+        "viewAuthor": "ਲੇਖਕ ਵੇਖੋ",
+        "deleteConfirm": "ਇਹ ਵੀਡੀਓ ਹਟਾਉਣਾ ਹੈ?",
+        "empty": "ਕੋਈ ਵੀਡੀਓ ਨਹੀਂ।"
+    }
+}

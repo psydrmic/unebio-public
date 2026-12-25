@@ -1,0 +1,290 @@
+{
+    "layout": {
+        "backToHome": "Quay lại trang chủ",
+        "lastUpdated": "Cập nhật lần cuối: {{date}}"
+    },
+    "cookies": {
+        "headTitle": "Cookie",
+        "title": "Chính sách Cookie",
+        "updatedAt": "15 tháng 9 năm 2026",
+        "intro": "Unebio.com chỉ sử dụng các cookie thực sự cần thiết cho hoạt động của trang web. Chúng tôi không sử dụng bất kỳ cookie quảng cáo hay theo dõi nào vì mục đích thương mại.",
+        "section1": {
+            "title": "1. Cookie là gì?",
+            "body": "Cookie là một tệp văn bản nhỏ được lưu trữ trên thiết bị của bạn khi bạn truy cập một trang web. Nó cho phép trang web ghi nhớ một số thông tin nhất định giữa các lần truy cập hoặc trong phiên làm việc của bạn."
+        },
+        "section2": {
+            "title": "2. Các cookie chúng tôi sử dụng",
+            "table": {
+                "headers": {
+                    "name": "Tên",
+                    "purpose": "Mục đích",
+                    "duration": "Thời hạn"
+                },
+                "rows": [
+                    {
+                        "name": "unebiocom-session",
+                        "purpose": "Duy trì phiên hoạt động của bạn trong khi bạn đã đăng nhập.",
+                        "duration": "Phiên làm việc"
+                    },
+                    {
+                        "name": "XSRF-TOKEN",
+                        "purpose": "Bảo vệ trang web khỏi các cuộc tấn công giả mạo yêu cầu (bảo mật).",
+                        "duration": "Phiên làm việc"
+                    },
+                    {
+                        "name": "remember_web_*",
+                        "purpose": "Giữ bạn đăng nhập giữa hai lần truy cập nếu bạn chọn tùy chọn «Ghi nhớ tôi».",
+                        "duration": "Tối đa 5 năm (hoặc đăng xuất)"
+                    },
+                    {
+                        "name": "appearance",
+                        "purpose": "Ghi nhớ tùy chọn hiển thị của bạn (sáng, tối hoặc tự động).",
+                        "duration": "1 năm"
+                    },
+                    {
+                        "name": "sidebar_state",
+                        "purpose": "Ghi nhớ trạng thái mở hoặc thu gọn của menu bên.",
+                        "duration": "1 năm"
+                    }
+                ]
+            }
+        },
+        "section3": {
+            "title": "3. Cookie của bên thứ ba",
+            "body": "Chúng tôi không sử dụng bất kỳ cookie quảng cáo, phân tích hoặc mạng xã hội của bên thứ ba nào."
+        },
+        "section4": {
+            "title": "4. Quản lý cookie",
+            "body": "Vì các cookie chúng tôi sử dụng là thiết yếu cho hoạt động của trang web (đăng nhập, bảo mật), việc chặn chúng sẽ khiến Unebio.com không thể hoạt động bình thường. Bạn có thể quản lý hoặc xóa cookie trực tiếp trong cài đặt trình duyệt của mình."
+        },
+        "section5": {
+            "title": "5. Liên hệ với chúng tôi",
+            "contactPrefix": "Nếu có bất kỳ câu hỏi nào về chính sách này, vui lòng viết thư đến:"
+        }
+    },
+    "cookieBanner": {
+        "title": "Cookie",
+        "message": "Chúng tôi chỉ sử dụng cookie cần thiết cho hoạt động của trang web. Chúng tôi không sử dụng cookie quảng cáo hay theo dõi.",
+        "learnMore": "Tìm hiểu thêm",
+        "accept": "Chấp nhận",
+        "reject": "Từ chối"
+    },
+    "privacyPolicy": {
+        "headTitle": "Chính sách quyền riêng tư",
+        "title": "Chính sách quyền riêng tư",
+        "updatedAt": "15 tháng 9 năm 2026",
+        "introBeforeEm": "Unebio.com («chúng tôi») vận hành một mạng xã hội nhằm kết nối các thành viên trong cùng một khu vực. Chính sách này giải thích những thông tin cá nhân chúng tôi thu thập, lý do và cách chúng tôi bảo vệ chúng, theo",
+        "introEm": "Luật bảo vệ thông tin cá nhân trong khu vực tư nhân",
+        "introAfterEm": "của Quebec (Luật 25).",
+        "section1": {
+            "title": "1. Thông tin chúng tôi thu thập",
+            "lead": "Khi bạn sử dụng Unebio.com, chúng tôi thu thập:",
+            "items": {
+                "signup": {
+                    "strong": "Khi đăng ký:",
+                    "text": "họ tên, địa chỉ email, tên người dùng, mật khẩu (đã mã hóa)."
+                },
+                "profile": {
+                    "strong": "Trên hồ sơ của bạn (không bắt buộc):",
+                    "text": "giới thiệu, thành phố, ngày sinh, ảnh, sở thích cá nhân (hoạt động, âm nhạc, phim ảnh, ngôn ngữ, v.v.), tình trạng hôn nhân."
+                },
+                "content": {
+                    "strong": "Nội dung bạn đăng:",
+                    "text": "bài đăng, bình luận, phản ứng, khám phá, tin rao vặt, video."
+                },
+                "messages": {
+                    "strong": "Tin nhắn riêng tư",
+                    "text": "được trao đổi với các thành viên khác."
+                },
+                "technical": {
+                    "strong": "Dữ liệu kỹ thuật:",
+                    "text": "địa chỉ IP, loại trình duyệt, nhật ký kết nối, nhằm mục đích bảo mật và vận hành đúng đắn của trang web."
+                }
+            }
+        },
+        "section2": {
+            "title": "2. Lý do chúng tôi thu thập những thông tin này",
+            "items": [
+                "Tạo và quản lý tài khoản cũng như hồ sơ công khai của bạn.",
+                "Cho phép bạn tương tác với các thành viên khác (tin nhắn, bài đăng, phản ứng).",
+                "Đảm bảo an toàn cho nền tảng và ngăn chặn lạm dụng.",
+                "Xử lý các báo cáo do thành viên gửi và thực thi các điều khoản chung của chúng tôi.",
+                "Liên lạc với bạn về tài khoản của bạn."
+            ],
+            "footer": "Chúng tôi không bao giờ bán thông tin cá nhân của bạn cho bên thứ ba."
+        },
+        "section3": {
+            "title": "3. Lưu trữ dữ liệu",
+            "items": {
+                "activeProfile": "Hồ sơ và nội dung của bạn được lưu giữ chừng nào tài khoản của bạn còn hoạt động.",
+                "videosBefore": "Video ngắn sẽ tự động bị xóa sau",
+                "videosStrong": "2 tháng",
+                "videosAfter": "kể từ khi đăng.",
+                "deletion": "Nếu bạn xóa tài khoản, thông tin cá nhân của bạn sẽ được xóa khỏi hệ thống đang hoạt động của chúng tôi, tùy thuộc vào các nghĩa vụ lưu trữ pháp lý hiện hành."
+            }
+        },
+        "section4": {
+            "title": "4. Chia sẻ thông tin",
+            "body1": "Tên, tên người dùng, phần giới thiệu của bạn và những thông tin bạn chọn công khai sẽ hiển thị với các thành viên khác. Chúng tôi không chia sẻ thông tin của bạn với bên thứ ba vì mục đích quảng cáo. Chúng tôi có thể tiết lộ thông tin nếu pháp luật yêu cầu.",
+            "body2": "Vì mục đích bảo mật và để ngăn chặn các hoạt động bất hợp pháp (quấy rối, gian lận, nội dung phạm tội), chúng tôi có quyền xem xét các tin nhắn riêng tư được trao đổi trên nền tảng, khi có báo cáo hoặc trong khuôn khổ một cuộc điều tra nội bộ."
+        },
+        "section5": {
+            "title": "5. Lưu trữ và bảo mật",
+            "body": "Trang web được lưu trữ trên một máy chủ riêng. Mật khẩu được mã hóa. Chúng tôi áp dụng các biện pháp hợp lý để bảo vệ thông tin của bạn khỏi truy cập trái phép, nhưng không có hệ thống nào hoàn toàn an toàn 100%."
+        },
+        "section6": {
+            "title": "6. Quyền của bạn",
+            "body1": "Theo Luật 25, bạn có quyền truy cập thông tin cá nhân của mình, yêu cầu sửa đổi và yêu cầu xóa bỏ. Bạn cũng có thể rút lại sự đồng ý xử lý thông tin bất cứ lúc nào (điều này có thể dẫn đến việc đóng tài khoản của bạn).",
+            "body2Before": "Để thực hiện các quyền này, hãy liên hệ với chúng tôi theo địa chỉ bên dưới. Bạn cũng có quyền khiếu nại với",
+            "body2LinkText": "Ủy ban tiếp cận thông tin Quebec (CAI)"
+        },
+        "section7": {
+            "title": "7. Độ tuổi tối thiểu",
+            "body": "Unebio.com chỉ dành cho những người từ 18 tuổi trở lên."
+        },
+        "section8": {
+            "title": "8. Liên hệ với chúng tôi",
+            "contactPrefix": "Nếu có bất kỳ câu hỏi nào về chính sách này hoặc thông tin cá nhân của bạn, vui lòng viết thư đến:"
+        },
+        "section9": {
+            "title": "9. Sửa đổi",
+            "body": "Chính sách này có thể được cập nhật theo thời gian. Ngày cập nhật lần cuối được ghi ở đầu trang này."
+        }
+    },
+    "terms": {
+        "headTitle": "Điều khoản chung",
+        "title": "Điều khoản sử dụng chung",
+        "updatedAt": "15 tháng 9 năm 2026",
+        "intro": "Khi tạo tài khoản trên Unebio.com, bạn đồng ý với các điều khoản sau. Vui lòng đọc kỹ.",
+        "section1": {
+            "title": "1. Điều kiện",
+            "body": "Bạn phải từ 18 tuổi trở lên để tạo tài khoản trên Unebio.com. Khi đăng ký, bạn xác nhận rằng thông tin cung cấp là chính xác và bạn có quyền hợp pháp để ký kết thỏa thuận này."
+        },
+        "section2": {
+            "title": "2. Tài khoản của bạn",
+            "items": [
+                "Bạn có trách nhiệm giữ bí mật mật khẩu và chịu trách nhiệm về mọi hoạt động được thực hiện dưới tài khoản của mình.",
+                "Mỗi người chỉ được có một tài khoản. Hồ sơ giả mạo bị cấm.",
+                "Chúng tôi có quyền tạm khóa hoặc xóa bất kỳ tài khoản nào vi phạm các điều khoản này."
+            ]
+        },
+        "section3": {
+            "title": "3. Nội dung bạn đăng",
+            "body1": "Bạn giữ toàn bộ quyền đối với nội dung bạn đăng (bài đăng, ảnh, video, bình luận). Khi đăng lên Unebio.com, bạn cấp cho chúng tôi giấy phép giới hạn, không độc quyền để hiển thị và phân phối nội dung đó trên nền tảng trong hoạt động bình thường của nó.",
+            "body2": "Bạn hoàn toàn chịu trách nhiệm về nội dung bạn đăng. Nghiêm cấm đăng nội dung:",
+            "items": [
+                "Bất hợp pháp, phỉ báng, quấy rối hoặc đe dọa.",
+                "Mang tính chất tình dục liên quan đến trẻ vị thành niên, dưới bất kỳ hình thức nào.",
+                "Vi phạm bản quyền hoặc sở hữu trí tuệ của người khác.",
+                "Giả mạo danh tính của người khác.",
+                "Là thư rác, lừa đảo hoặc gian lận."
+            ]
+        },
+        "section4": {
+            "title": "4. Video ngắn",
+            "body": "Video được đăng giới hạn ở 30 giây và tối đa 15 video mỗi tháng cho mỗi thành viên. Mọi video sẽ tự động bị xóa sau 2 tháng kể từ khi đăng."
+        },
+        "section5": {
+            "title": "5. Báo cáo và kiểm duyệt",
+            "body": "Nếu bạn chứng kiến hành vi không phù hợp, bạn có thể báo cáo một hồ sơ hoặc nội dung. Chúng tôi có quyền gỡ bỏ bất kỳ nội dung nào hoặc tạm khóa bất kỳ tài khoản nào vi phạm các điều khoản này, theo quyết định riêng của chúng tôi."
+        },
+        "section6": {
+            "title": "6. Sử dụng bị cấm",
+            "lead": "Nghiêm cấm:",
+            "items": [
+                "Sử dụng robot hoặc các kịch bản tự động để truy cập trang web.",
+                "Cố gắng truy cập tài khoản của các thành viên khác.",
+                "Vượt qua các biện pháp bảo mật của trang web.",
+                "Sử dụng nền tảng cho các mục đích thương mại không được phép."
+            ]
+        },
+        "section7": {
+            "title": "7. Chấm dứt",
+            "body": "Bạn có thể đóng tài khoản của mình bất cứ lúc nào. Chúng tôi cũng có thể tạm khóa hoặc chấm dứt quyền truy cập của bạn nếu bạn vi phạm các điều khoản này, không cần báo trước trong trường hợp nghiêm trọng."
+        },
+        "section8": {
+            "title": "8. Giới hạn trách nhiệm",
+            "body": "Unebio.com được cung cấp «nguyên trạng», không có bất kỳ bảo đảm nào. Chúng tôi không chịu trách nhiệm về các tương tác giữa các thành viên, dù trực tuyến hay trực tiếp. Hãy sử dụng sự phán đoán của bạn và thực hiện các biện pháp phòng ngừa hợp lý khi gặp gỡ các thành viên khác."
+        },
+        "section9": {
+            "title": "9. Sửa đổi",
+            "body": "Chúng tôi có thể sửa đổi các điều khoản này theo thời gian. Những thay đổi quan trọng sẽ được thông báo trên trang web. Việc tiếp tục sử dụng Unebio.com sau khi có sửa đổi đồng nghĩa với việc bạn chấp nhận các điều khoản mới."
+        },
+        "section10": {
+            "title": "10. Luật áp dụng",
+            "body": "Các điều khoản này được điều chỉnh bởi luật pháp của tỉnh Quebec và luật pháp Canada hiện hành."
+        },
+        "section11": {
+            "title": "11. Liên hệ với chúng tôi",
+            "contactPrefix": "Nếu có bất kỳ câu hỏi nào về các điều khoản này, vui lòng viết thư đến:"
+        }
+    },
+    "dataLicenses": {
+        "headTitle": "Giấy phép dữ liệu",
+        "title": "Giấy phép dữ liệu",
+        "updatedAt": "18 tháng 9 năm 2026",
+        "intro": "Unebio.com sử dụng dữ liệu mở về các thành phố Canada từ các nguồn sau, chúng tôi xin cảm ơn các tác giả.",
+        "section1": {
+            "title": "1. Simplemaps — Canada Cities Database",
+            "body": "Danh sách các thành phố Canada dùng để tìm kiếm thành phố trên trang web một phần đến từ cơ sở dữ liệu Canada Cities miễn phí của Simplemaps.com.",
+            "linkText": "Xem nguồn: simplemaps.com/data/canada-cities"
+        },
+        "section2": {
+            "title": "2. Brandon Himpfen — Canadian Cities and Municipalities Dataset",
+            "body": "Một phần dữ liệu thành phố cũng đến từ bộ dữ liệu mở của Brandon Himpfen, được phân phối theo giấy phép MIT.",
+            "linkText": "Xem nguồn: github.com/brandonhimpfen/cities-canada"
+        }
+    },
+    "usageRules": {
+        "headTitle": "Quy tắc sử dụng",
+        "title": "Quy tắc sử dụng",
+        "updatedAt": "20 tháng 9 năm 2026",
+        "intro": "Unebio.com là một mạng xã hội gần gũi: nơi bạn gặp gỡ, trò chuyện, và đôi khi gặp nhau ngoài đời thực. Những quy tắc này bổ sung cho điều khoản sử dụng chung của chúng tôi và giải thích cụ thể những gì chúng tôi mong đợi ở bạn để cộng đồng luôn thoải mái và an toàn cho tất cả mọi người.",
+        "section1": {
+            "title": "1. Tôn trọng và lịch sự",
+            "lead": "Unebio.com dựa trên sự tôn trọng lẫn nhau giữa các thành viên. Những hành vi sau đây bị cấm trong mọi trường hợp:",
+            "items": [
+                "Quấy rối, bắt nạt hoặc đe dọa một thành viên khác.",
+                "Lời lẽ thù ghét liên quan đến nguồn gốc, tôn giáo, xu hướng tính dục, giới tính, khuyết tật hoặc bất kỳ đặc điểm cá nhân nào khác.",
+                "Tiếp tục liên lạc sau khi một người đã yêu cầu bạn ngừng liên hệ với họ.",
+                "Bêu xấu công khai một thành viên (tên, ảnh hoặc ảnh chụp màn hình) sau một trải nghiệm không tốt."
+            ]
+        },
+        "section2": {
+            "title": "2. Tính xác thực của hồ sơ",
+            "lead": "Để các cuộc gặp gỡ luôn dựa trên sự tin tưởng:",
+            "items": [
+                "Sử dụng tên thật và những bức ảnh gần đây của bạn.",
+                "Không giả mạo người khác và không sử dụng ảnh của người khác.",
+                "Mỗi người chỉ được có một hồ sơ.",
+                "Ghi rõ trung thực thành phố của bạn: thông tin này giúp kết nối bạn với các thành viên trong khu vực của mình."
+            ]
+        },
+        "section3": {
+            "title": "3. Nội dung chia sẻ (bài đăng, ảnh, video)",
+            "body": "Các bài đăng, ảnh và video phải phù hợp với một không gian công cộng được chia sẻ bởi người trưởng thành từ mọi hoàn cảnh. Nội dung khiêu dâm rõ ràng, bạo lực hoặc gây sốc không có chỗ trên bảng tin chính, trong các nhóm hoặc trong tin tức làng xã. Hãy đăng những nội dung mà bạn sẵn sàng để tên mình đứng cạnh."
+        },
+        "section4": {
+            "title": "4. Chào mời và thương mại",
+            "body": "Mục rao vặt chỉ dành cho thành viên để bán, cho hoặc cho thuê giữa các cá nhân. Việc chào mời thương mại lặp đi lặp lại, tiếp thị, spam trong tin nhắn riêng hoặc bài đăng, cũng như quảng bá một trang web hoặc dịch vụ khác không liên quan đến đời sống cộng đồng đều không được phép."
+        },
+        "section5": {
+            "title": "5. Gặp gỡ các thành viên khác ngoài đời thực",
+            "lead": "Unebio.com giúp kết nối mọi người, nhưng những gì diễn ra ngoài đời thực thuộc trách nhiệm của bạn. Một vài lưu ý đơn giản:",
+            "items": [
+                "Hẹn gặp ở nơi công cộng cho lần gặp đầu tiên.",
+                "Báo cho người thân biết giờ giấc và địa điểm cuộc gặp của bạn.",
+                "Tin vào trực giác của mình: bạn không bao giờ phải giải thích lý do khi kết thúc một cuộc trò chuyện hoặc rời khỏi một cuộc gặp khiến bạn không thoải mái.",
+                "Báo cho chúng tôi biết mọi hành vi không phù hợp, trước, trong hoặc sau một cuộc gặp."
+            ]
+        },
+        "section6": {
+            "title": "6. Báo cáo một vấn đề",
+            "body": "Mỗi hồ sơ và mỗi bài đăng đều có thể được báo cáo trực tiếp từ nền tảng. Chúng tôi xem xét tất cả các báo cáo và có thể gỡ bỏ nội dung, cảnh báo hoặc tạm ngưng một tài khoản tùy theo mức độ nghiêm trọng của tình huống, theo điều khoản sử dụng chung của chúng tôi."
+        },
+        "section7": {
+            "title": "7. Liên hệ với chúng tôi",
+            "contactPrefix": "Nếu có bất kỳ câu hỏi nào về những quy tắc này, hãy viết thư cho chúng tôi tại:"
+        }
+    }
+}

@@ -1,0 +1,124 @@
+{
+    "title": "Προφίλ",
+    "identity": {
+        "editCover": "Αλλαγή εξωφύλλου",
+        "editProfile": "Επεξεργασία bio",
+        "writeMessage": "Γράψε",
+        "single": "Ανύπαντρος/η",
+        "inRelationship": "Σε σχέση",
+        "age_one": "{{count}} έτος",
+        "age_other": "{{count}} έτη"
+    },
+    "stats": {
+        "relations_one": "{{count}} σχέση σε εξέλιξη",
+        "relations_other": "{{count}} σχέσεις σε εξέλιξη",
+        "discoveries_one": "{{count}} ανακάλυψη προστέθηκε",
+        "discoveries_other": "{{count}} ανακαλύψεις προστέθηκαν",
+        "classifiedAds_one": "{{count}} μικρή αγγελία",
+        "classifiedAds_other": "{{count}} μικρές αγγελίες",
+        "posts_one": "{{count}} δημοσίευση",
+        "posts_other": "{{count}} δημοσιεύσεις",
+        "groups_one": "{{count}} ανοιχτή σελίδα ομάδας",
+        "groups_other": "{{count}} ανοιχτές σελίδες ομάδας",
+        "villageNews_one": "{{count}} δημοσιευμένο νέο του χωριού",
+        "villageNews_other": "{{count}} δημοσιευμένα νέα του χωριού",
+        "videos_one": "{{count}} βίντεο",
+        "videos_other": "{{count}} βίντεο",
+        "healthPoints": "Πόντοι ζωής (μειώνονται με την αδράνεια)",
+        "manaPoints": "Πόντοι μάνα (μειώνονται όταν ξεκινάς πολλές νέες συνομιλίες)"
+    },
+    "facts": {
+        "personality": "Προσωπικότητα",
+        "favoriteMeal": "Αγαπημένο φαγητό",
+        "favoriteRestaurant": "Αγαπημένο εστιατόριο",
+        "favoriteMusicGenre": "Αγαπημένο μουσικό είδος",
+        "favoriteMovie": "Αγαπημένη ταινία",
+        "favoriteActivity": "Αγαπημένη δραστηριότητα",
+        "favoriteWebsite": "Αγαπημένος ιστότοπος",
+        "favoriteVideoGame": "Αγαπημένο βιντεοπαιχνίδι",
+        "favoriteArtist": "Αγαπημένος καλλιτέχνης ή συγκρότημα",
+        "favoriteQuebecPlace": "Αγαπημένο μέρος στον Καναδά",
+        "relationshipGoal": "Τι αναζητώ",
+        "meetingPreference": "Τύπος συναντήσεων",
+        "relationshipRadius": "Επιθυμητή ακτίνα"
+    },
+    "personalityLabels": {
+        "introvert": "Εσωστρεφής",
+        "extrovert": "Εξωστρεφής",
+        "ambivert": "Αμφιστρεφής"
+    },
+    "relationshipGoalLabels": {
+        "new_relationships": "Αναζητά νέες φιλικές ή ερωτικές σχέσεις",
+        "not_looking": "Δεν θέλει άλλες σχέσεις προς το παρόν"
+    },
+    "meetingPreferenceLabels": {
+        "in_person": "Δια ζώσης",
+        "virtual": "Μόνο διαδικτυακά",
+        "both": "Δια ζώσης και διαδικτυακά"
+    },
+    "avoidTopicLabels": {
+        "climate": "Κλιματική αλλαγή",
+        "politics": "Πολιτική",
+        "religion": "Θρησκεία",
+        "sex": "Σεξ",
+        "money": "Χρήματα",
+        "family": "Η οικογένειά μου",
+        "other": "Άλλα"
+    },
+    "employmentStatusLabels": {
+        "unemployed": "Άνεργος/η",
+        "job_seeker": "Σε αναζήτηση εργασίας",
+        "disability": "Σωματική ή/και ψυχολογική αναπηρία",
+        "employed": "Εργαζόμενος/η",
+        "retired": "Συνταξιούχος",
+        "student": "Φοιτητής/τρια",
+        "entrepreneur": "Επιχειρηματίας",
+        "self_employed": "Αυτοαπασχολούμενος/η"
+    },
+    "dailyRhythmLabels": {
+        "morning": "Πρωινός τύπος",
+        "evening": "Απογευματινός τύπος",
+        "night": "Νυχτερινός τύπος"
+    },
+    "relationshipRadiusLabels": {
+        "1km": "1 χλμ",
+        "2-4km": "2 έως 4 χλμ",
+        "5-7km": "5 έως 7 χλμ",
+        "7-10km": "7 έως 10 χλμ",
+        "10km+": "10 χλμ και άνω"
+    },
+    "sections": {
+        "avoidTopics": "Θέματα προς αποφυγή",
+        "employmentStatus": "Επαγγελματική κατάσταση",
+        "dailyRhythm": "Είσαι μάλλον...",
+        "languages": "Γλώσσες που μιλάς",
+        "pets": "Κατοικίδια",
+        "photoAlbums": "Άλμπουμ φωτογραφιών",
+        "portfolio": "Portfolio",
+        "photos": "Φωτογραφίες",
+        "whatsNew": "Τι νέα;",
+        "publications": "Δημοσιεύσεις"
+    },
+    "memberSince": "Μέλος από το {{year}}",
+    "photos": {
+        "enlargeAlt": "Μεγέθυνση φωτογραφίας",
+        "removeAlt": "Αφαίρεση αυτής της φωτογραφίας",
+        "add": "Προσθήκη",
+        "countLabel": "{{current}}/{{max}} φωτογραφίες · 12 MB το πολύ ανά φωτογραφία"
+    },
+    "lightbox": {
+        "previous": "Προηγούμενη φωτογραφία",
+        "next": "Επόμενη φωτογραφία",
+        "counter": "{{current}} / {{total}}"
+    },
+    "postForm": {
+        "placeholder": "Μοιράσου κάτι με τις σχέσεις σου...",
+        "imagePreviewAlt": "Προεπισκόπηση",
+        "chooseImage": "Επιλογή εικόνας",
+        "publish": "Δημοσίευση"
+    },
+    "seo": {
+        "description": "Ανακάλυψε το προφίλ του/της {{name}} στο UneBio, το 100% καναδικό κοινωνικό δίκτυο.",
+        "descriptionWithCity": "Ανακάλυψε το προφίλ του/της {{name}} ({{city}}) στο UneBio, το 100% καναδικό κοινωνικό δίκτυο."
+    }
+}

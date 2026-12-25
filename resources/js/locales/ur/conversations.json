@@ -1,0 +1,46 @@
+{
+    "title": "گفتگو",
+    "subtitle": "دیگر ممبران کے ساتھ آپ کی نجی گفتگو۔",
+    "tabs": {
+        "active": "فعال ({{count}})",
+        "undesirable": "ناپسندیدہ ({{count}})"
+    },
+    "empty": {
+        "active": "آپ کی ابھی تک کوئی فعال گفتگو نہیں ہے۔ ڈیش بورڈ یا رشتے تلاش کریں سے کسی کو لکھیں۔",
+        "undesirable": "کوئی الگ رکھی گئی گفتگو نہیں۔"
+    },
+    "defaultUser": "صارف",
+    "singleBadge": "سنگل",
+    "mine": "آپ: ",
+    "viewProfile": {
+        "title": "پروفائل دیکھیں",
+        "label": "بائیو دیکھیں"
+    },
+    "toggle": {
+        "titleWhenActive": "ناپسندیدہ کے طور پر نشان زد کریں",
+        "titleWhenUndesirable": "دوبارہ فعال کریں",
+        "forget": "اس شخص کو نظر انداز کریں",
+        "restore": "دوبارہ فعال کریں"
+    },
+    "show": {
+        "headTitle": "{{name}} کے ساتھ گفتگو",
+        "headTitleFallback": "گفتگو",
+        "defaultUser": "صارف",
+        "someone": "یہ شخص",
+        "changeBackground": "پس منظر کی تصویر",
+        "changeBackgroundTitle": "پس منظر کی تصویر تبدیل کریں",
+        "markUndesirable": "ناپسندیدہ کے طور پر نشان زد کریں",
+        "restore": "دوبارہ فعال کریں",
+        "emptyMessages": "ابھی تک کوئی پیغام نہیں۔ ہیلو کہیں!",
+        "typingLabel": "ٹائپ کر رہا/رہی ہے:",
+        "messagePlaceholder": "پیغام لکھیں...",
+        "quickReplies": [
+            "میں 5-10 منٹ کے لیے دستیاب نہیں ہوں",
+            "میں آپ کو بعد میں جواب دوں گا/گی",
+            "بہت شکریہ!!!",
+            "الوداع اور شب بخیر، ہمت نہ ہاریں! بائے",
+            "آپ کا شکریہ"
+        ],
+        "quickRepliesLabel": "فوری جوابات"
+    }
+}

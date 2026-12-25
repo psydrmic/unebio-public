@@ -1,0 +1,137 @@
+{
+    "nav": {
+        "dashboard": "ڈیش بورڈ",
+        "users": "صارفین",
+        "posts": "پوسٹس",
+        "comments": "تبصرے",
+        "classifiedAds": "درجہ بند اشتہارات",
+        "reports": "رپورٹس",
+        "groups": "گروپس",
+        "groupPosts": "گروپ پوسٹس",
+        "videos": "ویڈیوز",
+        "conversations": "گفتگو"
+    },
+    "dashboard": {
+        "pageTitle": "ایڈمن — ڈیش بورڈ",
+        "heading": "ڈیش بورڈ",
+        "stats": {
+            "users": "صارفین",
+            "suspendedUsers": "معطل شدہ اکاؤنٹس",
+            "newUsersLast7Days": "رجسٹریشن (7 دن)",
+            "activeLast7Days": "فعال (7 دن)",
+            "posts": "پوسٹس",
+            "comments": "تبصرے",
+            "classifiedAds": "درجہ بند اشتہارات",
+            "pendingReports": "زیر التوا رپورٹس"
+        },
+        "signupsChart": {
+            "title": "رجسٹریشن — پچھلے 14 دن",
+            "tooltip": "{{day}}: {{count}}"
+        }
+    },
+    "classifiedAds": {
+        "pageTitle": "ایڈمن — درجہ بند اشتہارات",
+        "heading": "درجہ بند اشتہارات",
+        "untitled": "بغیر عنوان",
+        "deletedAuthor": "مصنف حذف کر دیا گیا",
+        "viewAuthor": "مصنف دیکھیں",
+        "deleteConfirm": "کیا یہ اشتہار حذف کرنا ہے؟",
+        "empty": "کوئی اشتہار نہیں۔"
+    },
+    "comments": {
+        "pageTitle": "ایڈمن — تبصرے",
+        "heading": "تبصرے",
+        "deletedAuthor": "مصنف حذف کر دیا گیا",
+        "onPost": "پوسٹ #{{id}} پر",
+        "viewAuthor": "مصنف دیکھیں",
+        "deleteConfirm": "کیا یہ تبصرہ حذف کرنا ہے؟",
+        "empty": "کوئی تبصرہ نہیں۔"
+    },
+    "conversationsIndex": {
+        "pageTitle": "ایڈمن — گفتگو",
+        "heading": "نجی گفتگو",
+        "disclaimer": "صرف رپورٹس کی تحقیقات یا غلط استعمال کو روکنے کے لیے استعمال کریں — اس تناظر سے باہر ممبران کی رازداری کا احترام کیا جانا چاہیے۔",
+        "summary_one": "{{count}} پیغام · آخری سرگرمی {{date}}",
+        "summary_other": "{{count}} پیغامات · آخری سرگرمی {{date}}",
+        "view": "دیکھیں",
+        "deleteConfirm": "کیا اس گفتگو اور اس کے تمام پیغامات کو مستقل طور پر حذف کرنا ہے؟",
+        "empty": "کوئی گفتگو نہیں۔"
+    },
+    "conversationsShow": {
+        "pageTitle": "ایڈمن — گفتگو",
+        "backToConversations": "گفتگو پر واپس جائیں",
+        "deletedUser": "صارف حذف کر دیا گیا",
+        "empty": "کوئی پیغام نہیں۔"
+    },
+    "groupPosts": {
+        "pageTitle": "ایڈمن — گروپ پوسٹس",
+        "heading": "گروپ پوسٹس",
+        "deletedGroup": "گروپ حذف کر دیا گیا",
+        "deletedAuthor": "مصنف حذف کر دیا گیا",
+        "byAuthor": "{{name}} (@{{username}}) کی طرف سے",
+        "commentsCount_one": "{{count}} تبصرہ",
+        "commentsCount_other": "{{count}} تبصرے",
+        "viewGroup": "گروپ دیکھیں",
+        "deleteConfirm": "کیا یہ پوسٹ حذف کرنی ہے؟",
+        "empty": "کوئی پوسٹ نہیں۔"
+    },
+    "groups": {
+        "pageTitle": "ایڈمن — گروپس",
+        "heading": "گروپس",
+        "byOwner": "{{name}} (@{{username}}) کی طرف سے",
+        "deletedOwner": "مالک حذف کر دیا گیا",
+        "unspecifiedCity": "شہر متعین نہیں",
+        "createdOn": "{{date}} کو بنایا گیا",
+        "postsCount_one": "{{count}} پوسٹ",
+        "postsCount_other": "{{count}} پوسٹس",
+        "followersCount_one": "{{count}} فالوور",
+        "followersCount_other": "{{count}} فالورز",
+        "viewsCount_one": "{{count}} ویو",
+        "viewsCount_other": "{{count}} ویوز",
+        "viewGroup": "گروپ دیکھیں",
+        "deleteConfirm": "کیا \"{{name}}\" گروپ اور اس کی تمام پوسٹس حذف کرنی ہیں؟",
+        "empty": "کوئی گروپ نہیں۔"
+    },
+    "posts": {
+        "pageTitle": "ایڈمن — پوسٹس",
+        "heading": "پوسٹس",
+        "deletedAuthor": "مصنف حذف کر دیا گیا",
+        "commentsCount_one": "{{count}} تبصرہ",
+        "commentsCount_other": "{{count}} تبصرے",
+        "viewAuthor": "مصنف دیکھیں",
+        "deleteConfirm": "کیا یہ پوسٹ حذف کرنی ہے؟",
+        "empty": "کوئی پوسٹ نہیں۔"
+    },
+    "users": {
+        "pageTitle": "ایڈمن — صارفین",
+        "heading": "صارفین",
+        "searchPlaceholder": "نام، یوزر نیم یا ای میل...",
+        "searchButton": "تلاش کریں",
+        "suspended": "معطل",
+        "emailUnverified": "ای میل غیر تصدیق شدہ",
+        "postsCount_one": "{{count}} پوسٹ",
+        "postsCount_other": "{{count}} پوسٹس",
+        "reportsCount_one": "{{count}} رپورٹ",
+        "reportsCount_other": "{{count}} رپورٹس",
+        "registeredOn": "{{date}} کو رجسٹرڈ",
+        "viewBio": "پروفائل دیکھیں",
+        "verifyEmail": "ای میل کی تصدیق کریں",
+        "verifyEmailConfirm": "کیا {{email}} کی دستی تصدیق کی جائے؟",
+        "reactivate": "دوبارہ فعال کریں",
+        "suspend": "معطل کریں",
+        "reasonPlaceholder": "وجہ (اختیاری)",
+        "confirm": "تصدیق کریں",
+        "deleteConfirm": "کیا {{name}} کا اکاؤنٹ مستقل طور پر حذف کرنا ہے؟ یہ عمل واپس نہیں لیا جا سکتا۔",
+        "empty": "کوئی صارف نہیں ملا۔"
+    },
+    "videos": {
+        "pageTitle": "ایڈمن — ویڈیوز",
+        "heading": "ویڈیوز",
+        "deletedAuthor": "مصنف حذف کر دیا گیا",
+        "byAuthor": "{{name}} (@{{username}}) کی طرف سے",
+        "durationInfo": "{{duration}}s · {{date}} کو پوسٹ کی گئی · {{expires}} کو ختم ہو گی",
+        "viewAuthor": "مصنف دیکھیں",
+        "deleteConfirm": "کیا یہ ویڈیو حذف کرنی ہے؟",
+        "empty": "کوئی ویڈیو نہیں۔"
+    }
+}

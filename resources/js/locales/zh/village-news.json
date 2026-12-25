@@ -1,0 +1,24 @@
+{
+    "title": "小镇新闻",
+    "description": "小镇新闻，让您的其他好友了解您在城里的活动、发现的一个坑洞、城里的一个小麻烦，或任何能让您的小镇更有活力的事情。保持联系！",
+    "publishFor": "为 {{city}} 发布",
+    "searchPlaceholder": "找一个想关注的城市或小镇...",
+    "noCity": {
+        "text": "在您的个人主页添加城市，即可为您的小镇发布新闻。",
+        "editProfile": "编辑我的资料"
+    },
+    "empty": "还没有发布任何新闻，成为第一个吧！",
+    "newsCount_one": "{{count}} 条新闻",
+    "newsCount_other": "{{count}} 条新闻",
+    "cityView": {
+        "pageTitle": "{{city}} 的新闻",
+        "newsCount_one": "{{count}} 条新闻",
+        "newsCount_other": "{{count}} 条新闻",
+        "contentPlaceholder": "{{city}} 有什么新鲜事？",
+        "addImage": "添加图片",
+        "previewAlt": "预览",
+        "publish": "发布",
+        "empty": "{{city}} 暂时还没有新闻，成为第一个发布的人吧！",
+        "seoDescription": "UneBio 上 {{city}} 的本地新闻、活动和讨论。"
+    }
+}

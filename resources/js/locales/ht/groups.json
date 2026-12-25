@@ -1,0 +1,80 @@
+{
+    "feed": {
+        "title": "Fil gwoup",
+        "subtitle": "Piblikasyon gwoup, biznis ak òganizasyon w ap swiv yo — separe de fil pèsonèl ou.",
+        "emptyFollowText": "Ou poko ap swiv okenn gwoup.",
+        "emptyFollowCta": "Dekouvri gwoup",
+        "emptyPosts": "Gwoup w ap swiv yo poko pibliye anyen."
+    },
+    "create": {
+        "pageTitle": "Lanse yon gwoup",
+        "heading": "Gwoup",
+        "subtitle": "Lanse yon paj pou gwoup, biznis oswa òganizasyon w, oswa swiv sa ki egziste deja yo.",
+        "newGroupButton": "Lanse yon gwoup",
+        "form": {
+            "name": "Non gwoup la oswa biznis la",
+            "city": "Vil",
+            "address": "Adrès",
+            "phone": "Telefòn",
+            "website": "Sit wèb",
+            "openingHours": "Lè ouvèti",
+            "openingHoursPlaceholder": "Lin-Van 9zè-17zè",
+            "description": "Deskripsyon",
+            "avatar": "Avata",
+            "coverPhoto": "Foto kouvèti",
+            "previewAlt": "Apèsi",
+            "submit": "Kreye gwoup la"
+        },
+        "existingGroups": {
+            "title": "Gwoup ki egziste deja",
+            "empty": "Poko gen gwoup — se ou k ap premye moun ki lanse youn!"
+        },
+        "followersCount_one": "{{count}} abòne",
+        "followersCount_other": "{{count}} abòne",
+        "follow": "Swiv",
+        "unfollow": "Sispann swiv"
+    },
+    "edit": {
+        "title": "Modifye gwoup la",
+        "headTitle": "Modifye {{name}}",
+        "form": {
+            "name": "Non",
+            "city": "Vil",
+            "address": "Adrès",
+            "phone": "Telefòn",
+            "website": "Sit wèb",
+            "openingHours": "Lè ouvèti",
+            "description": "Deskripsyon",
+            "avatarNew": "Nouvo avata (kite vid pou kenbe sa k la a)",
+            "coverNew": "Nouvo kouvèti (kite vid pou kenbe sa k la a)"
+        }
+    },
+    "show": {
+        "breadcrumb": "Gwoup",
+        "edit": "Modifye",
+        "follow": "Swiv",
+        "unfollow": "Sispann swiv",
+        "followersCount_one": "{{count}} abòne",
+        "followersCount_other": "{{count}} abòne",
+        "viewsCount_one": "{{count}} vizyonnman",
+        "viewsCount_other": "{{count}} vizyonnman",
+        "newPostPlaceholder": "Ki sa k nouvo nan {{name}}?",
+        "submitPost": "Pibliye",
+        "emptyPosts": "Poko gen piblikasyon.",
+        "chooseImage": "Chwazi yon imaj",
+        "imagePreviewAlt": "Apèsi"
+    },
+    "post": {
+        "reactions": {
+            "like": "Mwen renmen l",
+            "dislike": "Mwen pa renmen l",
+            "share": "Mwen pataje l",
+            "notInterested": "Pa gen enterè"
+        },
+        "reply": "Reponn",
+        "replyPlaceholder": "Reponn {{name}}...",
+        "confirmDelete": "Efase piblikasyon sa a?",
+        "postImageAlt": "Imaj piblikasyon an",
+        "commentPlaceholder": "Ekri yon kòmantè..."
+    }
+}

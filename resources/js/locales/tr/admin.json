@@ -1,0 +1,137 @@
+{
+    "nav": {
+        "dashboard": "Kontrol Paneli",
+        "users": "Kullanıcılar",
+        "posts": "Gönderiler",
+        "comments": "Yorumlar",
+        "classifiedAds": "Küçük İlanlar",
+        "reports": "Şikayetler",
+        "groups": "Gruplar",
+        "groupPosts": "Grup Gönderileri",
+        "videos": "Videolar",
+        "conversations": "Sohbetler"
+    },
+    "dashboard": {
+        "pageTitle": "Yönetim — Kontrol Paneli",
+        "heading": "Kontrol Paneli",
+        "stats": {
+            "users": "Kullanıcılar",
+            "suspendedUsers": "Askıya Alınan Hesaplar",
+            "newUsersLast7Days": "Kayıtlar (7g)",
+            "activeLast7Days": "Aktif (7g)",
+            "posts": "Gönderiler",
+            "comments": "Yorumlar",
+            "classifiedAds": "Küçük İlanlar",
+            "pendingReports": "Bekleyen Şikayetler"
+        },
+        "signupsChart": {
+            "title": "Kayıtlar — Son 14 gün",
+            "tooltip": "{{day}} : {{count}}"
+        }
+    },
+    "classifiedAds": {
+        "pageTitle": "Yönetim — Küçük İlanlar",
+        "heading": "Küçük İlanlar",
+        "untitled": "Başlıksız",
+        "deletedAuthor": "Silinmiş yazar",
+        "viewAuthor": "Yazarı görüntüle",
+        "deleteConfirm": "Bu ilan silinsin mi?",
+        "empty": "Hiç küçük ilan yok."
+    },
+    "comments": {
+        "pageTitle": "Yönetim — Yorumlar",
+        "heading": "Yorumlar",
+        "deletedAuthor": "Silinmiş yazar",
+        "onPost": "#{{id}} numaralı gönderide",
+        "viewAuthor": "Yazarı görüntüle",
+        "deleteConfirm": "Bu yorum silinsin mi?",
+        "empty": "Hiç yorum yok."
+    },
+    "conversationsIndex": {
+        "pageTitle": "Yönetim — Sohbetler",
+        "heading": "Özel Sohbetler",
+        "disclaimer": "Yalnızca şikayetleri araştırmak veya kötüye kullanımı önlemek için kullanılmalıdır — bu bağlamın dışında üyelerin gizliliğine saygı gösterilmelidir.",
+        "summary_one": "{{count}} mesaj · son etkinlik {{date}}",
+        "summary_other": "{{count}} mesaj · son etkinlik {{date}}",
+        "view": "Görüntüle",
+        "deleteConfirm": "Bu sohbet ve tüm mesajları kalıcı olarak silinsin mi?",
+        "empty": "Hiç sohbet yok."
+    },
+    "conversationsShow": {
+        "pageTitle": "Yönetim — Sohbet",
+        "backToConversations": "Sohbetlere dön",
+        "deletedUser": "Silinmiş kullanıcı",
+        "empty": "Hiç mesaj yok."
+    },
+    "groupPosts": {
+        "pageTitle": "Yönetim — Grup Gönderileri",
+        "heading": "Grup Gönderileri",
+        "deletedGroup": "Silinmiş grup",
+        "deletedAuthor": "Silinmiş yazar",
+        "byAuthor": "{{name}} tarafından (@{{username}})",
+        "commentsCount_one": "{{count}} yorum",
+        "commentsCount_other": "{{count}} yorum",
+        "viewGroup": "Grubu görüntüle",
+        "deleteConfirm": "Bu gönderi silinsin mi?",
+        "empty": "Hiç gönderi yok."
+    },
+    "groups": {
+        "pageTitle": "Yönetim — Gruplar",
+        "heading": "Gruplar",
+        "byOwner": "{{name}} tarafından (@{{username}})",
+        "deletedOwner": "Silinmiş sahip",
+        "unspecifiedCity": "Şehir belirtilmemiş",
+        "createdOn": "{{date}} tarihinde oluşturuldu",
+        "postsCount_one": "{{count}} gönderi",
+        "postsCount_other": "{{count}} gönderi",
+        "followersCount_one": "{{count}} takipçi",
+        "followersCount_other": "{{count}} takipçi",
+        "viewsCount_one": "{{count}} görüntülenme",
+        "viewsCount_other": "{{count}} görüntülenme",
+        "viewGroup": "Grubu görüntüle",
+        "deleteConfirm": "\"{{name}}\" grubu ve tüm gönderileri silinsin mi?",
+        "empty": "Hiç grup yok."
+    },
+    "posts": {
+        "pageTitle": "Yönetim — Gönderiler",
+        "heading": "Gönderiler",
+        "deletedAuthor": "Silinmiş yazar",
+        "commentsCount_one": "{{count}} yorum",
+        "commentsCount_other": "{{count}} yorum",
+        "viewAuthor": "Yazarı görüntüle",
+        "deleteConfirm": "Bu gönderi silinsin mi?",
+        "empty": "Hiç gönderi yok."
+    },
+    "users": {
+        "pageTitle": "Yönetim — Kullanıcılar",
+        "heading": "Kullanıcılar",
+        "searchPlaceholder": "Ad, kullanıcı adı veya e-posta...",
+        "searchButton": "Ara",
+        "suspended": "Askıya alındı",
+        "emailUnverified": "E-posta doğrulanmadı",
+        "postsCount_one": "{{count}} gönderi",
+        "postsCount_other": "{{count}} gönderi",
+        "reportsCount_one": "{{count}} şikayet",
+        "reportsCount_other": "{{count}} şikayet",
+        "registeredOn": "{{date}} tarihinde kaydoldu",
+        "viewBio": "Bio'yu görüntüle",
+        "verifyEmail": "E-postayı doğrula",
+        "verifyEmailConfirm": "{{email}} adresi elle doğrulansın mı?",
+        "reactivate": "Yeniden etkinleştir",
+        "suspend": "Askıya al",
+        "reasonPlaceholder": "Neden (isteğe bağlı)",
+        "confirm": "Onayla",
+        "deleteConfirm": "{{name}} adlı kullanıcının hesabı kalıcı olarak silinsin mi? Bu işlem geri alınamaz.",
+        "empty": "Hiç kullanıcı bulunamadı."
+    },
+    "videos": {
+        "pageTitle": "Yönetim — Videolar",
+        "heading": "Videolar",
+        "deletedAuthor": "Silinmiş yazar",
+        "byAuthor": "{{name}} tarafından (@{{username}})",
+        "durationInfo": "{{duration}}sn · {{date}} tarihinde yayınlandı · {{expires}} tarihinde sona eriyor",
+        "viewAuthor": "Yazarı görüntüle",
+        "deleteConfirm": "Bu video silinsin mi?",
+        "empty": "Hiç video yok."
+    }
+}

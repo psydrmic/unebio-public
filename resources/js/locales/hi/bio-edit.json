@@ -1,0 +1,140 @@
+{
+    "pageTitle": "मेरी प्रोफ़ाइल संपादित करें",
+    "pageSubtitle": "यह जानकारी आपके सार्वजनिक प्रोफ़ाइल पेज पर दिखाई देती है।",
+    "avatar": {
+        "previewAlt": "अवतार",
+        "changeAlt": "प्रोफ़ाइल फोटो बदलें",
+        "sectionLabel": "प्रोफ़ाइल फोटो",
+        "chooseImage": "एक छवि चुनें",
+        "maxSize": "अधिकतम 2 MB"
+    },
+    "bio": {
+        "label": "बायो",
+        "hint": "सुझाव: नीचे दिए गए सभी जीवनी विवरण इस टेक्स्ट में न डालें — अन्य प्रोफाइल से अलग दिखने के लिए संक्षिप्त और दिलचस्प बने रहें।"
+    },
+    "city": {
+        "label": "शहर",
+        "placeholder": "अपना शहर चुनें"
+    },
+    "personality": {
+        "label": "व्यक्तित्व",
+        "options": {
+            "introvert": "अंतर्मुखी",
+            "extrovert": "बहिर्मुखी",
+            "ambivert": "उभयमुखी"
+        }
+    },
+    "languages": {
+        "label": "बोली जाने वाली भाषाएँ",
+        "hint": "आप कई भाषाएँ चुन सकते हैं।"
+    },
+    "dailyRhythm": {
+        "label": "आप अधिक...",
+        "hint": "आप एक से अधिक विकल्प चुन सकते हैं।",
+        "options": {
+            "morning": "सुबह के व्यक्ति",
+            "evening": "शाम के व्यक्ति",
+            "night": "रात के व्यक्ति"
+        }
+    },
+    "employmentStatus": {
+        "label": "व्यावसायिक स्थिति",
+        "hint": "आप कई विकल्प चुन सकते हैं।",
+        "options": {
+            "unemployed": "बेरोजगार",
+            "job_seeker": "नौकरी की तलाश में",
+            "disability": "शारीरिक और/या मानसिक विकलांगता",
+            "employed": "नियोजित",
+            "retired": "सेवानिवृत्त",
+            "student": "विद्यार्थी",
+            "entrepreneur": "उद्यमी",
+            "self_employed": "स्वरोजगार"
+        }
+    },
+    "birthDate": {
+        "label": "जन्म तिथि",
+        "hint": "केवल आपकी उम्र सार्वजनिक रूप से दिखाई जाएगी, कभी भी आपकी जन्म तिथि नहीं।"
+    },
+    "height": {
+        "label": "कद",
+        "feetUnit": "फीट",
+        "inchUnit": "इंच"
+    },
+    "favorites": {
+        "meal": "पसंदीदा भोजन",
+        "restaurant": "पसंदीदा रेस्तरां",
+        "musicGenre": "पसंदीदा संगीत शैली",
+        "movie": "पसंदीदा फिल्म",
+        "activity": "पसंदीदा गतिविधि",
+        "website": "पसंदीदा वेबसाइट",
+        "videoGame": "पसंदीदा वीडियो गेम",
+        "artist": "पसंदीदा कलाकार या बैंड",
+        "quebecPlace": "कनाडा में पसंदीदा स्थान"
+    },
+    "pets": {
+        "sectionLabel": "पालतू जानवर ({{count}}/{{max}})",
+        "addButton": "एक जानवर जोड़ें",
+        "speciesPlaceholder": "प्रजाति (जैसे कुत्ता)",
+        "namePlaceholder": "नाम",
+        "removeAlt": "इस जानवर को हटाएं",
+        "empty": "अभी तक कोई जानवर नहीं जोड़ा गया।"
+    },
+    "isSingle": {
+        "label": "मैं सिंगल हूँ"
+    },
+    "avoidTopics": {
+        "label": "बचने योग्य विषय",
+        "hint": "वे विषय चुनें जिन पर आप बात नहीं करना चाहते। आप कई चुन सकते हैं।",
+        "options": {
+            "climate": "जलवायु परिवर्तन",
+            "politics": "राजनीति",
+            "religion": "धर्म",
+            "sex": "सेक्स",
+            "money": "पैसा",
+            "family": "मेरा परिवार",
+            "other": "अन्य"
+        },
+        "otherPlaceholder": "विषय बताएं..."
+    },
+    "relationshipGoal": {
+        "label": "आप क्या ढूंढ रहे हैं",
+        "options": {
+            "new_relationships": "मैं नए दोस्ताना या रोमांटिक रिश्ते ढूंढ रहा/रही हूँ",
+            "not_looking": "मुझे फिलहाल अन्य रिश्ते नहीं चाहिए"
+        }
+    },
+    "meetingPreference": {
+        "label": "मिलने का पसंदीदा तरीका",
+        "options": {
+            "in_person": "व्यक्तिगत रूप से",
+            "virtual": "केवल वर्चुअल",
+            "both": "दोनों"
+        }
+    },
+    "relationshipRadius": {
+        "label": "रिश्ते के लिए वांछित भौगोलिक दायरा",
+        "options": {
+            "1km": "1 किमी",
+            "2-4km": "2 से 4 किमी",
+            "5-7km": "5 से 7 किमी",
+            "7-10km": "7 से 10 किमी",
+            "10km+": "10 किमी और अधिक"
+        }
+    },
+    "portfolio": {
+        "sectionLabel": "पोर्टफोलियो ({{count}}/{{max}})",
+        "addButton": "एक साइट जोड़ें",
+        "titlePlaceholder": "साइट का शीर्षक",
+        "descriptionPlaceholder": "विवरण (वैकल्पिक)",
+        "removeAlt": "इस लिंक को हटाएं",
+        "empty": "अभी तक कोई साइट नहीं जोड़ी गई।"
+    },
+    "photoAlbums": {
+        "sectionLabel": "फोटो एल्बम ({{count}}/{{max}})",
+        "addButton": "एक एल्बम जोड़ें",
+        "hint": "शीर्षक के साथ बाहरी एल्बम (Google Photos, Flickr, आदि) का लिंक।",
+        "titlePlaceholder": "एल्बम का शीर्षक",
+        "removeAlt": "इस एल्बम को हटाएं",
+        "empty": "अभी तक कोई एल्बम नहीं जोड़ा गया।"
+    }
+}

@@ -1,0 +1,137 @@
+{
+    "nav": {
+        "dashboard": "Πίνακας ελέγχου",
+        "users": "Χρήστες",
+        "posts": "Δημοσιεύσεις",
+        "comments": "Σχόλια",
+        "classifiedAds": "Μικρές αγγελίες",
+        "reports": "Αναφορές",
+        "groups": "Ομάδες",
+        "groupPosts": "Δημοσιεύσεις ομάδων",
+        "videos": "Βίντεο",
+        "conversations": "Συνομιλίες"
+    },
+    "dashboard": {
+        "pageTitle": "Διαχείριση — Πίνακας ελέγχου",
+        "heading": "Πίνακας ελέγχου",
+        "stats": {
+            "users": "Χρήστες",
+            "suspendedUsers": "Ανεσταλμένοι λογαριασμοί",
+            "newUsersLast7Days": "Εγγραφές (7 ημ.)",
+            "activeLast7Days": "Ενεργοί (7 ημ.)",
+            "posts": "Δημοσιεύσεις",
+            "comments": "Σχόλια",
+            "classifiedAds": "Μικρές αγγελίες",
+            "pendingReports": "Εκκρεμείς αναφορές"
+        },
+        "signupsChart": {
+            "title": "Εγγραφές — τελευταίες 14 ημέρες",
+            "tooltip": "{{day}}: {{count}}"
+        }
+    },
+    "classifiedAds": {
+        "pageTitle": "Διαχείριση — Μικρές αγγελίες",
+        "heading": "Μικρές αγγελίες",
+        "untitled": "Χωρίς τίτλο",
+        "deletedAuthor": "Διαγραμμένος συγγραφέας",
+        "viewAuthor": "Προβολή συγγραφέα",
+        "deleteConfirm": "Διαγραφή αυτής της αγγελίας;",
+        "empty": "Καμία μικρή αγγελία."
+    },
+    "comments": {
+        "pageTitle": "Διαχείριση — Σχόλια",
+        "heading": "Σχόλια",
+        "deletedAuthor": "Διαγραμμένος συγγραφέας",
+        "onPost": "στη δημοσίευση #{{id}}",
+        "viewAuthor": "Προβολή συγγραφέα",
+        "deleteConfirm": "Διαγραφή αυτού του σχολίου;",
+        "empty": "Κανένα σχόλιο."
+    },
+    "conversationsIndex": {
+        "pageTitle": "Διαχείριση — Συνομιλίες",
+        "heading": "Ιδιωτικές συνομιλίες",
+        "disclaimer": "Να χρησιμοποιείται μόνο για τη διερεύνηση αναφορών ή την πρόληψη καταχρήσεων — το απόρρητο των μελών πρέπει να τηρείται εκτός αυτού του πλαισίου.",
+        "summary_one": "{{count}} μήνυμα · τελευταία δραστηριότητα {{date}}",
+        "summary_other": "{{count}} μηνύματα · τελευταία δραστηριότητα {{date}}",
+        "view": "Προβολή",
+        "deleteConfirm": "Οριστική διαγραφή αυτής της συνομιλίας και όλων των μηνυμάτων της;",
+        "empty": "Καμία συνομιλία."
+    },
+    "conversationsShow": {
+        "pageTitle": "Διαχείριση — Συνομιλία",
+        "backToConversations": "Επιστροφή στις συνομιλίες",
+        "deletedUser": "Διαγραμμένος χρήστης",
+        "empty": "Κανένα μήνυμα."
+    },
+    "groupPosts": {
+        "pageTitle": "Διαχείριση — Δημοσιεύσεις ομάδων",
+        "heading": "Δημοσιεύσεις ομάδων",
+        "deletedGroup": "Διαγραμμένη ομάδα",
+        "deletedAuthor": "Διαγραμμένος συγγραφέας",
+        "byAuthor": "από {{name}} (@{{username}})",
+        "commentsCount_one": "{{count}} σχόλιο",
+        "commentsCount_other": "{{count}} σχόλια",
+        "viewGroup": "Προβολή ομάδας",
+        "deleteConfirm": "Διαγραφή αυτής της δημοσίευσης;",
+        "empty": "Καμία δημοσίευση."
+    },
+    "groups": {
+        "pageTitle": "Διαχείριση — Ομάδες",
+        "heading": "Ομάδες",
+        "byOwner": "από {{name}} (@{{username}})",
+        "deletedOwner": "Διαγραμμένος ιδιοκτήτης",
+        "unspecifiedCity": "Μη καθορισμένη πόλη",
+        "createdOn": "δημιουργήθηκε στις {{date}}",
+        "postsCount_one": "{{count}} δημοσίευση",
+        "postsCount_other": "{{count}} δημοσιεύσεις",
+        "followersCount_one": "{{count}} ακόλουθος",
+        "followersCount_other": "{{count}} ακόλουθοι",
+        "viewsCount_one": "{{count}} προβολή",
+        "viewsCount_other": "{{count}} προβολές",
+        "viewGroup": "Προβολή ομάδας",
+        "deleteConfirm": "Διαγραφή της ομάδας \"{{name}}\" και όλων των δημοσιεύσεών της;",
+        "empty": "Καμία ομάδα."
+    },
+    "posts": {
+        "pageTitle": "Διαχείριση — Δημοσιεύσεις",
+        "heading": "Δημοσιεύσεις",
+        "deletedAuthor": "Διαγραμμένος συγγραφέας",
+        "commentsCount_one": "{{count}} σχόλιο",
+        "commentsCount_other": "{{count}} σχόλια",
+        "viewAuthor": "Προβολή συγγραφέα",
+        "deleteConfirm": "Διαγραφή αυτής της δημοσίευσης;",
+        "empty": "Καμία δημοσίευση."
+    },
+    "users": {
+        "pageTitle": "Διαχείριση — Χρήστες",
+        "heading": "Χρήστες",
+        "searchPlaceholder": "Όνομα, όνομα χρήστη ή email...",
+        "searchButton": "Αναζήτηση",
+        "suspended": "Ανεσταλμένος",
+        "emailUnverified": "Μη επαληθευμένο email",
+        "postsCount_one": "{{count}} δημοσίευση",
+        "postsCount_other": "{{count}} δημοσιεύσεις",
+        "reportsCount_one": "{{count}} αναφορά",
+        "reportsCount_other": "{{count}} αναφορές",
+        "registeredOn": "εγγράφηκε στις {{date}}",
+        "viewBio": "Προβολή bio",
+        "verifyEmail": "Επαλήθευση email",
+        "verifyEmailConfirm": "Χειροκίνητη επαλήθευση της διεύθυνσης {{email}};",
+        "reactivate": "Επανενεργοποίηση",
+        "suspend": "Αναστολή",
+        "reasonPlaceholder": "Λόγος (προαιρετικό)",
+        "confirm": "Επιβεβαίωση",
+        "deleteConfirm": "Οριστική διαγραφή του λογαριασμού του/της {{name}}; Αυτή η ενέργεια είναι μη αναστρέψιμη.",
+        "empty": "Δεν βρέθηκε κανένας χρήστης."
+    },
+    "videos": {
+        "pageTitle": "Διαχείριση — Βίντεο",
+        "heading": "Βίντεο",
+        "deletedAuthor": "Διαγραμμένος συγγραφέας",
+        "byAuthor": "από {{name}} (@{{username}})",
+        "durationInfo": "{{duration}}δ · δημοσιεύτηκε στις {{date}} · λήγει στις {{expires}}",
+        "viewAuthor": "Προβολή συγγραφέα",
+        "deleteConfirm": "Διαγραφή αυτού του βίντεο;",
+        "empty": "Κανένα βίντεο."
+    }
+}

@@ -1,0 +1,124 @@
+{
+    "title": "प्रोफ़ाइल",
+    "identity": {
+        "editCover": "कवर बदलें",
+        "editProfile": "मेरा बायो संपादित करें",
+        "writeMessage": "लिखें",
+        "single": "सिंगल",
+        "inRelationship": "रिश्ते में",
+        "age_one": "{{count}} वर्ष",
+        "age_other": "{{count}} वर्ष"
+    },
+    "stats": {
+        "relations_one": "{{count}} चल रहा रिश्ता",
+        "relations_other": "{{count}} चल रहे रिश्ते",
+        "discoveries_one": "{{count}} जोड़ी गई खोज",
+        "discoveries_other": "{{count}} जोड़ी गई खोजें",
+        "classifiedAds_one": "{{count}} वर्गीकृत विज्ञापन",
+        "classifiedAds_other": "{{count}} वर्गीकृत विज्ञापन",
+        "posts_one": "{{count}} पोस्ट",
+        "posts_other": "{{count}} पोस्ट",
+        "groups_one": "{{count}} समूह पेज खुला",
+        "groups_other": "{{count}} समूह पेज खुले",
+        "villageNews_one": "{{count}} गांव की खबर प्रकाशित",
+        "villageNews_other": "{{count}} गांव की खबरें प्रकाशित",
+        "videos_one": "{{count}} वीडियो",
+        "videos_other": "{{count}} वीडियो",
+        "healthPoints": "जीवन बिंदु (निष्क्रियता से घटते हैं)",
+        "manaPoints": "मन बिंदु (नई बातचीत बढ़ाने पर घटते हैं)"
+    },
+    "facts": {
+        "personality": "व्यक्तित्व",
+        "favoriteMeal": "पसंदीदा भोजन",
+        "favoriteRestaurant": "पसंदीदा रेस्तरां",
+        "favoriteMusicGenre": "पसंदीदा संगीत शैली",
+        "favoriteMovie": "पसंदीदा फिल्म",
+        "favoriteActivity": "पसंदीदा गतिविधि",
+        "favoriteWebsite": "पसंदीदा वेबसाइट",
+        "favoriteVideoGame": "पसंदीदा वीडियो गेम",
+        "favoriteArtist": "पसंदीदा कलाकार या बैंड",
+        "favoriteQuebecPlace": "कनाडा में पसंदीदा स्थान",
+        "relationshipGoal": "मैं क्या ढूंढ रहा/रही हूँ",
+        "meetingPreference": "मिलने का तरीका",
+        "relationshipRadius": "वांछित दायरा"
+    },
+    "personalityLabels": {
+        "introvert": "अंतर्मुखी",
+        "extrovert": "बहिर्मुखी",
+        "ambivert": "उभयमुखी"
+    },
+    "relationshipGoalLabels": {
+        "new_relationships": "नए दोस्ताना या रोमांटिक रिश्ते ढूंढ रहा/रही है",
+        "not_looking": "फिलहाल अन्य रिश्ते नहीं चाहता/चाहती"
+    },
+    "meetingPreferenceLabels": {
+        "in_person": "व्यक्तिगत रूप से",
+        "virtual": "केवल वर्चुअल",
+        "both": "व्यक्तिगत और वर्चुअल"
+    },
+    "avoidTopicLabels": {
+        "climate": "जलवायु परिवर्तन",
+        "politics": "राजनीति",
+        "religion": "धर्म",
+        "sex": "सेक्स",
+        "money": "पैसा",
+        "family": "मेरा परिवार",
+        "other": "अन्य"
+    },
+    "employmentStatusLabels": {
+        "unemployed": "बेरोजगार",
+        "job_seeker": "नौकरी की तलाश में",
+        "disability": "शारीरिक और/या मानसिक विकलांगता",
+        "employed": "नियोजित",
+        "retired": "सेवानिवृत्त",
+        "student": "विद्यार्थी",
+        "entrepreneur": "उद्यमी",
+        "self_employed": "स्वरोजगार"
+    },
+    "dailyRhythmLabels": {
+        "morning": "सुबह के व्यक्ति",
+        "evening": "शाम के व्यक्ति",
+        "night": "रात के व्यक्ति"
+    },
+    "relationshipRadiusLabels": {
+        "1km": "1 किमी",
+        "2-4km": "2 से 4 किमी",
+        "5-7km": "5 से 7 किमी",
+        "7-10km": "7 से 10 किमी",
+        "10km+": "10 किमी और अधिक"
+    },
+    "sections": {
+        "avoidTopics": "बचने योग्य विषय",
+        "employmentStatus": "व्यावसायिक स्थिति",
+        "dailyRhythm": "आप अधिक...",
+        "languages": "बोली जाने वाली भाषाएँ",
+        "pets": "पालतू जानवर",
+        "photoAlbums": "फोटो एल्बम",
+        "portfolio": "पोर्टफोलियो",
+        "photos": "फोटो",
+        "whatsNew": "क्या नया है?",
+        "publications": "पोस्ट"
+    },
+    "memberSince": "{{year}} से सदस्य",
+    "photos": {
+        "enlargeAlt": "फोटो बड़ी करें",
+        "removeAlt": "इस फोटो को हटाएं",
+        "add": "जोड़ें",
+        "countLabel": "{{current}}/{{max}} फोटो · प्रति फोटो अधिकतम 12 MB"
+    },
+    "lightbox": {
+        "previous": "पिछली फोटो",
+        "next": "अगली फोटो",
+        "counter": "{{current}} / {{total}}"
+    },
+    "postForm": {
+        "placeholder": "अपने संबंधों के साथ कुछ साझा करें...",
+        "imagePreviewAlt": "पूर्वावलोकन",
+        "chooseImage": "एक छवि चुनें",
+        "publish": "प्रकाशित करें"
+    },
+    "seo": {
+        "description": "UneBio पर {{name}} की प्रोफ़ाइल देखें, 100% कैनेडियन सोशल नेटवर्क।",
+        "descriptionWithCity": "UneBio पर {{name}} ({{city}}) की प्रोफ़ाइल देखें, 100% कैनेडियन सोशल नेटवर्क।"
+    }
+}

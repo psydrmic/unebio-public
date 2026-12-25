@@ -1,0 +1,41 @@
+{
+    "title": "ニュースフィード",
+    "sort": {
+        "recent": "新着順",
+        "trending": "トレンド"
+    },
+    "form": {
+        "placeholder": "今、どうしてる？",
+        "preview": "プレビュー",
+        "publish": "投稿する",
+        "chooseImage": "画像を追加",
+        "noImageSelected": "画像が選択されていません",
+        "poll": {
+            "toggle": "投票",
+            "questionPlaceholder": "質問を入力しよう...",
+            "optionPlaceholder": "選択肢{{number}}",
+            "addOption": "選択肢を追加",
+            "remove": "この選択肢を削除"
+        }
+    },
+    "skipped_one": "{{count}}件の投稿を正しく表示できなかったため、スキップしました。",
+    "skipped_other": "{{count}}件の投稿を正しく表示できなかったため、スキップしました。",
+    "empty": "まだ投稿がありません。",
+    "item": {
+        "reactions": {
+            "like": "いいね",
+            "dislike": "よくないね",
+            "share": "自分のBioでシェアする",
+            "notInterested": "この投稿には興味がない"
+        },
+        "replyToMessage": "このメッセージに返信する",
+        "replyPlaceholder": "{{name}}に返信...",
+        "commentPlaceholder": "コメントを書く...",
+        "postImageAlt": "投稿の画像",
+        "postImageFullscreenAlt": "全画面表示の投稿画像",
+        "poll": {
+            "totalVotes_one": "{{count}}票",
+            "totalVotes_other": "{{count}}票"
+        }
+    }
+}

@@ -1,0 +1,82 @@
+{
+    "layout": {
+        "title": "Setări",
+        "description": "Gestionează-ți profilul și setările contului",
+        "nav": {
+            "profile": "Profil",
+            "security": "Securitate",
+            "appearance": "Aspect"
+        }
+    },
+    "appearance": {
+        "title": "Setări de aspect",
+        "description": "Modifică setările de aspect ale contului tău"
+    },
+    "profile": {
+        "pageTitle": "Setări de profil",
+        "title": "Profil",
+        "description": "Modifică-ți numele și adresa de e-mail",
+        "avatar": {
+            "label": "Avatar",
+            "previewAlt": "Previzualizare avatar"
+        },
+        "name": {
+            "label": "Nume",
+            "placeholder": "Nume complet"
+        },
+        "username": {
+            "label": "Nume de utilizator",
+            "placeholder": "nume de utilizator"
+        },
+        "bio": {
+            "label": "Bio",
+            "placeholder": "Spune-ne câte ceva despre tine"
+        },
+        "email": {
+            "label": "Adresă de e-mail",
+            "placeholder": "Adresă de e-mail",
+            "unverified": "Adresa ta de e-mail nu este verificată.",
+            "resendLink": "Apasă aici pentru a retrimite e-mailul de verificare.",
+            "verificationSent": "Un nou link de verificare a fost trimis la adresa ta de e-mail."
+        },
+        "visibility": {
+            "label": "Vizibil pe Web",
+            "help": "Dacă este activat, pagina ta Bio poate fi afișată în directorul public de membri și indexată de motoarele de căutare (Google etc.). Dacă este dezactivat, bio-ul tău rămâne rezervat membrilor conectați."
+        }
+    },
+    "security": {
+        "pageTitle": "Setări de securitate",
+        "updatePassword": {
+            "title": "Actualizează parola",
+            "description": "Asigură-te că folosești o parolă lungă și aleatorie pentru a rămâne în siguranță"
+        },
+        "currentPassword": {
+            "label": "Parola actuală"
+        },
+        "newPassword": {
+            "label": "Parolă nouă"
+        },
+        "confirmPassword": {
+            "label": "Confirmă parola"
+        }
+    },
+    "completeProfile": {
+        "title": "Completează-ți profilul",
+        "welcome": "Bine ai venit, {{name}}! Înainte de a continua, alege-ți numele de utilizator și orașul.",
+        "username": {
+            "label": "Nume de utilizator",
+            "placeholder": "numelemeu",
+            "help": "Litere, cifre, cratime și liniuțe de subliniere."
+        },
+        "city": {
+            "label": "Oraș",
+            "placeholder": "Selectează-ți orașul"
+        },
+        "submit": "Continuă",
+        "avatar": {
+            "label": "Fotografie de profil *",
+            "help": "Obligatoriu — o vei putea schimba mai târziu.",
+            "previewAlt": "Previzualizarea fotografiei de profil"
+        }
+    }
+}

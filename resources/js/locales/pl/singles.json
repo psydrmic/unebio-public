@@ -1,0 +1,17 @@
+{
+    "title": "Single",
+    "subtitle": "Najpierw Twoje miasto, a potem do {{count}} innych miast do wyboru.",
+    "maxCitiesReached": "Osiągnięto maksymalną liczbę miast",
+    "addCityPlaceholder": "Dodaj kolejne miasto...",
+    "memberCount_one": "{{count}} członek",
+    "memberCount_other": "{{count}} członków",
+    "removeCity": "Usuń {{city}}",
+    "noCity": {
+        "text": "Dodaj swoje miasto na stronie Bio, aby najpierw zobaczyć singli w Twojej okolicy.",
+        "editProfile": "Edytuj mój profil"
+    },
+    "yourCity": "Twoje miasto",
+    "emptyCity": "Na razie brak singli w {{city}}.",
+    "loadMore": "Zobacz więcej",
+    "write": "Napisz"
+}

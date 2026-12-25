@@ -1,0 +1,33 @@
+{
+    "title": "Veranstaltungen",
+    "description": "Organisiere oder nimm an realen Treffen in deiner Nähe teil: ein Kaffee unter Nachbarn, eine Müllsammelaktion, ein Straßenfest. Wähle deine Stadt, um zu sehen, was dort geplant ist.",
+    "organizeFor": "In {{city}} organisieren",
+    "searchPlaceholder": "Eine Stadt oder ein Dorf zum Ansehen finden...",
+    "noCity": {
+        "text": "Füge deine Stadt auf deiner Bio-Seite hinzu, um Veranstaltungen für dein Dorf organisieren zu können.",
+        "editProfile": "Mein Profil bearbeiten"
+    },
+    "empty": "Momentan keine bevorstehenden Veranstaltungen.",
+    "eventsCount_one": "{{count}} bevorstehende Veranstaltung",
+    "eventsCount_other": "{{count}} bevorstehende Veranstaltungen",
+    "cityView": {
+        "pageTitle": "Veranstaltungen in {{city}}",
+        "eventsCount_one": "{{count}} bevorstehende Veranstaltung",
+        "eventsCount_other": "{{count}} bevorstehende Veranstaltungen",
+        "titlePlaceholder": "Titel der Veranstaltung",
+        "descriptionPlaceholder": "Details, was geplant ist, was mitzubringen ist...",
+        "locationPlaceholder": "Genauer Ort (Adresse, Park, Café...)",
+        "startsAt": "Beginn",
+        "endsAt": "Ende (optional)",
+        "publish": "Veranstaltung organisieren",
+        "empty": "Momentan keine bevorstehenden Veranstaltungen in {{city}}. Organisiere die erste!",
+        "seoDescription": "Lokale Treffen und Veranstaltungen in {{city}} auf UneBio.",
+        "organizedBy": "Organisiert von {{name}}",
+        "going_one": "{{count}} Zusage",
+        "going_other": "{{count}} Zusagen",
+        "interested_one": "{{count}} Interessent",
+        "interested_other": "{{count}} Interessenten",
+        "cancel": "Veranstaltung absagen",
+        "confirmCancel": "Diese Veranstaltung absagen? Diese Aktion ist endgültig."
+    }
+}

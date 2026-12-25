@@ -1,0 +1,33 @@
+{
+    "backHome": "Torna alla home",
+    "codes": {
+        "401": {
+            "title": "Non connesso",
+            "description": "Devi essere connesso per accedere a questa pagina."
+        },
+        "403": {
+            "title": "Accesso negato",
+            "description": "Non hai il permesso di accedere a questa pagina."
+        },
+        "404": {
+            "title": "Pagina non trovata",
+            "description": "Questa pagina non esiste o è stata spostata."
+        },
+        "429": {
+            "title": "Troppi tentativi",
+            "description": "Hai provato un po' troppo spesso. Attendi qualche istante prima di riprovare."
+        },
+        "500": {
+            "title": "Errore del server",
+            "description": "Qualcosa è andato storto dalla nostra parte. Riprova tra un momento."
+        },
+        "503": {
+            "title": "Manutenzione in corso",
+            "description": "Il sito è temporaneamente non disponibile. Riprova tra qualche minuto."
+        },
+        "default": {
+            "title": "Ops!",
+            "description": "Si è verificato un errore imprevisto."
+        }
+    }
+}

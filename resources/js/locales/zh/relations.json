@@ -1,0 +1,10 @@
+{
+    "title": "寻找朋友",
+    "subtitle": "搜索城市，寻找您附近的会员。",
+    "searchPlaceholder": "搜索城市...",
+    "memberCount_one": "{{count}} 位会员",
+    "memberCount_other": "{{count}} 位会员",
+    "noOneInCity": "还没有人将 {{city}} 设为所在城市。",
+    "loadMore": "查看更多",
+    "write": "发消息"
+}

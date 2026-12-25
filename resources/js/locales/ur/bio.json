@@ -1,0 +1,124 @@
+{
+    "title": "پروفائل",
+    "identity": {
+        "editCover": "کور تبدیل کریں",
+        "editProfile": "میری بائیو میں ترمیم کریں",
+        "writeMessage": "لکھیں",
+        "single": "سنگل",
+        "inRelationship": "رشتے میں",
+        "age_one": "{{count}} سال",
+        "age_other": "{{count}} سال"
+    },
+    "stats": {
+        "relations_one": "{{count}} جاری رشتہ",
+        "relations_other": "{{count}} جاری رشتے",
+        "discoveries_one": "{{count}} شامل کردہ دریافت",
+        "discoveries_other": "{{count}} شامل کردہ دریافتیں",
+        "classifiedAds_one": "{{count}} درجہ بند اشتہار",
+        "classifiedAds_other": "{{count}} درجہ بند اشتہارات",
+        "posts_one": "{{count}} پوسٹ",
+        "posts_other": "{{count}} پوسٹس",
+        "groups_one": "{{count}} کھلا گروپ صفحہ",
+        "groups_other": "{{count}} کھلے گروپ صفحات",
+        "villageNews_one": "{{count}} شائع شدہ گاؤں کی خبر",
+        "villageNews_other": "{{count}} شائع شدہ گاؤں کی خبریں",
+        "videos_one": "{{count}} ویڈیو",
+        "videos_other": "{{count}} ویڈیوز",
+        "healthPoints": "زندگی کے پوائنٹس (غیر فعالیت سے کم ہوتے ہیں)",
+        "manaPoints": "منا پوائنٹس (نئی گفتگو بڑھانے سے کم ہوتے ہیں)"
+    },
+    "facts": {
+        "personality": "شخصیت",
+        "favoriteMeal": "پسندیدہ کھانا",
+        "favoriteRestaurant": "پسندیدہ ریستوراں",
+        "favoriteMusicGenre": "پسندیدہ موسیقی کی صنف",
+        "favoriteMovie": "پسندیدہ فلم",
+        "favoriteActivity": "پسندیدہ سرگرمی",
+        "favoriteWebsite": "پسندیدہ ویب سائٹ",
+        "favoriteVideoGame": "پسندیدہ ویڈیو گیم",
+        "favoriteArtist": "پسندیدہ فنکار یا بینڈ",
+        "favoriteQuebecPlace": "کینیڈا میں پسندیدہ جگہ",
+        "relationshipGoal": "میں کیا تلاش کر رہا/رہی ہوں",
+        "meetingPreference": "ملاقات کی قسم",
+        "relationshipRadius": "مطلوبہ دائرہ"
+    },
+    "personalityLabels": {
+        "introvert": "انٹروورٹ",
+        "extrovert": "ایکسٹروورٹ",
+        "ambivert": "ایمبیورٹ"
+    },
+    "relationshipGoalLabels": {
+        "new_relationships": "نئے دوستانہ یا رومانوی رشتے تلاش کر رہا/رہی ہے",
+        "not_looking": "فی الحال دیگر رشتے نہیں چاہتا/چاہتی"
+    },
+    "meetingPreferenceLabels": {
+        "in_person": "ذاتی طور پر",
+        "virtual": "صرف ورچوئل",
+        "both": "ذاتی اور ورچوئل"
+    },
+    "avoidTopicLabels": {
+        "climate": "موسمیاتی تبدیلی",
+        "politics": "سیاست",
+        "religion": "مذہب",
+        "sex": "جنس",
+        "money": "پیسہ",
+        "family": "میرا خاندان",
+        "other": "دیگر"
+    },
+    "employmentStatusLabels": {
+        "unemployed": "بے روزگار",
+        "job_seeker": "نوکری کی تلاش میں",
+        "disability": "جسمانی اور/یا نفسیاتی معذوری",
+        "employed": "ملازم",
+        "retired": "ریٹائرڈ",
+        "student": "طالب علم",
+        "entrepreneur": "کاروباری",
+        "self_employed": "خود روزگار"
+    },
+    "dailyRhythmLabels": {
+        "morning": "صبح کے فرد",
+        "evening": "شام کے فرد",
+        "night": "رات کے فرد"
+    },
+    "relationshipRadiusLabels": {
+        "1km": "1 کلومیٹر",
+        "2-4km": "2 سے 4 کلومیٹر",
+        "5-7km": "5 سے 7 کلومیٹر",
+        "7-10km": "7 سے 10 کلومیٹر",
+        "10km+": "10 کلومیٹر اور اس سے زیادہ"
+    },
+    "sections": {
+        "avoidTopics": "بچنے کے موضوعات",
+        "employmentStatus": "پیشہ ورانہ صورتحال",
+        "dailyRhythm": "آپ زیادہ...",
+        "languages": "بولی جانے والی زبانیں",
+        "pets": "پالتو جانور",
+        "photoAlbums": "فوٹو البمز",
+        "portfolio": "پورٹ فولیو",
+        "photos": "تصاویر",
+        "whatsNew": "کیا نیا ہے؟",
+        "publications": "پوسٹس"
+    },
+    "memberSince": "{{year}} سے ممبر",
+    "photos": {
+        "enlargeAlt": "تصویر بڑی کریں",
+        "removeAlt": "اس تصویر کو ہٹا دیں",
+        "add": "شامل کریں",
+        "countLabel": "{{current}}/{{max}} تصاویر · فی تصویر زیادہ سے زیادہ 12 MB"
+    },
+    "lightbox": {
+        "previous": "پچھلی تصویر",
+        "next": "اگلی تصویر",
+        "counter": "{{current}} / {{total}}"
+    },
+    "postForm": {
+        "placeholder": "اپنے رشتوں کے ساتھ کچھ شیئر کریں...",
+        "imagePreviewAlt": "پیش منظر",
+        "chooseImage": "تصویر منتخب کریں",
+        "publish": "شائع کریں"
+    },
+    "seo": {
+        "description": "UneBio پر {{name}} کی پروفائل دریافت کریں، 100% کینیڈین سوشل نیٹ ورک۔",
+        "descriptionWithCity": "UneBio پر {{name}} ({{city}}) کی پروفائل دریافت کریں، 100% کینیڈین سوشل نیٹ ورک۔"
+    }
+}

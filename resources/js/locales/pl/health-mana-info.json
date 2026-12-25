@@ -1,0 +1,20 @@
+{
+    "pageTitle": "Punkty życia i many",
+    "title": "Jak działają punkty życia i many?",
+    "intro": "Te dwa wskaźniki, widoczne na pasku bocznym, odzwierciedlają Twoją obecność i aktywność na UneBio. Nie służą do niczego innego: brak rankingu, brak ukrytej kary.",
+    "health": {
+        "title": "Punkty życia",
+        "description": "Odzwierciedlają Twoją niedawną obecność na UneBio.",
+        "up": "Rosną o 5% przy pierwszym logowaniu w danym dniu (do 100%).",
+        "down": "Spadają o 10% za każdy dzień nieaktywności (do 0%).",
+        "tip": "Jedyny sposób, aby utrzymać je na pełnym poziomie: regularnie wracać."
+    },
+    "mana": {
+        "title": "Punkty many",
+        "description": "Odzwierciedlają Twoją dostępną energię społeczną.",
+        "up": "Rosną o 2% za każdym razem, gdy publikujesz wkład: post na feedzie, wiadomość z wioski, odkrycie lub ogłoszenie.",
+        "down": "Spadają o 1% za każdym razem, gdy rozpoczynasz nową rozmowę.",
+        "tip": "Uczestnicz w treściach społeczności, aby odbudować swoją manę."
+    },
+    "backToDashboard": "Powrót do feedu"
+}

@@ -1,0 +1,47 @@
+{
+    "title": "Classified ads",
+    "seo": {
+        "description": "Classified ads between members of the UneBio community."
+    },
+    "summary_one": "{{count}} ad shared by the community.",
+    "summary_other": "{{count}} ads shared by the community.",
+    "newAd": "Post an ad",
+    "empty": "No ad has been shared yet.",
+    "categoryCount_one": "{{count}} ad",
+    "categoryCount_other": "{{count}} ads",
+    "form": {
+        "titleLabel": "Title",
+        "category": "Category",
+        "priceType": "Price type",
+        "priceTypeUnspecified": "Not specified",
+        "priceTypes": {
+            "monthly": "Per month",
+            "weekly": "Per week",
+            "one_time": "One-time payment",
+            "free": "Free",
+            "other": "Other"
+        },
+        "price": "Price ($)",
+        "priceOther": "Specify the price",
+        "city": "City",
+        "selectCity": "Select your city",
+        "phone": "Phone to contact",
+        "email": "Email to contact",
+        "description": "Description (optional)",
+        "photos": "Photos ({{current}}/{{max}}, 2 MB max each)",
+        "removePhoto": "Remove this photo",
+        "submit": "Post the ad"
+    },
+    "card": {
+        "settledBadge": "Deal reached",
+        "settleConfirm": "Mark this ad as settled? It will stay visible for 30 days, blurred and without the contact details.",
+        "deleteSettled": "Delete the ad (deal reached)",
+        "settledNotice": "This ad is settled and will be removed soon.",
+        "writePrivate": "Message privately"
+    },
+    "lightbox": {
+        "close": "Close",
+        "prev": "Previous photo",
+        "next": "Next photo"
+    }
+}

@@ -1,0 +1,21 @@
+{
+    "title": "वीडियो",
+    "videoCount_one": "{{count}} वीडियो",
+    "videoCount_other": "{{count}} वीडियो",
+    "autoDeleteInfo": "पोस्ट होने के 2 महीने बाद स्वचालित रूप से हटा दिया जाता है।",
+    "remainingCount_one": "इस महीने आपके पास {{remaining}}/{{count}} वीडियो शेष है।",
+    "remainingCount_other": "इस महीने आपके पास {{remaining}}/{{count}} वीडियो शेष हैं।",
+    "addVideo": "वीडियो जोड़ें",
+    "videoLabel": "वीडियो (अधिकतम 30 सेकंड)",
+    "titleLabel": "शीर्षक",
+    "descriptionOptionalLabel": "विवरण (वैकल्पिक)",
+    "descriptionLabel": "विवरण",
+    "replaceVideoLabel": "वीडियो बदलें (वैकल्पिक, वर्तमान रखने के लिए खाली छोड़ें)",
+    "publish": "वीडियो प्रकाशित करें",
+    "empty": "अभी तक कोई वीडियो नहीं।",
+    "confirmDelete": "क्या इस वीडियो को हटाना है?",
+    "createdExpires": "{{created}} · {{expires}} को समाप्त होगा",
+    "seo": {
+        "description": "UneBio समुदाय द्वारा साझा किए गए वीडियो।"
+    }
+}

@@ -1,0 +1,19 @@
+{
+    "title": "Αναζήτηση",
+    "description": "Αναζήτησε ανάμεσα σε μέλη, μικρές αγγελίες, ανακαλύψεις και νέα του χωριού.",
+    "queryPlaceholder": "Αναζήτηση ονόματος, τίτλου, λέξης-κλειδί...",
+    "cityPlaceholder": "Φιλτράρισμα κατά πόλη",
+    "submit": "Αναζήτηση",
+    "prompt": "Εισήγαγε μια λέξη-κλειδί ή επίλεξε μια πόλη για να ξεκινήσεις την αναζήτηση.",
+    "empty": "Κανένα αποτέλεσμα.",
+    "sections": {
+        "members_one": "{{count}} μέλος",
+        "members_other": "{{count}} μέλη",
+        "classifiedAds_one": "{{count}} μικρή αγγελία",
+        "classifiedAds_other": "{{count}} μικρές αγγελίες",
+        "discoveries_one": "{{count}} ανακάλυψη",
+        "discoveries_other": "{{count}} ανακαλύψεις",
+        "villageNews_one": "{{count}} νέο του χωριού",
+        "villageNews_other": "{{count}} νέα του χωριού"
+    }
+}

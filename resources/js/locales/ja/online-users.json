@@ -1,0 +1,7 @@
+{
+    "title": "オンラインのユーザー",
+    "onlineCount_one": "現在{{count}}人がオンラインです。",
+    "onlineCount_other": "現在{{count}}人がオンラインです。",
+    "empty": "今、オンラインの人はいません。",
+    "single": "独身"
+}

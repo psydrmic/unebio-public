@@ -1,0 +1,82 @@
+{
+    "layout": {
+        "title": "Einstellungen",
+        "description": "Verwalte dein Profil und deine Kontoeinstellungen",
+        "nav": {
+            "profile": "Profil",
+            "security": "Sicherheit",
+            "appearance": "Erscheinungsbild"
+        }
+    },
+    "appearance": {
+        "title": "Einstellungen zum Erscheinungsbild",
+        "description": "Ändere die Einstellungen zum Erscheinungsbild deines Kontos"
+    },
+    "profile": {
+        "pageTitle": "Profileinstellungen",
+        "title": "Profil",
+        "description": "Ändere deinen Namen und deine E-Mail-Adresse",
+        "avatar": {
+            "label": "Avatar",
+            "previewAlt": "Vorschau des Avatars"
+        },
+        "name": {
+            "label": "Name",
+            "placeholder": "Vollständiger Name"
+        },
+        "username": {
+            "label": "Benutzername",
+            "placeholder": "Benutzername"
+        },
+        "bio": {
+            "label": "Bio",
+            "placeholder": "Erzähl uns von dir"
+        },
+        "email": {
+            "label": "E-Mail-Adresse",
+            "placeholder": "E-Mail-Adresse",
+            "unverified": "Deine E-Mail-Adresse ist nicht verifiziert.",
+            "resendLink": "Klicke hier, um die Bestätigungs-E-Mail erneut zu senden.",
+            "verificationSent": "Ein neuer Bestätigungslink wurde an deine E-Mail-Adresse gesendet."
+        },
+        "visibility": {
+            "label": "Im Web sichtbar",
+            "help": "Wenn aktiviert, kann deine Bio-Seite im öffentlichen Mitgliederverzeichnis angezeigt und von Suchmaschinen (Google usw.) indexiert werden. Wenn deaktiviert, bleibt deine Bio nur angemeldeten Mitgliedern vorbehalten."
+        }
+    },
+    "security": {
+        "pageTitle": "Sicherheitseinstellungen",
+        "updatePassword": {
+            "title": "Passwort aktualisieren",
+            "description": "Stelle sicher, dass dein Konto ein langes, zufälliges Passwort verwendet, um sicher zu bleiben"
+        },
+        "currentPassword": {
+            "label": "Aktuelles Passwort"
+        },
+        "newPassword": {
+            "label": "Neues Passwort"
+        },
+        "confirmPassword": {
+            "label": "Passwort bestätigen"
+        }
+    },
+    "completeProfile": {
+        "title": "Vervollständige dein Profil",
+        "welcome": "Willkommen {{name}}! Bevor du fortfährst, wähle deinen Benutzernamen und deine Stadt.",
+        "username": {
+            "label": "Benutzername",
+            "placeholder": "meinname",
+            "help": "Buchstaben, Zahlen, Bindestriche und Unterstriche."
+        },
+        "city": {
+            "label": "Stadt",
+            "placeholder": "Wähle deine Stadt"
+        },
+        "submit": "Weiter",
+        "avatar": {
+            "label": "Profilbild *",
+            "help": "Erforderlich — du kannst es später ändern.",
+            "previewAlt": "Vorschau des Profilbilds"
+        }
+    }
+}

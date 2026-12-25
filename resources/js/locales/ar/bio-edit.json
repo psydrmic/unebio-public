@@ -1,0 +1,140 @@
+{
+    "pageTitle": "تعديل ملفي الشخصي",
+    "pageSubtitle": "تظهر هذه المعلومات على صفحة ملفك الشخصي العامة.",
+    "avatar": {
+        "previewAlt": "الصورة الرمزية",
+        "changeAlt": "تغيير صورة الملف الشخصي",
+        "sectionLabel": "صورة الملف الشخصي",
+        "chooseImage": "اختر صورة",
+        "maxSize": "الحد الأقصى 2 ميغابايت"
+    },
+    "bio": {
+        "label": "السيرة الشخصية",
+        "hint": "نصيحة: لا تضع كل العناصر السيرية أدناه في هذا النص — بقَ متكتمًا ومثيرًا للاهتمام لتتميّز عن السير الأخرى."
+    },
+    "city": {
+        "label": "المدينة",
+        "placeholder": "اختر مدينتك"
+    },
+    "personality": {
+        "label": "الشخصية",
+        "options": {
+            "introvert": "منطوٍ",
+            "extrovert": "منفتح",
+            "ambivert": "بين المنطوي والمنفتح"
+        }
+    },
+    "languages": {
+        "label": "اللغات المتحدثة",
+        "hint": "يمكنك اختيار عدة لغات."
+    },
+    "dailyRhythm": {
+        "label": "أنت أكثر من نوع...",
+        "hint": "يمكنك اختيار أكثر من خيار.",
+        "options": {
+            "morning": "شخص صباحي",
+            "evening": "شخص مسائي",
+            "night": "شخص ليلي"
+        }
+    },
+    "employmentStatus": {
+        "label": "الوضع المهني",
+        "hint": "يمكنك اختيار عدة خيارات.",
+        "options": {
+            "unemployed": "عاطل عن العمل",
+            "job_seeker": "باحث عن عمل",
+            "disability": "إعاقة جسدية و/أو نفسية",
+            "employed": "موظف",
+            "retired": "متقاعد",
+            "student": "طالب",
+            "entrepreneur": "رائد أعمال",
+            "self_employed": "عامل مستقل"
+        }
+    },
+    "birthDate": {
+        "label": "تاريخ الميلاد",
+        "hint": "سيتم عرض عمرك فقط للجمهور، وليس تاريخ ميلادك مطلقًا."
+    },
+    "height": {
+        "label": "الطول",
+        "feetUnit": "قدم",
+        "inchUnit": "بوصة"
+    },
+    "favorites": {
+        "meal": "الوجبة المفضلة",
+        "restaurant": "المطعم المفضل",
+        "musicGenre": "نوع الموسيقى المفضل",
+        "movie": "الفيلم المفضل",
+        "activity": "النشاط المفضل",
+        "website": "الموقع المفضل",
+        "videoGame": "لعبة الفيديو المفضلة",
+        "artist": "الفنان أو الفرقة المفضلة",
+        "quebecPlace": "المكان المفضل في كندا"
+    },
+    "pets": {
+        "sectionLabel": "الحيوانات الأليفة ({{count}}/{{max}})",
+        "addButton": "إضافة حيوان أليف",
+        "speciesPlaceholder": "النوع (مثال: كلب)",
+        "namePlaceholder": "الاسم",
+        "removeAlt": "حذف هذا الحيوان الأليف",
+        "empty": "لم تُضف أي حيوانات أليفة حتى الآن."
+    },
+    "isSingle": {
+        "label": "أنا أعزب/عزباء"
+    },
+    "avoidTopics": {
+        "label": "مواضيع تريد تجنبها",
+        "hint": "اختر المواضيع التي تفضل عدم التحدث عنها. يمكنك اختيار عدة مواضيع.",
+        "options": {
+            "climate": "تغير المناخ",
+            "politics": "السياسة",
+            "religion": "الدين",
+            "sex": "الجنس",
+            "money": "المال",
+            "family": "عائلتي",
+            "other": "أخرى"
+        },
+        "otherPlaceholder": "حدد الموضوع..."
+    },
+    "relationshipGoal": {
+        "label": "ما تبحث عنه",
+        "options": {
+            "new_relationships": "أبحث عن علاقات صداقة أو حب جديدة",
+            "not_looking": "لا أريد علاقات أخرى في الوقت الحالي"
+        }
+    },
+    "meetingPreference": {
+        "label": "نوع اللقاءات المفضل",
+        "options": {
+            "in_person": "شخصيًا",
+            "virtual": "افتراضيًا فقط",
+            "both": "كلاهما"
+        }
+    },
+    "relationshipRadius": {
+        "label": "النطاق الجغرافي المرغوب لبدء علاقة",
+        "options": {
+            "1km": "1 كم",
+            "2-4km": "2 إلى 4 كم",
+            "5-7km": "5 إلى 7 كم",
+            "7-10km": "7 إلى 10 كم",
+            "10km+": "10 كم وأكثر"
+        }
+    },
+    "portfolio": {
+        "sectionLabel": "معرض الأعمال ({{count}}/{{max}})",
+        "addButton": "إضافة موقع",
+        "titlePlaceholder": "عنوان الموقع",
+        "descriptionPlaceholder": "الوصف (اختياري)",
+        "removeAlt": "حذف هذا الرابط",
+        "empty": "لم تُضف أي مواقع حتى الآن."
+    },
+    "photoAlbums": {
+        "sectionLabel": "ألبومات الصور ({{count}}/{{max}})",
+        "addButton": "إضافة ألبوم",
+        "hint": "رابط إلى ألبوم خارجي (Google Photos أو Flickr، إلخ) مع عنوان.",
+        "titlePlaceholder": "عنوان الألبوم",
+        "removeAlt": "حذف هذا الألبوم",
+        "empty": "لم تُضف أي ألبومات حتى الآن."
+    }
+}

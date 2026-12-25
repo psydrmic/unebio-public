@@ -1,0 +1,19 @@
+{
+    "title": "Wyszukiwanie",
+    "description": "Szukaj wśród członków, ogłoszeń, odkryć i wiadomości z wioski.",
+    "queryPlaceholder": "Szukaj nazwy, tytułu, słowa kluczowego...",
+    "cityPlaceholder": "Filtruj według miasta",
+    "submit": "Szukaj",
+    "prompt": "Wpisz słowo kluczowe lub wybierz miasto, aby rozpocząć wyszukiwanie.",
+    "empty": "Brak wyników.",
+    "sections": {
+        "members_one": "{{count}} członek",
+        "members_other": "{{count}} członków",
+        "classifiedAds_one": "{{count}} ogłoszenie",
+        "classifiedAds_other": "{{count}} ogłoszeń",
+        "discoveries_one": "{{count}} odkrycie",
+        "discoveries_other": "{{count}} odkryć",
+        "villageNews_one": "{{count}} wiadomość z wioski",
+        "villageNews_other": "{{count}} wiadomości z wioski"
+    }
+}

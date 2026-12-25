@@ -1,0 +1,19 @@
+{
+    "title": "Arama",
+    "description": "Üyeler, ilanlar, keşifler ve köy haberleri arasında ara.",
+    "queryPlaceholder": "Bir isim, başlık, anahtar kelime ara...",
+    "cityPlaceholder": "Şehre göre filtrele",
+    "submit": "Ara",
+    "prompt": "Aramayı başlatmak için bir anahtar kelime gir veya bir şehir seç.",
+    "empty": "Sonuç yok.",
+    "sections": {
+        "members_one": "{{count}} üye",
+        "members_other": "{{count}} üye",
+        "classifiedAds_one": "{{count}} ilan",
+        "classifiedAds_other": "{{count}} ilan",
+        "discoveries_one": "{{count}} keşif",
+        "discoveries_other": "{{count}} keşif",
+        "villageNews_one": "{{count}} köy haberi",
+        "villageNews_other": "{{count}} köy haberi"
+    }
+}

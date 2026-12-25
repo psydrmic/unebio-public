@@ -1,0 +1,21 @@
+{
+    "title": "ویدیوها",
+    "videoCount_one": "{{count}} ویدیو",
+    "videoCount_other": "{{count}} ویدیو",
+    "autoDeleteInfo": "2 ماه پس از انتشار به‌صورت خودکار حذف می‌شود.",
+    "remainingCount_one": "{{remaining}}/{{count}} ویدیو برای این ماه برایت باقی مانده است.",
+    "remainingCount_other": "{{remaining}}/{{count}} ویدیو برای این ماه برایت باقی مانده است.",
+    "addVideo": "افزودن ویدیو",
+    "videoLabel": "ویدیو (حداکثر 30 ثانیه)",
+    "titleLabel": "عنوان",
+    "descriptionOptionalLabel": "توضیحات (اختیاری)",
+    "descriptionLabel": "توضیحات",
+    "replaceVideoLabel": "جایگزینی ویدیو (اختیاری، برای حفظ ویدیوی فعلی خالی بگذار)",
+    "publish": "انتشار ویدیو",
+    "empty": "هنوز ویدیویی وجود ندارد.",
+    "confirmDelete": "این ویدیو حذف شود؟",
+    "createdExpires": "{{created}} · تاریخ انقضا: {{expires}}",
+    "seo": {
+        "description": "ویدیوهای به‌اشتراک‌گذاشته‌شده توسط اعضای انجمن UneBio."
+    }
+}

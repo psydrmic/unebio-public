@@ -1,0 +1,11 @@
+{
+    "title": "附近的人",
+    "noCity": {
+        "text": "在您的个人主页添加城市，即可查看住在您附近的会员。",
+        "editProfile": "编辑我的资料"
+    },
+    "membersIn": "{{city}} 的会员",
+    "findRelations": "寻找朋友",
+    "write": "发消息",
+    "noOneInCity": "还没有其他人将 {{city}} 设为所在城市。"
+}

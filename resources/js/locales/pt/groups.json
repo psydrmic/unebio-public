@@ -1,0 +1,80 @@
+{
+    "feed": {
+        "title": "Feed de grupos",
+        "subtitle": "As publicações dos grupos, empresas e organizações que você segue — separadas do seu feed pessoal.",
+        "emptyFollowText": "Você ainda não segue nenhum grupo.",
+        "emptyFollowCta": "Descobrir grupos",
+        "emptyPosts": "Os grupos que você segue ainda não publicaram nada."
+    },
+    "create": {
+        "pageTitle": "Criar um grupo",
+        "heading": "Grupos",
+        "subtitle": "Crie uma página para o seu grupo, empresa ou organização, ou siga os que já existem.",
+        "newGroupButton": "Criar um grupo",
+        "form": {
+            "name": "Nome do grupo ou da empresa",
+            "city": "Cidade",
+            "address": "Endereço",
+            "phone": "Telefone",
+            "website": "Site",
+            "openingHours": "Horário de funcionamento",
+            "openingHoursPlaceholder": "Seg-Sex 9h-17h",
+            "description": "Descrição",
+            "avatar": "Avatar",
+            "coverPhoto": "Foto de capa",
+            "previewAlt": "Pré-visualização",
+            "submit": "Criar o grupo"
+        },
+        "existingGroups": {
+            "title": "Grupos existentes",
+            "empty": "Ainda não há grupos — seja o primeiro a criar um!"
+        },
+        "followersCount_one": "{{count}} seguidor",
+        "followersCount_other": "{{count}} seguidores",
+        "follow": "Seguir",
+        "unfollow": "Deixar de seguir"
+    },
+    "edit": {
+        "title": "Editar o grupo",
+        "headTitle": "Editar {{name}}",
+        "form": {
+            "name": "Nome",
+            "city": "Cidade",
+            "address": "Endereço",
+            "phone": "Telefone",
+            "website": "Site",
+            "openingHours": "Horário de funcionamento",
+            "description": "Descrição",
+            "avatarNew": "Novo avatar (deixe em branco para manter o atual)",
+            "coverNew": "Nova capa (deixe em branco para manter a atual)"
+        }
+    },
+    "show": {
+        "breadcrumb": "Grupos",
+        "edit": "Editar",
+        "follow": "Seguir",
+        "unfollow": "Deixar de seguir",
+        "followersCount_one": "{{count}} seguidor",
+        "followersCount_other": "{{count}} seguidores",
+        "viewsCount_one": "{{count}} visualização",
+        "viewsCount_other": "{{count}} visualizações",
+        "newPostPlaceholder": "Novidades em {{name}}?",
+        "submitPost": "Publicar",
+        "emptyPosts": "Nenhuma publicação ainda.",
+        "chooseImage": "Escolher uma imagem",
+        "imagePreviewAlt": "Pré-visualização"
+    },
+    "post": {
+        "reactions": {
+            "like": "Curti",
+            "dislike": "Não curti",
+            "share": "Compartilhar",
+            "notInterested": "Sem interesse"
+        },
+        "reply": "Responder",
+        "replyPlaceholder": "Responder a {{name}}...",
+        "confirmDelete": "Excluir esta publicação?",
+        "postImageAlt": "Imagem da publicação",
+        "commentPlaceholder": "Escrever um comentário..."
+    }
+}

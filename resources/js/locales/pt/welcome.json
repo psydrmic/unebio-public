@@ -1,0 +1,69 @@
+{
+    "meta": {
+        "title": "Unebio.com",
+        "ogTitle": "Unebio.com — Uma rede social 100% canadense para ficar conectado com quem está ao seu redor",
+        "ogDescription": "Descubra pessoas da sua região, crie seu perfil, compartilhe suas ideias e interaja facilmente com sua comunidade."
+    },
+    "nav": {
+        "goToApp": "Acessar o Unebio.com",
+        "login": "Entrar",
+        "register": "Criar uma conta"
+    },
+    "hero": {
+        "badge": "Uma rede social pensada no Canadá",
+        "titleLine1": "As pessoas perto de você,",
+        "titleLine2": "no mesmo lugar.",
+        "subtitle": "Crie seu perfil, descubra pessoas da sua região, compartilhe suas ideias e interaja facilmente com sua comunidade.",
+        "createProfile": "Criar meu perfil",
+        "alreadyHaveAccount": "Já tenho uma conta",
+        "imageAlt": "Pré-visualização da rede social Unebio.com"
+    },
+    "intro": {
+        "eyebrow": "Unebio.com",
+        "title": "Tudo o que você precisa para ficar conectado",
+        "subtitle": "Uma rede social pensada para recriar conexões reais em vez de consumo passivo."
+    },
+    "features": {
+        "profile": {
+            "title": "Crie seu perfil",
+            "description": "Apresente-se com sua bio, sua cidade, suas fotos e seus interesses."
+        },
+        "relations": {
+            "title": "Encontre relações",
+            "description": "Descubra pessoas perto de você e amplie sua rede."
+        },
+        "chat": {
+            "title": "Converse em tempo real",
+            "description": "Conversas privadas instantâneas, com indicador de «digitando»."
+        },
+        "feed": {
+            "title": "Compartilhe no seu feed",
+            "description": "Publique suas ideias, fotos e links. Reaja e comente."
+        },
+        "discoveries": {
+            "title": "Faça descobertas",
+            "description": "Eventos, promoções e atividades compartilhadas pela comunidade."
+        },
+        "live": {
+            "title": "Vídeos ao vivo",
+            "description": "Navegue pelos vídeos curtos da comunidade em tela cheia.",
+            "badge": "AO VIVO"
+        },
+        "classifiedAds": {
+            "title": "Anúncios classificados",
+            "description": "Compre, venda ou troque com os membros da sua comunidade local."
+        },
+        "singles": {
+            "title": "Membros solteiros",
+            "description": "Uma seção dedicada para encontrar mais facilmente os solteiros da sua região."
+        }
+    },
+    "cta": {
+        "title": "Simples. Local. 100% canadense.",
+        "subtitle": "Unebio.com — uma rede social feita para criar conexões reais.",
+        "join": "Junte-se ao Unebio.com"
+    },
+    "footer": {
+        "tagline": "Uma rede social 100% canadense"
+    }
+}

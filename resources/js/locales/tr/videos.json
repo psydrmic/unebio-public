@@ -1,0 +1,21 @@
+{
+    "title": "Videolar",
+    "videoCount_one": "{{count}} video",
+    "videoCount_other": "{{count}} video",
+    "autoDeleteInfo": "yayınlanmasından 2 ay sonra otomatik olarak silinir.",
+    "remainingCount_one": "Bu ay için {{remaining}}/{{count}} video hakkın kaldı.",
+    "remainingCount_other": "Bu ay için {{remaining}}/{{count}} video hakkın kaldı.",
+    "addVideo": "Video ekle",
+    "videoLabel": "Video (en fazla 30 saniye)",
+    "titleLabel": "Başlık",
+    "descriptionOptionalLabel": "Açıklama (isteğe bağlı)",
+    "descriptionLabel": "Açıklama",
+    "replaceVideoLabel": "Videoyu değiştir (isteğe bağlı, mevcut videoyu korumak için boş bırak)",
+    "publish": "Videoyu yayınla",
+    "empty": "Henüz video yok.",
+    "confirmDelete": "Bu video silinsin mi?",
+    "createdExpires": "{{created}} · son geçerlilik: {{expires}}",
+    "seo": {
+        "description": "UneBio topluluğunun paylaştığı videolar."
+    }
+}

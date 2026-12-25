@@ -1,0 +1,108 @@
+{
+    "footer": {
+        "privacy": "Privacy",
+        "terms": "Termini",
+        "cookies": "Cookie",
+        "dataLicenses": "Licenze dei dati",
+        "usageRules": "Regole di utilizzo"
+    },
+    "actions": {
+        "save": "Salva",
+        "cancel": "Annulla",
+        "delete": "Elimina",
+        "edit": "Modifica",
+        "close": "Chiudi",
+        "send": "Invia",
+        "back": "Indietro",
+        "loading": "Caricamento...",
+        "readMore": "Voglio continuare a leggere...",
+        "remove": "Rimuovi"
+    },
+    "language": {
+        "label": "Lingua"
+    },
+    "report": {
+        "button": "Segnala",
+        "chooseReason": "Scegli un motivo...",
+        "reasons": {
+            "inappropriateBehavior": "Comportamento inappropriato",
+            "fakeProfile": "Profilo falso",
+            "harassment": "Molestie",
+            "offensiveContent": "Contenuto offensivo",
+            "spamOrScam": "Spam o truffa",
+            "other": "Altro"
+        },
+        "detailsPlaceholder": "Dettagli (facoltativo)",
+        "submit": "Invia la segnalazione"
+    },
+    "emojiPicker": {
+        "addEmoji": "Aggiungi un'emoji"
+    },
+    "youtubeEmbed": {
+        "title": "Video di YouTube"
+    },
+    "notifications": {
+        "title": "Notifiche",
+        "markAllRead": "Segna tutto come letto",
+        "loading": "Caricamento...",
+        "empty": "Nessuna notifica.",
+        "types": {
+            "message": "ti ha scritto",
+            "comment": "ha commentato il tuo post",
+            "reply": "ha risposto al tuo commento",
+            "groupComment": "ha commentato il tuo gruppo",
+            "groupReply": "ha risposto al tuo commento"
+        },
+        "viewAll": "Vedi tutte le notifiche"
+    },
+    "languageNames": {
+        "Français": "Francese",
+        "Anglais": "Inglese",
+        "Espagnol": "Spagnolo",
+        "Mandarin": "Mandarino",
+        "Arabe": "Arabo",
+        "Portugais": "Portoghese",
+        "Italien": "Italiano",
+        "Allemand": "Tedesco",
+        "Russe": "Russo",
+        "Vietnamien": "Vietnamita",
+        "Créole haïtien": "Creolo haitiano",
+        "Tagalog": "Tagalog",
+        "Pendjabi": "Punjabi",
+        "Ourdou": "Urdu",
+        "Hindi": "Hindi",
+        "Bengali": "Bengalese",
+        "Japonais": "Giapponese",
+        "Coréen": "Coreano",
+        "Polonais": "Polacco",
+        "Roumain": "Rumeno",
+        "Grec": "Greco",
+        "Turc": "Turco",
+        "Persan (Farsi)": "Persiano (Farsi)",
+        "Néerlandais": "Olandese",
+        "Ukrainien": "Ucraino"
+    },
+    "infiniteScroll": {
+        "loadingMore": "Caricamento dei post successivi...",
+        "endOfFeed": "Hai visto tutto, nessun altro post da mostrare.",
+        "loadMoreFailed": "Impossibile caricare altro. Riprova"
+    },
+    "badges": {
+        "titles": {
+            "discreet": "Spirito discreto",
+            "newcomer": "Nuovo volto",
+            "active": "Vicino attivo",
+            "devoted": "Vicino devoto",
+            "pillar": "Pilastro del villaggio",
+            "legend": "Leggenda del villaggio"
+        },
+        "description": {
+            "discreet": "Ancora poco presente nel villaggio",
+            "newcomer": "Comincia a farsi conoscere nel villaggio",
+            "active": "Presenza regolare e apprezzata",
+            "devoted": "Contribuisce spesso e positivamente alla vita del villaggio",
+            "pillar": "Membro molto attivo e molto apprezzato del villaggio",
+            "legend": "Tra i membri più presenti e generosi del villaggio"
+        }
+    }
+}

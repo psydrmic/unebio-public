@@ -1,0 +1,124 @@
+{
+    "title": "Profile",
+    "seo": {
+        "description": "Discover {{name}}'s profile on UneBio, the 100% Canadian social network.",
+        "descriptionWithCity": "Discover {{name}}'s profile ({{city}}) on UneBio, the 100% Canadian social network."
+    },
+    "identity": {
+        "editCover": "Change cover photo",
+        "editProfile": "Edit my bio",
+        "writeMessage": "Message",
+        "single": "Single",
+        "inRelationship": "In a relationship",
+        "age_one": "{{count}} year old",
+        "age_other": "{{count}} years old"
+    },
+    "stats": {
+        "relations_one": "{{count}} relation in progress",
+        "relations_other": "{{count}} relations in progress",
+        "discoveries_one": "{{count}} discovery added",
+        "discoveries_other": "{{count}} discoveries added",
+        "classifiedAds_one": "{{count}} classified ad",
+        "classifiedAds_other": "{{count}} classified ads",
+        "posts_one": "{{count}} post",
+        "posts_other": "{{count}} posts",
+        "groups_one": "{{count}} group page opened",
+        "groups_other": "{{count}} group pages opened",
+        "villageNews_one": "{{count}} village news post",
+        "villageNews_other": "{{count}} village news posts",
+        "videos_one": "{{count}} video",
+        "videos_other": "{{count}} videos",
+        "healthPoints": "Health points (decreases with inactivity)",
+        "manaPoints": "Mana points (decreases when you start too many new conversations)"
+    },
+    "facts": {
+        "personality": "Personality",
+        "favoriteMeal": "Favorite meal",
+        "favoriteRestaurant": "Favorite restaurant",
+        "favoriteMusicGenre": "Favorite music genre",
+        "favoriteMovie": "Favorite movie",
+        "favoriteActivity": "Favorite activity",
+        "favoriteWebsite": "Favorite website",
+        "favoriteVideoGame": "Favorite video game",
+        "favoriteArtist": "Favorite artist or band",
+        "favoriteQuebecPlace": "Favorite place in Canada",
+        "relationshipGoal": "What I'm looking for",
+        "meetingPreference": "Preferred way to meet",
+        "relationshipRadius": "Desired radius"
+    },
+    "personalityLabels": {
+        "introvert": "Introvert",
+        "extrovert": "Extrovert",
+        "ambivert": "Ambivert"
+    },
+    "relationshipGoalLabels": {
+        "new_relationships": "Looking for new friendships or relationships",
+        "not_looking": "Not looking for other relationships right now"
+    },
+    "meetingPreferenceLabels": {
+        "in_person": "In person",
+        "virtual": "Virtual only",
+        "both": "In person and virtual"
+    },
+    "avoidTopicLabels": {
+        "climate": "Climate change",
+        "politics": "Politics",
+        "religion": "Religion",
+        "sex": "Sex",
+        "money": "Money",
+        "family": "My family",
+        "other": "Other"
+    },
+    "employmentStatusLabels": {
+        "unemployed": "Unemployed",
+        "job_seeker": "Job seeker",
+        "disability": "Physical and/or psychological disability",
+        "employed": "Employed",
+        "retired": "Retired",
+        "student": "Student",
+        "entrepreneur": "Entrepreneur",
+        "self_employed": "Self-employed"
+    },
+    "dailyRhythmLabels": {
+        "morning": "Morning person",
+        "evening": "Evening person",
+        "night": "Night owl"
+    },
+    "relationshipRadiusLabels": {
+        "1km": "1 km",
+        "2-4km": "2 to 4 km",
+        "5-7km": "5 to 7 km",
+        "7-10km": "7 to 10 km",
+        "10km+": "10 km and beyond"
+    },
+    "sections": {
+        "avoidTopics": "Topics to avoid",
+        "employmentStatus": "Employment situation",
+        "dailyRhythm": "You're more of a...",
+        "languages": "Languages spoken",
+        "pets": "Pets",
+        "photoAlbums": "Photo albums",
+        "portfolio": "Portfolio",
+        "photos": "Photos",
+        "whatsNew": "What's new?",
+        "publications": "Posts"
+    },
+    "memberSince": "Member since {{year}}",
+    "photos": {
+        "enlargeAlt": "Enlarge photo",
+        "removeAlt": "Remove this photo",
+        "add": "Add",
+        "countLabel": "{{current}}/{{max}} photos · 12 MB max per photo"
+    },
+    "lightbox": {
+        "previous": "Previous photo",
+        "next": "Next photo",
+        "counter": "{{current}} / {{total}}"
+    },
+    "postForm": {
+        "placeholder": "Share something with your connections...",
+        "imagePreviewAlt": "Preview",
+        "chooseImage": "Choose an image",
+        "publish": "Post"
+    }
+}

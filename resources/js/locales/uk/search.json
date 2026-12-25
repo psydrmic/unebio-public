@@ -1,0 +1,19 @@
+{
+    "title": "Пошук",
+    "description": "Шукайте серед учасників, оголошень, відкриттів та новин села.",
+    "queryPlaceholder": "Пошук імені, назви, ключового слова...",
+    "cityPlaceholder": "Фільтрувати за містом",
+    "submit": "Шукати",
+    "prompt": "Введіть ключове слово або оберіть місто, щоб почати пошук.",
+    "empty": "Немає результатів.",
+    "sections": {
+        "members_one": "{{count}} учасник",
+        "members_other": "{{count}} учасників",
+        "classifiedAds_one": "{{count}} оголошення",
+        "classifiedAds_other": "{{count}} оголошень",
+        "discoveries_one": "{{count}} відкриття",
+        "discoveries_other": "{{count}} відкриттів",
+        "villageNews_one": "{{count}} новина села",
+        "villageNews_other": "{{count}} новин села"
+    }
+}

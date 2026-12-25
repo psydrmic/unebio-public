@@ -1,0 +1,80 @@
+{
+    "feed": {
+        "title": "Feed de grup",
+        "subtitle": "Publicațiile grupurilor, companiilor și organizațiilor pe care le urmărești — separate de fluxul tău personal.",
+        "emptyFollowText": "Nu urmărești încă niciun grup.",
+        "emptyFollowCta": "Descoperă grupuri",
+        "emptyPosts": "Grupurile pe care le urmărești nu au publicat încă nimic."
+    },
+    "create": {
+        "pageTitle": "Creează un grup",
+        "heading": "Grupuri",
+        "subtitle": "Creează o pagină pentru grupul, compania sau organizația ta, sau urmărește-le pe cele care există deja.",
+        "newGroupButton": "Creează un grup",
+        "form": {
+            "name": "Numele grupului sau al companiei",
+            "city": "Oraș",
+            "address": "Adresă",
+            "phone": "Telefon",
+            "website": "Site web",
+            "openingHours": "Program de funcționare",
+            "openingHoursPlaceholder": "Lun-Vin 9:00-17:00",
+            "description": "Descriere",
+            "avatar": "Avatar",
+            "coverPhoto": "Fotografie de copertă",
+            "previewAlt": "Previzualizare",
+            "submit": "Creează grupul"
+        },
+        "existingGroups": {
+            "title": "Grupuri existente",
+            "empty": "Niciun grup deocamdată — fii primul care creează unul!"
+        },
+        "followersCount_one": "{{count}} abonat",
+        "followersCount_other": "{{count}} abonați",
+        "follow": "Urmărește",
+        "unfollow": "Nu mai urmări"
+    },
+    "edit": {
+        "title": "Modifică grupul",
+        "headTitle": "Modifică {{name}}",
+        "form": {
+            "name": "Nume",
+            "city": "Oraș",
+            "address": "Adresă",
+            "phone": "Telefon",
+            "website": "Site web",
+            "openingHours": "Program de funcționare",
+            "description": "Descriere",
+            "avatarNew": "Avatar nou (lasă gol pentru a păstra actualul)",
+            "coverNew": "Copertă nouă (lasă gol pentru a păstra actuala)"
+        }
+    },
+    "show": {
+        "breadcrumb": "Grupuri",
+        "edit": "Modifică",
+        "follow": "Urmărește",
+        "unfollow": "Nu mai urmări",
+        "followersCount_one": "{{count}} abonat",
+        "followersCount_other": "{{count}} abonați",
+        "viewsCount_one": "{{count}} vizualizare",
+        "viewsCount_other": "{{count}} vizualizări",
+        "newPostPlaceholder": "Ce mai e nou la {{name}}?",
+        "submitPost": "Publică",
+        "emptyPosts": "Nicio publicație deocamdată.",
+        "chooseImage": "Alege o imagine",
+        "imagePreviewAlt": "Previzualizare"
+    },
+    "post": {
+        "reactions": {
+            "like": "Îmi place",
+            "dislike": "Nu-mi place",
+            "share": "Distribui",
+            "notInterested": "Niciun interes"
+        },
+        "reply": "Răspunde",
+        "replyPlaceholder": "Răspunde lui {{name}}...",
+        "confirmDelete": "Ștergi această publicație?",
+        "postImageAlt": "Imaginea publicației",
+        "commentPlaceholder": "Scrie un comentariu..."
+    }
+}

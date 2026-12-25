@@ -1,0 +1,137 @@
+{
+    "nav": {
+        "dashboard": "Панель управления",
+        "users": "Пользователи",
+        "posts": "Публикации",
+        "comments": "Комментарии",
+        "classifiedAds": "Объявления",
+        "reports": "Жалобы",
+        "groups": "Группы",
+        "groupPosts": "Публикации групп",
+        "videos": "Видео",
+        "conversations": "Беседы"
+    },
+    "dashboard": {
+        "pageTitle": "Админ — Панель управления",
+        "heading": "Панель управления",
+        "stats": {
+            "users": "Пользователи",
+            "suspendedUsers": "Заблокированные аккаунты",
+            "newUsersLast7Days": "Регистрации (7 дней)",
+            "activeLast7Days": "Активные (7 дней)",
+            "posts": "Публикации",
+            "comments": "Комментарии",
+            "classifiedAds": "Объявления",
+            "pendingReports": "Ожидающие жалобы"
+        },
+        "signupsChart": {
+            "title": "Регистрации — последние 14 дней",
+            "tooltip": "{{day}}: {{count}}"
+        }
+    },
+    "classifiedAds": {
+        "pageTitle": "Админ — Объявления",
+        "heading": "Объявления",
+        "untitled": "Без названия",
+        "deletedAuthor": "Автор удалён",
+        "viewAuthor": "Посмотреть автора",
+        "deleteConfirm": "Удалить это объявление?",
+        "empty": "Нет объявлений."
+    },
+    "comments": {
+        "pageTitle": "Админ — Комментарии",
+        "heading": "Комментарии",
+        "deletedAuthor": "Автор удалён",
+        "onPost": "к публикации #{{id}}",
+        "viewAuthor": "Посмотреть автора",
+        "deleteConfirm": "Удалить этот комментарий?",
+        "empty": "Нет комментариев."
+    },
+    "conversationsIndex": {
+        "pageTitle": "Админ — Беседы",
+        "heading": "Личные беседы",
+        "disclaimer": "Использовать только для расследования жалоб или предотвращения злоупотреблений — конфиденциальность участников должна соблюдаться вне этого контекста.",
+        "summary_one": "{{count}} сообщение · последняя активность {{date}}",
+        "summary_other": "{{count}} сообщений · последняя активность {{date}}",
+        "view": "Просмотреть",
+        "deleteConfirm": "Окончательно удалить эту беседу и все её сообщения?",
+        "empty": "Нет бесед."
+    },
+    "conversationsShow": {
+        "pageTitle": "Админ — Беседа",
+        "backToConversations": "Вернуться к беседам",
+        "deletedUser": "Пользователь удалён",
+        "empty": "Нет сообщений."
+    },
+    "groupPosts": {
+        "pageTitle": "Админ — Публикации групп",
+        "heading": "Публикации групп",
+        "deletedGroup": "Группа удалена",
+        "deletedAuthor": "Автор удалён",
+        "byAuthor": "от {{name}} (@{{username}})",
+        "commentsCount_one": "{{count}} комментарий",
+        "commentsCount_other": "{{count}} комментариев",
+        "viewGroup": "Посмотреть группу",
+        "deleteConfirm": "Удалить эту публикацию?",
+        "empty": "Нет публикаций."
+    },
+    "groups": {
+        "pageTitle": "Админ — Группы",
+        "heading": "Группы",
+        "byOwner": "от {{name}} (@{{username}})",
+        "deletedOwner": "Владелец удалён",
+        "unspecifiedCity": "Город не указан",
+        "createdOn": "создано {{date}}",
+        "postsCount_one": "{{count}} публикация",
+        "postsCount_other": "{{count}} публикаций",
+        "followersCount_one": "{{count}} подписчик",
+        "followersCount_other": "{{count}} подписчиков",
+        "viewsCount_one": "{{count}} просмотр",
+        "viewsCount_other": "{{count}} просмотров",
+        "viewGroup": "Посмотреть группу",
+        "deleteConfirm": "Удалить группу \"{{name}}\" и все её публикации?",
+        "empty": "Нет групп."
+    },
+    "posts": {
+        "pageTitle": "Админ — Публикации",
+        "heading": "Публикации",
+        "deletedAuthor": "Автор удалён",
+        "commentsCount_one": "{{count}} комментарий",
+        "commentsCount_other": "{{count}} комментариев",
+        "viewAuthor": "Посмотреть автора",
+        "deleteConfirm": "Удалить эту публикацию?",
+        "empty": "Нет публикаций."
+    },
+    "users": {
+        "pageTitle": "Админ — Пользователи",
+        "heading": "Пользователи",
+        "searchPlaceholder": "Имя, имя пользователя или e-mail...",
+        "searchButton": "Поиск",
+        "suspended": "Заблокирован",
+        "emailUnverified": "Email не подтверждён",
+        "postsCount_one": "{{count}} публикация",
+        "postsCount_other": "{{count}} публикаций",
+        "reportsCount_one": "{{count}} жалоба",
+        "reportsCount_other": "{{count}} жалоб",
+        "registeredOn": "зарегистрирован {{date}}",
+        "viewBio": "Посмотреть профиль",
+        "verifyEmail": "Подтвердить email",
+        "verifyEmailConfirm": "Подтвердить адрес {{email}} вручную?",
+        "reactivate": "Восстановить",
+        "suspend": "Заблокировать",
+        "reasonPlaceholder": "Причина (необязательно)",
+        "confirm": "Подтвердить",
+        "deleteConfirm": "Окончательно удалить аккаунт {{name}}? Это действие необратимо.",
+        "empty": "Пользователи не найдены."
+    },
+    "videos": {
+        "pageTitle": "Админ — Видео",
+        "heading": "Видео",
+        "deletedAuthor": "Автор удалён",
+        "byAuthor": "от {{name}} (@{{username}})",
+        "durationInfo": "{{duration}} сек · опубликовано {{date}} · истекает {{expires}}",
+        "viewAuthor": "Посмотреть автора",
+        "deleteConfirm": "Удалить это видео?",
+        "empty": "Нет видео."
+    }
+}

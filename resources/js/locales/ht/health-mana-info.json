@@ -1,0 +1,20 @@
+{
+    "pageTitle": "Pwen lavi ak mana",
+    "title": "Kijan pwen lavi ak mana yo mache?",
+    "intro": "De endikatè sa yo, ou ka wè yo nan ba akote a, montre prezans ou ak aktivite ou sou UneBio. Yo pa sèvi pou lòt bagay: pa gen klasman, pa gen pinisyon kache.",
+    "health": {
+        "title": "Pwen lavi",
+        "description": "Reprezante prezans ou resan sou UneBio.",
+        "up": "Monte 5% premye fwa ou konekte nan yon jounen (jiska 100%).",
+        "down": "Desann 10% pou chak jou inaktivite (jiska 0%).",
+        "tip": "Sèl fason pou kenbe yo plen: retounen regilyèman."
+    },
+    "mana": {
+        "title": "Pwen mana",
+        "description": "Reprezante enèji sosyal ou disponib.",
+        "up": "Monte 2% chak fwa ou pibliye yon kontribisyon: yon piblikasyon sou fil la, yon nouvèl nan vilaj la, yon dekouvèt oswa yon ti anons.",
+        "down": "Desann 1% chak fwa ou kòmanse yon nouvo konvèsasyon.",
+        "tip": "Kontribye nan kontni kominote a pou rekonstitiye mana ou."
+    },
+    "backToDashboard": "Tounen nan fil la"
+}

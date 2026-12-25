@@ -1,0 +1,137 @@
+{
+    "nav": {
+        "dashboard": "대시보드",
+        "users": "사용자",
+        "posts": "게시물",
+        "comments": "댓글",
+        "classifiedAds": "벼룩시장",
+        "reports": "신고",
+        "groups": "그룹",
+        "groupPosts": "그룹 게시물",
+        "videos": "동영상",
+        "conversations": "대화"
+    },
+    "dashboard": {
+        "pageTitle": "관리자 — 대시보드",
+        "heading": "대시보드",
+        "stats": {
+            "users": "사용자",
+            "suspendedUsers": "정지된 계정",
+            "newUsersLast7Days": "신규 가입 (7일)",
+            "activeLast7Days": "활동 회원 (7일)",
+            "posts": "게시물",
+            "comments": "댓글",
+            "classifiedAds": "벼룩시장",
+            "pendingReports": "대기 중인 신고"
+        },
+        "signupsChart": {
+            "title": "가입 현황 — 최근 14일",
+            "tooltip": "{{day}} : {{count}}"
+        }
+    },
+    "classifiedAds": {
+        "pageTitle": "관리자 — 벼룩시장",
+        "heading": "벼룩시장",
+        "untitled": "제목 없음",
+        "deletedAuthor": "삭제된 작성자",
+        "viewAuthor": "작성자 보기",
+        "deleteConfirm": "이 게시물을 삭제할까요?",
+        "empty": "등록된 게시물이 없습니다."
+    },
+    "comments": {
+        "pageTitle": "관리자 — 댓글",
+        "heading": "댓글",
+        "deletedAuthor": "삭제된 작성자",
+        "onPost": "게시물 #{{id}}",
+        "viewAuthor": "작성자 보기",
+        "deleteConfirm": "이 댓글을 삭제할까요?",
+        "empty": "댓글이 없습니다."
+    },
+    "conversationsIndex": {
+        "pageTitle": "관리자 — 대화",
+        "heading": "개인 대화",
+        "disclaimer": "신고 조사나 악용 방지 목적으로만 사용할 것 — 그 외에는 회원의 개인정보를 존중해야 합니다.",
+        "summary_one": "메시지 {{count}}개 · 마지막 활동 {{date}}",
+        "summary_other": "메시지 {{count}}개 · 마지막 활동 {{date}}",
+        "view": "보기",
+        "deleteConfirm": "이 대화와 모든 메시지를 완전히 삭제할까요?",
+        "empty": "대화가 없습니다."
+    },
+    "conversationsShow": {
+        "pageTitle": "관리자 — 대화",
+        "backToConversations": "대화 목록으로 돌아가기",
+        "deletedUser": "삭제된 사용자",
+        "empty": "메시지가 없습니다."
+    },
+    "groupPosts": {
+        "pageTitle": "관리자 — 그룹 게시물",
+        "heading": "그룹 게시물",
+        "deletedGroup": "삭제된 그룹",
+        "deletedAuthor": "삭제된 작성자",
+        "byAuthor": "{{name}} (@{{username}})",
+        "commentsCount_one": "댓글 {{count}}개",
+        "commentsCount_other": "댓글 {{count}}개",
+        "viewGroup": "그룹 보기",
+        "deleteConfirm": "이 게시물을 삭제할까요?",
+        "empty": "게시물이 없습니다."
+    },
+    "groups": {
+        "pageTitle": "관리자 — 그룹",
+        "heading": "그룹",
+        "byOwner": "{{name}} (@{{username}})",
+        "deletedOwner": "삭제된 소유자",
+        "unspecifiedCity": "도시 미지정",
+        "createdOn": "{{date}} 생성",
+        "postsCount_one": "게시물 {{count}}개",
+        "postsCount_other": "게시물 {{count}}개",
+        "followersCount_one": "팔로워 {{count}}명",
+        "followersCount_other": "팔로워 {{count}}명",
+        "viewsCount_one": "조회 {{count}}회",
+        "viewsCount_other": "조회 {{count}}회",
+        "viewGroup": "그룹 보기",
+        "deleteConfirm": "\"{{name}}\" 그룹과 모든 게시물을 삭제할까요?",
+        "empty": "그룹이 없습니다."
+    },
+    "posts": {
+        "pageTitle": "관리자 — 게시물",
+        "heading": "게시물",
+        "deletedAuthor": "삭제된 작성자",
+        "commentsCount_one": "댓글 {{count}}개",
+        "commentsCount_other": "댓글 {{count}}개",
+        "viewAuthor": "작성자 보기",
+        "deleteConfirm": "이 게시물을 삭제할까요?",
+        "empty": "게시물이 없습니다."
+    },
+    "users": {
+        "pageTitle": "관리자 — 사용자",
+        "heading": "사용자",
+        "searchPlaceholder": "이름, 아이디 또는 이메일...",
+        "searchButton": "검색",
+        "suspended": "정지됨",
+        "emailUnverified": "이메일 미인증",
+        "postsCount_one": "게시물 {{count}}개",
+        "postsCount_other": "게시물 {{count}}개",
+        "reportsCount_one": "신고 {{count}}건",
+        "reportsCount_other": "신고 {{count}}건",
+        "registeredOn": "{{date}} 가입",
+        "viewBio": "Bio 보기",
+        "verifyEmail": "이메일 인증",
+        "verifyEmailConfirm": "{{email}} 주소를 수동으로 인증하시겠습니까?",
+        "reactivate": "재활성화",
+        "suspend": "정지",
+        "reasonPlaceholder": "사유 (선택 사항)",
+        "confirm": "확인",
+        "deleteConfirm": "{{name}}의 계정을 완전히 삭제할까요? 이 작업은 되돌릴 수 없습니다.",
+        "empty": "사용자를 찾을 수 없습니다."
+    },
+    "videos": {
+        "pageTitle": "관리자 — 동영상",
+        "heading": "동영상",
+        "deletedAuthor": "삭제된 작성자",
+        "byAuthor": "{{name}} (@{{username}})",
+        "durationInfo": "{{duration}}초 · {{date}} 게시 · {{expires}} 만료",
+        "viewAuthor": "작성자 보기",
+        "deleteConfirm": "이 동영상을 삭제할까요?",
+        "empty": "동영상이 없습니다."
+    }
+}

@@ -1,0 +1,33 @@
+{
+    "title": "Mga Kaganapan",
+    "description": "Mag-organisa o sumali sa mga personal na pagtitipon malapit sa iyo: kape sa mga kapitbahay, pagtitipon ng basura, kapistahan sa kapitbahayan. Piliin ang iyong lungsod para makita kung ano ang inihahanda doon.",
+    "organizeFor": "Mag-organisa sa {{city}}",
+    "searchPlaceholder": "Maghanap ng lungsod o nayon na titingnan...",
+    "noCity": {
+        "text": "Idagdag ang iyong lungsod sa pahina ng iyong Bio para makapag-organisa ng mga kaganapan para sa iyong nayon.",
+        "editProfile": "I-edit ang aking profile"
+    },
+    "empty": "Wala pang paparating na kaganapan sa ngayon.",
+    "eventsCount_one": "{{count}} paparating na kaganapan",
+    "eventsCount_other": "{{count}} na paparating na kaganapan",
+    "cityView": {
+        "pageTitle": "Mga kaganapan sa {{city}}",
+        "eventsCount_one": "{{count}} paparating na kaganapan",
+        "eventsCount_other": "{{count}} na paparating na kaganapan",
+        "titlePlaceholder": "Pamagat ng kaganapan",
+        "descriptionPlaceholder": "Mga detalye, ang planado, ano ang dadalhin...",
+        "locationPlaceholder": "Eksaktong lokasyon (address, parke, cafe...)",
+        "startsAt": "Simula",
+        "endsAt": "Katapusan (opsyonal)",
+        "publish": "I-organisa ang kaganapan",
+        "empty": "Wala pang paparating na kaganapan sa {{city}} sa ngayon. Ikaw na ang unang mag-organisa!",
+        "seoDescription": "Mga lokal na pagtitipon at kaganapan sa {{city}} sa UneBio.",
+        "organizedBy": "Inorganisa ni {{name}}",
+        "going_one": "{{count}} dadalo",
+        "going_other": "{{count}} dadalo",
+        "interested_one": "{{count}} interesado",
+        "interested_other": "{{count}} interesado",
+        "cancel": "Kanselahin ang kaganapan",
+        "confirmCancel": "Kanselahin ang kaganapang ito? Permanente ang aksyong ito."
+    }
+}

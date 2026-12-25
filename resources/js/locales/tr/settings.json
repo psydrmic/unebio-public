@@ -1,0 +1,82 @@
+{
+    "layout": {
+        "title": "Ayarlar",
+        "description": "Profilini ve hesap ayarlarını yönet",
+        "nav": {
+            "profile": "Profil",
+            "security": "Güvenlik",
+            "appearance": "Görünüm"
+        }
+    },
+    "appearance": {
+        "title": "Görünüm ayarları",
+        "description": "Hesabının görünüm ayarlarını değiştir"
+    },
+    "profile": {
+        "pageTitle": "Profil ayarları",
+        "title": "Profil",
+        "description": "Adını ve e-posta adresini değiştir",
+        "avatar": {
+            "label": "Profil resmi",
+            "previewAlt": "Profil resmi önizlemesi"
+        },
+        "name": {
+            "label": "Ad",
+            "placeholder": "Tam ad"
+        },
+        "username": {
+            "label": "Kullanıcı adı",
+            "placeholder": "kullanıcı adı"
+        },
+        "bio": {
+            "label": "Biyografi",
+            "placeholder": "Kendinden bahset"
+        },
+        "email": {
+            "label": "E-posta adresi",
+            "placeholder": "E-posta adresi",
+            "unverified": "E-posta adresin doğrulanmadı.",
+            "resendLink": "Doğrulama e-postasını tekrar göndermek için buraya tıkla.",
+            "verificationSent": "E-posta adresine yeni bir doğrulama bağlantısı gönderildi."
+        },
+        "visibility": {
+            "label": "Web'de görünür",
+            "help": "Etkinleştirilirse, Bio sayfan üyelerin herkese açık dizininde görünebilir ve arama motorları (Google vb.) tarafından dizine eklenebilir. Devre dışı bırakılırsa, biyografin yalnızca bağlı üyelere özel kalır."
+        }
+    },
+    "security": {
+        "pageTitle": "Güvenlik ayarları",
+        "updatePassword": {
+            "title": "Şifreni güncelle",
+            "description": "Güvende kalmak için hesabında uzun ve rastgele bir şifre kullandığından emin ol"
+        },
+        "currentPassword": {
+            "label": "Mevcut şifre"
+        },
+        "newPassword": {
+            "label": "Yeni şifre"
+        },
+        "confirmPassword": {
+            "label": "Şifreyi onayla"
+        }
+    },
+    "completeProfile": {
+        "title": "Profilini tamamla",
+        "welcome": "Hoş geldin {{name}}! Devam etmeden önce kullanıcı adını ve şehrini seç.",
+        "username": {
+            "label": "Kullanıcı adı",
+            "placeholder": "adım",
+            "help": "Harfler, rakamlar, tire ve alt çizgi."
+        },
+        "city": {
+            "label": "Şehir",
+            "placeholder": "Şehrini seç"
+        },
+        "submit": "Devam et",
+        "avatar": {
+            "label": "Profil resmi *",
+            "help": "Zorunlu — daha sonra değiştirebilirsin.",
+            "previewAlt": "Profil resmi önizlemesi"
+        }
+    }
+}

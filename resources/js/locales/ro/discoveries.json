@@ -1,0 +1,34 @@
+{
+    "title": "Descoperiri",
+    "summary_one": "{{count}} descoperire distribuită de comunitate.",
+    "summary_other": "{{count}} descoperiri distribuite de comunitate.",
+    "newDiscovery": "Postează o descoperire",
+    "empty": "Nicio descoperire nu a fost încă distribuită.",
+    "categoryCount_one": "{{count}} descoperire",
+    "categoryCount_other": "{{count}} descoperiri",
+    "form": {
+        "titleLabel": "Titlu",
+        "category": "Categorie",
+        "url": "Adresă web",
+        "location": "Loc",
+        "locationPlaceholder": "Adresă sau numele unui loc",
+        "scheduledAt": "Data și ora",
+        "designated": "Persoană(e) desemnată(e) sau organizație",
+        "designatedPlaceholder": "Numele unei persoane, al unui grup sau al unei organizații",
+        "description": "Descriere (opțional)",
+        "descriptionEdit": "Descriere",
+        "image": "Imagine (opțional, comprimată automat)",
+        "imageEdit": "Imagine nouă (lasă gol pentru a păstra actuala)",
+        "previewAlt": "Previzualizare",
+        "submit": "Publică descoperirea"
+    },
+    "card": {
+        "deleteConfirm": "Ștergi această descoperire?",
+        "edit": "Modifică",
+        "delete": "Șterge",
+        "view": "Vezi"
+    },
+    "seo": {
+        "description": "Descoperă recomandările, activitățile și locurile distribuite de comunitatea UneBio."
+    }
+}

@@ -1,0 +1,137 @@
+{
+    "nav": {
+        "dashboard": "Dashboard",
+        "users": "Mga user",
+        "posts": "Mga post",
+        "comments": "Mga komento",
+        "classifiedAds": "Mga classified ad",
+        "reports": "Mga report",
+        "groups": "Mga grupo",
+        "groupPosts": "Mga post ng grupo",
+        "videos": "Mga video",
+        "conversations": "Mga usapan"
+    },
+    "dashboard": {
+        "pageTitle": "Admin — Dashboard",
+        "heading": "Dashboard",
+        "stats": {
+            "users": "Mga user",
+            "suspendedUsers": "Mga naka-suspend na account",
+            "newUsersLast7Days": "Mga rehistro (7 araw)",
+            "activeLast7Days": "Aktibo (7 araw)",
+            "posts": "Mga post",
+            "comments": "Mga komento",
+            "classifiedAds": "Mga classified ad",
+            "pendingReports": "Mga nakabinbing report"
+        },
+        "signupsChart": {
+            "title": "Mga rehistro — huling 14 araw",
+            "tooltip": "{{day}}: {{count}}"
+        }
+    },
+    "classifiedAds": {
+        "pageTitle": "Admin — Mga classified ad",
+        "heading": "Mga classified ad",
+        "untitled": "Walang pamagat",
+        "deletedAuthor": "Tinanggal na may-akda",
+        "viewAuthor": "Tingnan ang may-akda",
+        "deleteConfirm": "Tanggalin ang ad na ito?",
+        "empty": "Walang classified ad."
+    },
+    "comments": {
+        "pageTitle": "Admin — Mga komento",
+        "heading": "Mga komento",
+        "deletedAuthor": "Tinanggal na may-akda",
+        "onPost": "sa post #{{id}}",
+        "viewAuthor": "Tingnan ang may-akda",
+        "deleteConfirm": "Tanggalin ang komentong ito?",
+        "empty": "Walang komento."
+    },
+    "conversationsIndex": {
+        "pageTitle": "Admin — Mga usapan",
+        "heading": "Mga pribadong usapan",
+        "disclaimer": "Gamitin lamang para sa pag-imbestiga ng mga report o pagpigil ng abuso — dapat igalang ang privacy ng mga miyembro sa labas ng konteksto na ito.",
+        "summary_one": "{{count}} mensahe · huling aktibidad {{date}}",
+        "summary_other": "{{count}} mga mensahe · huling aktibidad {{date}}",
+        "view": "Tingnan",
+        "deleteConfirm": "Permanenteng tanggalin ang usapang ito at lahat ng mensahe nito?",
+        "empty": "Walang usapan."
+    },
+    "conversationsShow": {
+        "pageTitle": "Admin — Usapan",
+        "backToConversations": "Bumalik sa mga usapan",
+        "deletedUser": "Tinanggal na user",
+        "empty": "Walang mensahe."
+    },
+    "groupPosts": {
+        "pageTitle": "Admin — Mga post ng grupo",
+        "heading": "Mga post ng grupo",
+        "deletedGroup": "Tinanggal na grupo",
+        "deletedAuthor": "Tinanggal na may-akda",
+        "byAuthor": "ni {{name}} (@{{username}})",
+        "commentsCount_one": "{{count}} komento",
+        "commentsCount_other": "{{count}} mga komento",
+        "viewGroup": "Tingnan ang grupo",
+        "deleteConfirm": "Tanggalin ang post na ito?",
+        "empty": "Walang post."
+    },
+    "groups": {
+        "pageTitle": "Admin — Mga grupo",
+        "heading": "Mga grupo",
+        "byOwner": "ni {{name}} (@{{username}})",
+        "deletedOwner": "Tinanggal na may-ari",
+        "unspecifiedCity": "Hindi tinukoy ang lungsod",
+        "createdOn": "ginawa noong {{date}}",
+        "postsCount_one": "{{count}} post",
+        "postsCount_other": "{{count}} mga post",
+        "followersCount_one": "{{count}} follower",
+        "followersCount_other": "{{count}} mga follower",
+        "viewsCount_one": "{{count}} panonood",
+        "viewsCount_other": "{{count}} mga panonood",
+        "viewGroup": "Tingnan ang grupo",
+        "deleteConfirm": "Tanggalin ang grupong \"{{name}}\" at lahat ng post nito?",
+        "empty": "Walang grupo."
+    },
+    "posts": {
+        "pageTitle": "Admin — Mga post",
+        "heading": "Mga post",
+        "deletedAuthor": "Tinanggal na may-akda",
+        "commentsCount_one": "{{count}} komento",
+        "commentsCount_other": "{{count}} mga komento",
+        "viewAuthor": "Tingnan ang may-akda",
+        "deleteConfirm": "Tanggalin ang post na ito?",
+        "empty": "Walang post."
+    },
+    "users": {
+        "pageTitle": "Admin — Mga user",
+        "heading": "Mga user",
+        "searchPlaceholder": "Pangalan, username o email...",
+        "searchButton": "Maghanap",
+        "suspended": "Naka-suspend",
+        "emailUnverified": "Hindi pa beripikado ang email",
+        "postsCount_one": "{{count}} post",
+        "postsCount_other": "{{count}} mga post",
+        "reportsCount_one": "{{count}} report",
+        "reportsCount_other": "{{count}} mga report",
+        "registeredOn": "nagrehistro noong {{date}}",
+        "viewBio": "Tingnan ang profile",
+        "verifyEmail": "I-verify ang email",
+        "verifyEmailConfirm": "Manu-manong i-verify ang {{email}}?",
+        "reactivate": "I-reactivate",
+        "suspend": "I-suspend",
+        "reasonPlaceholder": "Dahilan (opsyonal)",
+        "confirm": "Kumpirmahin",
+        "deleteConfirm": "Permanenteng tanggalin ang account ni {{name}}? Hindi na ito mababawi.",
+        "empty": "Walang nahanap na user."
+    },
+    "videos": {
+        "pageTitle": "Admin — Mga video",
+        "heading": "Mga video",
+        "deletedAuthor": "Tinanggal na may-akda",
+        "byAuthor": "ni {{name}} (@{{username}})",
+        "durationInfo": "{{duration}}s · na-post noong {{date}} · mag-e-expire sa {{expires}}",
+        "viewAuthor": "Tingnan ang may-akda",
+        "deleteConfirm": "Tanggalin ang video na ito?",
+        "empty": "Walang video."
+    }
+}

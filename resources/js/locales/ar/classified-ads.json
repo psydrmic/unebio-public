@@ -1,0 +1,47 @@
+{
+    "title": "الإعلانات المبوبة",
+    "summary_one": "{{count}} إعلان تمت مشاركته من المجتمع.",
+    "summary_other": "{{count}} إعلانات تمت مشاركتها من المجتمع.",
+    "newAd": "نشر إعلان",
+    "empty": "لم تتم مشاركة أي إعلان حتى الآن.",
+    "categoryCount_one": "{{count}} إعلان",
+    "categoryCount_other": "{{count}} إعلانات",
+    "form": {
+        "titleLabel": "العنوان",
+        "category": "الفئة",
+        "priceType": "نوع السعر",
+        "priceTypeUnspecified": "غير محدد",
+        "priceTypes": {
+            "monthly": "شهريًا",
+            "weekly": "أسبوعيًا",
+            "one_time": "دفعة واحدة",
+            "free": "مجاني",
+            "other": "أخرى"
+        },
+        "price": "السعر ($)",
+        "priceOther": "حدد السعر",
+        "city": "المدينة",
+        "selectCity": "اختر مدينتك",
+        "phone": "هاتف للتواصل",
+        "email": "بريد إلكتروني للتواصل",
+        "description": "الوصف (اختياري)",
+        "photos": "الصور ({{current}}/{{max}}، الحد الأقصى 2 ميغابايت لكل صورة)",
+        "removePhoto": "إزالة هذه الصورة",
+        "submit": "نشر الإعلان"
+    },
+    "card": {
+        "settledBadge": "تم الاتفاق",
+        "settleConfirm": "وضع علامة على هذا الإعلان كمنتهٍ؟ سيبقى ظاهرًا لمدة 30 يومًا، مموّهًا وبدون تفاصيل التواصل.",
+        "deleteSettled": "حذف الإعلان (تم الاتفاق)",
+        "settledNotice": "هذا الإعلان منتهٍ وسيتم إزالته قريبًا.",
+        "writePrivate": "كتابة رسالة خاصة"
+    },
+    "lightbox": {
+        "close": "إغلاق",
+        "prev": "الصورة السابقة",
+        "next": "الصورة التالية"
+    },
+    "seo": {
+        "description": "إعلانات مبوبة بين أعضاء مجتمع UneBio."
+    }
+}

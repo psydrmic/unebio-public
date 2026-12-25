@@ -1,0 +1,10 @@
+{
+    "title": "ਸੰਬੰਧ ਲੱਭੋ",
+    "subtitle": "ਆਪਣੇ ਨੇੜੇ ਮੈਂਬਰ ਲੱਭਣ ਲਈ ਇੱਕ ਸ਼ਹਿਰ ਖੋਜੋ।",
+    "searchPlaceholder": "ਇੱਕ ਸ਼ਹਿਰ ਖੋਜੋ...",
+    "memberCount_one": "{{count}} ਮੈਂਬਰ",
+    "memberCount_other": "{{count}} ਮੈਂਬਰ",
+    "noOneInCity": "ਹਾਲੇ ਤੱਕ ਕਿਸੇ ਨੇ {{city}} ਨੂੰ ਆਪਣੇ ਸ਼ਹਿਰ ਵਜੋਂ ਨਹੀਂ ਦੱਸਿਆ।",
+    "loadMore": "ਹੋਰ ਵੇਖੋ",
+    "write": "ਲਿਖੋ"
+}

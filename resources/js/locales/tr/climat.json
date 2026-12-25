@@ -1,0 +1,17 @@
+{
+    "headTitle": "İklim",
+    "title": "İklim — Küresel sıcaklık anomalileri",
+    "description": "ERA5 / Copernicus Climate Pulse verilerine dayanarak, sanayi öncesi ortalamaya (1850-1900) göre küresel sıcaklık anomalilerinin günlük takibi.",
+    "lastUpdated": "Veriler {{date}} tarihinde güncellendi",
+    "noData": "İklim görselleri henüz oluşturulmadı.",
+    "empty": "Şu anda mevcut iklim görseli yok.",
+    "images": {
+        "averages": "Döneme göre küresel sıcaklık ortalamaları",
+        "monthlyAverages": "Aylık iklim ortalamaları",
+        "dailyAnomalies": "Günlük sıcaklık anomalisinin gelişimi",
+        "movingAveragesComparison": "Hareketli ortalamaların karşılaştırılması",
+        "last15Days": "Son 15 gün",
+        "records": "Küresel sıcaklık rekorları",
+        "monthlyEvolution": "Aylık ortalama sıcaklıkların gelişimi"
+    }
+}

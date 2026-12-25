@@ -1,0 +1,10 @@
+{
+    "title": "Relaties zoeken",
+    "subtitle": "Zoek een stad om leden dicht bij jou te vinden.",
+    "searchPlaceholder": "Zoek een stad...",
+    "memberCount_one": "{{count}} lid",
+    "memberCount_other": "{{count}} leden",
+    "noOneInCity": "Nog niemand heeft {{city}} als zijn stad opgegeven.",
+    "loadMore": "Meer bekijken",
+    "write": "Schrijven"
+}

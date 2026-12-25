@@ -1,0 +1,33 @@
+{
+    "title": "Events",
+    "description": "Organize or join real-life meetups near you: coffee with neighbors, a cleanup day, a block party. Pick your city to see what's coming up.",
+    "organizeFor": "Organize in {{city}}",
+    "searchPlaceholder": "Find a city or town to check...",
+    "noCity": {
+        "text": "Add your city on your Bio page to organize events for your village.",
+        "editProfile": "Edit my profile"
+    },
+    "empty": "No upcoming events yet.",
+    "eventsCount_one": "{{count}} upcoming event",
+    "eventsCount_other": "{{count}} upcoming events",
+    "cityView": {
+        "pageTitle": "Events in {{city}}",
+        "eventsCount_one": "{{count}} upcoming event",
+        "eventsCount_other": "{{count}} upcoming events",
+        "titlePlaceholder": "Event title",
+        "descriptionPlaceholder": "Details, what's planned, what to bring...",
+        "locationPlaceholder": "Exact location (address, park, cafe...)",
+        "startsAt": "Starts",
+        "endsAt": "Ends (optional)",
+        "publish": "Organize the event",
+        "empty": "No upcoming events in {{city}} yet. Start the first one!",
+        "seoDescription": "Local meetups and events in {{city}} on UneBio.",
+        "organizedBy": "Organized by {{name}}",
+        "going_one": "{{count}} going",
+        "going_other": "{{count}} going",
+        "interested_one": "{{count}} interested",
+        "interested_other": "{{count}} interested",
+        "cancel": "Cancel event",
+        "confirmCancel": "Cancel this event? This cannot be undone."
+    }
+}

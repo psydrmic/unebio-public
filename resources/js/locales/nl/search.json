@@ -1,0 +1,19 @@
+{
+    "title": "Zoeken",
+    "description": "Zoek tussen leden, advertenties, ontdekkingen en dorpsnieuws.",
+    "queryPlaceholder": "Zoek een naam, titel, trefwoord...",
+    "cityPlaceholder": "Filteren op stad",
+    "submit": "Zoeken",
+    "prompt": "Voer een trefwoord in of kies een stad om de zoekopdracht te starten.",
+    "empty": "Geen resultaten.",
+    "sections": {
+        "members_one": "{{count}} lid",
+        "members_other": "{{count}} leden",
+        "classifiedAds_one": "{{count}} advertentie",
+        "classifiedAds_other": "{{count}} advertenties",
+        "discoveries_one": "{{count}} ontdekking",
+        "discoveries_other": "{{count}} ontdekkingen",
+        "villageNews_one": "{{count}} dorpsnieuwtje",
+        "villageNews_other": "{{count}} dorpsnieuwtjes"
+    }
+}

@@ -1,0 +1,34 @@
+{
+    "title": "اکتشافات",
+    "summary_one": "{{count}} اکتشاف توسط اعضای انجمن به اشتراک گذاشته شده است.",
+    "summary_other": "{{count}} اکتشاف توسط اعضای انجمن به اشتراک گذاشته شده است.",
+    "newDiscovery": "ثبت اکتشاف جدید",
+    "empty": "هنوز هیچ اکتشافی منتشر نشده است.",
+    "categoryCount_one": "{{count}} اکتشاف",
+    "categoryCount_other": "{{count}} اکتشاف",
+    "form": {
+        "titleLabel": "عنوان",
+        "category": "دسته‌بندی",
+        "url": "آدرس وب",
+        "location": "مکان",
+        "locationPlaceholder": "آدرس یا نام یک مکان",
+        "scheduledAt": "تاریخ و ساعت",
+        "designated": "شخص یا سازمان مشخص‌شده",
+        "designatedPlaceholder": "نام یک شخص، گروه یا سازمان",
+        "description": "توضیحات (اختیاری)",
+        "descriptionEdit": "توضیحات",
+        "image": "تصویر (اختیاری، به‌صورت خودکار فشرده می‌شود)",
+        "imageEdit": "تصویر جدید (برای حفظ تصویر فعلی خالی بگذار)",
+        "previewAlt": "پیش‌نمایش",
+        "submit": "انتشار اکتشاف"
+    },
+    "card": {
+        "deleteConfirm": "این اکتشاف حذف شود؟",
+        "edit": "ویرایش",
+        "delete": "حذف",
+        "view": "مشاهده"
+    },
+    "seo": {
+        "description": "پیشنهادهای خوب، فعالیت‌ها و مکان‌هایی که اعضای انجمن UneBio به اشتراک گذاشته‌اند."
+    }
+}

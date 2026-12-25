@@ -1,0 +1,46 @@
+{
+    "title": "گفتگوها",
+    "subtitle": "پیام‌های خصوصی تو با دیگر اعضا.",
+    "tabs": {
+        "active": "فعال ({{count}})",
+        "undesirable": "ناخواسته ({{count}})"
+    },
+    "empty": {
+        "active": "هنوز هیچ گفتگوی فعالی نداری. از داشبورد یا بخش یافتن رابطه برای کسی پیام بفرست.",
+        "undesirable": "هیچ گفتگوی کنارگذاشته‌شده‌ای وجود ندارد."
+    },
+    "defaultUser": "کاربر",
+    "singleBadge": "مجرد",
+    "mine": "تو: ",
+    "viewProfile": {
+        "title": "مشاهده پروفایل",
+        "label": "مشاهده پروفایل"
+    },
+    "toggle": {
+        "titleWhenActive": "علامت‌گذاری به‌عنوان ناخواسته",
+        "titleWhenUndesirable": "بازگرداندن به فعال",
+        "forget": "این فرد را فراموش کن",
+        "restore": "بازگرداندن به فعال"
+    },
+    "show": {
+        "headTitle": "گفتگو با {{name}}",
+        "headTitleFallback": "گفتگو",
+        "defaultUser": "کاربر",
+        "someone": "این فرد",
+        "changeBackground": "عکس پس‌زمینه",
+        "changeBackgroundTitle": "تغییر عکس پس‌زمینه",
+        "markUndesirable": "علامت‌گذاری به‌عنوان ناخواسته",
+        "restore": "بازگرداندن به فعال",
+        "emptyMessages": "هنوز پیامی وجود ندارد. سلام کن!",
+        "typingLabel": "در حال نوشتن:",
+        "messagePlaceholder": "پیامی بنویس...",
+        "quickReplies": [
+            "برای 5 تا 10 دقیقه در دسترس نیستم",
+            "بعداً بهت جواب می‌دم",
+            "خیلی ممنون!!!",
+            "خداحافظ و شب خوش، ادامه بده! بای",
+            "ازت متشکرم"
+        ],
+        "quickRepliesLabel": "پاسخ‌های سریع"
+    }
+}

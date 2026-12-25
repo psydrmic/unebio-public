@@ -1,0 +1,19 @@
+{
+    "title": "Căutare",
+    "description": "Caută printre membri, anunțuri, descoperiri și vești din sat.",
+    "queryPlaceholder": "Caută un nume, un titlu, un cuvânt cheie...",
+    "cityPlaceholder": "Filtrează după oraș",
+    "submit": "Caută",
+    "prompt": "Introdu un cuvânt cheie sau alege un oraș pentru a începe căutarea.",
+    "empty": "Niciun rezultat.",
+    "sections": {
+        "members_one": "{{count}} membru",
+        "members_other": "{{count}} membri",
+        "classifiedAds_one": "{{count}} anunț",
+        "classifiedAds_other": "{{count}} anunțuri",
+        "discoveries_one": "{{count}} descoperire",
+        "discoveries_other": "{{count}} descoperiri",
+        "villageNews_one": "{{count}} veste din sat",
+        "villageNews_other": "{{count}} vești din sat"
+    }
+}

@@ -1,0 +1,124 @@
+{
+    "title": "Profilo",
+    "identity": {
+        "editCover": "Cambia copertina",
+        "editProfile": "Modifica la mia bio",
+        "writeMessage": "Scrivi",
+        "single": "Single",
+        "inRelationship": "In una relazione",
+        "age_one": "{{count}} anno",
+        "age_other": "{{count}} anni"
+    },
+    "stats": {
+        "relations_one": "{{count}} relazione in corso",
+        "relations_other": "{{count}} relazioni in corso",
+        "discoveries_one": "{{count}} scoperta aggiunta",
+        "discoveries_other": "{{count}} scoperte aggiunte",
+        "classifiedAds_one": "{{count}} annuncio",
+        "classifiedAds_other": "{{count}} annunci",
+        "posts_one": "{{count}} post",
+        "posts_other": "{{count}} post",
+        "groups_one": "{{count}} pagina gruppo aperta",
+        "groups_other": "{{count}} pagine gruppo aperte",
+        "villageNews_one": "{{count}} notizia del paese pubblicata",
+        "villageNews_other": "{{count}} notizie del paese pubblicate",
+        "videos_one": "{{count}} video",
+        "videos_other": "{{count}} video",
+        "healthPoints": "Punti vita (diminuiscono con l'inattività)",
+        "manaPoints": "Punti mana (diminuiscono moltiplicando le nuove conversazioni)"
+    },
+    "facts": {
+        "personality": "Personalità",
+        "favoriteMeal": "Piatto preferito",
+        "favoriteRestaurant": "Ristorante preferito",
+        "favoriteMusicGenre": "Genere musicale preferito",
+        "favoriteMovie": "Film preferito",
+        "favoriteActivity": "Attività preferita",
+        "favoriteWebsite": "Sito web preferito",
+        "favoriteVideoGame": "Videogioco preferito",
+        "favoriteArtist": "Artista o gruppo preferito",
+        "favoriteQuebecPlace": "Luogo preferito in Canada",
+        "relationshipGoal": "Cosa sto cercando",
+        "meetingPreference": "Tipo di incontri",
+        "relationshipRadius": "Raggio desiderato"
+    },
+    "personalityLabels": {
+        "introvert": "Introverso",
+        "extrovert": "Estroverso",
+        "ambivert": "Ambiverso"
+    },
+    "relationshipGoalLabels": {
+        "new_relationships": "Cerca nuove relazioni di amicizia o d'amore",
+        "not_looking": "Non vuole altre relazioni al momento"
+    },
+    "meetingPreferenceLabels": {
+        "in_person": "Di persona",
+        "virtual": "Solo virtuali",
+        "both": "Di persona e virtuali"
+    },
+    "avoidTopicLabels": {
+        "climate": "Cambiamento climatico",
+        "politics": "Politica",
+        "religion": "Religione",
+        "sex": "Il sesso",
+        "money": "Il denaro",
+        "family": "La mia famiglia",
+        "other": "Altro"
+    },
+    "employmentStatusLabels": {
+        "unemployed": "Disoccupato",
+        "job_seeker": "In cerca di lavoro",
+        "disability": "Disabilità fisica e/o psicologica",
+        "employed": "Occupato",
+        "retired": "In pensione",
+        "student": "Studente",
+        "entrepreneur": "Imprenditore",
+        "self_employed": "Lavoratore autonomo"
+    },
+    "dailyRhythmLabels": {
+        "morning": "Mattiniero",
+        "evening": "Serale",
+        "night": "Nottambulo"
+    },
+    "relationshipRadiusLabels": {
+        "1km": "1 km",
+        "2-4km": "Da 2 a 4 km",
+        "5-7km": "Da 5 a 7 km",
+        "7-10km": "Da 7 a 10 km",
+        "10km+": "10 km e oltre"
+    },
+    "sections": {
+        "avoidTopics": "Argomenti da evitare",
+        "employmentStatus": "Situazione lavorativa",
+        "dailyRhythm": "Sei più...",
+        "languages": "Lingue parlate",
+        "pets": "Animali domestici",
+        "photoAlbums": "Album fotografici",
+        "portfolio": "Portfolio",
+        "photos": "Foto",
+        "whatsNew": "Novità?",
+        "publications": "Post"
+    },
+    "memberSince": "Profilo membro dal {{year}}",
+    "photos": {
+        "enlargeAlt": "Ingrandisci la foto",
+        "removeAlt": "Rimuovi questa foto",
+        "add": "Aggiungi",
+        "countLabel": "{{current}}/{{max}} foto · massimo 12 MB per foto"
+    },
+    "lightbox": {
+        "previous": "Foto precedente",
+        "next": "Foto successiva",
+        "counter": "{{current}} / {{total}}"
+    },
+    "postForm": {
+        "placeholder": "Condividi qualcosa con le tue relazioni...",
+        "imagePreviewAlt": "Anteprima",
+        "chooseImage": "Scegli un'immagine",
+        "publish": "Pubblica"
+    },
+    "seo": {
+        "description": "Scopri il profilo di {{name}} su UneBio, la rete sociale 100% canadese.",
+        "descriptionWithCity": "Scopri il profilo di {{name}} ({{city}}) su UneBio, la rete sociale 100% canadese."
+    }
+}

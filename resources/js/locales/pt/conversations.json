@@ -1,0 +1,46 @@
+{
+    "title": "Conversas",
+    "subtitle": "Suas trocas privadas com outros membros.",
+    "tabs": {
+        "active": "Ativas ({{count}})",
+        "undesirable": "Indesejadas ({{count}})"
+    },
+    "empty": {
+        "active": "Você ainda não tem nenhuma conversa ativa. Escreva para alguém a partir do Painel ou de Encontrar relações.",
+        "undesirable": "Nenhuma conversa descartada."
+    },
+    "defaultUser": "Usuário",
+    "singleBadge": "Solteiro(a)",
+    "mine": "Você: ",
+    "viewProfile": {
+        "title": "Ver o perfil",
+        "label": "Ver a bio"
+    },
+    "toggle": {
+        "titleWhenActive": "Marcar como indesejada",
+        "titleWhenUndesirable": "Tornar ativa novamente",
+        "forget": "Esquecer esta pessoa",
+        "restore": "Tornar ativa novamente"
+    },
+    "show": {
+        "headTitle": "Conversa com {{name}}",
+        "headTitleFallback": "Conversa",
+        "defaultUser": "Usuário",
+        "someone": "Esta pessoa",
+        "changeBackground": "Foto de fundo",
+        "changeBackgroundTitle": "Alterar a foto de fundo",
+        "markUndesirable": "Marcar como indesejada",
+        "restore": "Tornar ativa novamente",
+        "emptyMessages": "Nenhuma mensagem ainda. Diga olá!",
+        "typingLabel": "digitando:",
+        "messagePlaceholder": "Escreva uma mensagem...",
+        "quickReplies": [
+            "Não estou disponível por 5-10 minutos",
+            "Vou te responder mais tarde",
+            "Muito obrigado(a)!!!",
+            "Tchau e boa noite, não desista! Bye",
+            "Eu agradeço"
+        ],
+        "quickRepliesLabel": "Respostas rápidas"
+    }
+}

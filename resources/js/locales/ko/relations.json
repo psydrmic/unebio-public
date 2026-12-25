@@ -1,0 +1,10 @@
+{
+    "title": "관계 찾기",
+    "subtitle": "내 근처의 회원을 찾으려면 도시를 검색하세요.",
+    "searchPlaceholder": "도시 검색...",
+    "memberCount_one": "회원 {{count}}명",
+    "memberCount_other": "회원 {{count}}명",
+    "noOneInCity": "아직 {{city}}를 자신의 도시로 등록한 사람이 없습니다.",
+    "loadMore": "더 보기",
+    "write": "메시지 쓰기"
+}

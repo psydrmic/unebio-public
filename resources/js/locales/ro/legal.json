@@ -1,0 +1,290 @@
+{
+    "layout": {
+        "backToHome": "Înapoi la pagina principală",
+        "lastUpdated": "Ultima actualizare: {{date}}"
+    },
+    "cookies": {
+        "headTitle": "Cookie-uri",
+        "title": "Politica privind cookie-urile",
+        "updatedAt": "15 septembrie 2026",
+        "intro": "Unebio.com folosește cookie-uri strict necesare pentru funcționarea site-ului. Nu folosim niciun cookie publicitar sau de urmărire în scopuri comerciale.",
+        "section1": {
+            "title": "1. Ce este un cookie?",
+            "body": "Un cookie este un mic fișier text depus pe dispozitivul tău atunci când vizitezi un site web. Acesta permite site-ului să-și amintească anumite informații între vizitele tale sau pe durata sesiunii tale."
+        },
+        "section2": {
+            "title": "2. Cookie-urile pe care le folosim",
+            "table": {
+                "headers": {
+                    "name": "Nume",
+                    "purpose": "Scop",
+                    "duration": "Durată"
+                },
+                "rows": [
+                    {
+                        "name": "unebiocom-session",
+                        "purpose": "Menține sesiunea ta activă cât timp ești conectat/ă.",
+                        "duration": "Sesiune"
+                    },
+                    {
+                        "name": "XSRF-TOKEN",
+                        "purpose": "Protejează site-ul împotriva atacurilor de tip falsificare a cererilor (securitate).",
+                        "duration": "Sesiune"
+                    },
+                    {
+                        "name": "remember_web_*",
+                        "purpose": "Te menține conectat/ă între două vizite dacă alegi opțiunea „Ține-mă minte”.",
+                        "duration": "Până la 5 ani (sau deconectare)"
+                    },
+                    {
+                        "name": "appearance",
+                        "purpose": "Reține preferința ta de afișare (deschis, întunecat sau automat).",
+                        "duration": "1 an"
+                    },
+                    {
+                        "name": "sidebar_state",
+                        "purpose": "Reține dacă meniul lateral este deschis sau restrâns.",
+                        "duration": "1 an"
+                    }
+                ]
+            }
+        },
+        "section3": {
+            "title": "3. Cookie-uri terțe",
+            "body": "Nu folosim niciun cookie publicitar, de analiză sau de rețea socială terță."
+        },
+        "section4": {
+            "title": "4. Gestionarea cookie-urilor",
+            "body": "Deoarece cookie-urile pe care le folosim sunt esențiale pentru funcționarea site-ului (conectare, securitate), blocarea lor va împiedica Unebio.com să funcționeze corect. Poți gestiona sau șterge cookie-urile direct din setările browserului tău."
+        },
+        "section5": {
+            "title": "5. Contactează-ne",
+            "contactPrefix": "Pentru orice întrebare privind această politică, scrie-ne la:"
+        }
+    },
+    "cookieBanner": {
+        "title": "Cookie-uri",
+        "message": "Folosim doar cookie-uri esențiale pentru funcționarea site-ului. Nu folosim cookie-uri publicitare sau de urmărire.",
+        "learnMore": "Află mai multe",
+        "accept": "Acceptă",
+        "reject": "Refuză"
+    },
+    "privacyPolicy": {
+        "headTitle": "Politica de confidențialitate",
+        "title": "Politica de confidențialitate",
+        "updatedAt": "15 septembrie 2026",
+        "introBeforeEm": "Unebio.com („noi”, „al nostru”) operează o rețea socială destinată să pună în legătură membri din aceeași regiune. Această politică explică ce informații personale colectăm, de ce și cum le protejăm, în conformitate cu",
+        "introEm": "Legea privind protecția informațiilor personale în sectorul privat",
+        "introAfterEm": "din Québec (Legea 25).",
+        "section1": {
+            "title": "1. Informații pe care le colectăm",
+            "lead": "Când folosești Unebio.com, colectăm:",
+            "items": {
+                "signup": {
+                    "strong": "La înregistrare:",
+                    "text": "nume, adresă de e-mail, nume de utilizator, parolă (criptată)."
+                },
+                "profile": {
+                    "strong": "Pe profilul tău (opțional):",
+                    "text": "bio, oraș, dată de naștere, fotografii, preferințe personale (activități, muzică, filme, limbi etc.), statut relațional."
+                },
+                "content": {
+                    "strong": "Conținut pe care îl publici:",
+                    "text": "publicații, comentarii, reacții, descoperiri, anunțuri de mica publicitate, videoclipuri."
+                },
+                "messages": {
+                    "strong": "Mesaje private",
+                    "text": "schimbate cu alți membri."
+                },
+                "technical": {
+                    "strong": "Date tehnice:",
+                    "text": "adresă IP, tip de browser, jurnale de conectare, în scopuri de securitate și pentru buna funcționare a site-ului."
+                }
+            }
+        },
+        "section2": {
+            "title": "2. De ce colectăm aceste informații",
+            "items": [
+                "Pentru a crea și gestiona contul și profilul tău public.",
+                "Pentru a-ți permite să interacționezi cu ceilalți membri (mesaje, publicații, reacții).",
+                "Pentru a asigura securitatea platformei și a preveni abuzurile.",
+                "Pentru a procesa sesizările depuse de membri și a aplica termenii și condițiile noastre.",
+                "Pentru a comunica cu tine despre contul tău."
+            ],
+            "footer": "Nu vindem niciodată informațiile tale personale către terți."
+        },
+        "section3": {
+            "title": "3. Păstrarea datelor",
+            "items": {
+                "activeProfile": "Profilul și conținutul tău sunt păstrate atât timp cât contul tău este activ.",
+                "videosBefore": "Videoclipurile scurte sunt șterse automat",
+                "videosStrong": "la 2 luni",
+                "videosAfter": "după publicarea lor.",
+                "deletion": "Dacă îți ștergi contul, informațiile tale personale sunt eliminate din sistemele noastre active, sub rezerva obligațiilor legale de păstrare aplicabile."
+            }
+        },
+        "section4": {
+            "title": "4. Partajarea informațiilor",
+            "body1": "Numele tău, numele de utilizator, bio-ul și informațiile pe care alegi să le faci publice sunt vizibile celorlalți membri. Nu partajăm informațiile tale cu terți în scopuri publicitare. Putem divulga informații dacă legea o impune.",
+            "body2": "Din motive de securitate și pentru a preveni activitățile ilegale (hărțuire, fraudă, conținut infracțional), ne rezervăm dreptul de a consulta mesajele private schimbate pe platformă, ca răspuns la o sesizare sau în cadrul unei anchete interne."
+        },
+        "section5": {
+            "title": "5. Găzduire și securitate",
+            "body": "Site-ul este găzduit pe un server privat. Parolele sunt criptate. Luăm măsuri rezonabile pentru a-ți proteja informațiile împotriva accesului neautorizat, dar niciun sistem nu este 100% infailibil."
+        },
+        "section6": {
+            "title": "6. Drepturile tale",
+            "body1": "În conformitate cu Legea 25, ai dreptul de a accesa informațiile tale personale, de a le rectifica și de a solicita ștergerea lor. De asemenea, îți poți retrage consimțământul pentru prelucrarea lor în orice moment (ceea ce poate duce la închiderea contului tău).",
+            "body2Before": "Pentru a-ți exercita aceste drepturi, contactează-ne la adresa de mai jos. Ai, de asemenea, dreptul de a depune o plângere la",
+            "body2LinkText": "Comisia pentru accesul la informație din Québec (CAI)"
+        },
+        "section7": {
+            "title": "7. Vârsta minimă",
+            "body": "Unebio.com este rezervat persoanelor cu vârsta de 18 ani sau mai mult."
+        },
+        "section8": {
+            "title": "8. Contactează-ne",
+            "contactPrefix": "Pentru orice întrebare privind această politică sau informațiile tale personale, scrie-ne la:"
+        },
+        "section9": {
+            "title": "9. Modificări",
+            "body": "Această politică poate fi actualizată ocazional. Data ultimei actualizări este indicată în partea de sus a acestei pagini."
+        }
+    },
+    "terms": {
+        "headTitle": "Termeni și condiții",
+        "title": "Termenii și condițiile de utilizare",
+        "updatedAt": "15 septembrie 2026",
+        "intro": "Prin crearea unui cont pe Unebio.com, accepți următorii termeni. Te rugăm să îi citești cu atenție.",
+        "section1": {
+            "title": "1. Eligibilitate",
+            "body": "Trebuie să ai cel puțin 18 ani pentru a crea un cont pe Unebio.com. Prin înregistrare, confirmi că informațiile furnizate sunt exacte și că ai dreptul legal de a încheia acest acord."
+        },
+        "section2": {
+            "title": "2. Contul tău",
+            "items": [
+                "Ești responsabil/ă pentru păstrarea confidențială a parolei tale și pentru orice activitate desfășurată sub contul tău.",
+                "Un singur cont per persoană. Profilurile false sunt interzise.",
+                "Ne rezervăm dreptul de a suspenda sau șterge orice cont care încalcă acești termeni."
+            ]
+        },
+        "section3": {
+            "title": "3. Conținutul pe care îl publici",
+            "body1": "Îți păstrezi toate drepturile asupra conținutului pe care îl publici (publicații, fotografii, videoclipuri, comentarii). Publicându-l pe Unebio.com, ne acorzi o licență limitată, neexclusivă, pentru a-l afișa și distribui pe platformă în cadrul funcționării normale a acesteia.",
+            "body2": "Ești singurul/singura responsabil/ă pentru conținutul pe care îl publici. Este interzis să publici conținut:",
+            "items": [
+                "Ilegal, defăimător, hărțuitor sau amenințător.",
+                "Cu caracter sexual care implică minori, sub orice formă.",
+                "Care încalcă drepturile de autor sau proprietatea intelectuală a altora.",
+                "Care uzurpă identitatea unei alte persoane.",
+                "Care constituie spam, fraudă sau escrocherie."
+            ]
+        },
+        "section4": {
+            "title": "4. Videoclipuri scurte",
+            "body": "Videoclipurile publicate sunt limitate la 30 de secunde și la maximum 15 videoclipuri pe lună per membru. Orice videoclip este șters automat la 2 luni după publicarea sa."
+        },
+        "section5": {
+            "title": "5. Sesizări și moderare",
+            "body": "Dacă asiști la un comportament necorespunzător, poți semnala un profil sau un conținut. Ne rezervăm dreptul de a elimina orice conținut sau de a suspenda orice cont care încalcă acești termeni, la discreția noastră exclusivă."
+        },
+        "section6": {
+            "title": "6. Utilizare interzisă",
+            "lead": "Este interzis:",
+            "items": [
+                "Să folosești roboți sau scripturi automatizate pentru a accesa site-ul.",
+                "Să încerci să accesezi conturile altor membri.",
+                "Să eludezi măsurile de securitate ale site-ului.",
+                "Să folosești platforma în scopuri comerciale neautorizate."
+            ]
+        },
+        "section7": {
+            "title": "7. Reziliere",
+            "body": "Îți poți închide contul în orice moment. Putem, de asemenea, suspenda sau rezilia accesul tău dacă încalci acești termeni, fără preaviz în cazurile grave."
+        },
+        "section8": {
+            "title": "8. Limitarea răspunderii",
+            "body": "Unebio.com este oferit „ca atare”, fără nicio garanție. Nu suntem responsabili pentru interacțiunile dintre membri, online sau în persoană. Folosește-ți discernământul și ia măsuri de precauție rezonabile atunci când te întâlnești cu alți membri."
+        },
+        "section9": {
+            "title": "9. Modificări",
+            "body": "Putem modifica acești termeni ocazional. Schimbările importante vor fi anunțate pe site. Utilizarea continuă a Unebio.com după o modificare constituie acceptarea ta a noilor termeni."
+        },
+        "section10": {
+            "title": "10. Legea aplicabilă",
+            "body": "Acești termeni sunt guvernați de legile provinciei Québec și de legile aplicabile din Canada."
+        },
+        "section11": {
+            "title": "11. Contactează-ne",
+            "contactPrefix": "Pentru orice întrebare privind acești termeni, scrie-ne la:"
+        }
+    },
+    "dataLicenses": {
+        "headTitle": "Licențe de date",
+        "title": "Licențe de date",
+        "updatedAt": "18 septembrie 2026",
+        "intro": "Unebio.com folosește date deschise despre orașele canadiene provenite din următoarele surse, ale căror autori îi mulțumim.",
+        "section1": {
+            "title": "1. Simplemaps — Canada Cities Database",
+            "body": "Lista orașelor canadiene folosită pentru căutarea orașului pe site provine parțial din baza de date gratuită Canada Cities de la Simplemaps.com.",
+            "linkText": "Vezi sursa: simplemaps.com/data/canada-cities"
+        },
+        "section2": {
+            "title": "2. Brandon Himpfen — Canadian Cities and Municipalities Dataset",
+            "body": "O parte din datele despre orașe provine și din setul de date deschis al lui Brandon Himpfen, distribuit sub licența MIT.",
+            "linkText": "Vezi sursa: github.com/brandonhimpfen/cities-canada"
+        }
+    },
+    "usageRules": {
+        "headTitle": "Reguli de utilizare",
+        "title": "Reguli de utilizare",
+        "updatedAt": "20 septembrie 2026",
+        "intro": "Unebio.com este o rețea socială de proximitate: ne întâlnim aici, discutăm, uneori ne cunoaștem în persoană. Aceste reguli completează termenii și condițiile noastre și explică concret ce așteptăm de la tine pentru ca această comunitate să rămână plăcută și sigură pentru toată lumea.",
+        "section1": {
+            "title": "1. Respect și politețe",
+            "lead": "Unebio.com se bazează pe respectul reciproc dintre membri. Sunt interzise în orice moment:",
+            "items": [
+                "Hărțuirea, intimidarea sau amenințările față de un alt membru.",
+                "Discursul de ură legat de origine, religie, orientare sexuală, gen, dizabilitate sau orice altă caracteristică personală.",
+                "Insistența după ce o persoană ți-a cerut să nu o mai contactezi.",
+                "Denigrarea publică a unui membru (nume, fotografie sau captură de ecran) în urma unei experiențe negative."
+            ]
+        },
+        "section2": {
+            "title": "2. Autenticitatea profilului",
+            "lead": "Pentru ca întâlnirile să rămână bazate pe încredere:",
+            "items": [
+                "Folosește-ți prenumele adevărat și fotografii recente cu tine.",
+                "Nu te da drept altcineva și nu folosi fotografiile unei alte persoane.",
+                "Un singur profil per persoană.",
+                "Indică sincer orașul tău: acesta servește la a te pune în legătură cu membrii din regiunea ta."
+            ]
+        },
+        "section3": {
+            "title": "3. Conținut distribuit (publicații, fotografii, videoclipuri)",
+            "body": "Publicațiile, fotografiile și videoclipurile trebuie să rămână potrivite pentru un spațiu public partajat de adulți din toate mediile. Conținutul cu caracter sexual explicit, violent sau șocant nu își are locul pe fluxul principal, în grupuri sau în știrile din sat. Publică un conținut pe care ai accepta să-l vezi afișat cu numele tău alături."
+        },
+        "section4": {
+            "title": "4. Solicitare și comerț",
+            "body": "Anunțurile de mica publicitate sunt rezervate membrilor pentru a vinde, dona sau închiria între particulari. Solicitarea comercială repetată, prospectarea, spamul în mesajele private sau publicații, precum și promovarea unui alt site sau serviciu fără legătură cu viața comunității nu sunt permise."
+        },
+        "section5": {
+            "title": "5. Întâlnirea altor membri în persoană",
+            "lead": "Unebio.com facilitează punerea în legătură, dar ceea ce se întâmplă în persoană rămâne responsabilitatea ta. Câteva reflexe simple:",
+            "items": [
+                "Stabilește-ți întâlnirea într-un loc public pentru o primă întâlnire.",
+                "Informează o persoană apropiată despre ora și locul întâlnirii tale.",
+                "Ai încredere în judecata ta: nu trebuie niciodată să te justifici pentru că pui capăt unei discuții sau pleci de la o întâlnire care te face să te simți inconfortabil.",
+                "Raportează-ne orice comportament necorespunzător, înainte, în timpul sau după o întâlnire."
+            ]
+        },
+        "section6": {
+            "title": "6. Semnalarea unei probleme",
+            "body": "Fiecare profil și fiecare publicație poate fi semnalat direct de pe platformă. Examinăm toate sesizările și putem elimina conținut, avertiza sau suspenda un cont în funcție de gravitatea situației, în conformitate cu termenii și condițiile noastre."
+        },
+        "section7": {
+            "title": "7. Contactează-ne",
+            "contactPrefix": "Pentru orice întrebare privind aceste reguli, scrie-ne la:"
+        }
+    }
+}

@@ -1,0 +1,47 @@
+{
+    "title": "Anúncios classificados",
+    "summary_one": "{{count}} anúncio compartilhado pela comunidade.",
+    "summary_other": "{{count}} anúncios compartilhados pela comunidade.",
+    "newAd": "Publicar um anúncio",
+    "empty": "Nenhum anúncio foi compartilhado ainda.",
+    "categoryCount_one": "{{count}} anúncio",
+    "categoryCount_other": "{{count}} anúncios",
+    "form": {
+        "titleLabel": "Título",
+        "category": "Categoria",
+        "priceType": "Tipo de preço",
+        "priceTypeUnspecified": "Não especificado",
+        "priceTypes": {
+            "monthly": "Por mês",
+            "weekly": "Por semana",
+            "one_time": "Pagamento único",
+            "free": "Grátis",
+            "other": "Outro"
+        },
+        "price": "Preço ($)",
+        "priceOther": "Especifique o preço",
+        "city": "Cidade",
+        "selectCity": "Selecione sua cidade",
+        "phone": "Telefone de contato",
+        "email": "E-mail de contato",
+        "description": "Descrição (opcional)",
+        "photos": "Fotos ({{current}}/{{max}}, máximo de 2 MB cada)",
+        "removePhoto": "Remover esta foto",
+        "submit": "Publicar o anúncio"
+    },
+    "card": {
+        "settledBadge": "Negócio fechado",
+        "settleConfirm": "Marcar este anúncio como concluído? Ele permanecerá visível por 30 dias, desfocado e sem os detalhes de contato.",
+        "deleteSettled": "Excluir o anúncio (negócio fechado)",
+        "settledNotice": "Este anúncio está concluído e será removido em breve.",
+        "writePrivate": "Escrever em particular"
+    },
+    "lightbox": {
+        "close": "Fechar",
+        "prev": "Foto anterior",
+        "next": "Próxima foto"
+    },
+    "seo": {
+        "description": "Anúncios classificados entre membros da comunidade UneBio."
+    }
+}

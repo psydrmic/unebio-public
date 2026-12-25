@@ -1,0 +1,33 @@
+{
+    "backHome": "Tounen nan paj akèy",
+    "codes": {
+        "401": {
+            "title": "Ou pa konekte",
+            "description": "Ou dwe konekte pou w ka jwenn aksè nan paj sa a."
+        },
+        "403": {
+            "title": "Aksè refize",
+            "description": "Ou pa gen pèmisyon pou w jwenn aksè nan paj sa a."
+        },
+        "404": {
+            "title": "Paj la pa jwenn",
+            "description": "Paj sa a pa egziste oswa yo deplase li."
+        },
+        "429": {
+            "title": "Twòp esè",
+            "description": "Ou eseye yon ti jan twò souvan. Tann kèk moman anvan w eseye ankò."
+        },
+        "500": {
+            "title": "Erè sèvè",
+            "description": "Gen yon bagay ki mal pase bò kote nou. Eseye ankò nan yon ti moman."
+        },
+        "503": {
+            "title": "Antretyen ap fèt",
+            "description": "Sit la pa disponib pou kounye a. Eseye ankò nan kèk minit."
+        },
+        "default": {
+            "title": "Oup!",
+            "description": "Yon erè ou pa t atann rive."
+        }
+    }
+}

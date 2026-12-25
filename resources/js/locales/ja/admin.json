@@ -1,0 +1,137 @@
+{
+    "nav": {
+        "dashboard": "ダッシュボード",
+        "users": "ユーザー",
+        "posts": "投稿",
+        "comments": "コメント",
+        "classifiedAds": "クラシファイド広告",
+        "reports": "通報",
+        "groups": "グループ",
+        "groupPosts": "グループの投稿",
+        "videos": "動画",
+        "conversations": "会話"
+    },
+    "dashboard": {
+        "pageTitle": "管理者 — ダッシュボード",
+        "heading": "ダッシュボード",
+        "stats": {
+            "users": "ユーザー",
+            "suspendedUsers": "停止中のアカウント",
+            "newUsersLast7Days": "新規登録（7日間）",
+            "activeLast7Days": "アクティブ（7日間）",
+            "posts": "投稿",
+            "comments": "コメント",
+            "classifiedAds": "クラシファイド広告",
+            "pendingReports": "対応待ちの通報"
+        },
+        "signupsChart": {
+            "title": "新規登録数 — 直近14日間",
+            "tooltip": "{{day}}：{{count}}"
+        }
+    },
+    "classifiedAds": {
+        "pageTitle": "管理者 — クラシファイド広告",
+        "heading": "クラシファイド広告",
+        "untitled": "タイトルなし",
+        "deletedAuthor": "削除された投稿者",
+        "viewAuthor": "投稿者を見る",
+        "deleteConfirm": "この広告を削除しますか？",
+        "empty": "クラシファイド広告はありません。"
+    },
+    "comments": {
+        "pageTitle": "管理者 — コメント",
+        "heading": "コメント",
+        "deletedAuthor": "削除された投稿者",
+        "onPost": "投稿 #{{id}} へのコメント",
+        "viewAuthor": "投稿者を見る",
+        "deleteConfirm": "このコメントを削除しますか？",
+        "empty": "コメントはありません。"
+    },
+    "conversationsIndex": {
+        "pageTitle": "管理者 — 会話",
+        "heading": "個人間の会話",
+        "disclaimer": "通報の調査や不正防止のためだけに使用してください — それ以外の場面ではメンバーのプライバシーを尊重する必要があります。",
+        "summary_one": "メッセージ{{count}}件 ・ 最終更新 {{date}}",
+        "summary_other": "メッセージ{{count}}件 ・ 最終更新 {{date}}",
+        "view": "確認する",
+        "deleteConfirm": "この会話とすべてのメッセージを完全に削除しますか？",
+        "empty": "会話はありません。"
+    },
+    "conversationsShow": {
+        "pageTitle": "管理者 — 会話",
+        "backToConversations": "会話一覧に戻る",
+        "deletedUser": "削除されたユーザー",
+        "empty": "メッセージはありません。"
+    },
+    "groupPosts": {
+        "pageTitle": "管理者 — グループの投稿",
+        "heading": "グループの投稿",
+        "deletedGroup": "削除されたグループ",
+        "deletedAuthor": "削除された投稿者",
+        "byAuthor": "投稿者：{{name}}（@{{username}}）",
+        "commentsCount_one": "コメント{{count}}件",
+        "commentsCount_other": "コメント{{count}}件",
+        "viewGroup": "グループを見る",
+        "deleteConfirm": "この投稿を削除しますか？",
+        "empty": "投稿はありません。"
+    },
+    "groups": {
+        "pageTitle": "管理者 — グループ",
+        "heading": "グループ",
+        "byOwner": "作成者：{{name}}（@{{username}}）",
+        "deletedOwner": "削除されたオーナー",
+        "unspecifiedCity": "街が未設定",
+        "createdOn": "作成日：{{date}}",
+        "postsCount_one": "投稿{{count}}件",
+        "postsCount_other": "投稿{{count}}件",
+        "followersCount_one": "フォロワー{{count}}人",
+        "followersCount_other": "フォロワー{{count}}人",
+        "viewsCount_one": "閲覧数{{count}}回",
+        "viewsCount_other": "閲覧数{{count}}回",
+        "viewGroup": "グループを見る",
+        "deleteConfirm": "グループ「{{name}}」とそのすべての投稿を削除しますか？",
+        "empty": "グループはありません。"
+    },
+    "posts": {
+        "pageTitle": "管理者 — 投稿",
+        "heading": "投稿",
+        "deletedAuthor": "削除された投稿者",
+        "commentsCount_one": "コメント{{count}}件",
+        "commentsCount_other": "コメント{{count}}件",
+        "viewAuthor": "投稿者を見る",
+        "deleteConfirm": "この投稿を削除しますか？",
+        "empty": "投稿はありません。"
+    },
+    "users": {
+        "pageTitle": "管理者 — ユーザー",
+        "heading": "ユーザー",
+        "searchPlaceholder": "名前、ユーザー名、メールアドレス...",
+        "searchButton": "検索",
+        "suspended": "停止中",
+        "emailUnverified": "メール未確認",
+        "postsCount_one": "投稿{{count}}件",
+        "postsCount_other": "投稿{{count}}件",
+        "reportsCount_one": "通報{{count}}件",
+        "reportsCount_other": "通報{{count}}件",
+        "registeredOn": "登録日：{{date}}",
+        "viewBio": "Bioを見る",
+        "verifyEmail": "メールを確認済みにする",
+        "verifyEmailConfirm": "{{email}} を手動で確認済みにしますか？",
+        "reactivate": "再有効化",
+        "suspend": "停止する",
+        "reasonPlaceholder": "理由（任意）",
+        "confirm": "確定する",
+        "deleteConfirm": "{{name}}さんのアカウントを完全に削除しますか？この操作は元に戻せません。",
+        "empty": "ユーザーが見つかりません。"
+    },
+    "videos": {
+        "pageTitle": "管理者 — 動画",
+        "heading": "動画",
+        "deletedAuthor": "削除された投稿者",
+        "byAuthor": "投稿者：{{name}}（@{{username}}）",
+        "durationInfo": "{{duration}}秒 ・ 投稿日 {{date}} ・ 有効期限 {{expires}}",
+        "viewAuthor": "投稿者を見る",
+        "deleteConfirm": "この動画を削除しますか？",
+        "empty": "動画はありません。"
+    }
+}

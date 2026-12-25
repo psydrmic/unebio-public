@@ -1,0 +1,88 @@
+{
+    "headTitle": "Climate",
+    "title": "Climate — Global Temperature Anomalies",
+    "description": "Climate dashboard: today's anomaly, moving averages, anomaly calendar and records, based on ERA5 / Copernicus Climate Pulse data.",
+    "lastUpdated": "Data updated on {{date}}",
+    "noData": "Climate data has not been generated yet.",
+    "empty": "No climate data available at the moment.",
+    "images": {
+        "averages": "Global temperature averages by period",
+        "monthlyAverages": "Monthly climate averages",
+        "dailyAnomalies": "Evolution of the daily temperature anomaly",
+        "movingAveragesComparison": "Comparison of moving averages",
+        "last15Days": "The last 15 days",
+        "records": "Global temperature records",
+        "monthlyEvolution": "Evolution of monthly average temperatures"
+    },
+    "indicator": {
+        "eyebrow": "Most recent global anomaly",
+        "subtitle": "Average surface air temperature over the globe, relative to the 1850-1900 preindustrial average.",
+        "aboveThreshold": "Above the +{{threshold}} °C Paris Agreement threshold",
+        "belowThreshold": "Below the +{{threshold}} °C Paris Agreement threshold",
+        "dataDate": "Data for {{date}}",
+        "lagNote": "ERA5/Copernicus data is published a few days behind real time, so this is the most recent day available — not necessarily today."
+    },
+    "movingAverages": {
+        "title": "Moving averages",
+        "subtitle": "Average anomaly over the last N days relative to 1850-1900, recomputed at every noon compilation."
+    },
+    "calendar": {
+        "title": "Anomaly calendar",
+        "subtitle": "Each cell represents a day (or a month); its color shows the departure from the preindustrial average. The detailed table below gives the exact values.",
+        "dailyTab": "Daily",
+        "monthlyTab": "Monthly",
+        "legendCooler": "Cooler",
+        "legendWarmer": "Warmer",
+        "showDetails": "Show detailed table",
+        "hideDetails": "Hide detailed table",
+        "dailyTableCaption": "Detailed daily anomalies, most recent first",
+        "monthlyTableCaption": "Detailed monthly anomalies, most recent first",
+        "tableDate": "Date",
+        "tableAnomaly": "Anomaly (1850-1900)",
+        "monthAbbr": [
+            "Jan",
+            "Feb",
+            "Mar",
+            "Apr",
+            "May",
+            "Jun",
+            "Jul",
+            "Aug",
+            "Sep",
+            "Oct",
+            "Nov",
+            "Dec"
+        ]
+    },
+    "records": {
+        "title": "Climate records",
+        "subtitle": "Computed from all available ERA5/Copernicus data.",
+        "hottestMonths": "Hottest months (last 5 years)",
+        "hottestDays": "Hottest days (since data began)",
+        "coldestDay": "Coldest day (last 365 days)",
+        "noData": "No data available."
+    },
+    "gallery": {
+        "title": "Compilation images",
+        "subtitle": "The 7 images generated automatically every day at noon. Each can be downloaded individually; its numbers are also available as text.",
+        "downloadImage": "Download image",
+        "showDetails": "Show text details",
+        "hideDetails": "Hide text details"
+    },
+    "downloads": {
+        "csvButton": "Download data (CSV)",
+        "limitNote": "Downloads are rate-limited per hour to prevent abuse."
+    },
+    "methodology": {
+        "title": "Methodology",
+        "subtitle": "How these numbers are computed, from the raw ERA5 data to the anomaly shown on this page.",
+        "paragraphSource": "Data comes from the ERA5 / Copernicus Climate Pulse service (Copernicus Climate Change Service, ECMWF): a reanalysis combining observations and a physical model to estimate the global average 2-metre air temperature, updated daily.",
+        "paragraphBaselines": "ERA5 publishes its anomalies relative to the recent <strong>{{original}}</strong> reference period. To represent warming since the start of the industrial era, this page converts every anomaly to the <strong>{{displayed}}</strong> period, taken as representative of the preindustrial climate.",
+        "paragraphOffset": "The gap between the two reference periods is not perfectly constant from day to day: it is modeled with a simple sinusoidal curve (a \"Fourier-type daily offset\") rather than a single fixed value.",
+        "constants": "Annual mean: +{{annual}} °C · Sine amplitude: {{sin}} °C · Cosine amplitude: {{cos}} °C",
+        "example": "Worked example for the most recent day available ({{date}}, day {{dayOfYear}} of the year): ERA5 1991-2020 anomaly = <code>{{ano9120}} °C</code>, daily offset = <code>{{offset}} °C</code>, so the 1850-1900 anomaly = <code>{{result}} °C</code>.",
+        "paragraphLeapYear": "February 29 is a special case: since it doesn't exist in a 365-day calendar, its offset is the average of February 28's and March 1st's.",
+        "paragraphLag": "\"Most recent day available\" doesn't necessarily mean today: ERA5 data is usually published a few days behind, and our compilation runs every day at noon Eastern time. The big indicator at the top of the page always shows the exact date of the latest data point.",
+        "paragraphSourceLink": "Source file (updated daily by Copernicus):"
+    }
+}

@@ -1,0 +1,46 @@
+{
+    "title": "会話",
+    "subtitle": "他のメンバーとの個人的なやり取り。",
+    "tabs": {
+        "active": "アクティブ（{{count}}）",
+        "undesirable": "非表示にした会話（{{count}}）"
+    },
+    "empty": {
+        "active": "まだアクティブな会話がありません。ダッシュボードや「つながりを探す」から誰かにメッセージを送ってみよう。",
+        "undesirable": "非表示にした会話はありません。"
+    },
+    "defaultUser": "ユーザー",
+    "singleBadge": "独身",
+    "mine": "自分：",
+    "viewProfile": {
+        "title": "プロフィールを見る",
+        "label": "Bioを見る"
+    },
+    "toggle": {
+        "titleWhenActive": "非表示にする",
+        "titleWhenUndesirable": "アクティブに戻す",
+        "forget": "この人を忘れる",
+        "restore": "アクティブに戻す"
+    },
+    "show": {
+        "headTitle": "{{name}}さんとの会話",
+        "headTitleFallback": "会話",
+        "defaultUser": "ユーザー",
+        "someone": "この人",
+        "changeBackground": "背景写真",
+        "changeBackgroundTitle": "背景写真を変更する",
+        "markUndesirable": "非表示にする",
+        "restore": "アクティブに戻す",
+        "emptyMessages": "まだメッセージはありません。挨拶してみよう！",
+        "typingLabel": "入力中：",
+        "messagePlaceholder": "メッセージを入力...",
+        "quickReplies": [
+            "今、5〜10分ほど手が離せません",
+            "また後で返信しますね",
+            "本当にありがとう！！！",
+            "それじゃあ、良い夜を！めげないでね！バイバイ",
+            "感謝します"
+        ],
+        "quickRepliesLabel": "クイック返信"
+    }
+}

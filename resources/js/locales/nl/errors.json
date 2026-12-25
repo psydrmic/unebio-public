@@ -1,0 +1,33 @@
+{
+    "backHome": "Terug naar de startpagina",
+    "codes": {
+        "401": {
+            "title": "Niet ingelogd",
+            "description": "Je moet ingelogd zijn om toegang te krijgen tot deze pagina."
+        },
+        "403": {
+            "title": "Toegang geweigerd",
+            "description": "Je hebt geen toestemming om toegang te krijgen tot deze pagina."
+        },
+        "404": {
+            "title": "Pagina niet gevonden",
+            "description": "Deze pagina bestaat niet of is verplaatst."
+        },
+        "429": {
+            "title": "Te veel pogingen",
+            "description": "Je hebt het iets te vaak geprobeerd. Wacht even voordat je het opnieuw probeert."
+        },
+        "500": {
+            "title": "Serverfout",
+            "description": "Er is iets misgegaan aan onze kant. Probeer het over een moment opnieuw."
+        },
+        "503": {
+            "title": "Onderhoud bezig",
+            "description": "De site is tijdelijk niet beschikbaar. Probeer het over een paar minuten opnieuw."
+        },
+        "default": {
+            "title": "Oeps!",
+            "description": "Er is een onverwachte fout opgetreden."
+        }
+    }
+}

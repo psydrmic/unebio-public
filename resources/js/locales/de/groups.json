@@ -1,0 +1,80 @@
+{
+    "feed": {
+        "title": "Gruppen-Feed",
+        "subtitle": "Die Beiträge der Gruppen, Unternehmen und Organisationen, denen du folgst — getrennt von deinem persönlichen Feed.",
+        "emptyFollowText": "Du folgst noch keiner Gruppe.",
+        "emptyFollowCta": "Gruppen entdecken",
+        "emptyPosts": "Die Gruppen, denen du folgst, haben noch nichts veröffentlicht."
+    },
+    "create": {
+        "pageTitle": "Gruppe erstellen",
+        "heading": "Gruppen",
+        "subtitle": "Erstelle eine Seite für deine Gruppe, dein Unternehmen oder deine Organisation, oder folge bereits bestehenden.",
+        "newGroupButton": "Gruppe erstellen",
+        "form": {
+            "name": "Name der Gruppe oder des Unternehmens",
+            "city": "Stadt",
+            "address": "Adresse",
+            "phone": "Telefon",
+            "website": "Website",
+            "openingHours": "Öffnungszeiten",
+            "openingHoursPlaceholder": "Mo-Fr 9-17 Uhr",
+            "description": "Beschreibung",
+            "avatar": "Avatar",
+            "coverPhoto": "Titelbild",
+            "previewAlt": "Vorschau",
+            "submit": "Gruppe erstellen"
+        },
+        "existingGroups": {
+            "title": "Bestehende Gruppen",
+            "empty": "Noch keine Gruppen — sei der Erste, der eine erstellt!"
+        },
+        "followersCount_one": "{{count}} Abonnent",
+        "followersCount_other": "{{count}} Abonnenten",
+        "follow": "Folgen",
+        "unfollow": "Nicht mehr folgen"
+    },
+    "edit": {
+        "title": "Gruppe bearbeiten",
+        "headTitle": "{{name}} bearbeiten",
+        "form": {
+            "name": "Name",
+            "city": "Stadt",
+            "address": "Adresse",
+            "phone": "Telefon",
+            "website": "Website",
+            "openingHours": "Öffnungszeiten",
+            "description": "Beschreibung",
+            "avatarNew": "Neuer Avatar (leer lassen, um den aktuellen zu behalten)",
+            "coverNew": "Neues Titelbild (leer lassen, um das aktuelle zu behalten)"
+        }
+    },
+    "show": {
+        "breadcrumb": "Gruppen",
+        "edit": "Bearbeiten",
+        "follow": "Folgen",
+        "unfollow": "Nicht mehr folgen",
+        "followersCount_one": "{{count}} Abonnent",
+        "followersCount_other": "{{count}} Abonnenten",
+        "viewsCount_one": "{{count}} Aufruf",
+        "viewsCount_other": "{{count}} Aufrufe",
+        "newPostPlaceholder": "Was gibt's Neues bei {{name}}?",
+        "submitPost": "Veröffentlichen",
+        "emptyPosts": "Noch keine Beiträge.",
+        "chooseImage": "Bild auswählen",
+        "imagePreviewAlt": "Vorschau"
+    },
+    "post": {
+        "reactions": {
+            "like": "Gefällt mir",
+            "dislike": "Gefällt mir nicht",
+            "share": "Teilen",
+            "notInterested": "Kein Interesse"
+        },
+        "reply": "Antworten",
+        "replyPlaceholder": "Antworten an {{name}}...",
+        "confirmDelete": "Diesen Beitrag löschen?",
+        "postImageAlt": "Bild des Beitrags",
+        "commentPlaceholder": "Kommentar schreiben..."
+    }
+}

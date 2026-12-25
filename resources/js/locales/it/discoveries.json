@@ -1,0 +1,34 @@
+{
+    "title": "Scoperte",
+    "summary_one": "{{count}} scoperta condivisa dalla community.",
+    "summary_other": "{{count}} scoperte condivise dalla community.",
+    "newDiscovery": "Pubblica una scoperta",
+    "empty": "Nessuna scoperta è stata ancora condivisa.",
+    "categoryCount_one": "{{count}} scoperta",
+    "categoryCount_other": "{{count}} scoperte",
+    "form": {
+        "titleLabel": "Titolo",
+        "category": "Categoria",
+        "url": "Indirizzo web",
+        "location": "Luogo",
+        "locationPlaceholder": "Indirizzo o nome di un luogo",
+        "scheduledAt": "Data e ora",
+        "designated": "Persona/e designata/e o organizzazione",
+        "designatedPlaceholder": "Nome di una persona, gruppo o organizzazione",
+        "description": "Descrizione (facoltativo)",
+        "descriptionEdit": "Descrizione",
+        "image": "Immagine (facoltativo, compressa automaticamente)",
+        "imageEdit": "Nuova immagine (lascia vuoto per mantenere quella attuale)",
+        "previewAlt": "Anteprima",
+        "submit": "Pubblica la scoperta"
+    },
+    "card": {
+        "deleteConfirm": "Eliminare questa scoperta?",
+        "edit": "Modifica",
+        "delete": "Elimina",
+        "view": "Vedi"
+    },
+    "seo": {
+        "description": "Scopri le buone occasioni, le attività e i luoghi condivisi dalla community di UneBio."
+    }
+}

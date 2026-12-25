@@ -1,0 +1,34 @@
+{
+    "title": "Ontdekkingen",
+    "summary_one": "{{count}} ontdekking gedeeld door de gemeenschap.",
+    "summary_other": "{{count}} ontdekkingen gedeeld door de gemeenschap.",
+    "newDiscovery": "Ontdekking plaatsen",
+    "empty": "Er is nog geen ontdekking gedeeld.",
+    "categoryCount_one": "{{count}} ontdekking",
+    "categoryCount_other": "{{count}} ontdekkingen",
+    "form": {
+        "titleLabel": "Titel",
+        "category": "Categorie",
+        "url": "Webadres",
+        "location": "Locatie",
+        "locationPlaceholder": "Adres of naam van een plaats",
+        "scheduledAt": "Datum en tijd",
+        "designated": "Aangewezen persoon/personen of organisatie",
+        "designatedPlaceholder": "Naam van een persoon, groep of organisatie",
+        "description": "Beschrijving (optioneel)",
+        "descriptionEdit": "Beschrijving",
+        "image": "Afbeelding (optioneel, automatisch gecomprimeerd)",
+        "imageEdit": "Nieuwe afbeelding (leeg laten om de huidige te behouden)",
+        "previewAlt": "Voorbeeld",
+        "submit": "Ontdekking publiceren"
+    },
+    "card": {
+        "deleteConfirm": "Deze ontdekking verwijderen?",
+        "edit": "Bewerken",
+        "delete": "Verwijderen",
+        "view": "Bekijken"
+    },
+    "seo": {
+        "description": "Ontdek de goede tips, activiteiten en plekken die gedeeld worden door de UneBio-gemeenschap."
+    }
+}

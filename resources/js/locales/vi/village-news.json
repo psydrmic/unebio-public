@@ -1,0 +1,24 @@
+{
+    "title": "Tin tức làng xã",
+    "description": "Tin tức làng xã: cho những người bạn khác biết về hoạt động của bạn trong thành phố, việc phát hiện một ổ gà, một chuyện phiền toái ở thành phố của bạn hoặc bất cứ điều gì làm sôi động làng xã của bạn. Kết nối!",
+    "publishFor": "Đăng cho {{city}}",
+    "searchPlaceholder": "Tìm một thành phố hoặc làng xã để theo dõi...",
+    "noCity": {
+        "text": "Thêm thành phố của bạn trên trang hồ sơ để có thể đăng tin tức cho làng xã của bạn.",
+        "editProfile": "Chỉnh sửa hồ sơ của tôi"
+    },
+    "empty": "Chưa có tin tức nào được đăng. Hãy là người đầu tiên!",
+    "newsCount_one": "{{count}} tin tức",
+    "newsCount_other": "{{count}} tin tức",
+    "cityView": {
+        "pageTitle": "Tin tức của {{city}}",
+        "newsCount_one": "{{count}} tin tức",
+        "newsCount_other": "{{count}} tin tức",
+        "contentPlaceholder": "Có gì mới ở {{city}}?",
+        "addImage": "Thêm ảnh",
+        "previewAlt": "Xem trước",
+        "publish": "Đăng",
+        "empty": "Hiện chưa có tin tức nào cho {{city}}. Hãy là người đầu tiên đăng bài!",
+        "seoDescription": "Tin tức, sự kiện và thảo luận địa phương tại {{city}} trên UneBio."
+    }
+}

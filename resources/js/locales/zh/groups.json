@@ -1,0 +1,80 @@
+{
+    "feed": {
+        "title": "群组动态",
+        "subtitle": "您关注的群组、企业和组织发布的帖子 —— 与您的个人动态分开显示。",
+        "emptyFollowText": "您还没有关注任何群组。",
+        "emptyFollowCta": "发现群组",
+        "emptyPosts": "您关注的群组还没有发布任何内容。"
+    },
+    "create": {
+        "pageTitle": "创建群组",
+        "heading": "群组",
+        "subtitle": "为您的群组、企业或组织创建主页，或关注已有的群组。",
+        "newGroupButton": "创建群组",
+        "form": {
+            "name": "群组或企业名称",
+            "city": "城市",
+            "address": "地址",
+            "phone": "电话",
+            "website": "网站",
+            "openingHours": "营业时间",
+            "openingHoursPlaceholder": "周一至周五 9点-17点",
+            "description": "描述",
+            "avatar": "头像",
+            "coverPhoto": "封面图片",
+            "previewAlt": "预览",
+            "submit": "创建群组"
+        },
+        "existingGroups": {
+            "title": "现有群组",
+            "empty": "还没有群组 —— 快来创建第一个吧！"
+        },
+        "followersCount_one": "{{count}} 位关注者",
+        "followersCount_other": "{{count}} 位关注者",
+        "follow": "关注",
+        "unfollow": "取消关注"
+    },
+    "edit": {
+        "title": "编辑群组",
+        "headTitle": "编辑 {{name}}",
+        "form": {
+            "name": "名称",
+            "city": "城市",
+            "address": "地址",
+            "phone": "电话",
+            "website": "网站",
+            "openingHours": "营业时间",
+            "description": "描述",
+            "avatarNew": "新头像（留空以保留当前头像）",
+            "coverNew": "新封面（留空以保留当前封面）"
+        }
+    },
+    "show": {
+        "breadcrumb": "群组",
+        "edit": "编辑",
+        "follow": "关注",
+        "unfollow": "取消关注",
+        "followersCount_one": "{{count}} 位关注者",
+        "followersCount_other": "{{count}} 位关注者",
+        "viewsCount_one": "{{count}} 次浏览",
+        "viewsCount_other": "{{count}} 次浏览",
+        "newPostPlaceholder": "{{name}} 有什么新鲜事？",
+        "submitPost": "发布",
+        "emptyPosts": "还没有帖子。",
+        "chooseImage": "选择图片",
+        "imagePreviewAlt": "预览"
+    },
+    "post": {
+        "reactions": {
+            "like": "赞",
+            "dislike": "踩",
+            "share": "分享",
+            "notInterested": "不感兴趣"
+        },
+        "reply": "回复",
+        "replyPlaceholder": "回复 {{name}}...",
+        "confirmDelete": "删除这条帖子？",
+        "postImageAlt": "帖子图片",
+        "commentPlaceholder": "写一条评论..."
+    }
+}

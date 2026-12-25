@@ -1,0 +1,34 @@
+{
+    "title": "دریافتیں",
+    "summary_one": "کمیونٹی نے {{count}} دریافت شیئر کی۔",
+    "summary_other": "کمیونٹی نے {{count}} دریافتیں شیئر کیں۔",
+    "newDiscovery": "ایک دریافت پوسٹ کریں",
+    "empty": "ابھی تک کوئی دریافت شیئر نہیں کی گئی۔",
+    "categoryCount_one": "{{count}} دریافت",
+    "categoryCount_other": "{{count}} دریافتیں",
+    "form": {
+        "titleLabel": "عنوان",
+        "category": "زمرہ",
+        "url": "ویب پتہ",
+        "location": "مقام",
+        "locationPlaceholder": "پتہ یا کسی جگہ کا نام",
+        "scheduledAt": "تاریخ اور وقت",
+        "designated": "نامزد شخص یا تنظیم",
+        "designatedPlaceholder": "کسی شخص، گروپ یا تنظیم کا نام",
+        "description": "تفصیل (اختیاری)",
+        "descriptionEdit": "تفصیل",
+        "image": "تصویر (اختیاری، خودکار طور پر سکیڑی جاتی ہے)",
+        "imageEdit": "نئی تصویر (موجودہ رکھنے کے لیے خالی چھوڑیں)",
+        "previewAlt": "پیش منظر",
+        "submit": "دریافت پوسٹ کریں"
+    },
+    "card": {
+        "deleteConfirm": "کیا یہ دریافت حذف کرنی ہے؟",
+        "edit": "ترمیم کریں",
+        "delete": "حذف کریں",
+        "view": "دیکھیں"
+    },
+    "seo": {
+        "description": "UneBio کمیونٹی کی جانب سے شیئر کردہ اچھی تجاویز، سرگرمیاں اور مقامات دریافت کریں۔"
+    }
+}

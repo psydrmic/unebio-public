@@ -1,0 +1,17 @@
+{
+    "title": "Membres célibataires",
+    "subtitle": "Ta ville en premier, et jusqu'à {{count}} autres villes de ton choix.",
+    "maxCitiesReached": "Maximum de villes atteint",
+    "addCityPlaceholder": "Ajouter une autre ville...",
+    "memberCount_one": "{{count}} membre",
+    "memberCount_other": "{{count}} membres",
+    "removeCity": "Retirer {{city}}",
+    "noCity": {
+        "text": "Ajoute ta ville sur ta page Bio pour voir les célibataires près de toi en premier.",
+        "editProfile": "Modifier mon profil"
+    },
+    "yourCity": "Ta ville",
+    "emptyCity": "Aucun membre célibataire à {{city}} pour l'instant.",
+    "loadMore": "Voir plus",
+    "write": "Écrire"
+}

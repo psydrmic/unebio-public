@@ -1,0 +1,65 @@
+{
+    "groups": {
+        "social": "اجتماعي",
+        "community": "المجتمعات",
+        "content": "المحتوى",
+        "services": "الخدمات",
+        "mySpace": "مساحتي"
+    },
+    "items": {
+        "feed": "الموجز",
+        "findRelations": "البحث عن علاقات",
+        "onlineUsers": "الأشخاص المتصلون",
+        "conversations": "المحادثات",
+        "nearbyPeople": "أشخاص قريبون",
+        "discoveries": "الاكتشافات",
+        "newMembers": "الأعضاء الجدد",
+        "singles": "الأعضاء العزاب",
+        "groupFeed": "موجز المجموعات",
+        "createGroup": "إنشاء مجموعة",
+        "villageNews": "أخبار القرية",
+        "videos": "الفيديوهات",
+        "live": "بث مباشر",
+        "classifiedAds": "الإعلانات المبوبة",
+        "bio": "الملف الشخصي",
+        "events": "الفعاليات",
+        "climat": "المناخ",
+        "notifications": "الإشعارات"
+    },
+    "stats": {
+        "title": "الإحصائيات",
+        "level": "المستوى: {{level}}",
+        "levels": {
+            "zombie": "زومبي متمرد",
+            "apprentice": "متدرب مستيقظ",
+            "cultured": "عقل مثقف",
+            "seasoned": "شغوف متمرس",
+            "confirmed": "موهبة مؤكدة",
+            "machine": "آلة حقيقية",
+            "beast": "وحش المحتوى",
+            "legend": "أسطورة محلية",
+            "chosen": "المختار من المصفوفة"
+        },
+        "conversations_one": "{{count}} محادثة جارية",
+        "conversations_other": "{{count}} محادثات جارية",
+        "classifiedAds_one": "{{count}} إعلان مبوب",
+        "classifiedAds_other": "{{count}} إعلانات مبوبة",
+        "posts_one": "{{count}} منشور",
+        "posts_other": "{{count}} منشورات",
+        "discoveries_one": "{{count}} اكتشاف",
+        "discoveries_other": "{{count}} اكتشافات"
+    },
+    "recentBioViews": {
+        "title": "آخر الملفات الشخصية المشاهدة ({{pinned}}/5 مثبتة)",
+        "unpin": "إلغاء التثبيت",
+        "pinMax": "الحد الأقصى 5 ملفات شخصية مثبتة",
+        "pin": "تثبيت"
+    },
+    "header": {
+        "healthPoints": "نقاط الحياة (تنخفض مع عدم النشاط)",
+        "manaPoints": "نقاط الطاقة (تنخفض عند مضاعفة المحادثات الجديدة)",
+        "unreadMessages_one": "{{count}} رسالة غير مقروءة",
+        "unreadMessages_other": "{{count}} رسائل غير مقروءة",
+        "levelsLinkTitle": "معرفة المزيد عن المستويات"
+    }
+}

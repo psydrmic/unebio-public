@@ -1,0 +1,20 @@
+{
+    "pageTitle": "Health and mana points",
+    "title": "How do health and mana points work?",
+    "intro": "These two gauges, shown in the sidebar, reflect your presence and activity on UneBio. That's all they do: no ranking, no hidden penalty.",
+    "health": {
+        "title": "Health points",
+        "description": "Represent your recent presence on UneBio.",
+        "up": "Go up by 5% the first time you log in on a given day (up to 100%).",
+        "down": "Go down by 10% per day of inactivity (down to 0%).",
+        "tip": "The only way to keep it full: come back regularly."
+    },
+    "mana": {
+        "title": "Mana points",
+        "description": "Represent your available social energy.",
+        "up": "Go up by 2% every time you publish a contribution: a feed post, village news, a discovery, or a classified ad.",
+        "down": "Go down by 1% every time you start a new conversation.",
+        "tip": "Contribute content to the community to refill your mana."
+    },
+    "backToDashboard": "Back to the feed"
+}

@@ -1,0 +1,69 @@
+{
+    "meta": {
+        "title": "Unebio.com",
+        "ogTitle": "Unebio.com — Isang 100% Canadian na social network para manatiling konektado sa mga nakapaligid sa iyo",
+        "ogDescription": "Tuklasin ang mga taong nasa iyong rehiyon, gumawa ng iyong profile, ibahagi ang iyong mga ideya at madaling makipag-ugnayan sa iyong komunidad."
+    },
+    "nav": {
+        "goToApp": "Pumunta sa Unebio.com",
+        "login": "Mag-log in",
+        "register": "Gumawa ng account"
+    },
+    "hero": {
+        "badge": "Isang social network na dinisenyo sa Canada",
+        "titleLine1": "Ang mga taong malapit sa iyo,",
+        "titleLine2": "sa iisang lugar.",
+        "subtitle": "Gumawa ng iyong profile, tuklasin ang mga taong nasa iyong rehiyon, ibahagi ang iyong mga ideya at madaling makipag-ugnayan sa iyong komunidad.",
+        "createProfile": "Gumawa ng aking profile",
+        "alreadyHaveAccount": "May account na ako",
+        "imageAlt": "Preview ng social network na Unebio.com"
+    },
+    "intro": {
+        "eyebrow": "Unebio.com",
+        "title": "Lahat ng kailangan mo para manatiling konektado",
+        "subtitle": "Isang social network na dinisenyo upang lumikha ng tunay na koneksyon sa halip na passive na pagkonsumo."
+    },
+    "features": {
+        "profile": {
+            "title": "Gumawa ng iyong profile",
+            "description": "Ipakilala ang iyong sarili gamit ang iyong bio, lungsod, larawan, at interes."
+        },
+        "relations": {
+            "title": "Maghanap ng relasyon",
+            "description": "Tuklasin ang mga taong malapit sa iyo at palawakin ang iyong network."
+        },
+        "chat": {
+            "title": "Mag-chat sa real-time",
+            "description": "Mga instant na pribadong usapan, na may indicator na «nagta-type»."
+        },
+        "feed": {
+            "title": "Magbahagi sa iyong feed",
+            "description": "I-post ang iyong mga ideya, larawan, at link. Mag-react at mag-comment."
+        },
+        "discoveries": {
+            "title": "Gumawa ng mga discovery",
+            "description": "Mga event, promo, at aktibidad na ibinahagi ng komunidad."
+        },
+        "live": {
+            "title": "Live na video",
+            "description": "I-scroll ang mga maikling video ng komunidad sa buong screen.",
+            "badge": "LIVE"
+        },
+        "classifiedAds": {
+            "title": "Mga classified ad",
+            "description": "Bumili, magbenta, o magpalitan kasama ang mga miyembro ng iyong lokal na komunidad."
+        },
+        "singles": {
+            "title": "Mga single na miyembro",
+            "description": "Isang dedikadong seksyon para mas madaling mahanap ang mga single sa iyong rehiyon."
+        }
+    },
+    "cta": {
+        "title": "Simple. Lokal. 100% Canadian.",
+        "subtitle": "Unebio.com — isang social network na ginawa para lumikha ng tunay na koneksyon.",
+        "join": "Sumali sa Unebio.com"
+    },
+    "footer": {
+        "tagline": "Isang 100% Canadian na social network"
+    }
+}

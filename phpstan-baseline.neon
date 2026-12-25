@@ -1,0 +1,43 @@
+parameters:
+	ignoreErrors:
+		-
+			message: '#^Access to an undefined property object\:\:\$parent\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Console/Commands/VerifyPostgresMigration.php
+
+		-
+			message: '#^Access to an undefined property object\:\:\$table\.$#'
+			identifier: property.notFound
+			count: 2
+			path: app/Console/Commands/VerifyPostgresMigration.php
+
+		-
+			message: '#^Method App\\Console\\Commands\\VerifyPostgresMigration\:\:copiedTables\(\) should return list\<string\> but returns array\<int, string\>\.$#'
+			identifier: return.type
+			count: 1
+			path: app/Console/Commands/VerifyPostgresMigration.php
+
+		-
+			message: '#^Parameter \#1 \$sql of method Illuminate\\Database\\Query\\Builder\:\:whereRaw\(\) expects Illuminate\\Contracts\\Database\\Query\\Expression\|literal\-string, string given\.$#'
+			identifier: argument.type
+			count: 2
+			path: app/Console/Commands/VerifyPostgresMigration.php
+
+		-
+			message: '#^Parameter \#1 \$sql of method Illuminate\\Database\\Query\\Builder\:\:orderByRaw\(\) expects literal\-string, non\-falsy\-string given\.$#'
+			identifier: argument.type
+			count: 1
+			path: app/Http/Controllers/Controller.php
+
+		-
+			message: '#^Call to an undefined method Illuminate\\Database\\ConnectionInterface\:\:getDriverName\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: app/Http/Controllers/PostController.php
+
+		-
+			message: '#^Parameter \#1 \$expression of method Illuminate\\Database\\Eloquent\\Builder\<App\\Models\\Post\>\:\:selectRaw\(\) expects literal\-string, non\-falsy\-string given\.$#'
+			identifier: argument.type
+			count: 1
+			path: app/Http/Controllers/PostController.php

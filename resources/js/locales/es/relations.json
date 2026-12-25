@@ -1,0 +1,10 @@
+{
+    "title": "Buscar relaciones",
+    "subtitle": "Busca una ciudad para encontrar miembros cerca de ti.",
+    "searchPlaceholder": "Buscar una ciudad...",
+    "memberCount_one": "{{count}} miembro",
+    "memberCount_other": "{{count}} miembros",
+    "noOneInCity": "Nadie ha indicado {{city}} como su ciudad todavía.",
+    "loadMore": "Ver más",
+    "write": "Escribir"
+}

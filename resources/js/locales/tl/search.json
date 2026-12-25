@@ -1,0 +1,19 @@
+{
+    "title": "Paghahanap",
+    "description": "Maghanap sa mga miyembro, classified ads, discoveries, at balita ng nayon.",
+    "queryPlaceholder": "Maghanap ng pangalan, pamagat, keyword...",
+    "cityPlaceholder": "I-filter ayon sa lungsod",
+    "submit": "Hanapin",
+    "prompt": "Maglagay ng keyword o pumili ng lungsod para simulan ang paghahanap.",
+    "empty": "Walang resulta.",
+    "sections": {
+        "members_one": "{{count}} miyembro",
+        "members_other": "{{count}} na miyembro",
+        "classifiedAds_one": "{{count}} classified ad",
+        "classifiedAds_other": "{{count}} na classified ad",
+        "discoveries_one": "{{count}} discovery",
+        "discoveries_other": "{{count}} na discovery",
+        "villageNews_one": "{{count}} balita ng nayon",
+        "villageNews_other": "{{count}} na balita ng nayon"
+    }
+}

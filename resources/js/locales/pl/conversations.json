@@ -1,0 +1,46 @@
+{
+    "title": "Konwersacje",
+    "subtitle": "Twoje prywatne rozmowy z innymi członkami.",
+    "tabs": {
+        "active": "Aktywne ({{count}})",
+        "undesirable": "Niechciane ({{count}})"
+    },
+    "empty": {
+        "active": "Nie masz jeszcze żadnej aktywnej konwersacji. Napisz do kogoś z Panelu lub z sekcji Znajdź relacje.",
+        "undesirable": "Brak odłożonych konwersacji."
+    },
+    "defaultUser": "Użytkownik",
+    "singleBadge": "Singiel",
+    "mine": "Ty: ",
+    "viewProfile": {
+        "title": "Zobacz profil",
+        "label": "Zobacz bio"
+    },
+    "toggle": {
+        "titleWhenActive": "Oznacz jako niechcianą",
+        "titleWhenUndesirable": "Przywróć jako aktywną",
+        "forget": "Zapomnij o tej osobie",
+        "restore": "Przywróć jako aktywną"
+    },
+    "show": {
+        "headTitle": "Konwersacja z {{name}}",
+        "headTitleFallback": "Konwersacja",
+        "defaultUser": "Użytkownik",
+        "someone": "Ta osoba",
+        "changeBackground": "Zdjęcie w tle",
+        "changeBackgroundTitle": "Zmień zdjęcie w tle",
+        "markUndesirable": "Oznacz jako niechcianą",
+        "restore": "Przywróć jako aktywną",
+        "emptyMessages": "Na razie brak wiadomości. Przywitaj się!",
+        "typingLabel": "pisze:",
+        "messagePlaceholder": "Napisz wiadomość...",
+        "quickReplies": [
+            "Nie jestem dostępny/a przez 5-10 minut",
+            "Odpowiem Ci później",
+            "Bardzo dziękuję!!!",
+            "Do zobaczenia i miłego wieczoru, trzymaj się! Pa",
+            "Dziękuję Ci"
+        ],
+        "quickRepliesLabel": "Szybkie odpowiedzi"
+    }
+}

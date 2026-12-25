@@ -1,0 +1,47 @@
+{
+    "title": "Anunțuri mici",
+    "summary_one": "{{count}} anunț distribuit de comunitate.",
+    "summary_other": "{{count}} anunțuri distribuite de comunitate.",
+    "newAd": "Postează un anunț",
+    "empty": "Niciun anunț nu a fost încă distribuit.",
+    "categoryCount_one": "{{count}} anunț",
+    "categoryCount_other": "{{count}} anunțuri",
+    "form": {
+        "titleLabel": "Titlu",
+        "category": "Categorie",
+        "priceType": "Tip de preț",
+        "priceTypeUnspecified": "Neprecizat",
+        "priceTypes": {
+            "monthly": "Pe lună",
+            "weekly": "Pe săptămână",
+            "one_time": "O singură plată",
+            "free": "Gratuit",
+            "other": "Altul"
+        },
+        "price": "Preț ($)",
+        "priceOther": "Precizează prețul",
+        "city": "Oraș",
+        "selectCity": "Selectează orașul tău",
+        "phone": "Telefon de contact",
+        "email": "Email de contact",
+        "description": "Descriere (opțional)",
+        "photos": "Fotografii ({{current}}/{{max}}, 2 Mo maximum fiecare)",
+        "removePhoto": "Elimină această fotografie",
+        "submit": "Publică anunțul"
+    },
+    "card": {
+        "settledBadge": "Înțelegere negociată",
+        "settleConfirm": "Marchezi acest anunț ca finalizat? Va rămâne vizibil 30 de zile, blurat și fără detaliile de contact.",
+        "deleteSettled": "Șterge anunțul (înțelegere negociată)",
+        "settledNotice": "Acest anunț este finalizat și va fi eliminat în curând.",
+        "writePrivate": "Scrie în privat"
+    },
+    "lightbox": {
+        "close": "Închide",
+        "prev": "Fotografia precedentă",
+        "next": "Fotografia următoare"
+    },
+    "seo": {
+        "description": "Mica publicitate între membrii comunității UneBio."
+    }
+}

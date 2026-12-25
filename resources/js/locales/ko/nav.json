@@ -1,0 +1,65 @@
+{
+    "groups": {
+        "social": "소셜",
+        "community": "커뮤니티",
+        "content": "콘텐츠",
+        "services": "서비스",
+        "mySpace": "내 공간"
+    },
+    "items": {
+        "feed": "피드",
+        "findRelations": "관계 찾기",
+        "onlineUsers": "온라인 사용자",
+        "conversations": "대화",
+        "nearbyPeople": "주변 사람들",
+        "discoveries": "발견",
+        "newMembers": "신규 회원",
+        "singles": "싱글 회원",
+        "groupFeed": "그룹 피드",
+        "createGroup": "그룹 만들기",
+        "villageNews": "마을 소식",
+        "videos": "동영상",
+        "live": "라이브",
+        "classifiedAds": "벼룩시장",
+        "bio": "Bio",
+        "events": "이벤트",
+        "climat": "기후",
+        "notifications": "알림"
+    },
+    "stats": {
+        "title": "통계",
+        "level": "레벨: {{level}}",
+        "levels": {
+            "zombie": "반항하는 좀비",
+            "apprentice": "깨어나는 초보자",
+            "cultured": "교양 있는 사람",
+            "seasoned": "노련한 열정가",
+            "confirmed": "검증된 실력자",
+            "machine": "진정한 기계",
+            "beast": "콘텐츠 괴수",
+            "legend": "지역 전설",
+            "chosen": "매트릭스의 선택받은 자"
+        },
+        "conversations_one": "진행 중인 대화 {{count}}개",
+        "conversations_other": "진행 중인 대화 {{count}}개",
+        "classifiedAds_one": "벼룩시장 게시물 {{count}}개",
+        "classifiedAds_other": "벼룩시장 게시물 {{count}}개",
+        "posts_one": "게시물 {{count}}개",
+        "posts_other": "게시물 {{count}}개",
+        "discoveries_one": "발견 {{count}}개",
+        "discoveries_other": "발견 {{count}}개"
+    },
+    "recentBioViews": {
+        "title": "최근 조회한 Bio ({{pinned}}/5 고정됨)",
+        "unpin": "고정 해제",
+        "pinMax": "최대 5개 프로필까지 고정 가능",
+        "pin": "고정"
+    },
+    "header": {
+        "healthPoints": "체력 포인트 (비활동 시 감소)",
+        "manaPoints": "마나 포인트 (새 대화를 많이 시작하면 감소)",
+        "unreadMessages_one": "읽지 않은 메시지 {{count}}개",
+        "unreadMessages_other": "읽지 않은 메시지 {{count}}개",
+        "levelsLinkTitle": "레벨에 대해 더 알아보기"
+    }
+}

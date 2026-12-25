@@ -1,0 +1,47 @@
+{
+    "title": "Petites annonces",
+    "seo": {
+        "description": "Petites annonces entre membres de la communauté UneBio."
+    },
+    "summary_one": "{{count}} annonce partagée par la communauté.",
+    "summary_other": "{{count}} annonces partagées par la communauté.",
+    "newAd": "Lancer une annonce",
+    "empty": "Aucune annonce n'a encore été partagée.",
+    "categoryCount_one": "{{count}} annonce",
+    "categoryCount_other": "{{count}} annonces",
+    "form": {
+        "titleLabel": "Titre",
+        "category": "Catégorie",
+        "priceType": "Type de prix",
+        "priceTypeUnspecified": "Non précisé",
+        "priceTypes": {
+            "monthly": "Par mois",
+            "weekly": "Par semaine",
+            "one_time": "Un seul paiement",
+            "free": "Gratuit",
+            "other": "Autre"
+        },
+        "price": "Prix ($)",
+        "priceOther": "Précise le prix",
+        "city": "Ville",
+        "selectCity": "Sélectionne ta ville",
+        "phone": "Téléphone à contacter",
+        "email": "Courriel à contacter",
+        "description": "Description (optionnel)",
+        "photos": "Photos ({{current}}/{{max}}, 2 Mo maximum chacune)",
+        "removePhoto": "Retirer cette photo",
+        "submit": "Publier l'annonce"
+    },
+    "card": {
+        "settledBadge": "Entente négociée",
+        "settleConfirm": "Marquer cette annonce comme conclue ? Elle restera visible 30 jours, floutée et sans les détails de contact.",
+        "deleteSettled": "Supprimer l'annonce (entente négociée)",
+        "settledNotice": "Cette annonce est conclue et sera retirée bientôt.",
+        "writePrivate": "Écrire en privé"
+    },
+    "lightbox": {
+        "close": "Fermer",
+        "prev": "Photo précédente",
+        "next": "Photo suivante"
+    }
+}

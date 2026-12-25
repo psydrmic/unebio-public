@@ -1,0 +1,80 @@
+{
+    "feed": {
+        "title": "গ্রুপ ফিড",
+        "subtitle": "তুমি যে গ্রুপ, ব্যবসা এবং প্রতিষ্ঠানগুলো অনুসরণ করো তাদের পোস্ট — তোমার ব্যক্তিগত ফিড থেকে আলাদা।",
+        "emptyFollowText": "তুমি এখনো কোনো গ্রুপ অনুসরণ করছো না।",
+        "emptyFollowCta": "গ্রুপ আবিষ্কার করো",
+        "emptyPosts": "তুমি যেসব গ্রুপ অনুসরণ করো তারা এখনো কিছু প্রকাশ করেনি।"
+    },
+    "create": {
+        "pageTitle": "একটি গ্রুপ চালু করো",
+        "heading": "গ্রুপসমূহ",
+        "subtitle": "তোমার গ্রুপ, ব্যবসা বা প্রতিষ্ঠানের জন্য একটি পেজ তৈরি করো, অথবা যেগুলো ইতিমধ্যে আছে সেগুলো অনুসরণ করো।",
+        "newGroupButton": "একটি গ্রুপ চালু করো",
+        "form": {
+            "name": "গ্রুপ বা ব্যবসার নাম",
+            "city": "শহর",
+            "address": "ঠিকানা",
+            "phone": "ফোন",
+            "website": "ওয়েবসাইট",
+            "openingHours": "খোলার সময়",
+            "openingHoursPlaceholder": "সোম-শুক্র সকাল ৯টা - বিকাল ৫টা",
+            "description": "বিবরণ",
+            "avatar": "অ্যাভাটার",
+            "coverPhoto": "কভার ছবি",
+            "previewAlt": "প্রিভিউ",
+            "submit": "গ্রুপ তৈরি করো"
+        },
+        "existingGroups": {
+            "title": "বিদ্যমান গ্রুপসমূহ",
+            "empty": "এখনো কোনো গ্রুপ নেই — প্রথমজন হয়ে একটি চালু করো!"
+        },
+        "followersCount_one": "{{count}} জন অনুসরণকারী",
+        "followersCount_other": "{{count}} জন অনুসরণকারী",
+        "follow": "অনুসরণ করো",
+        "unfollow": "অনুসরণ বন্ধ করো"
+    },
+    "edit": {
+        "title": "গ্রুপ সম্পাদনা করো",
+        "headTitle": "{{name}} সম্পাদনা করো",
+        "form": {
+            "name": "নাম",
+            "city": "শহর",
+            "address": "ঠিকানা",
+            "phone": "ফোন",
+            "website": "ওয়েবসাইট",
+            "openingHours": "খোলার সময়",
+            "description": "বিবরণ",
+            "avatarNew": "নতুন অ্যাভাটার (বর্তমানটি রাখতে খালি রাখো)",
+            "coverNew": "নতুন কভার (বর্তমানটি রাখতে খালি রাখো)"
+        }
+    },
+    "show": {
+        "breadcrumb": "গ্রুপসমূহ",
+        "edit": "সম্পাদনা করুন",
+        "follow": "অনুসরণ করো",
+        "unfollow": "অনুসরণ বন্ধ করো",
+        "followersCount_one": "{{count}} জন অনুসরণকারী",
+        "followersCount_other": "{{count}} জন অনুসরণকারী",
+        "viewsCount_one": "{{count}}টি ভিউ",
+        "viewsCount_other": "{{count}}টি ভিউ",
+        "newPostPlaceholder": "{{name}}-এ নতুন কী?",
+        "submitPost": "প্রকাশ করো",
+        "emptyPosts": "এখনো কোনো পোস্ট নেই।",
+        "chooseImage": "একটি ছবি বেছে নিন",
+        "imagePreviewAlt": "প্রিভিউ"
+    },
+    "post": {
+        "reactions": {
+            "like": "পছন্দ",
+            "dislike": "অপছন্দ",
+            "share": "আমি এটি শেয়ার করছি",
+            "notInterested": "কোনো আগ্রহ নেই"
+        },
+        "reply": "উত্তর দিন",
+        "replyPlaceholder": "{{name}}-কে উত্তর দাও...",
+        "confirmDelete": "এই পোস্টটি মুছে ফেলবেন?",
+        "postImageAlt": "পোস্টের ছবি",
+        "commentPlaceholder": "একটি মন্তব্য লেখো..."
+    }
+}

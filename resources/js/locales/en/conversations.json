@@ -1,0 +1,46 @@
+{
+    "title": "Conversations",
+    "subtitle": "Your private exchanges with other members.",
+    "tabs": {
+        "active": "Active ({{count}})",
+        "undesirable": "Unwanted ({{count}})"
+    },
+    "empty": {
+        "active": "You don't have any active conversation yet. Write to someone from the Dashboard or Find connections.",
+        "undesirable": "No conversation set aside."
+    },
+    "defaultUser": "User",
+    "singleBadge": "Single",
+    "mine": "You: ",
+    "viewProfile": {
+        "title": "View profile",
+        "label": "View bio"
+    },
+    "toggle": {
+        "titleWhenActive": "Mark as unwanted",
+        "titleWhenUndesirable": "Restore to active",
+        "forget": "Forget this person",
+        "restore": "Restore to active"
+    },
+    "show": {
+        "headTitle": "Conversation with {{name}}",
+        "headTitleFallback": "Conversation",
+        "defaultUser": "User",
+        "someone": "This person",
+        "changeBackground": "Background photo",
+        "changeBackgroundTitle": "Change background photo",
+        "markUndesirable": "Mark as unwanted",
+        "restore": "Restore to active",
+        "emptyMessages": "No messages yet. Say hello!",
+        "typingLabel": "is typing:",
+        "messagePlaceholder": "Write a message...",
+        "quickReplies": [
+            "I'm not available for 5-10 minutes",
+            "I'll answer you later",
+            "Thank you so much!!!",
+            "Goodbye and have a nice evening, take care! Bye",
+            "Thank you"
+        ],
+        "quickRepliesLabel": "Quick replies"
+    }
+}

@@ -1,0 +1,33 @@
+{
+    "title": "Événements",
+    "description": "Organise ou rejoins des rencontres IRL près de chez toi : un café entre voisins, un ramassage de déchets, une fête de quartier. Choisis ta ville pour voir ce qui s'y prépare.",
+    "organizeFor": "Organiser à {{city}}",
+    "searchPlaceholder": "Trouver une ville ou un village à regarder...",
+    "noCity": {
+        "text": "Ajoute ta ville sur ta page Bio pour pouvoir organiser des événements pour ton village.",
+        "editProfile": "Modifier mon profil"
+    },
+    "empty": "Aucun événement à venir pour l'instant.",
+    "eventsCount_one": "{{count}} événement à venir",
+    "eventsCount_other": "{{count}} événements à venir",
+    "cityView": {
+        "pageTitle": "Événements à {{city}}",
+        "eventsCount_one": "{{count}} événement à venir",
+        "eventsCount_other": "{{count}} événements à venir",
+        "titlePlaceholder": "Titre de l'événement",
+        "descriptionPlaceholder": "Détails, ce qu'on prévoit, à apporter...",
+        "locationPlaceholder": "Lieu précis (adresse, parc, café...)",
+        "startsAt": "Début",
+        "endsAt": "Fin (optionnel)",
+        "publish": "Organiser l'événement",
+        "empty": "Aucun événement à venir à {{city}} pour l'instant. Lance le premier !",
+        "seoDescription": "Rencontres et événements locaux à {{city}} sur UneBio.",
+        "organizedBy": "Organisé par {{name}}",
+        "going_one": "{{count}} présent·e",
+        "going_other": "{{count}} présent·e·s",
+        "interested_one": "{{count}} intéressé·e",
+        "interested_other": "{{count}} intéressé·e·s",
+        "cancel": "Annuler l'événement",
+        "confirmCancel": "Annuler cet événement ? Cette action est définitive."
+    }
+}

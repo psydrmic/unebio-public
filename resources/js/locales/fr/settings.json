@@ -1,0 +1,91 @@
+{
+    "layout": {
+        "title": "Paramètres",
+        "description": "Gère ton profil et les paramètres de ton compte",
+        "nav": {
+            "profile": "Profil",
+            "security": "Sécurité",
+            "notifications": "Notifications",
+            "appearance": "Apparence"
+        }
+    },
+    "appearance": {
+        "title": "Paramètres d'apparence",
+        "description": "Modifie les paramètres d'apparence de ton compte"
+    },
+    "notifications": {
+        "title": "Notifications",
+        "description": "Reçois une notification sur ton téléphone même quand l'application est fermée (nouveaux messages, commentaires, réponses).",
+        "enable": "Activer les notifications",
+        "disable": "Désactiver les notifications",
+        "blocked": "Les notifications sont bloquées pour ce site dans ton navigateur. Va dans les réglages du navigateur (icône de cadenas dans la barre d'adresse) pour les autoriser.",
+        "unsupported": "Les notifications ne sont pas disponibles sur ce navigateur. Essaie avec Chrome sur Android."
+    },
+    "profile": {
+        "pageTitle": "Paramètres du profil",
+        "title": "Profil",
+        "description": "Modifie ton nom et ton adresse courriel",
+        "avatar": {
+            "label": "Avatar",
+            "previewAlt": "Aperçu de l'avatar"
+        },
+        "name": {
+            "label": "Nom",
+            "placeholder": "Nom complet"
+        },
+        "username": {
+            "label": "Nom d'utilisateur",
+            "placeholder": "nom d'utilisateur"
+        },
+        "bio": {
+            "label": "Bio",
+            "placeholder": "Parle-nous de toi"
+        },
+        "email": {
+            "label": "Adresse courriel",
+            "placeholder": "Adresse courriel",
+            "unverified": "Ton adresse courriel n'est pas vérifiée.",
+            "resendLink": "Clique ici pour renvoyer le courriel de vérification.",
+            "verificationSent": "Un nouveau lien de vérification a été envoyé à ton adresse courriel."
+        },
+        "visibility": {
+            "label": "Visible sur le Web",
+            "help": "Si activé, ta page Bio peut être affichée dans l'annuaire public des membres et indexée par les moteurs de recherche (Google, etc.). Si désactivé, ta bio reste réservée aux membres connectés."
+        }
+    },
+    "security": {
+        "pageTitle": "Paramètres de sécurité",
+        "updatePassword": {
+            "title": "Mettre à jour le mot de passe",
+            "description": "Assure-toi que ton compte utilise un mot de passe long et aléatoire pour rester sécurisé"
+        },
+        "currentPassword": {
+            "label": "Mot de passe actuel"
+        },
+        "newPassword": {
+            "label": "Nouveau mot de passe"
+        },
+        "confirmPassword": {
+            "label": "Confirmer le mot de passe"
+        }
+    },
+    "completeProfile": {
+        "title": "Complète ton profil",
+        "welcome": "Bienvenue {{name}} ! Avant de continuer, choisis ton nom d'utilisateur, ta ville et une photo de profil.",
+        "avatar": {
+            "label": "Photo de profil *",
+            "help": "Obligatoire — tu pourras la changer plus tard.",
+            "previewAlt": "Aperçu de la photo de profil"
+        },
+        "username": {
+            "label": "Nom d'utilisateur *",
+            "placeholder": "monnom",
+            "help": "Lettres, chiffres, tirets et tirets bas."
+        },
+        "city": {
+            "label": "Ville",
+            "placeholder": "Sélectionne ta ville"
+        },
+        "submit": "Continuer"
+    }
+}

@@ -1,0 +1,108 @@
+{
+    "footer": {
+        "privacy": "Datenschutz",
+        "terms": "Bedingungen",
+        "cookies": "Cookies",
+        "dataLicenses": "Datenlizenzen",
+        "usageRules": "Nutzungsregeln"
+    },
+    "actions": {
+        "save": "Speichern",
+        "cancel": "Abbrechen",
+        "delete": "Löschen",
+        "edit": "Bearbeiten",
+        "close": "Schließen",
+        "send": "Senden",
+        "back": "Zurück",
+        "loading": "Wird geladen...",
+        "readMore": "Ich möchte weiterlesen...",
+        "remove": "Entfernen"
+    },
+    "language": {
+        "label": "Sprache"
+    },
+    "report": {
+        "button": "Melden",
+        "chooseReason": "Wähle einen Grund...",
+        "reasons": {
+            "inappropriateBehavior": "Unangemessenes Verhalten",
+            "fakeProfile": "Falsches Profil",
+            "harassment": "Belästigung",
+            "offensiveContent": "Beleidigende Inhalte",
+            "spamOrScam": "Spam oder Betrug",
+            "other": "Andere"
+        },
+        "detailsPlaceholder": "Details (optional)",
+        "submit": "Meldung senden"
+    },
+    "emojiPicker": {
+        "addEmoji": "Emoji hinzufügen"
+    },
+    "youtubeEmbed": {
+        "title": "YouTube-Video"
+    },
+    "notifications": {
+        "title": "Benachrichtigungen",
+        "markAllRead": "Alle als gelesen markieren",
+        "loading": "Wird geladen...",
+        "empty": "Keine Benachrichtigungen.",
+        "types": {
+            "message": "hat dir geschrieben",
+            "comment": "hat deinen Beitrag kommentiert",
+            "reply": "hat auf deinen Kommentar geantwortet",
+            "groupComment": "hat deine Gruppe kommentiert",
+            "groupReply": "hat auf deinen Kommentar geantwortet"
+        },
+        "viewAll": "Alle Benachrichtigungen anzeigen"
+    },
+    "languageNames": {
+        "Français": "Französisch",
+        "Anglais": "Englisch",
+        "Espagnol": "Spanisch",
+        "Mandarin": "Mandarin",
+        "Arabe": "Arabisch",
+        "Portugais": "Portugiesisch",
+        "Italien": "Italienisch",
+        "Allemand": "Deutsch",
+        "Russe": "Russisch",
+        "Vietnamien": "Vietnamesisch",
+        "Créole haïtien": "Haitianisches Kreolisch",
+        "Tagalog": "Tagalog",
+        "Pendjabi": "Punjabi",
+        "Ourdou": "Urdu",
+        "Hindi": "Hindi",
+        "Bengali": "Bengalisch",
+        "Japonais": "Japanisch",
+        "Coréen": "Koreanisch",
+        "Polonais": "Polnisch",
+        "Roumain": "Rumänisch",
+        "Grec": "Griechisch",
+        "Turc": "Türkisch",
+        "Persan (Farsi)": "Persisch (Farsi)",
+        "Néerlandais": "Niederländisch",
+        "Ukrainien": "Ukrainisch"
+    },
+    "infiniteScroll": {
+        "loadingMore": "Weitere Beiträge werden geladen...",
+        "endOfFeed": "Du hast alles gesehen, es gibt keine weiteren Beiträge anzuzeigen.",
+        "loadMoreFailed": "Weiterladen fehlgeschlagen. Erneut versuchen"
+    },
+    "badges": {
+        "titles": {
+            "discreet": "Zurückhaltender Geist",
+            "newcomer": "Neues Gesicht",
+            "active": "Aktiver Nachbar",
+            "devoted": "Engagierter Nachbar",
+            "pillar": "Säule des Dorfes",
+            "legend": "Legende des Dorfes"
+        },
+        "description": {
+            "discreet": "Noch wenig präsent im Dorf",
+            "newcomer": "Beginnt, sich im Dorf einzuleben",
+            "active": "Regelmäßige und geschätzte Präsenz",
+            "devoted": "Trägt oft und positiv zum Dorfleben bei",
+            "pillar": "Sehr aktives und sehr geschätztes Mitglied des Dorfes",
+            "legend": "Eines der präsentesten und großzügigsten Mitglieder des Dorfes"
+        }
+    }
+}

@@ -1,0 +1,41 @@
+{
+    "title": "Bảng tin",
+    "sort": {
+        "recent": "Gần đây",
+        "trending": "Xu hướng"
+    },
+    "form": {
+        "placeholder": "Có gì mới?",
+        "preview": "Xem trước",
+        "publish": "Đăng",
+        "chooseImage": "Thêm hình ảnh",
+        "noImageSelected": "Chưa chọn hình ảnh nào",
+        "poll": {
+            "toggle": "Bình chọn",
+            "questionPlaceholder": "Đặt câu hỏi của bạn...",
+            "optionPlaceholder": "Lựa chọn {{number}}",
+            "addOption": "Thêm lựa chọn",
+            "remove": "Xóa lựa chọn này"
+        }
+    },
+    "skipped_one": "{{count}} bài đăng không thể hiển thị đúng cách và đã bị bỏ qua.",
+    "skipped_other": "{{count}} bài đăng không thể hiển thị đúng cách và đã bị bỏ qua.",
+    "empty": "Hiện chưa có bài đăng nào.",
+    "item": {
+        "reactions": {
+            "like": "Thích",
+            "dislike": "Không thích",
+            "share": "Chia sẻ lên hồ sơ của tôi",
+            "notInterested": "Tôi không quan tâm đến bài đăng này"
+        },
+        "replyToMessage": "Trả lời tin nhắn này",
+        "replyPlaceholder": "Trả lời {{name}}...",
+        "commentPlaceholder": "Viết bình luận...",
+        "postImageAlt": "Ảnh bài đăng",
+        "postImageFullscreenAlt": "Ảnh bài đăng toàn màn hình",
+        "poll": {
+            "totalVotes_one": "{{count}} lượt bình chọn",
+            "totalVotes_other": "{{count}} lượt bình chọn"
+        }
+    }
+}

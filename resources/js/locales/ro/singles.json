@@ -1,0 +1,17 @@
+{
+    "title": "Membri singuri",
+    "subtitle": "Orașul tău mai întâi, apoi până la {{count}} alte orașe la alegere.",
+    "maxCitiesReached": "Numărul maxim de orașe a fost atins",
+    "addCityPlaceholder": "Adaugă un alt oraș...",
+    "memberCount_one": "{{count}} membru",
+    "memberCount_other": "{{count}} membri",
+    "removeCity": "Elimină {{city}}",
+    "noCity": {
+        "text": "Adaugă-ți orașul pe pagina ta Bio pentru a vedea mai întâi membrii singuri din apropierea ta.",
+        "editProfile": "Editează-mi profilul"
+    },
+    "yourCity": "Orașul tău",
+    "emptyCity": "Niciun membru singur în {{city}} pentru moment.",
+    "loadMore": "Vezi mai mult",
+    "write": "Scrie"
+}

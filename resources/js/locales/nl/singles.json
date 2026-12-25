@@ -1,0 +1,17 @@
+{
+    "title": "Single leden",
+    "subtitle": "Eerst je eigen stad, en tot {{count}} andere steden naar keuze.",
+    "maxCitiesReached": "Maximum aantal steden bereikt",
+    "addCityPlaceholder": "Nog een stad toevoegen...",
+    "memberCount_one": "{{count}} lid",
+    "memberCount_other": "{{count}} leden",
+    "removeCity": "{{city}} verwijderen",
+    "noCity": {
+        "text": "Voeg je stad toe op je Bio-pagina om eerst de singles in jouw buurt te zien.",
+        "editProfile": "Mijn profiel bewerken"
+    },
+    "yourCity": "Jouw stad",
+    "emptyCity": "Op dit moment geen single lid in {{city}}.",
+    "loadMore": "Meer bekijken",
+    "write": "Schrijven"
+}

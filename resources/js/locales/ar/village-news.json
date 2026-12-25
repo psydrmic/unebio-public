@@ -1,0 +1,24 @@
+{
+    "title": "أخبار القرية",
+    "description": "أخبار القرية، أطلع معارفك الآخرين على أنشطتك في المدينة، عن حفرة اكتشفتها، أو مشكلة صغيرة في مدينتك، أو أي شيء يُنشّط قريتك. متصل!",
+    "publishFor": "نشر لـ {{city}}",
+    "searchPlaceholder": "ابحث عن مدينة أو قرية لمتابعتها...",
+    "noCity": {
+        "text": "أضف مدينتك في صفحة ملفك الشخصي لتتمكن من نشر أخبار لقريتك.",
+        "editProfile": "تعديل ملفي الشخصي"
+    },
+    "empty": "لم يتم نشر أي خبر حتى الآن. كن أول من ينشر!",
+    "newsCount_one": "{{count}} خبر",
+    "newsCount_other": "{{count}} أخبار",
+    "cityView": {
+        "pageTitle": "أخبار {{city}}",
+        "newsCount_one": "{{count}} خبر",
+        "newsCount_other": "{{count}} أخبار",
+        "contentPlaceholder": "ما الجديد في {{city}}؟",
+        "addImage": "إضافة صورة",
+        "previewAlt": "معاينة",
+        "publish": "نشر",
+        "empty": "لا توجد أخبار لـ {{city}} في الوقت الحالي. كن أول من ينشر!",
+        "seoDescription": "أخبار وفعاليات ونقاشات محلية في {{city}} على UneBio."
+    }
+}

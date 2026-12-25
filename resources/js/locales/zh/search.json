@@ -1,0 +1,19 @@
+{
+    "title": "搜索",
+    "description": "在成员、分类广告、发现和村庄新闻中搜索。",
+    "queryPlaceholder": "搜索姓名、标题、关键词...",
+    "cityPlaceholder": "按城市筛选",
+    "submit": "搜索",
+    "prompt": "输入关键词或选择城市以开始搜索。",
+    "empty": "没有结果。",
+    "sections": {
+        "members_one": "{{count}}位成员",
+        "members_other": "{{count}}位成员",
+        "classifiedAds_one": "{{count}}条分类广告",
+        "classifiedAds_other": "{{count}}条分类广告",
+        "discoveries_one": "{{count}}个发现",
+        "discoveries_other": "{{count}}个发现",
+        "villageNews_one": "{{count}}条村庄新闻",
+        "villageNews_other": "{{count}}条村庄新闻"
+    }
+}

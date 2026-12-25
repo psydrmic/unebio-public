@@ -1,0 +1,24 @@
+{
+    "title": "Știri din sat",
+    "description": "Știri din sat, anunță-ți celelalte relații despre activitățile din orașul tău, despre descoperirea unei gropi în drum, despre un inconvenient din orașul tău sau despre orice altceva care ar anima orașul tău. Conectat!",
+    "publishFor": "Publică pentru {{city}}",
+    "searchPlaceholder": "Găsește un oraș sau un sat de urmărit...",
+    "noCity": {
+        "text": "Adaugă-ți orașul pe pagina ta Bio pentru a putea publica știri pentru satul tău.",
+        "editProfile": "Editează-mi profilul"
+    },
+    "empty": "Nicio știre nu a fost publicată încă. Fii primul!",
+    "newsCount_one": "{{count}} știre",
+    "newsCount_other": "{{count}} știri",
+    "cityView": {
+        "pageTitle": "Știri din {{city}}",
+        "newsCount_one": "{{count}} știre",
+        "newsCount_other": "{{count}} știri",
+        "contentPlaceholder": "Ce e nou în {{city}}?",
+        "addImage": "Adaugă o imagine",
+        "previewAlt": "Previzualizare",
+        "publish": "Publică",
+        "empty": "Nicio știre pentru {{city}} pentru moment. Fii primul care publică!",
+        "seoDescription": "Știri, evenimente și discuții locale din {{city}} pe UneBio."
+    }
+}

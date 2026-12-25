@@ -1,0 +1,108 @@
+{
+    "footer": {
+        "privacy": "Privacy",
+        "terms": "Mga Tuntunin",
+        "cookies": "Cookies",
+        "dataLicenses": "Mga lisensya ng data",
+        "usageRules": "Mga Panuntunan sa Paggamit"
+    },
+    "actions": {
+        "save": "I-save",
+        "cancel": "Kanselahin",
+        "delete": "Tanggalin",
+        "edit": "I-edit",
+        "close": "Isara",
+        "send": "Ipadala",
+        "back": "Bumalik",
+        "loading": "Naglo-load...",
+        "readMore": "Gusto kong magbasa pa...",
+        "remove": "Alisin"
+    },
+    "language": {
+        "label": "Wika"
+    },
+    "report": {
+        "button": "I-report",
+        "chooseReason": "Pumili ng dahilan...",
+        "reasons": {
+            "inappropriateBehavior": "Hindi angkop na pag-uugali",
+            "fakeProfile": "Pekeng profile",
+            "harassment": "Panliligalig",
+            "offensiveContent": "Nakakasakit na nilalaman",
+            "spamOrScam": "Spam o scam",
+            "other": "Iba pa"
+        },
+        "detailsPlaceholder": "Mga detalye (opsyonal)",
+        "submit": "Ipadala ang report"
+    },
+    "emojiPicker": {
+        "addEmoji": "Magdagdag ng emoji"
+    },
+    "youtubeEmbed": {
+        "title": "YouTube video"
+    },
+    "notifications": {
+        "title": "Mga notification",
+        "markAllRead": "Markahan lahat bilang nabasa na",
+        "loading": "Naglo-load...",
+        "empty": "Walang notification.",
+        "types": {
+            "message": "sinulatan ka",
+            "comment": "nag-comment sa iyong post",
+            "reply": "sumagot sa iyong komento",
+            "groupComment": "nag-comment sa iyong grupo",
+            "groupReply": "sumagot sa iyong komento"
+        },
+        "viewAll": "Tingnan lahat ng notification"
+    },
+    "languageNames": {
+        "Français": "Pranses",
+        "Anglais": "Ingles",
+        "Espagnol": "Espanyol",
+        "Mandarin": "Mandarin",
+        "Arabe": "Arabe",
+        "Portugais": "Portuges",
+        "Italien": "Italyano",
+        "Allemand": "Aleman",
+        "Russe": "Ruso",
+        "Vietnamien": "Vietnamese",
+        "Créole haïtien": "Haitian Creole",
+        "Tagalog": "Tagalog",
+        "Pendjabi": "Punjabi",
+        "Ourdou": "Urdu",
+        "Hindi": "Hindi",
+        "Bengali": "Bengali",
+        "Japonais": "Hapon",
+        "Coréen": "Koreano",
+        "Polonais": "Polish",
+        "Roumain": "Romanian",
+        "Grec": "Griyego",
+        "Turc": "Turko",
+        "Persan (Farsi)": "Persian (Farsi)",
+        "Néerlandais": "Dutch",
+        "Ukrainien": "Ukrainian"
+    },
+    "infiniteScroll": {
+        "loadingMore": "Nilo-load ang mga susunod na post...",
+        "endOfFeed": "Nakita mo na lahat, wala nang ibang post na ipapakita.",
+        "loadMoreFailed": "Hindi ma-load ang karagdagan. Subukan ulit"
+    },
+    "badges": {
+        "titles": {
+            "discreet": "Mahinhing kaluluwa",
+            "newcomer": "Bagong mukha",
+            "active": "Aktibong kapitbahay",
+            "devoted": "Dedikadong kapitbahay",
+            "pillar": "Haligi ng nayon",
+            "legend": "Alamat ng nayon"
+        },
+        "description": {
+            "discreet": "Kaunti pa lang ang presensya sa nayon",
+            "newcomer": "Nagsisimula pang makasanayan ang nayon",
+            "active": "Regular at pinahahalagahang presensya",
+            "devoted": "Madalas at positibong nag-aambag sa buhay ng nayon",
+            "pillar": "Napakaaktibo at pinahahalagahang miyembro ng nayon",
+            "legend": "Kabilang sa pinaka-aktibo at mapagbigay na mga miyembro ng nayon"
+        }
+    }
+}

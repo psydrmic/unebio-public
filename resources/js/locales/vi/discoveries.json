@@ -1,0 +1,34 @@
+{
+    "title": "Khám phá",
+    "summary_one": "{{count}} khám phá được cộng đồng chia sẻ.",
+    "summary_other": "{{count}} khám phá được cộng đồng chia sẻ.",
+    "newDiscovery": "Đăng một khám phá",
+    "empty": "Chưa có khám phá nào được chia sẻ.",
+    "categoryCount_one": "{{count}} khám phá",
+    "categoryCount_other": "{{count}} khám phá",
+    "form": {
+        "titleLabel": "Tiêu đề",
+        "category": "Danh mục",
+        "url": "Địa chỉ web",
+        "location": "Địa điểm",
+        "locationPlaceholder": "Địa chỉ hoặc tên một địa điểm",
+        "scheduledAt": "Ngày và giờ",
+        "designated": "Người hoặc tổ chức được chỉ định",
+        "designatedPlaceholder": "Tên một người, nhóm hoặc tổ chức",
+        "description": "Mô tả (không bắt buộc)",
+        "descriptionEdit": "Mô tả",
+        "image": "Ảnh (không bắt buộc, tự động nén)",
+        "imageEdit": "Ảnh mới (để trống để giữ ảnh hiện tại)",
+        "previewAlt": "Xem trước",
+        "submit": "Đăng khám phá"
+    },
+    "card": {
+        "deleteConfirm": "Xóa khám phá này?",
+        "edit": "Chỉnh sửa",
+        "delete": "Xóa",
+        "view": "Xem"
+    },
+    "seo": {
+        "description": "Khám phá những mẹo hay, hoạt động và địa điểm được cộng đồng UneBio chia sẻ."
+    }
+}

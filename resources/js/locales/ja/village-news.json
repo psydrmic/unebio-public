@@ -1,0 +1,24 @@
+{
+    "title": "村のニュース",
+    "description": "村のニュースをシェアしよう。街での出来事、道路の穴を見つけたこと、街で起きた困りごと、街を盛り上げるようなことなど、他のつながりのある人たちに教えてあげよう。つながっていよう！",
+    "publishFor": "{{city}}向けに投稿する",
+    "searchPlaceholder": "見たい街や村を検索...",
+    "noCity": {
+        "text": "自分の村のニュースを投稿するには、Bioページで自分の街を登録しよう。",
+        "editProfile": "プロフィールを編集"
+    },
+    "empty": "まだニュースは投稿されていません。最初の投稿者になろう！",
+    "newsCount_one": "ニュース{{count}}件",
+    "newsCount_other": "ニュース{{count}}件",
+    "cityView": {
+        "pageTitle": "{{city}}のニュース",
+        "newsCount_one": "ニュース{{count}}件",
+        "newsCount_other": "ニュース{{count}}件",
+        "contentPlaceholder": "{{city}}で今、何かあった？",
+        "addImage": "画像を追加",
+        "previewAlt": "プレビュー",
+        "publish": "投稿する",
+        "empty": "今のところ{{city}}のニュースはありません。最初の投稿者になろう！",
+        "seoDescription": "UneBioで見る{{city}}のニュース、イベント、地元の話題。"
+    }
+}

@@ -1,0 +1,21 @@
+{
+    "title": "Videyo",
+    "videoCount_one": "{{count}} videyo",
+    "videoCount_other": "{{count}} videyo",
+    "autoDeleteInfo": "efase otomatikman 2 mwa apre pibliye l.",
+    "remainingCount_one": "Ou rete {{remaining}}/{{count}} videyo mwa sa a.",
+    "remainingCount_other": "Ou rete {{remaining}}/{{count}} videyo mwa sa a.",
+    "addVideo": "Ajoute yon videyo",
+    "videoLabel": "Videyo (maksimòm 30 segond)",
+    "titleLabel": "Tit",
+    "descriptionOptionalLabel": "Deskripsyon (opsyonèl)",
+    "descriptionLabel": "Deskripsyon",
+    "replaceVideoLabel": "Ranplase videyo a (opsyonèl, kite vid pou kenbe sa k la a)",
+    "publish": "Pibliye videyo a",
+    "empty": "Poko gen videyo.",
+    "confirmDelete": "Efase videyo sa a?",
+    "createdExpires": "{{created}} · ekspire nan {{expires}}",
+    "seo": {
+        "description": "Videyo kominote UneBio pataje."
+    }
+}

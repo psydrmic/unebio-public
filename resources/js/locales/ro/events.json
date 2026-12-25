@@ -1,0 +1,33 @@
+{
+    "title": "Evenimente",
+    "description": "Organizează sau alătură-te unor întâlniri în persoană lângă tine: o cafea între vecini, o colectare de deșeuri, o petrecere de cartier. Alege orașul tău pentru a vedea ce se pregătește acolo.",
+    "organizeFor": "Organizează în {{city}}",
+    "searchPlaceholder": "Găsește un oraș sau un sat de văzut...",
+    "noCity": {
+        "text": "Adaugă orașul tău pe pagina ta de Bio pentru a putea organiza evenimente pentru satul tău.",
+        "editProfile": "Editează-mi profilul"
+    },
+    "empty": "Niciun eveniment viitor momentan.",
+    "eventsCount_one": "{{count}} eveniment viitor",
+    "eventsCount_other": "{{count}} evenimente viitoare",
+    "cityView": {
+        "pageTitle": "Evenimente în {{city}}",
+        "eventsCount_one": "{{count}} eveniment viitor",
+        "eventsCount_other": "{{count}} evenimente viitoare",
+        "titlePlaceholder": "Titlul evenimentului",
+        "descriptionPlaceholder": "Detalii, ce se plănuiește, ce să aduci...",
+        "locationPlaceholder": "Locul exact (adresă, parc, cafenea...)",
+        "startsAt": "Început",
+        "endsAt": "Sfârșit (opțional)",
+        "publish": "Organizează evenimentul",
+        "empty": "Niciun eveniment viitor în {{city}} momentan. Organizează primul!",
+        "seoDescription": "Întâlniri și evenimente locale în {{city}} pe UneBio.",
+        "organizedBy": "Organizat de {{name}}",
+        "going_one": "{{count}} prezent",
+        "going_other": "{{count}} prezenți",
+        "interested_one": "{{count}} interesat",
+        "interested_other": "{{count}} interesați",
+        "cancel": "Anulează evenimentul",
+        "confirmCancel": "Anulezi acest eveniment? Această acțiune este definitivă."
+    }
+}

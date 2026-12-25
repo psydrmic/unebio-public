@@ -1,0 +1,21 @@
+{
+    "title": "الفيديوهات",
+    "videoCount_one": "{{count}} فيديو",
+    "videoCount_other": "{{count}} فيديوهات",
+    "autoDeleteInfo": "يُحذف تلقائيًا بعد شهرين من نشره.",
+    "remainingCount_one": "تبقى لك {{remaining}}/{{count}} فيديو هذا الشهر.",
+    "remainingCount_other": "تبقى لك {{remaining}}/{{count}} فيديوهات هذا الشهر.",
+    "addVideo": "إضافة فيديو",
+    "videoLabel": "فيديو (30 ثانية كحد أقصى)",
+    "titleLabel": "العنوان",
+    "descriptionOptionalLabel": "الوصف (اختياري)",
+    "descriptionLabel": "الوصف",
+    "replaceVideoLabel": "استبدال الفيديو (اختياري، اتركه فارغًا للاحتفاظ بالحالي)",
+    "publish": "نشر الفيديو",
+    "empty": "لا توجد فيديوهات حتى الآن.",
+    "confirmDelete": "حذف هذا الفيديو؟",
+    "createdExpires": "{{created}} · ينتهي في {{expires}}",
+    "seo": {
+        "description": "فيديوهات يشاركها مجتمع UneBio."
+    }
+}

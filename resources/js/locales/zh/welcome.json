@@ -1,0 +1,69 @@
+{
+    "meta": {
+        "title": "Unebio.com",
+        "ogTitle": "Unebio.com — 一个100%加拿大本土社交网络，让您与身边的人保持联系",
+        "ogDescription": "发现您所在地区的人，创建您的个人资料，分享您的想法，并轻松与您的社区互动。"
+    },
+    "nav": {
+        "goToApp": "访问 Unebio.com",
+        "login": "登录",
+        "register": "创建账号"
+    },
+    "hero": {
+        "badge": "为加拿大而生的社交网络",
+        "titleLine1": "身边的人，",
+        "titleLine2": "尽在同一处。",
+        "subtitle": "创建您的个人资料，发现您所在地区的人，分享您的想法，并轻松与您的社区互动。",
+        "createProfile": "创建我的资料",
+        "alreadyHaveAccount": "我已经有账号",
+        "imageAlt": "Unebio.com 社交网络预览"
+    },
+    "intro": {
+        "eyebrow": "Unebio.com",
+        "title": "保持联系所需的一切",
+        "subtitle": "一个旨在重建真实联系，而非被动消费内容的社交网络。"
+    },
+    "features": {
+        "profile": {
+            "title": "创建您的资料",
+            "description": "用您的个人简介、城市、照片和兴趣爱好来展示自己。"
+        },
+        "relations": {
+            "title": "寻找朋友",
+            "description": "发现您身边的人，扩展您的人脉。"
+        },
+        "chat": {
+            "title": "实时聊天",
+            "description": "即时私人对话，带有「正在输入」提示。"
+        },
+        "feed": {
+            "title": "在动态中分享",
+            "description": "发布您的想法、照片和链接。互动和评论。"
+        },
+        "discoveries": {
+            "title": "探索发现",
+            "description": "社区分享的活动、优惠和好玩的事情。"
+        },
+        "live": {
+            "title": "直播视频",
+            "description": "全屏浏览社区分享的短视频。",
+            "badge": "直播"
+        },
+        "classifiedAds": {
+            "title": "分类广告",
+            "description": "与本地社区的会员买卖或交换物品。"
+        },
+        "singles": {
+            "title": "单身会员",
+            "description": "一个专门的板块，让您更容易找到您所在地区的单身人士。"
+        }
+    },
+    "cta": {
+        "title": "简单。本地。100%加拿大。",
+        "subtitle": "Unebio.com —— 一个致力于建立真实联系的社交网络。",
+        "join": "加入 Unebio.com"
+    },
+    "footer": {
+        "tagline": "100%加拿大本土社交网络"
+    }
+}

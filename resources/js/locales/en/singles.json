@@ -1,0 +1,17 @@
+{
+    "title": "Single members",
+    "subtitle": "Your city first, plus up to {{count}} other cities of your choice.",
+    "maxCitiesReached": "Maximum number of cities reached",
+    "addCityPlaceholder": "Add another city...",
+    "memberCount_one": "{{count}} member",
+    "memberCount_other": "{{count}} members",
+    "removeCity": "Remove {{city}}",
+    "noCity": {
+        "text": "Add your city on your Bio page to see singles near you first.",
+        "editProfile": "Edit my profile"
+    },
+    "yourCity": "Your city",
+    "emptyCity": "No single members in {{city}} for now.",
+    "loadMore": "Load more",
+    "write": "Message"
+}

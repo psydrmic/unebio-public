@@ -1,0 +1,137 @@
+{
+    "nav": {
+        "dashboard": "Dashboard",
+        "users": "Gebruikers",
+        "posts": "Publicaties",
+        "comments": "Reacties",
+        "classifiedAds": "Kleine advertenties",
+        "reports": "Meldingen",
+        "groups": "Groepen",
+        "groupPosts": "Groepsberichten",
+        "videos": "Video's",
+        "conversations": "Gesprekken"
+    },
+    "dashboard": {
+        "pageTitle": "Admin — Dashboard",
+        "heading": "Dashboard",
+        "stats": {
+            "users": "Gebruikers",
+            "suspendedUsers": "Geschorste accounts",
+            "newUsersLast7Days": "Inschrijvingen (7d)",
+            "activeLast7Days": "Actief (7d)",
+            "posts": "Publicaties",
+            "comments": "Reacties",
+            "classifiedAds": "Kleine advertenties",
+            "pendingReports": "Openstaande meldingen"
+        },
+        "signupsChart": {
+            "title": "Inschrijvingen — laatste 14 dagen",
+            "tooltip": "{{day}}: {{count}}"
+        }
+    },
+    "classifiedAds": {
+        "pageTitle": "Admin — Kleine advertenties",
+        "heading": "Kleine advertenties",
+        "untitled": "Zonder titel",
+        "deletedAuthor": "Auteur verwijderd",
+        "viewAuthor": "Auteur bekijken",
+        "deleteConfirm": "Deze advertentie verwijderen?",
+        "empty": "Geen kleine advertenties."
+    },
+    "comments": {
+        "pageTitle": "Admin — Reacties",
+        "heading": "Reacties",
+        "deletedAuthor": "Auteur verwijderd",
+        "onPost": "bij publicatie #{{id}}",
+        "viewAuthor": "Auteur bekijken",
+        "deleteConfirm": "Deze reactie verwijderen?",
+        "empty": "Geen reacties."
+    },
+    "conversationsIndex": {
+        "pageTitle": "Admin — Gesprekken",
+        "heading": "Privégesprekken",
+        "disclaimer": "Alleen te gebruiken om meldingen te onderzoeken of misbruik te voorkomen — buiten deze context moet de privacy van de leden gerespecteerd worden.",
+        "summary_one": "{{count}} bericht · laatste activiteit {{date}}",
+        "summary_other": "{{count}} berichten · laatste activiteit {{date}}",
+        "view": "Bekijken",
+        "deleteConfirm": "Dit gesprek en alle bijbehorende berichten definitief verwijderen?",
+        "empty": "Geen gesprekken."
+    },
+    "conversationsShow": {
+        "pageTitle": "Admin — Gesprek",
+        "backToConversations": "Terug naar gesprekken",
+        "deletedUser": "Gebruiker verwijderd",
+        "empty": "Geen berichten."
+    },
+    "groupPosts": {
+        "pageTitle": "Admin — Groepsberichten",
+        "heading": "Groepsberichten",
+        "deletedGroup": "Groep verwijderd",
+        "deletedAuthor": "Auteur verwijderd",
+        "byAuthor": "door {{name}} (@{{username}})",
+        "commentsCount_one": "{{count}} reactie",
+        "commentsCount_other": "{{count}} reacties",
+        "viewGroup": "Groep bekijken",
+        "deleteConfirm": "Dit bericht verwijderen?",
+        "empty": "Geen berichten."
+    },
+    "groups": {
+        "pageTitle": "Admin — Groepen",
+        "heading": "Groepen",
+        "byOwner": "door {{name}} (@{{username}})",
+        "deletedOwner": "Eigenaar verwijderd",
+        "unspecifiedCity": "Stad niet opgegeven",
+        "createdOn": "aangemaakt op {{date}}",
+        "postsCount_one": "{{count}} publicatie",
+        "postsCount_other": "{{count}} publicaties",
+        "followersCount_one": "{{count}} volger",
+        "followersCount_other": "{{count}} volgers",
+        "viewsCount_one": "{{count}} weergave",
+        "viewsCount_other": "{{count}} weergaven",
+        "viewGroup": "Groep bekijken",
+        "deleteConfirm": "De groep \"{{name}}\" en al zijn publicaties verwijderen?",
+        "empty": "Geen groepen."
+    },
+    "posts": {
+        "pageTitle": "Admin — Publicaties",
+        "heading": "Publicaties",
+        "deletedAuthor": "Auteur verwijderd",
+        "commentsCount_one": "{{count}} reactie",
+        "commentsCount_other": "{{count}} reacties",
+        "viewAuthor": "Auteur bekijken",
+        "deleteConfirm": "Deze publicatie verwijderen?",
+        "empty": "Geen publicaties."
+    },
+    "users": {
+        "pageTitle": "Admin — Gebruikers",
+        "heading": "Gebruikers",
+        "searchPlaceholder": "Naam, gebruikersnaam of e-mail...",
+        "searchButton": "Zoeken",
+        "suspended": "Geschorst",
+        "emailUnverified": "E-mail niet geverifieerd",
+        "postsCount_one": "{{count}} publicatie",
+        "postsCount_other": "{{count}} publicaties",
+        "reportsCount_one": "{{count}} melding",
+        "reportsCount_other": "{{count}} meldingen",
+        "registeredOn": "ingeschreven op {{date}}",
+        "viewBio": "Bio bekijken",
+        "verifyEmail": "E-mail verifiëren",
+        "verifyEmailConfirm": "Adres {{email}} handmatig verifiëren?",
+        "reactivate": "Heractiveren",
+        "suspend": "Schorsen",
+        "reasonPlaceholder": "Reden (optioneel)",
+        "confirm": "Bevestigen",
+        "deleteConfirm": "Het account van {{name}} definitief verwijderen? Deze actie is onomkeerbaar.",
+        "empty": "Geen gebruiker gevonden."
+    },
+    "videos": {
+        "pageTitle": "Admin — Video's",
+        "heading": "Video's",
+        "deletedAuthor": "Auteur verwijderd",
+        "byAuthor": "door {{name}} (@{{username}})",
+        "durationInfo": "{{duration}}s · gepubliceerd op {{date}} · verloopt op {{expires}}",
+        "viewAuthor": "Auteur bekijken",
+        "deleteConfirm": "Deze video verwijderen?",
+        "empty": "Geen video's."
+    }
+}

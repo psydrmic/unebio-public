@@ -1,0 +1,19 @@
+{
+    "title": "Search",
+    "description": "Search across members, classified ads, discoveries, and village news.",
+    "queryPlaceholder": "Search a name, a title, a keyword...",
+    "cityPlaceholder": "Filter by city",
+    "submit": "Search",
+    "prompt": "Enter a keyword or pick a city to start searching.",
+    "empty": "No results.",
+    "sections": {
+        "members_one": "{{count}} member",
+        "members_other": "{{count}} members",
+        "classifiedAds_one": "{{count}} classified ad",
+        "classifiedAds_other": "{{count}} classified ads",
+        "discoveries_one": "{{count}} discovery",
+        "discoveries_other": "{{count}} discoveries",
+        "villageNews_one": "{{count}} village news post",
+        "villageNews_other": "{{count}} village news posts"
+    }
+}

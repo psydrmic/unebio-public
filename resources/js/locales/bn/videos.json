@@ -1,0 +1,21 @@
+{
+    "title": "ভিডিও",
+    "videoCount_one": "{{count}}টি ভিডিও",
+    "videoCount_other": "{{count}}টি ভিডিও",
+    "autoDeleteInfo": "প্রকাশের ২ মাস পর স্বয়ংক্রিয়ভাবে মুছে যায়।",
+    "remainingCount_one": "এই মাসে তোমার আর {{remaining}}/{{count}}টি ভিডিও বাকি আছে।",
+    "remainingCount_other": "এই মাসে তোমার আর {{remaining}}/{{count}}টি ভিডিও বাকি আছে।",
+    "addVideo": "একটি ভিডিও যোগ করো",
+    "videoLabel": "ভিডিও (সর্বোচ্চ ৩০ সেকেন্ড)",
+    "titleLabel": "শিরোনাম",
+    "descriptionOptionalLabel": "বিবরণ (ঐচ্ছিক)",
+    "descriptionLabel": "বিবরণ",
+    "replaceVideoLabel": "ভিডিও প্রতিস্থাপন করো (ঐচ্ছিক, বর্তমানটি রাখতে খালি রাখো)",
+    "publish": "ভিডিও প্রকাশ করো",
+    "empty": "এখনো কোনো ভিডিও নেই।",
+    "confirmDelete": "এই ভিডিওটি মুছে ফেলবেন?",
+    "createdExpires": "{{created}} · মেয়াদ শেষ {{expires}}",
+    "seo": {
+        "description": "UneBio কমিউনিটির শেয়ার করা ভিডিও।"
+    }
+}

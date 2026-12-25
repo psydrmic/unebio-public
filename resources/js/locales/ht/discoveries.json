@@ -1,0 +1,34 @@
+{
+    "title": "Dekouvèt",
+    "summary_one": "{{count}} dekouvèt kominote a pataje.",
+    "summary_other": "{{count}} dekouvèt kominote a pataje.",
+    "newDiscovery": "Lanse yon dekouvèt",
+    "empty": "Poko gen dekouvèt pataje.",
+    "categoryCount_one": "{{count}} dekouvèt",
+    "categoryCount_other": "{{count}} dekouvèt",
+    "form": {
+        "titleLabel": "Tit",
+        "category": "Kategori",
+        "url": "Adrès entènèt",
+        "location": "Kote",
+        "locationPlaceholder": "Adrès oswa non yon kote",
+        "scheduledAt": "Dat ak lè",
+        "designated": "Moun oswa òganizasyon ki deziye",
+        "designatedPlaceholder": "Non yon moun, yon gwoup oswa yon òganizasyon",
+        "description": "Deskripsyon (opsyonèl)",
+        "descriptionEdit": "Deskripsyon",
+        "image": "Imaj (opsyonèl, konprese otomatikman)",
+        "imageEdit": "Nouvo imaj (kite vid pou kenbe sa k la a)",
+        "previewAlt": "Apèsi",
+        "submit": "Pibliye dekouvèt la"
+    },
+    "card": {
+        "deleteConfirm": "Efase dekouvèt sa a?",
+        "edit": "Modifye",
+        "delete": "Efase",
+        "view": "Gade"
+    },
+    "seo": {
+        "description": "Bon plan, aktivite ak kote kominote UneBio pataje."
+    }
+}

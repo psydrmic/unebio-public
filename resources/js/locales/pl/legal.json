@@ -1,0 +1,290 @@
+{
+    "layout": {
+        "backToHome": "Powrót do strony głównej",
+        "lastUpdated": "Ostatnia aktualizacja: {{date}}"
+    },
+    "cookies": {
+        "headTitle": "Pliki cookie",
+        "title": "Polityka plików cookie",
+        "updatedAt": "15 września 2026",
+        "intro": "Unebio.com używa plików cookie ściśle niezbędnych do działania strony. Nie używamy żadnych plików cookie reklamowych ani śledzących do celów komercyjnych.",
+        "section1": {
+            "title": "1. Czym jest plik cookie?",
+            "body": "Plik cookie to mały plik tekstowy zapisywany na Twoim urządzeniu podczas odwiedzania strony internetowej. Umożliwia stronie zapamiętanie pewnych informacji między Twoimi wizytami lub w trakcie sesji."
+        },
+        "section2": {
+            "title": "2. Pliki cookie, których używamy",
+            "table": {
+                "headers": {
+                    "name": "Nazwa",
+                    "purpose": "Cel",
+                    "duration": "Czas trwania"
+                },
+                "rows": [
+                    {
+                        "name": "unebiocom-session",
+                        "purpose": "Utrzymuje Twoją sesję aktywną, gdy jesteś zalogowany(-a).",
+                        "duration": "Sesja"
+                    },
+                    {
+                        "name": "XSRF-TOKEN",
+                        "purpose": "Chroni stronę przed atakami typu fałszowanie żądań (bezpieczeństwo).",
+                        "duration": "Sesja"
+                    },
+                    {
+                        "name": "remember_web_*",
+                        "purpose": "Utrzymuje Twoje logowanie między wizytami, jeśli wybierzesz opcję „Zapamiętaj mnie”.",
+                        "duration": "Do 5 lat (lub do wylogowania)"
+                    },
+                    {
+                        "name": "appearance",
+                        "purpose": "Zapamiętuje Twoje preferencje wyświetlania (jasny, ciemny lub automatyczny).",
+                        "duration": "1 rok"
+                    },
+                    {
+                        "name": "sidebar_state",
+                        "purpose": "Zapamiętuje, czy menu boczne jest otwarte czy zwinięte.",
+                        "duration": "1 rok"
+                    }
+                ]
+            }
+        },
+        "section3": {
+            "title": "3. Pliki cookie stron trzecich",
+            "body": "Nie używamy żadnych plików cookie reklamowych, analitycznych ani związanych z sieciami społecznościowymi stron trzecich."
+        },
+        "section4": {
+            "title": "4. Zarządzanie plikami cookie",
+            "body": "Ponieważ pliki cookie, których używamy, są niezbędne do działania strony (logowanie, bezpieczeństwo), ich zablokowanie uniemożliwi prawidłowe działanie Unebio.com. Możesz zarządzać plikami cookie lub je usuwać bezpośrednio w ustawieniach swojej przeglądarki."
+        },
+        "section5": {
+            "title": "5. Skontaktuj się z nami",
+            "contactPrefix": "W razie pytań dotyczących tej polityki napisz do nas na adres:"
+        }
+    },
+    "cookieBanner": {
+        "title": "Pliki cookie",
+        "message": "Używamy wyłącznie plików cookie niezbędnych do działania strony. Nie używamy żadnych plików cookie reklamowych ani śledzących.",
+        "learnMore": "Dowiedz się więcej",
+        "accept": "Akceptuj",
+        "reject": "Odrzuć"
+    },
+    "privacyPolicy": {
+        "headTitle": "Polityka prywatności",
+        "title": "Polityka prywatności",
+        "updatedAt": "15 września 2026",
+        "introBeforeEm": "Unebio.com („my”, „nasz”) prowadzi sieć społecznościową mającą na celu łączenie członków z tego samego regionu. Niniejsza polityka wyjaśnia, jakie dane osobowe gromadzimy, dlaczego oraz w jaki sposób je chronimy, zgodnie z",
+        "introEm": "Ustawą o ochronie danych osobowych w sektorze prywatnym",
+        "introAfterEm": "prowincji Quebec (Ustawa 25).",
+        "section1": {
+            "title": "1. Informacje, które gromadzimy",
+            "lead": "Podczas korzystania z Unebio.com gromadzimy:",
+            "items": {
+                "signup": {
+                    "strong": "Przy rejestracji:",
+                    "text": "imię i nazwisko, adres e-mail, nazwę użytkownika, hasło (zaszyfrowane)."
+                },
+                "profile": {
+                    "strong": "Na Twoim profilu (opcjonalnie):",
+                    "text": "bio, miasto, data urodzenia, zdjęcia, preferencje osobiste (aktywności, muzyka, filmy, języki itp.), status związku."
+                },
+                "content": {
+                    "strong": "Treści, które publikujesz:",
+                    "text": "posty, komentarze, reakcje, odkrycia, ogłoszenia drobne, filmy."
+                },
+                "messages": {
+                    "strong": "Wiadomości prywatne",
+                    "text": "wymieniane z innymi członkami."
+                },
+                "technical": {
+                    "strong": "Dane techniczne:",
+                    "text": "adres IP, typ przeglądarki, dzienniki połączeń, w celach bezpieczeństwa i prawidłowego działania strony."
+                }
+            }
+        },
+        "section2": {
+            "title": "2. Dlaczego gromadzimy te informacje",
+            "items": [
+                "Aby utworzyć i zarządzać Twoim kontem oraz publicznym profilem.",
+                "Aby umożliwić Ci interakcję z innymi członkami (wiadomości, posty, reakcje).",
+                "Aby zapewnić bezpieczeństwo platformy i zapobiegać nadużyciom.",
+                "Aby rozpatrywać zgłoszenia przesyłane przez członków i egzekwować nasze warunki ogólne.",
+                "Aby kontaktować się z Tobą w sprawie Twojego konta."
+            ],
+            "footer": "Nigdy nie sprzedajemy Twoich danych osobowych stronom trzecim."
+        },
+        "section3": {
+            "title": "3. Przechowywanie danych",
+            "items": {
+                "activeProfile": "Twój profil i Twoje treści są przechowywane, dopóki Twoje konto jest aktywne.",
+                "videosBefore": "Krótkie filmy są automatycznie usuwane",
+                "videosStrong": "2 miesiące",
+                "videosAfter": "po ich publikacji.",
+                "deletion": "Jeśli usuniesz swoje konto, Twoje dane osobowe zostaną usunięte z naszych aktywnych systemów, z zastrzeżeniem obowiązujących przepisów prawnych dotyczących przechowywania danych."
+            }
+        },
+        "section4": {
+            "title": "4. Udostępnianie informacji",
+            "body1": "Twoje imię, nazwa użytkownika, bio oraz informacje, które postanowisz upublicznić, są widoczne dla innych członków. Nie udostępniamy Twoich danych stronom trzecim w celach reklamowych. Możemy ujawnić informacje, jeśli wymaga tego prawo.",
+            "body2": "W celach bezpieczeństwa oraz zapobiegania działaniom niezgodnym z prawem (nękanie, oszustwo, treści przestępcze) zastrzegamy sobie prawo do przeglądania prywatnych wiadomości wymienianych na platformie, w odpowiedzi na zgłoszenie lub w ramach wewnętrznego dochodzenia."
+        },
+        "section5": {
+            "title": "5. Hosting i bezpieczeństwo",
+            "body": "Strona jest hostowana na prywatnym serwerze. Hasła są szyfrowane. Podejmujemy rozsądne środki, aby chronić Twoje dane przed nieuprawnionym dostępem, jednak żaden system nie jest niezawodny w 100%."
+        },
+        "section6": {
+            "title": "6. Twoje prawa",
+            "body1": "Zgodnie z Ustawą 25 masz prawo dostępu do swoich danych osobowych, ich sprostowania oraz żądania ich usunięcia. Możesz również w każdej chwili wycofać zgodę na ich przetwarzanie (co może skutkować zamknięciem Twojego konta).",
+            "body2Before": "Aby skorzystać z tych praw, skontaktuj się z nami na poniższy adres. Masz również prawo złożyć skargę do",
+            "body2LinkText": "Komisji Dostępu do Informacji Quebecu (CAI)"
+        },
+        "section7": {
+            "title": "7. Minimalny wiek",
+            "body": "Unebio.com jest zarezerwowany dla osób w wieku 18 lat lub starszych."
+        },
+        "section8": {
+            "title": "8. Skontaktuj się z nami",
+            "contactPrefix": "W razie pytań dotyczących tej polityki lub Twoich danych osobowych napisz do nas na adres:"
+        },
+        "section9": {
+            "title": "9. Zmiany",
+            "body": "Niniejsza polityka może być od czasu do czasu aktualizowana. Data ostatniej aktualizacji jest wskazana na górze tej strony."
+        }
+    },
+    "terms": {
+        "headTitle": "Warunki ogólne",
+        "title": "Ogólne warunki korzystania",
+        "updatedAt": "15 września 2026",
+        "intro": "Zakładając konto na Unebio.com, akceptujesz poniższe warunki. Prosimy o uważne ich przeczytanie.",
+        "section1": {
+            "title": "1. Uprawnienia",
+            "body": "Musisz mieć ukończone co najmniej 18 lat, aby założyć konto na Unebio.com. Rejestrując się, potwierdzasz, że podane informacje są prawdziwe i że masz prawną zdolność do zawarcia tej umowy."
+        },
+        "section2": {
+            "title": "2. Twoje konto",
+            "items": [
+                "Jesteś odpowiedzialny(-a) za zachowanie poufności swojego hasła oraz za wszelkie działania podjęte na Twoim koncie.",
+                "Jedno konto na osobę. Fałszywe profile są zabronione.",
+                "Zastrzegamy sobie prawo do zawieszenia lub usunięcia każdego konta naruszającego niniejsze warunki."
+            ]
+        },
+        "section3": {
+            "title": "3. Treści, które publikujesz",
+            "body1": "Zachowujesz wszystkie prawa do treści, które publikujesz (posty, zdjęcia, filmy, komentarze). Publikując je na Unebio.com, udzielasz nam ograniczonej, niewyłącznej licencji na ich wyświetlanie i rozpowszechnianie na platformie w ramach jej normalnego funkcjonowania.",
+            "body2": "Ponosisz wyłączną odpowiedzialność za publikowane przez siebie treści. Zabrania się publikowania treści:",
+            "items": [
+                "Nielegalnych, zniesławiających, będących nękaniem lub groźbą.",
+                "O charakterze seksualnym z udziałem osób nieletnich, w jakiejkolwiek formie.",
+                "Naruszających prawa autorskie lub własność intelektualną osób trzecich.",
+                "Podszywających się pod inną osobę.",
+                "Stanowiących spam, oszustwo lub wyłudzenie."
+            ]
+        },
+        "section4": {
+            "title": "4. Krótkie filmy",
+            "body": "Publikowane filmy są ograniczone do 30 sekund i maksymalnie 15 filmów miesięcznie na członka. Każdy film jest automatycznie usuwany 2 miesiące po publikacji."
+        },
+        "section5": {
+            "title": "5. Zgłoszenia i moderacja",
+            "body": "Jeśli jesteś świadkiem niewłaściwego zachowania, możesz zgłosić profil lub treść. Zastrzegamy sobie prawo do usunięcia dowolnych treści lub zawieszenia dowolnego konta naruszającego niniejsze warunki, według własnego uznania."
+        },
+        "section6": {
+            "title": "6. Zabronione użycie",
+            "lead": "Zabrania się:",
+            "items": [
+                "Używania robotów lub zautomatyzowanych skryptów w celu uzyskania dostępu do strony.",
+                "Prób uzyskania dostępu do kont innych członków.",
+                "Obchodzenia zabezpieczeń strony.",
+                "Wykorzystywania platformy do nieautoryzowanych celów komercyjnych."
+            ]
+        },
+        "section7": {
+            "title": "7. Rozwiązanie umowy",
+            "body": "Możesz zamknąć swoje konto w dowolnym momencie. Możemy również zawiesić lub zakończyć Twój dostęp, jeśli naruszysz niniejsze warunki, bez uprzedzenia w poważnych przypadkach."
+        },
+        "section8": {
+            "title": "8. Ograniczenie odpowiedzialności",
+            "body": "Unebio.com jest dostarczany „tak jak jest”, bez żadnych gwarancji. Nie ponosimy odpowiedzialności za interakcje między członkami, zarówno online, jak i osobiste. Kieruj się rozsądkiem i zachowuj odpowiednią ostrożność podczas spotkań z innymi członkami."
+        },
+        "section9": {
+            "title": "9. Zmiany",
+            "body": "Możemy od czasu do czasu zmieniać niniejsze warunki. Istotne zmiany zostaną ogłoszone na stronie. Dalsze korzystanie z Unebio.com po wprowadzeniu zmian oznacza akceptację nowych warunków."
+        },
+        "section10": {
+            "title": "10. Prawo właściwe",
+            "body": "Niniejsze warunki podlegają prawu prowincji Quebec oraz obowiązującym przepisom prawa Kanady."
+        },
+        "section11": {
+            "title": "11. Skontaktuj się z nami",
+            "contactPrefix": "W razie pytań dotyczących niniejszych warunków napisz do nas na adres:"
+        }
+    },
+    "dataLicenses": {
+        "headTitle": "Licencje danych",
+        "title": "Licencje danych",
+        "updatedAt": "18 września 2026",
+        "intro": "Unebio.com wykorzystuje otwarte dane o kanadyjskich miastach z następujących źródeł, których autorom dziękujemy.",
+        "section1": {
+            "title": "1. Simplemaps — Canada Cities Database",
+            "body": "Lista kanadyjskich miast używana do wyszukiwania miasta na stronie pochodzi częściowo z darmowej bazy danych Canada Cities firmy Simplemaps.com.",
+            "linkText": "Zobacz źródło: simplemaps.com/data/canada-cities"
+        },
+        "section2": {
+            "title": "2. Brandon Himpfen — Canadian Cities and Municipalities Dataset",
+            "body": "Część danych o miastach pochodzi również z otwartego zbioru danych Brandona Himpfena, rozpowszechnianego na licencji MIT.",
+            "linkText": "Zobacz źródło: github.com/brandonhimpfen/cities-canada"
+        }
+    },
+    "usageRules": {
+        "headTitle": "Zasady korzystania",
+        "title": "Zasady korzystania",
+        "updatedAt": "20 września 2026",
+        "intro": "Unebio.com to lokalna sieć społeczna: spotykamy się tu, rozmawiamy, a czasem poznajemy się osobiście. Te zasady uzupełniają nasze warunki ogólne i konkretnie wyjaśniają, czego od Ciebie oczekujemy, aby społeczność pozostała przyjemna i bezpieczna dla wszystkich.",
+        "section1": {
+            "title": "1. Szacunek i uprzejmość",
+            "lead": "Unebio.com opiera się na wzajemnym szacunku między członkami. W każdej chwili zabronione są:",
+            "items": [
+                "Nękanie, zastraszanie lub groźby wobec innego członka.",
+                "Mowa nienawiści związana z pochodzeniem, religią, orientacją seksualną, płcią, niepełnosprawnością lub inną cechą osobistą.",
+                "Nalegania po tym, jak ktoś poprosił Cię o zaprzestanie kontaktu.",
+                "Publiczne oczernianie członka (imię, zdjęcie lub zrzut ekranu) po nieudanym doświadczeniu."
+            ]
+        },
+        "section2": {
+            "title": "2. Autentyczność profilu",
+            "lead": "Aby spotkania opierały się na zaufaniu:",
+            "items": [
+                "Używaj swojego prawdziwego imienia i aktualnych zdjęć siebie.",
+                "Nie podawaj się za kogoś innego i nie używaj zdjęć innej osoby.",
+                "Jeden profil na osobę.",
+                "Podaj szczerze swoje miasto: służy ono do łączenia Cię z członkami z Twojego regionu."
+            ]
+        },
+        "section3": {
+            "title": "3. Udostępniane treści (publikacje, zdjęcia, filmy)",
+            "body": "Publikacje, zdjęcia i filmy muszą pozostać odpowiednie dla publicznej przestrzeni dzielonej przez dorosłych o różnym pochodzeniu. Treści o charakterze jednoznacznie seksualnym, brutalne lub szokujące nie mają miejsca na głównej tablicy, w grupach ani w wieściach z okolicy. Publikuj treści, które zaakceptowałbyś(-abyś), gdyby były wyświetlane obok Twojego imienia."
+        },
+        "section4": {
+            "title": "4. Nagabywanie i handel",
+            "body": "Ogłoszenia drobne są zarezerwowane dla członków do sprzedaży, oddawania lub wynajmu między osobami prywatnymi. Powtarzające się nagabywanie handlowe, akwizycja, spam w prywatnych wiadomościach lub publikacjach, a także promowanie innej strony lub usługi niezwiązanej z życiem społeczności są niedozwolone."
+        },
+        "section5": {
+            "title": "5. Spotykanie się z innymi członkami osobiście",
+            "lead": "Unebio.com ułatwia nawiązywanie kontaktów, ale to, co dzieje się osobiście, pozostaje w Twojej odpowiedzialności. Kilka prostych zasad:",
+            "items": [
+                "Umów się w miejscu publicznym na pierwsze spotkanie.",
+                "Poinformuj bliską osobę o godzinie i miejscu spotkania.",
+                "Zaufaj swojemu osądowi: nigdy nie musisz się tłumaczyć z zakończenia rozmowy lub opuszczenia spotkania, które sprawia, że czujesz się niekomfortowo.",
+                "Zgłoś nam każde nieodpowiednie zachowanie, przed, w trakcie lub po spotkaniu."
+            ]
+        },
+        "section6": {
+            "title": "6. Zgłoszenie problemu",
+            "body": "Każdy profil i każdą publikację można zgłosić bezpośrednio z platformy. Analizujemy wszystkie zgłoszenia i możemy usunąć treść, ostrzec lub zawiesić konto, w zależności od wagi sytuacji, zgodnie z naszymi warunkami ogólnymi."
+        },
+        "section7": {
+            "title": "7. Skontaktuj się z nami",
+            "contactPrefix": "W razie pytań dotyczących tych zasad napisz do:"
+        }
+    }
+}

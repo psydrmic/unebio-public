@@ -1,0 +1,33 @@
+{
+    "title": "Evenementen",
+    "description": "Organiseer of neem deel aan ontmoetingen in de buurt: een koffie onder buren, een afvalinzameling, een buurtfeest. Kies je stad om te zien wat er wordt voorbereid.",
+    "organizeFor": "Organiseren in {{city}}",
+    "searchPlaceholder": "Zoek een stad of dorp om te bekijken...",
+    "noCity": {
+        "text": "Voeg je stad toe op je Bio-pagina om evenementen voor je dorp te kunnen organiseren.",
+        "editProfile": "Mijn profiel bewerken"
+    },
+    "empty": "Momenteel geen aankomende evenementen.",
+    "eventsCount_one": "{{count}} aankomend evenement",
+    "eventsCount_other": "{{count}} aankomende evenementen",
+    "cityView": {
+        "pageTitle": "Evenementen in {{city}}",
+        "eventsCount_one": "{{count}} aankomend evenement",
+        "eventsCount_other": "{{count}} aankomende evenementen",
+        "titlePlaceholder": "Titel van het evenement",
+        "descriptionPlaceholder": "Details, wat er gepland is, wat mee te nemen...",
+        "locationPlaceholder": "Exacte locatie (adres, park, café...)",
+        "startsAt": "Begin",
+        "endsAt": "Einde (optioneel)",
+        "publish": "Evenement organiseren",
+        "empty": "Momenteel geen aankomende evenementen in {{city}}. Organiseer het eerste!",
+        "seoDescription": "Lokale ontmoetingen en evenementen in {{city}} op UneBio.",
+        "organizedBy": "Georganiseerd door {{name}}",
+        "going_one": "{{count}} aanwezige",
+        "going_other": "{{count}} aanwezigen",
+        "interested_one": "{{count}} geïnteresseerde",
+        "interested_other": "{{count}} geïnteresseerden",
+        "cancel": "Evenement annuleren",
+        "confirmCancel": "Dit evenement annuleren? Deze actie is definitief."
+    }
+}

@@ -1,0 +1,65 @@
+{
+    "groups": {
+        "social": "ソーシャル",
+        "community": "コミュニティ",
+        "content": "コンテンツ",
+        "services": "サービス",
+        "mySpace": "マイスペース"
+    },
+    "items": {
+        "feed": "フィード",
+        "findRelations": "つながりを探す",
+        "onlineUsers": "オンラインのユーザー",
+        "conversations": "会話",
+        "nearbyPeople": "近くの人たち",
+        "discoveries": "発見",
+        "newMembers": "新規メンバー",
+        "singles": "独身のメンバー",
+        "groupFeed": "グループフィード",
+        "createGroup": "グループを作成",
+        "villageNews": "村のニュース",
+        "videos": "動画",
+        "live": "ライブ",
+        "classifiedAds": "クラシファイド広告",
+        "bio": "Bio",
+        "events": "イベント",
+        "climat": "気候",
+        "notifications": "通知"
+    },
+    "stats": {
+        "title": "統計",
+        "level": "レベル：{{level}}",
+        "levels": {
+            "zombie": "目覚めかけのゾンビ",
+            "apprentice": "目覚めたばかりの見習い",
+            "cultured": "教養のある人",
+            "seasoned": "経験豊富な熱狂者",
+            "confirmed": "実力のある才能",
+            "machine": "まさに機械のような人",
+            "beast": "コンテンツの怪物",
+            "legend": "地元の伝説",
+            "chosen": "マトリックスの選ばれし者"
+        },
+        "conversations_one": "進行中の会話{{count}}件",
+        "conversations_other": "進行中の会話{{count}}件",
+        "classifiedAds_one": "クラシファイド広告{{count}}件",
+        "classifiedAds_other": "クラシファイド広告{{count}}件",
+        "posts_one": "投稿{{count}}件",
+        "posts_other": "投稿{{count}}件",
+        "discoveries_one": "発見{{count}}件",
+        "discoveries_other": "発見{{count}}件"
+    },
+    "recentBioViews": {
+        "title": "最近見たBio（{{pinned}}/5件ピン留め中）",
+        "unpin": "ピン留めを解除",
+        "pinMax": "ピン留めできるのは最大5件まで",
+        "pin": "ピン留めする"
+    },
+    "header": {
+        "healthPoints": "ヘルスポイント（活動していないと減少します）",
+        "manaPoints": "マナポイント（新しい会話を増やすと減少します）",
+        "unreadMessages_one": "未読メッセージ{{count}}件",
+        "unreadMessages_other": "未読メッセージ{{count}}件",
+        "levelsLinkTitle": "レベルについてもっと詳しく"
+    }
+}

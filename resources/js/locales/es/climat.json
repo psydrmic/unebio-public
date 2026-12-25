@@ -1,0 +1,17 @@
+{
+    "headTitle": "Clima",
+    "title": "Clima — Anomalías de la temperatura mundial",
+    "description": "Seguimiento diario de las anomalías de la temperatura mundial en relación con el promedio preindustrial (1850-1900), a partir de los datos de ERA5 / Copernicus Climate Pulse.",
+    "lastUpdated": "Datos actualizados el {{date}}",
+    "noData": "Las imágenes climáticas aún no se han generado.",
+    "empty": "No hay ninguna imagen climática disponible por el momento.",
+    "images": {
+        "averages": "Promedios de las temperaturas mundiales por período",
+        "monthlyAverages": "Promedios climáticos mensuales",
+        "dailyAnomalies": "Evolución de la anomalía de temperatura diaria",
+        "movingAveragesComparison": "Comparación de los promedios móviles",
+        "last15Days": "Los últimos 15 días",
+        "records": "Récords de las temperaturas mundiales",
+        "monthlyEvolution": "Evolución de las temperaturas promedio mensuales"
+    }
+}

@@ -1,0 +1,65 @@
+{
+    "groups": {
+        "social": "اجتماعی",
+        "community": "انجمن‌ها",
+        "content": "محتوا",
+        "services": "خدمات",
+        "mySpace": "فضای من"
+    },
+    "items": {
+        "feed": "فید",
+        "findRelations": "یافتن رابطه",
+        "onlineUsers": "افراد آنلاین",
+        "conversations": "گفتگوها",
+        "nearbyPeople": "افراد نزدیک",
+        "discoveries": "اکتشافات",
+        "newMembers": "اعضای جدید",
+        "singles": "اعضای مجرد",
+        "groupFeed": "فید گروه",
+        "createGroup": "ساخت گروه",
+        "villageNews": "اخبار روستا",
+        "videos": "ویدیوها",
+        "live": "لایو",
+        "classifiedAds": "آگهی‌های کوچک",
+        "bio": "پروفایل",
+        "events": "رویدادها",
+        "climat": "اقلیم",
+        "notifications": "اعلان‌ها"
+    },
+    "stats": {
+        "title": "آمار",
+        "level": "سطح: {{level}}",
+        "levels": {
+            "zombie": "یک زامبی سرکش",
+            "apprentice": "یک شاگرد بیدارشده",
+            "cultured": "یک روح فرهیخته",
+            "seasoned": "یک علاقه‌مند باتجربه",
+            "confirmed": "یک استعداد اثبات‌شده",
+            "machine": "یک ماشین واقعی",
+            "beast": "یک هیولای تولید محتوا",
+            "legend": "یک افسانه محلی",
+            "chosen": "برگزیده‌ی ماتریکس"
+        },
+        "conversations_one": "{{count}} گفتگوی در جریان",
+        "conversations_other": "{{count}} گفتگوی در جریان",
+        "classifiedAds_one": "{{count}} آگهی",
+        "classifiedAds_other": "{{count}} آگهی",
+        "posts_one": "{{count}} پست",
+        "posts_other": "{{count}} پست",
+        "discoveries_one": "{{count}} اکتشاف",
+        "discoveries_other": "{{count}} اکتشاف"
+    },
+    "recentBioViews": {
+        "title": "آخرین پروفایل‌های مشاهده‌شده ({{pinned}}/5 سنجاق‌شده)",
+        "unpin": "برداشتن سنجاق",
+        "pinMax": "حداکثر 5 پروفایل قابل سنجاق است",
+        "pin": "سنجاق کردن"
+    },
+    "header": {
+        "healthPoints": "امتیاز سلامتی (با بی‌فعالیتی کاهش می‌یابد)",
+        "manaPoints": "امتیاز مانا (با شروع گفتگوهای جدید زیاد کاهش می‌یابد)",
+        "unreadMessages_one": "{{count}} پیام خوانده‌نشده",
+        "unreadMessages_other": "{{count}} پیام خوانده‌نشده",
+        "levelsLinkTitle": "اطلاعات بیشتر درباره‌ی سطح‌ها"
+    }
+}

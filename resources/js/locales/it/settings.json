@@ -1,0 +1,82 @@
+{
+    "layout": {
+        "title": "Impostazioni",
+        "description": "Gestisci il tuo profilo e le impostazioni del tuo account",
+        "nav": {
+            "profile": "Profilo",
+            "security": "Sicurezza",
+            "appearance": "Aspetto"
+        }
+    },
+    "appearance": {
+        "title": "Impostazioni dell'aspetto",
+        "description": "Modifica le impostazioni dell'aspetto del tuo account"
+    },
+    "profile": {
+        "pageTitle": "Impostazioni del profilo",
+        "title": "Profilo",
+        "description": "Modifica il tuo nome e il tuo indirizzo e-mail",
+        "avatar": {
+            "label": "Avatar",
+            "previewAlt": "Anteprima dell'avatar"
+        },
+        "name": {
+            "label": "Nome",
+            "placeholder": "Nome completo"
+        },
+        "username": {
+            "label": "Nome utente",
+            "placeholder": "nome utente"
+        },
+        "bio": {
+            "label": "Bio",
+            "placeholder": "Parlaci di te"
+        },
+        "email": {
+            "label": "Indirizzo e-mail",
+            "placeholder": "Indirizzo e-mail",
+            "unverified": "Il tuo indirizzo e-mail non è verificato.",
+            "resendLink": "Clicca qui per inviare di nuovo l'e-mail di verifica.",
+            "verificationSent": "Un nuovo link di verifica è stato inviato al tuo indirizzo e-mail."
+        },
+        "visibility": {
+            "label": "Visibile sul Web",
+            "help": "Se attivato, la tua pagina Bio può essere mostrata nell'elenco pubblico dei membri e indicizzata dai motori di ricerca (Google, ecc.). Se disattivato, la tua bio resta riservata ai membri connessi."
+        }
+    },
+    "security": {
+        "pageTitle": "Impostazioni di sicurezza",
+        "updatePassword": {
+            "title": "Aggiorna la password",
+            "description": "Assicurati che il tuo account utilizzi una password lunga e casuale per rimanere sicuro"
+        },
+        "currentPassword": {
+            "label": "Password attuale"
+        },
+        "newPassword": {
+            "label": "Nuova password"
+        },
+        "confirmPassword": {
+            "label": "Conferma la password"
+        }
+    },
+    "completeProfile": {
+        "title": "Completa il tuo profilo",
+        "welcome": "Benvenuto/a {{name}}! Prima di continuare, scegli il tuo nome utente e la tua città.",
+        "username": {
+            "label": "Nome utente",
+            "placeholder": "ilmionome",
+            "help": "Lettere, numeri, trattini e trattini bassi."
+        },
+        "city": {
+            "label": "Città",
+            "placeholder": "Seleziona la tua città"
+        },
+        "submit": "Continua",
+        "avatar": {
+            "label": "Foto profilo *",
+            "help": "Obbligatoria — potrai cambiarla in seguito.",
+            "previewAlt": "Anteprima della foto profilo"
+        }
+    }
+}

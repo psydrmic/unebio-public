@@ -1,0 +1,24 @@
+{
+    "title": "Köy haberleri",
+    "description": "Köy haberleri, şehrindeki etkinlikleri, bir çukur keşfini, şehrinde yaşanan bir rahatsızlığı ya da şehrini hareketlendirecek bir şeyi diğer ilişkilerine haber ver. Bağlan!",
+    "publishFor": "{{city}} için yayınla",
+    "searchPlaceholder": "İncelemek için bir şehir veya köy bul...",
+    "noCity": {
+        "text": "Köyün için haber yayınlayabilmek için Profil sayfanda şehrini ekle.",
+        "editProfile": "Profilimi düzenle"
+    },
+    "empty": "Henüz bir haber yayınlanmadı. İlk sen ol!",
+    "newsCount_one": "{{count}} haber",
+    "newsCount_other": "{{count}} haber",
+    "cityView": {
+        "pageTitle": "{{city}} haberleri",
+        "newsCount_one": "{{count}} haber",
+        "newsCount_other": "{{count}} haber",
+        "contentPlaceholder": "{{city}}'de ne var ne yok?",
+        "addImage": "Görsel ekle",
+        "previewAlt": "Önizleme",
+        "publish": "Paylaş",
+        "empty": "{{city}} için henüz haber yok. İlk paylaşan sen ol!",
+        "seoDescription": "UneBio'da {{city}} şehrindeki haberler, etkinlikler ve yerel tartışmalar."
+    }
+}

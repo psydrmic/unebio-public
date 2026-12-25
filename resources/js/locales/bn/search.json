@@ -1,0 +1,19 @@
+{
+    "title": "অনুসন্ধান",
+    "description": "সদস্য, শ্রেণীবদ্ধ বিজ্ঞাপন, আবিষ্কার এবং গ্রামের খবরের মধ্যে খুঁজুন।",
+    "queryPlaceholder": "একটি নাম, শিরোনাম, কীওয়ার্ড খুঁজুন...",
+    "cityPlaceholder": "শহর অনুযায়ী ফিল্টার করুন",
+    "submit": "অনুসন্ধান করুন",
+    "prompt": "অনুসন্ধান শুরু করতে একটি কীওয়ার্ড লিখুন বা একটি শহর বেছে নিন।",
+    "empty": "কোনো ফলাফল নেই।",
+    "sections": {
+        "members_one": "{{count}}জন সদস্য",
+        "members_other": "{{count}}জন সদস্য",
+        "classifiedAds_one": "{{count}}টি শ্রেণীবদ্ধ বিজ্ঞাপন",
+        "classifiedAds_other": "{{count}}টি শ্রেণীবদ্ধ বিজ্ঞাপন",
+        "discoveries_one": "{{count}}টি আবিষ্কার",
+        "discoveries_other": "{{count}}টি আবিষ্কার",
+        "villageNews_one": "{{count}}টি গ্রামের খবর",
+        "villageNews_other": "{{count}}টি গ্রামের খবর"
+    }
+}

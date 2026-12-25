@@ -1,0 +1,11 @@
+{
+    "title": "Yakınındaki kişiler",
+    "noCity": {
+        "text": "Sana yakın yaşayan üyeleri görmek için Profil sayfanda şehrini ekle.",
+        "editProfile": "Profilimi düzenle"
+    },
+    "membersIn": "{{city}} şehrindeki üyeler",
+    "findRelations": "İlişki bul",
+    "write": "Yaz",
+    "noOneInCity": "{{city}} şehrini henüz kimse belirtmedi."
+}

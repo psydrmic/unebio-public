@@ -1,0 +1,12 @@
+{
+    "pageTitle": "Stufen",
+    "title": "Wozu dienen die Stufen?",
+    "intro": "Deine Stufe, sichtbar in der Seitenleiste, spiegelt einfach dein Engagement in der Community über die Zeit wider. Es gibt nichts freizuschalten oder zu verlieren: Je mehr du postest, desto mehr steigt sie.",
+    "postsExplanation": "Sie wird anhand der Gesamtzahl deiner Beiträge berechnet: Sowohl dein Feed als auch deine Dorfneuigkeiten zählen.",
+    "threshold": {
+        "zero": "0 Beiträge",
+        "min_one": "ab {{count}} Beitrag",
+        "min_other": "ab {{count}} Beiträgen"
+    },
+    "backToDashboard": "Zurück zum Feed"
+}

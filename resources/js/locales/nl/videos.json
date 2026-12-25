@@ -1,0 +1,21 @@
+{
+    "title": "Video's",
+    "videoCount_one": "{{count}} video",
+    "videoCount_other": "{{count}} video's",
+    "autoDeleteInfo": "wordt automatisch verwijderd 2 maanden na publicatie.",
+    "remainingCount_one": "Je hebt nog {{remaining}}/{{count}} video deze maand.",
+    "remainingCount_other": "Je hebt nog {{remaining}}/{{count}} video's deze maand.",
+    "addVideo": "Video toevoegen",
+    "videoLabel": "Video (maximaal 30 seconden)",
+    "titleLabel": "Titel",
+    "descriptionOptionalLabel": "Beschrijving (optioneel)",
+    "descriptionLabel": "Beschrijving",
+    "replaceVideoLabel": "Video vervangen (optioneel, leeg laten om de huidige te behouden)",
+    "publish": "Video publiceren",
+    "empty": "Nog geen video.",
+    "confirmDelete": "Deze video verwijderen?",
+    "createdExpires": "{{created}} · verloopt op {{expires}}",
+    "seo": {
+        "description": "Video's gedeeld door de UneBio-gemeenschap."
+    }
+}

@@ -1,0 +1,80 @@
+{
+    "feed": {
+        "title": "グループフィード",
+        "subtitle": "フォローしているグループ、企業、団体の投稿 — 個人のフィードとは別に表示されます。",
+        "emptyFollowText": "まだどのグループもフォローしていません。",
+        "emptyFollowCta": "グループを探す",
+        "emptyPosts": "フォローしているグループはまだ何も投稿していません。"
+    },
+    "create": {
+        "pageTitle": "グループを作成",
+        "heading": "グループ",
+        "subtitle": "自分のグループ・企業・団体のページを作成するか、すでにあるものをフォローしよう。",
+        "newGroupButton": "グループを作成",
+        "form": {
+            "name": "グループまたは企業の名前",
+            "city": "街",
+            "address": "住所",
+            "phone": "電話番号",
+            "website": "ウェブサイト",
+            "openingHours": "営業時間",
+            "openingHoursPlaceholder": "月〜金 9時〜17時",
+            "description": "説明",
+            "avatar": "アバター",
+            "coverPhoto": "カバー写真",
+            "previewAlt": "プレビュー",
+            "submit": "グループを作成する"
+        },
+        "existingGroups": {
+            "title": "既存のグループ",
+            "empty": "まだグループはありません — 最初のグループを作ってみよう！"
+        },
+        "followersCount_one": "フォロワー{{count}}人",
+        "followersCount_other": "フォロワー{{count}}人",
+        "follow": "フォローする",
+        "unfollow": "フォロー解除"
+    },
+    "edit": {
+        "title": "グループを編集",
+        "headTitle": "{{name}}を編集",
+        "form": {
+            "name": "名前",
+            "city": "街",
+            "address": "住所",
+            "phone": "電話番号",
+            "website": "ウェブサイト",
+            "openingHours": "営業時間",
+            "description": "説明",
+            "avatarNew": "新しいアバター（現在のものを維持する場合は空欄のまま）",
+            "coverNew": "新しいカバー写真（現在のものを維持する場合は空欄のまま）"
+        }
+    },
+    "show": {
+        "breadcrumb": "グループ",
+        "edit": "編集",
+        "follow": "フォローする",
+        "unfollow": "フォロー解除",
+        "followersCount_one": "フォロワー{{count}}人",
+        "followersCount_other": "フォロワー{{count}}人",
+        "viewsCount_one": "閲覧数{{count}}回",
+        "viewsCount_other": "閲覧数{{count}}回",
+        "newPostPlaceholder": "{{name}}で今、何かある？",
+        "submitPost": "投稿する",
+        "emptyPosts": "まだ投稿がありません。",
+        "chooseImage": "画像を選択",
+        "imagePreviewAlt": "プレビュー"
+    },
+    "post": {
+        "reactions": {
+            "like": "いいね",
+            "dislike": "よくないね",
+            "share": "シェアする",
+            "notInterested": "興味なし"
+        },
+        "reply": "返信",
+        "replyPlaceholder": "{{name}}に返信...",
+        "confirmDelete": "この投稿を削除しますか？",
+        "postImageAlt": "投稿の画像",
+        "commentPlaceholder": "コメントを書く..."
+    }
+}

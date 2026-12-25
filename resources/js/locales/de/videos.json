@@ -1,0 +1,21 @@
+{
+    "title": "Videos",
+    "videoCount_one": "{{count}} Video",
+    "videoCount_other": "{{count}} Videos",
+    "autoDeleteInfo": "wird 2 Monate nach der Veröffentlichung automatisch gelöscht.",
+    "remainingCount_one": "Dir verbleibt {{remaining}}/{{count}} Video diesen Monat.",
+    "remainingCount_other": "Dir verbleiben {{remaining}}/{{count}} Videos diesen Monat.",
+    "addVideo": "Video hinzufügen",
+    "videoLabel": "Video (maximal 30 Sekunden)",
+    "titleLabel": "Titel",
+    "descriptionOptionalLabel": "Beschreibung (optional)",
+    "descriptionLabel": "Beschreibung",
+    "replaceVideoLabel": "Video ersetzen (optional, leer lassen, um das aktuelle zu behalten)",
+    "publish": "Video veröffentlichen",
+    "empty": "Noch keine Videos.",
+    "confirmDelete": "Dieses Video löschen?",
+    "createdExpires": "{{created}} · läuft ab am {{expires}}",
+    "seo": {
+        "description": "Von der UneBio-Community geteilte Videos."
+    }
+}

@@ -1,0 +1,19 @@
+{
+    "title": "Búsqueda",
+    "description": "Busca entre los miembros, los anuncios clasificados, los descubrimientos y las noticias del pueblo.",
+    "queryPlaceholder": "Buscar un nombre, un título, una palabra clave...",
+    "cityPlaceholder": "Filtrar por ciudad",
+    "submit": "Buscar",
+    "prompt": "Ingresa una palabra clave o elige una ciudad para iniciar la búsqueda.",
+    "empty": "Sin resultados.",
+    "sections": {
+        "members_one": "{{count}} miembro",
+        "members_other": "{{count}} miembros",
+        "classifiedAds_one": "{{count}} anuncio clasificado",
+        "classifiedAds_other": "{{count}} anuncios clasificados",
+        "discoveries_one": "{{count}} descubrimiento",
+        "discoveries_other": "{{count}} descubrimientos",
+        "villageNews_one": "{{count}} noticia del pueblo",
+        "villageNews_other": "{{count}} noticias del pueblo"
+    }
+}

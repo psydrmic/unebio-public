@@ -1,0 +1,46 @@
+{
+    "title": "Mga usapan",
+    "subtitle": "Ang iyong mga pribadong usapan sa ibang mga miyembro.",
+    "tabs": {
+        "active": "Aktibo ({{count}})",
+        "undesirable": "Hindi ninanais ({{count}})"
+    },
+    "empty": {
+        "active": "Wala ka pang aktibong usapan. Sumulat sa isang tao mula sa Dashboard o Maghanap ng relasyon.",
+        "undesirable": "Walang isinantabing usapan."
+    },
+    "defaultUser": "User",
+    "singleBadge": "Single",
+    "mine": "Ikaw: ",
+    "viewProfile": {
+        "title": "Tingnan ang profile",
+        "label": "Tingnan ang bio"
+    },
+    "toggle": {
+        "titleWhenActive": "Markahan bilang hindi ninanais",
+        "titleWhenUndesirable": "Gawing aktibo muli",
+        "forget": "Balewalain ang taong ito",
+        "restore": "Gawing aktibo muli"
+    },
+    "show": {
+        "headTitle": "Usapan kay {{name}}",
+        "headTitleFallback": "Usapan",
+        "defaultUser": "User",
+        "someone": "Ang taong ito",
+        "changeBackground": "Background na larawan",
+        "changeBackgroundTitle": "Palitan ang background na larawan",
+        "markUndesirable": "Markahan bilang hindi ninanais",
+        "restore": "Gawing aktibo muli",
+        "emptyMessages": "Wala pang mensahe. Bumati!",
+        "typingLabel": "nagta-type:",
+        "messagePlaceholder": "Magsulat ng mensahe...",
+        "quickReplies": [
+            "Hindi ako available ng 5-10 minuto",
+            "Sasagutin kita mamaya",
+            "Maraming salamat!!!",
+            "Paalam at magandang gabi, huwag sumuko! Bye",
+            "Salamat sa iyo"
+        ],
+        "quickRepliesLabel": "Mabilisang sagot"
+    }
+}

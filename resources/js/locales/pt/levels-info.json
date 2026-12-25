@@ -1,0 +1,12 @@
+{
+    "pageTitle": "Níveis",
+    "title": "Para que servem os níveis?",
+    "intro": "Seu nível, visível na barra lateral, simplesmente reflete seu envolvimento na comunidade ao longo do tempo. Não há nada para desbloquear nem para perder: quanto mais você publica, mais ele avança.",
+    "postsExplanation": "É calculado com base no número total de publicações que você fez: tanto seu feed quanto as notícias da sua aldeia contam.",
+    "threshold": {
+        "zero": "0 publicações",
+        "min_one": "a partir de {{count}} publicação",
+        "min_other": "a partir de {{count}} publicações"
+    },
+    "backToDashboard": "Voltar ao feed"
+}

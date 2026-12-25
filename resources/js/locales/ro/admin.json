@@ -1,0 +1,137 @@
+{
+    "nav": {
+        "dashboard": "Panou de control",
+        "users": "Utilizatori",
+        "posts": "Publicații",
+        "comments": "Comentarii",
+        "classifiedAds": "Anunțuri mici",
+        "reports": "Semnalări",
+        "groups": "Grupuri",
+        "groupPosts": "Publicații de grup",
+        "videos": "Videoclipuri",
+        "conversations": "Conversații"
+    },
+    "dashboard": {
+        "pageTitle": "Admin — Panou de control",
+        "heading": "Panou de control",
+        "stats": {
+            "users": "Utilizatori",
+            "suspendedUsers": "Conturi suspendate",
+            "newUsersLast7Days": "Înscrieri (7z)",
+            "activeLast7Days": "Activi (7z)",
+            "posts": "Publicații",
+            "comments": "Comentarii",
+            "classifiedAds": "Anunțuri mici",
+            "pendingReports": "Semnalări în așteptare"
+        },
+        "signupsChart": {
+            "title": "Înscrieri — ultimele 14 zile",
+            "tooltip": "{{day}} : {{count}}"
+        }
+    },
+    "classifiedAds": {
+        "pageTitle": "Admin — Anunțuri mici",
+        "heading": "Anunțuri mici",
+        "untitled": "Fără titlu",
+        "deletedAuthor": "Autor șters",
+        "viewAuthor": "Vezi autorul",
+        "deleteConfirm": "Ștergi acest anunț?",
+        "empty": "Niciun anunț mic."
+    },
+    "comments": {
+        "pageTitle": "Admin — Comentarii",
+        "heading": "Comentarii",
+        "deletedAuthor": "Autor șters",
+        "onPost": "la publicația #{{id}}",
+        "viewAuthor": "Vezi autorul",
+        "deleteConfirm": "Ștergi acest comentariu?",
+        "empty": "Niciun comentariu."
+    },
+    "conversationsIndex": {
+        "pageTitle": "Admin — Conversații",
+        "heading": "Conversații private",
+        "disclaimer": "A se folosi doar pentru investigarea semnalărilor sau prevenirea abuzurilor — confidențialitatea membrilor trebuie respectată în afara acestui context.",
+        "summary_one": "{{count}} mesaj · ultima activitate {{date}}",
+        "summary_other": "{{count}} mesaje · ultima activitate {{date}}",
+        "view": "Consultă",
+        "deleteConfirm": "Ștergi definitiv această conversație și toate mesajele ei?",
+        "empty": "Nicio conversație."
+    },
+    "conversationsShow": {
+        "pageTitle": "Admin — Conversație",
+        "backToConversations": "Înapoi la conversații",
+        "deletedUser": "Utilizator șters",
+        "empty": "Niciun mesaj."
+    },
+    "groupPosts": {
+        "pageTitle": "Admin — Publicații de grup",
+        "heading": "Publicații de grup",
+        "deletedGroup": "Grup șters",
+        "deletedAuthor": "Autor șters",
+        "byAuthor": "de {{name}} (@{{username}})",
+        "commentsCount_one": "{{count}} comentariu",
+        "commentsCount_other": "{{count}} comentarii",
+        "viewGroup": "Vezi grupul",
+        "deleteConfirm": "Ștergi această publicație?",
+        "empty": "Nicio publicație."
+    },
+    "groups": {
+        "pageTitle": "Admin — Grupuri",
+        "heading": "Grupuri",
+        "byOwner": "de {{name}} (@{{username}})",
+        "deletedOwner": "Proprietar șters",
+        "unspecifiedCity": "Oraș neprecizat",
+        "createdOn": "creat pe {{date}}",
+        "postsCount_one": "{{count}} publicație",
+        "postsCount_other": "{{count}} publicații",
+        "followersCount_one": "{{count}} abonat",
+        "followersCount_other": "{{count}} abonați",
+        "viewsCount_one": "{{count}} vizualizare",
+        "viewsCount_other": "{{count}} vizualizări",
+        "viewGroup": "Vezi grupul",
+        "deleteConfirm": "Ștergi grupul \"{{name}}\" și toate publicațiile lui?",
+        "empty": "Niciun grup."
+    },
+    "posts": {
+        "pageTitle": "Admin — Publicații",
+        "heading": "Publicații",
+        "deletedAuthor": "Autor șters",
+        "commentsCount_one": "{{count}} comentariu",
+        "commentsCount_other": "{{count}} comentarii",
+        "viewAuthor": "Vezi autorul",
+        "deleteConfirm": "Ștergi această publicație?",
+        "empty": "Nicio publicație."
+    },
+    "users": {
+        "pageTitle": "Admin — Utilizatori",
+        "heading": "Utilizatori",
+        "searchPlaceholder": "Nume, nume de utilizator sau email...",
+        "searchButton": "Caută",
+        "suspended": "Suspendat",
+        "emailUnverified": "Email neverificat",
+        "postsCount_one": "{{count}} publicație",
+        "postsCount_other": "{{count}} publicații",
+        "reportsCount_one": "{{count}} semnalare",
+        "reportsCount_other": "{{count}} semnalări",
+        "registeredOn": "înscris pe {{date}}",
+        "viewBio": "Vezi bio",
+        "verifyEmail": "Validează emailul",
+        "verifyEmailConfirm": "Validezi manual adresa {{email}}?",
+        "reactivate": "Reactivează",
+        "suspend": "Suspendă",
+        "reasonPlaceholder": "Motiv (opțional)",
+        "confirm": "Confirmă",
+        "deleteConfirm": "Ștergi definitiv contul lui {{name}}? Această acțiune este ireversibilă.",
+        "empty": "Niciun utilizator găsit."
+    },
+    "videos": {
+        "pageTitle": "Admin — Videoclipuri",
+        "heading": "Videoclipuri",
+        "deletedAuthor": "Autor șters",
+        "byAuthor": "de {{name}} (@{{username}})",
+        "durationInfo": "{{duration}}s · publicat pe {{date}} · expiră pe {{expires}}",
+        "viewAuthor": "Vezi autorul",
+        "deleteConfirm": "Ștergi acest videoclip?",
+        "empty": "Niciun videoclip."
+    }
+}

@@ -1,0 +1,80 @@
+{
+    "feed": {
+        "title": "Стрічка груп",
+        "subtitle": "Публікації груп, компаній та організацій, на які ти підписаний(-а) — окремо від твоєї особистої стрічки.",
+        "emptyFollowText": "Ти ще не підписаний(-а) на жодну групу.",
+        "emptyFollowCta": "Знайти групи",
+        "emptyPosts": "Групи, на які ти підписаний(-а), ще нічого не опублікували."
+    },
+    "create": {
+        "pageTitle": "Створити групу",
+        "heading": "Групи",
+        "subtitle": "Створи сторінку для своєї групи, компанії чи організації, або підпишись на вже наявні.",
+        "newGroupButton": "Створити групу",
+        "form": {
+            "name": "Назва групи чи компанії",
+            "city": "Місто",
+            "address": "Адреса",
+            "phone": "Телефон",
+            "website": "Вебсайт",
+            "openingHours": "Години роботи",
+            "openingHoursPlaceholder": "Пн-Пт 9:00-17:00",
+            "description": "Опис",
+            "avatar": "Аватар",
+            "coverPhoto": "Обкладинка",
+            "previewAlt": "Прев'ю",
+            "submit": "Створити групу"
+        },
+        "existingGroups": {
+            "title": "Наявні групи",
+            "empty": "Поки що немає груп — стань першим(-ою), хто створить одну!"
+        },
+        "followersCount_one": "{{count}} підписник",
+        "followersCount_other": "{{count}} підписників",
+        "follow": "Підписатися",
+        "unfollow": "Відписатися"
+    },
+    "edit": {
+        "title": "Редагувати групу",
+        "headTitle": "Редагувати {{name}}",
+        "form": {
+            "name": "Назва",
+            "city": "Місто",
+            "address": "Адреса",
+            "phone": "Телефон",
+            "website": "Вебсайт",
+            "openingHours": "Години роботи",
+            "description": "Опис",
+            "avatarNew": "Новий аватар (залиш порожнім, щоб зберегти поточний)",
+            "coverNew": "Нова обкладинка (залиш порожнім, щоб зберегти поточну)"
+        }
+    },
+    "show": {
+        "breadcrumb": "Групи",
+        "edit": "Редагувати",
+        "follow": "Підписатися",
+        "unfollow": "Відписатися",
+        "followersCount_one": "{{count}} підписник",
+        "followersCount_other": "{{count}} підписників",
+        "viewsCount_one": "{{count}} перегляд",
+        "viewsCount_other": "{{count}} переглядів",
+        "newPostPlaceholder": "Що нового в {{name}}?",
+        "submitPost": "Опублікувати",
+        "emptyPosts": "Поки що немає публікацій.",
+        "chooseImage": "Вибрати зображення",
+        "imagePreviewAlt": "Прев'ю"
+    },
+    "post": {
+        "reactions": {
+            "like": "Подобається",
+            "dislike": "Не подобається",
+            "share": "Поділюся",
+            "notInterested": "Не цікавить"
+        },
+        "reply": "Відповісти",
+        "replyPlaceholder": "Відповісти {{name}}...",
+        "confirmDelete": "Видалити цю публікацію?",
+        "postImageAlt": "Зображення публікації",
+        "commentPlaceholder": "Написати коментар..."
+    }
+}

@@ -1,0 +1,34 @@
+{
+    "title": "発見",
+    "summary_one": "コミュニティがシェアした発見{{count}}件。",
+    "summary_other": "コミュニティがシェアした発見{{count}}件。",
+    "newDiscovery": "発見を投稿する",
+    "empty": "まだ発見はシェアされていません。",
+    "categoryCount_one": "発見{{count}}件",
+    "categoryCount_other": "発見{{count}}件",
+    "form": {
+        "titleLabel": "タイトル",
+        "category": "カテゴリー",
+        "url": "ウェブアドレス",
+        "location": "場所",
+        "locationPlaceholder": "住所または場所の名前",
+        "scheduledAt": "日時",
+        "designated": "対象となる人物・団体",
+        "designatedPlaceholder": "人物、グループ、団体の名前",
+        "description": "説明（任意）",
+        "descriptionEdit": "説明",
+        "image": "画像（任意、自動で圧縮されます）",
+        "imageEdit": "新しい画像（現在の画像を維持する場合は空欄のまま）",
+        "previewAlt": "プレビュー",
+        "submit": "発見を投稿する"
+    },
+    "card": {
+        "deleteConfirm": "この発見を削除しますか？",
+        "edit": "編集",
+        "delete": "削除",
+        "view": "見る"
+    },
+    "seo": {
+        "description": "UneBioコミュニティがシェアしたお得な情報、アクティビティ、スポットをチェックしよう。"
+    }
+}

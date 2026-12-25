@@ -1,0 +1,21 @@
+{
+    "title": "Videoclipuri",
+    "videoCount_one": "{{count}} videoclip",
+    "videoCount_other": "{{count}} videoclipuri",
+    "autoDeleteInfo": "se șterge automat la 2 luni după publicare.",
+    "remainingCount_one": "Îți mai rămâne {{remaining}}/{{count}} videoclip luna aceasta.",
+    "remainingCount_other": "Îți mai rămân {{remaining}}/{{count}} videoclipuri luna aceasta.",
+    "addVideo": "Adaugă un videoclip",
+    "videoLabel": "Videoclip (maximum 30 de secunde)",
+    "titleLabel": "Titlu",
+    "descriptionOptionalLabel": "Descriere (opțional)",
+    "descriptionLabel": "Descriere",
+    "replaceVideoLabel": "Înlocuiește videoclipul (opțional, lasă gol pentru a păstra videoclipul actual)",
+    "publish": "Publică videoclipul",
+    "empty": "Niciun videoclip pentru moment.",
+    "confirmDelete": "Ștergi acest videoclip?",
+    "createdExpires": "{{created}} · expiră pe {{expires}}",
+    "seo": {
+        "description": "Videoclipuri distribuite de comunitatea UneBio."
+    }
+}

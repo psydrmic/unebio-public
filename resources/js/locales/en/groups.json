@@ -1,0 +1,80 @@
+{
+    "feed": {
+        "title": "Group feed",
+        "subtitle": "Posts from the groups, businesses and organizations you follow — kept separate from your personal feed.",
+        "emptyFollowText": "You aren't following any group yet.",
+        "emptyFollowCta": "Discover groups",
+        "emptyPosts": "The groups you follow haven't posted anything yet."
+    },
+    "create": {
+        "pageTitle": "Start a group",
+        "heading": "Groups",
+        "subtitle": "Start a page for your group, business or organization, or follow ones that already exist.",
+        "newGroupButton": "Start a group",
+        "form": {
+            "name": "Group or business name",
+            "city": "City",
+            "address": "Address",
+            "phone": "Phone",
+            "website": "Website",
+            "openingHours": "Opening hours",
+            "openingHoursPlaceholder": "Mon-Fri 9am-5pm",
+            "description": "Description",
+            "avatar": "Avatar",
+            "coverPhoto": "Cover photo",
+            "previewAlt": "Preview",
+            "submit": "Create the group"
+        },
+        "existingGroups": {
+            "title": "Existing groups",
+            "empty": "No group yet — be the first to start one!"
+        },
+        "followersCount_one": "{{count}} follower",
+        "followersCount_other": "{{count}} followers",
+        "follow": "Follow",
+        "unfollow": "Unfollow"
+    },
+    "edit": {
+        "title": "Edit group",
+        "headTitle": "Edit {{name}}",
+        "form": {
+            "name": "Name",
+            "city": "City",
+            "address": "Address",
+            "phone": "Phone",
+            "website": "Website",
+            "openingHours": "Opening hours",
+            "description": "Description",
+            "avatarNew": "New avatar (leave empty to keep the current one)",
+            "coverNew": "New cover photo (leave empty to keep the current one)"
+        }
+    },
+    "show": {
+        "breadcrumb": "Groups",
+        "edit": "Edit",
+        "follow": "Follow",
+        "unfollow": "Unfollow",
+        "followersCount_one": "{{count}} follower",
+        "followersCount_other": "{{count}} followers",
+        "viewsCount_one": "{{count}} view",
+        "viewsCount_other": "{{count}} views",
+        "newPostPlaceholder": "What's new at {{name}}?",
+        "submitPost": "Post",
+        "emptyPosts": "No post yet.",
+        "chooseImage": "Choose an image",
+        "imagePreviewAlt": "Preview"
+    },
+    "post": {
+        "reactions": {
+            "like": "Like",
+            "dislike": "Dislike",
+            "share": "Share",
+            "notInterested": "Not interested"
+        },
+        "reply": "Reply",
+        "replyPlaceholder": "Reply to {{name}}...",
+        "confirmDelete": "Delete this post?",
+        "postImageAlt": "Post image",
+        "commentPlaceholder": "Write a comment..."
+    }
+}

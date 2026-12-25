@@ -1,0 +1,140 @@
+{
+    "pageTitle": "Editar meu perfil",
+    "pageSubtitle": "Estas informações aparecem na sua página de perfil pública.",
+    "avatar": {
+        "previewAlt": "Avatar",
+        "changeAlt": "Alterar a foto de perfil",
+        "sectionLabel": "Foto de perfil",
+        "chooseImage": "Escolher uma imagem",
+        "maxSize": "Máximo 2 MB"
+    },
+    "bio": {
+        "label": "Bio",
+        "hint": "Dica: não coloque todos os elementos biográficos abaixo neste texto — mantenha-se discreto e revelador para se destacar das outras bios."
+    },
+    "city": {
+        "label": "Cidade",
+        "placeholder": "Selecione sua cidade"
+    },
+    "personality": {
+        "label": "Personalidade",
+        "options": {
+            "introvert": "Introvertido",
+            "extrovert": "Extrovertido",
+            "ambivert": "Ambivertido"
+        }
+    },
+    "languages": {
+        "label": "Idiomas falados",
+        "hint": "Você pode selecionar vários idiomas."
+    },
+    "dailyRhythm": {
+        "label": "Você é mais...",
+        "hint": "Você pode selecionar mais de uma opção.",
+        "options": {
+            "morning": "Matutino",
+            "evening": "Vespertino",
+            "night": "Noturno"
+        }
+    },
+    "employmentStatus": {
+        "label": "Situação profissional",
+        "hint": "Você pode selecionar várias opções.",
+        "options": {
+            "unemployed": "Desempregado",
+            "job_seeker": "Em busca de emprego",
+            "disability": "Deficiência física e/ou psicológica",
+            "employed": "Empregado",
+            "retired": "Aposentado",
+            "student": "Estudante",
+            "entrepreneur": "Empreendedor",
+            "self_employed": "Autônomo"
+        }
+    },
+    "birthDate": {
+        "label": "Data de nascimento",
+        "hint": "Apenas sua idade será exibida publicamente, nunca sua data de nascimento."
+    },
+    "height": {
+        "label": "Altura",
+        "feetUnit": "pés",
+        "inchUnit": "pol"
+    },
+    "favorites": {
+        "meal": "Refeição favorita",
+        "restaurant": "Restaurante favorito",
+        "musicGenre": "Estilo de música favorito",
+        "movie": "Filme favorito",
+        "activity": "Atividade favorita",
+        "website": "Site favorito",
+        "videoGame": "Videogame favorito",
+        "artist": "Artista ou banda favorita",
+        "quebecPlace": "Lugar favorito no Canadá"
+    },
+    "pets": {
+        "sectionLabel": "Animais de estimação ({{count}}/{{max}})",
+        "addButton": "Adicionar um animal",
+        "speciesPlaceholder": "Espécie (ex.: cachorro)",
+        "namePlaceholder": "Nome",
+        "removeAlt": "Remover este animal",
+        "empty": "Nenhum animal adicionado ainda."
+    },
+    "isSingle": {
+        "label": "Sou solteiro(a)"
+    },
+    "avoidTopics": {
+        "label": "Assuntos a evitar",
+        "hint": "Escolha os assuntos que você prefere não abordar. Você pode selecionar vários.",
+        "options": {
+            "climate": "Mudanças climáticas",
+            "politics": "Política",
+            "religion": "Religião",
+            "sex": "Sexo",
+            "money": "Dinheiro",
+            "family": "Minha família",
+            "other": "Outros"
+        },
+        "otherPlaceholder": "Especifique o assunto..."
+    },
+    "relationshipGoal": {
+        "label": "O que você procura",
+        "options": {
+            "new_relationships": "Procuro novos relacionamentos de amizade ou amorosos",
+            "not_looking": "Não quero outros relacionamentos no momento"
+        }
+    },
+    "meetingPreference": {
+        "label": "Tipo de encontro preferido",
+        "options": {
+            "in_person": "Presencial",
+            "virtual": "Somente virtual",
+            "both": "Ambos"
+        }
+    },
+    "relationshipRadius": {
+        "label": "Raio geográfico desejado para um relacionamento",
+        "options": {
+            "1km": "1 km",
+            "2-4km": "2 a 4 km",
+            "5-7km": "5 a 7 km",
+            "7-10km": "7 a 10 km",
+            "10km+": "10 km ou mais"
+        }
+    },
+    "portfolio": {
+        "sectionLabel": "Portfólio ({{count}}/{{max}})",
+        "addButton": "Adicionar um site",
+        "titlePlaceholder": "Título do site",
+        "descriptionPlaceholder": "Descrição (opcional)",
+        "removeAlt": "Remover este link",
+        "empty": "Nenhum site adicionado ainda."
+    },
+    "photoAlbums": {
+        "sectionLabel": "Álbuns de fotos ({{count}}/{{max}})",
+        "addButton": "Adicionar um álbum",
+        "hint": "Link para um álbum externo (Google Photos, Flickr, etc.), com um título.",
+        "titlePlaceholder": "Título do álbum",
+        "removeAlt": "Remover este álbum",
+        "empty": "Nenhum álbum adicionado ainda."
+    }
+}

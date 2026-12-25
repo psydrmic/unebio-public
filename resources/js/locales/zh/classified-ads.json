@@ -1,0 +1,47 @@
+{
+    "title": "分类广告",
+    "summary_one": "社区分享了 {{count}} 条广告。",
+    "summary_other": "社区分享了 {{count}} 条广告。",
+    "newAd": "发布广告",
+    "empty": "还没有人发布广告。",
+    "categoryCount_one": "{{count}} 条广告",
+    "categoryCount_other": "{{count}} 条广告",
+    "form": {
+        "titleLabel": "标题",
+        "category": "类别",
+        "priceType": "价格类型",
+        "priceTypeUnspecified": "未指定",
+        "priceTypes": {
+            "monthly": "按月",
+            "weekly": "按周",
+            "one_time": "一次性付款",
+            "free": "免费",
+            "other": "其他"
+        },
+        "price": "价格（$）",
+        "priceOther": "请说明价格",
+        "city": "城市",
+        "selectCity": "选择您的城市",
+        "phone": "联系电话",
+        "email": "联系邮箱",
+        "description": "描述（可选）",
+        "photos": "照片（{{current}}/{{max}}，每张最大2MB）",
+        "removePhoto": "移除这张照片",
+        "submit": "发布广告"
+    },
+    "card": {
+        "settledBadge": "交易已达成",
+        "settleConfirm": "将此广告标记为已完成？它仍会显示30天，但会被模糊处理且不含联系方式。",
+        "deleteSettled": "删除广告（交易已达成）",
+        "settledNotice": "此广告已完成，即将被移除。",
+        "writePrivate": "私信联系"
+    },
+    "lightbox": {
+        "close": "关闭",
+        "prev": "上一张照片",
+        "next": "下一张照片"
+    },
+    "seo": {
+        "description": "UneBio 社区会员之间的分类广告。"
+    }
+}

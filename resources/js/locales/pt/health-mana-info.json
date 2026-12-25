@@ -1,0 +1,20 @@
+{
+    "pageTitle": "Pontos de vida e mana",
+    "title": "Como funcionam os pontos de vida e mana?",
+    "intro": "Esses dois medidores, visíveis na barra lateral, refletem sua presença e atividade no UneBio. Não servem para mais nada: sem classificação, sem penalidade oculta.",
+    "health": {
+        "title": "Pontos de vida",
+        "description": "Representam sua presença recente no UneBio.",
+        "up": "Sobem 5% na primeira vez que você se conecta em um dia (até 100%).",
+        "down": "Caem 10% por dia de inatividade (até 0%).",
+        "tip": "A única forma de mantê-los cheios: voltar regularmente."
+    },
+    "mana": {
+        "title": "Pontos de mana",
+        "description": "Representam sua energia social disponível.",
+        "up": "Sobem 2% cada vez que você publica uma contribuição: uma publicação no feed, uma notícia da aldeia, uma descoberta ou um anúncio classificado.",
+        "down": "Caem 1% cada vez que você inicia uma nova conversa.",
+        "tip": "Contribua com o conteúdo da comunidade para reabastecer sua mana."
+    },
+    "backToDashboard": "Voltar ao feed"
+}

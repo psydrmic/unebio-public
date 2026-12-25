@@ -1,0 +1,126 @@
+{
+    "footer": {
+        "privacy": "Privacy",
+        "terms": "Terms",
+        "cookies": "Cookies",
+        "dataLicenses": "Data licenses",
+        "usageRules": "Usage Rules"
+    },
+    "actions": {
+        "save": "Save",
+        "cancel": "Cancel",
+        "delete": "Delete",
+        "edit": "Edit",
+        "close": "Close",
+        "send": "Send",
+        "back": "Back",
+        "loading": "Loading...",
+        "readMore": "Read more...",
+        "remove": "Remove"
+    },
+    "language": {
+        "label": "Language"
+    },
+    "report": {
+        "button": "Report",
+        "chooseReason": "Choose a reason...",
+        "reasons": {
+            "inappropriateBehavior": "Inappropriate behavior",
+            "fakeProfile": "Fake profile",
+            "harassment": "Harassment",
+            "offensiveContent": "Offensive content",
+            "spamOrScam": "Spam or scam",
+            "other": "Other"
+        },
+        "detailsPlaceholder": "Details (optional)",
+        "submit": "Submit report"
+    },
+    "emojiPicker": {
+        "addEmoji": "Add an emoji"
+    },
+    "youtubeEmbed": {
+        "title": "YouTube video"
+    },
+    "notifications": {
+        "title": "Notifications",
+        "markAllRead": "Mark all read",
+        "loading": "Loading...",
+        "empty": "No notifications.",
+        "types": {
+            "message": "sent you a message",
+            "comment": "commented on your post",
+            "reply": "replied to your comment",
+            "groupComment": "commented on your group",
+            "groupReply": "replied to your comment"
+        },
+        "viewAll": "View all notifications"
+    },
+    "languageNames": {
+        "Français": "French",
+        "Anglais": "English",
+        "Espagnol": "Spanish",
+        "Mandarin": "Mandarin",
+        "Arabe": "Arabic",
+        "Portugais": "Portuguese",
+        "Italien": "Italian",
+        "Allemand": "German",
+        "Russe": "Russian",
+        "Vietnamien": "Vietnamese",
+        "Créole haïtien": "Haitian Creole",
+        "Tagalog": "Tagalog",
+        "Pendjabi": "Punjabi",
+        "Ourdou": "Urdu",
+        "Hindi": "Hindi",
+        "Bengali": "Bengali",
+        "Japonais": "Japanese",
+        "Coréen": "Korean",
+        "Polonais": "Polish",
+        "Roumain": "Romanian",
+        "Grec": "Greek",
+        "Turc": "Turkish",
+        "Persan (Farsi)": "Persian (Farsi)",
+        "Néerlandais": "Dutch",
+        "Ukrainien": "Ukrainian"
+    },
+    "infiniteScroll": {
+        "loadingMore": "Loading more posts...",
+        "endOfFeed": "You've seen it all, no more posts to show.",
+        "loadMoreFailed": "Could not load more. Retry"
+    },
+    "badges": {
+        "titles": {
+            "discreet": "Quiet presence",
+            "newcomer": "New face",
+            "active": "Active neighbor",
+            "devoted": "Devoted neighbor",
+            "pillar": "Village pillar",
+            "legend": "Village legend"
+        },
+        "description": {
+            "discreet": "Still new to the village",
+            "newcomer": "Starting to settle into the village",
+            "active": "Regular, well-liked presence",
+            "devoted": "Often contributes positively to village life",
+            "pillar": "Very active and appreciated member of the village",
+            "legend": "Among the most present and generous members of the village"
+        }
+    },
+    "deletePost": {
+        "title": "Are you sure you want to delete your post?",
+        "description": "This cannot be undone: the post, its photos, reactions and comments will be deleted.",
+        "confirm": "Yes, delete"
+    },
+    "imageCarousel": {
+        "previous": "Previous photo",
+        "next": "Next photo",
+        "goTo": "Show photo {{number}}",
+        "counter": "{{current}} / {{total}}"
+    },
+    "imagePicker": {
+        "add": "Add photos",
+        "count": "{{current}} / {{max}} photos",
+        "remove": "Remove this photo",
+        "previewAlt": "Preview of photo {{number}}",
+        "limitReached": "Up to {{max}} photos per post: the extra photos were not added."
+    }
+}

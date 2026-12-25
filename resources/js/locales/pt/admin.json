@@ -1,0 +1,137 @@
+{
+    "nav": {
+        "dashboard": "Painel",
+        "users": "Usuários",
+        "posts": "Publicações",
+        "comments": "Comentários",
+        "classifiedAds": "Anúncios classificados",
+        "reports": "Denúncias",
+        "groups": "Grupos",
+        "groupPosts": "Publicações de grupo",
+        "videos": "Vídeos",
+        "conversations": "Conversas"
+    },
+    "dashboard": {
+        "pageTitle": "Admin — Painel",
+        "heading": "Painel",
+        "stats": {
+            "users": "Usuários",
+            "suspendedUsers": "Contas suspensas",
+            "newUsersLast7Days": "Inscrições (7 dias)",
+            "activeLast7Days": "Ativos (7 dias)",
+            "posts": "Publicações",
+            "comments": "Comentários",
+            "classifiedAds": "Anúncios classificados",
+            "pendingReports": "Denúncias pendentes"
+        },
+        "signupsChart": {
+            "title": "Inscrições — últimos 14 dias",
+            "tooltip": "{{day}}: {{count}}"
+        }
+    },
+    "classifiedAds": {
+        "pageTitle": "Admin — Anúncios classificados",
+        "heading": "Anúncios classificados",
+        "untitled": "Sem título",
+        "deletedAuthor": "Autor excluído",
+        "viewAuthor": "Ver autor",
+        "deleteConfirm": "Excluir este anúncio?",
+        "empty": "Nenhum anúncio classificado."
+    },
+    "comments": {
+        "pageTitle": "Admin — Comentários",
+        "heading": "Comentários",
+        "deletedAuthor": "Autor excluído",
+        "onPost": "na publicação #{{id}}",
+        "viewAuthor": "Ver autor",
+        "deleteConfirm": "Excluir este comentário?",
+        "empty": "Nenhum comentário."
+    },
+    "conversationsIndex": {
+        "pageTitle": "Admin — Conversas",
+        "heading": "Conversas privadas",
+        "disclaimer": "Usar somente para investigar denúncias ou prevenir abusos — a privacidade dos membros deve ser respeitada fora deste contexto.",
+        "summary_one": "{{count}} mensagem · última atividade {{date}}",
+        "summary_other": "{{count}} mensagens · última atividade {{date}}",
+        "view": "Consultar",
+        "deleteConfirm": "Excluir permanentemente esta conversa e todas as suas mensagens?",
+        "empty": "Nenhuma conversa."
+    },
+    "conversationsShow": {
+        "pageTitle": "Admin — Conversa",
+        "backToConversations": "Voltar às conversas",
+        "deletedUser": "Usuário excluído",
+        "empty": "Nenhuma mensagem."
+    },
+    "groupPosts": {
+        "pageTitle": "Admin — Publicações de grupo",
+        "heading": "Publicações de grupo",
+        "deletedGroup": "Grupo excluído",
+        "deletedAuthor": "Autor excluído",
+        "byAuthor": "por {{name}} (@{{username}})",
+        "commentsCount_one": "{{count}} comentário",
+        "commentsCount_other": "{{count}} comentários",
+        "viewGroup": "Ver o grupo",
+        "deleteConfirm": "Excluir esta publicação?",
+        "empty": "Nenhuma publicação."
+    },
+    "groups": {
+        "pageTitle": "Admin — Grupos",
+        "heading": "Grupos",
+        "byOwner": "por {{name}} (@{{username}})",
+        "deletedOwner": "Proprietário excluído",
+        "unspecifiedCity": "Cidade não especificada",
+        "createdOn": "criado em {{date}}",
+        "postsCount_one": "{{count}} publicação",
+        "postsCount_other": "{{count}} publicações",
+        "followersCount_one": "{{count}} seguidor",
+        "followersCount_other": "{{count}} seguidores",
+        "viewsCount_one": "{{count}} visualização",
+        "viewsCount_other": "{{count}} visualizações",
+        "viewGroup": "Ver o grupo",
+        "deleteConfirm": "Excluir o grupo \"{{name}}\" e todas as suas publicações?",
+        "empty": "Nenhum grupo."
+    },
+    "posts": {
+        "pageTitle": "Admin — Publicações",
+        "heading": "Publicações",
+        "deletedAuthor": "Autor excluído",
+        "commentsCount_one": "{{count}} comentário",
+        "commentsCount_other": "{{count}} comentários",
+        "viewAuthor": "Ver autor",
+        "deleteConfirm": "Excluir esta publicação?",
+        "empty": "Nenhuma publicação."
+    },
+    "users": {
+        "pageTitle": "Admin — Usuários",
+        "heading": "Usuários",
+        "searchPlaceholder": "Nome, usuário ou e-mail...",
+        "searchButton": "Pesquisar",
+        "suspended": "Suspenso",
+        "emailUnverified": "E-mail não verificado",
+        "postsCount_one": "{{count}} publicação",
+        "postsCount_other": "{{count}} publicações",
+        "reportsCount_one": "{{count}} denúncia",
+        "reportsCount_other": "{{count}} denúncias",
+        "registeredOn": "registrado em {{date}}",
+        "viewBio": "Ver o perfil",
+        "verifyEmail": "Validar e-mail",
+        "verifyEmailConfirm": "Validar manualmente o endereço {{email}}?",
+        "reactivate": "Reativar",
+        "suspend": "Suspender",
+        "reasonPlaceholder": "Motivo (opcional)",
+        "confirm": "Confirmar",
+        "deleteConfirm": "Excluir permanentemente a conta de {{name}}? Esta ação é irreversível.",
+        "empty": "Nenhum usuário encontrado."
+    },
+    "videos": {
+        "pageTitle": "Admin — Vídeos",
+        "heading": "Vídeos",
+        "deletedAuthor": "Autor excluído",
+        "byAuthor": "por {{name}} (@{{username}})",
+        "durationInfo": "{{duration}}s · publicado em {{date}} · expira em {{expires}}",
+        "viewAuthor": "Ver autor",
+        "deleteConfirm": "Excluir este vídeo?",
+        "empty": "Nenhum vídeo."
+    }
+}

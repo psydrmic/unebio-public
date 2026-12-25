@@ -1,0 +1,80 @@
+{
+    "feed": {
+        "title": "Groepsfeed",
+        "subtitle": "Publicaties van groepen, bedrijven en organisaties die je volgt — apart van je persoonlijke feed.",
+        "emptyFollowText": "Je volgt nog geen enkele groep.",
+        "emptyFollowCta": "Groepen ontdekken",
+        "emptyPosts": "De groepen die je volgt hebben nog niets gepubliceerd."
+    },
+    "create": {
+        "pageTitle": "Groep starten",
+        "heading": "Groepen",
+        "subtitle": "Start een pagina voor je groep, je bedrijf of je organisatie, of volg bestaande groepen.",
+        "newGroupButton": "Groep starten",
+        "form": {
+            "name": "Naam van de groep of het bedrijf",
+            "city": "Stad",
+            "address": "Adres",
+            "phone": "Telefoon",
+            "website": "Website",
+            "openingHours": "Openingsuren",
+            "openingHoursPlaceholder": "Ma-vr 9u-17u",
+            "description": "Beschrijving",
+            "avatar": "Avatar",
+            "coverPhoto": "Omslagfoto",
+            "previewAlt": "Voorbeeld",
+            "submit": "Groep aanmaken"
+        },
+        "existingGroups": {
+            "title": "Bestaande groepen",
+            "empty": "Nog geen groep — wees de eerste om er een te starten!"
+        },
+        "followersCount_one": "{{count}} volger",
+        "followersCount_other": "{{count}} volgers",
+        "follow": "Volgen",
+        "unfollow": "Ontvolgen"
+    },
+    "edit": {
+        "title": "Groep bewerken",
+        "headTitle": "{{name}} bewerken",
+        "form": {
+            "name": "Naam",
+            "city": "Stad",
+            "address": "Adres",
+            "phone": "Telefoon",
+            "website": "Website",
+            "openingHours": "Openingsuren",
+            "description": "Beschrijving",
+            "avatarNew": "Nieuwe avatar (leeg laten om de huidige te behouden)",
+            "coverNew": "Nieuwe omslagfoto (leeg laten om de huidige te behouden)"
+        }
+    },
+    "show": {
+        "breadcrumb": "Groepen",
+        "edit": "Bewerken",
+        "follow": "Volgen",
+        "unfollow": "Ontvolgen",
+        "followersCount_one": "{{count}} volger",
+        "followersCount_other": "{{count}} volgers",
+        "viewsCount_one": "{{count}} weergave",
+        "viewsCount_other": "{{count}} weergaven",
+        "newPostPlaceholder": "Wat is er nieuw bij {{name}}?",
+        "submitPost": "Publiceren",
+        "emptyPosts": "Nog geen publicatie.",
+        "chooseImage": "Afbeelding kiezen",
+        "imagePreviewAlt": "Voorbeeld"
+    },
+    "post": {
+        "reactions": {
+            "like": "Vind ik leuk",
+            "dislike": "Vind ik niet leuk",
+            "share": "Ik deel dit",
+            "notInterested": "Geen interesse"
+        },
+        "reply": "Antwoorden",
+        "replyPlaceholder": "Antwoord aan {{name}}...",
+        "confirmDelete": "Deze publicatie verwijderen?",
+        "postImageAlt": "Afbeelding van de publicatie",
+        "commentPlaceholder": "Schrijf een reactie..."
+    }
+}

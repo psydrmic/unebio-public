@@ -1,0 +1,17 @@
+{
+    "title": "Manm selibatè",
+    "subtitle": "Vil ou an premye, epi jiska {{count}} lòt vil ou chwazi.",
+    "maxCitiesReached": "Maksimòm vil rive",
+    "addCityPlaceholder": "Ajoute yon lòt vil...",
+    "memberCount_one": "{{count}} manm",
+    "memberCount_other": "{{count}} manm",
+    "removeCity": "Retire {{city}}",
+    "noCity": {
+        "text": "Ajoute vil ou sou paj Pwofil ou pou wè selibatè toupre w an premye.",
+        "editProfile": "Modifye pwofil mwen"
+    },
+    "yourCity": "Vil ou",
+    "emptyCity": "Poko gen manm selibatè nan {{city}}.",
+    "loadMore": "Wè plis",
+    "write": "Ekri"
+}

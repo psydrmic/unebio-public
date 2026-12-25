@@ -1,0 +1,82 @@
+{
+    "layout": {
+        "title": "Instellingen",
+        "description": "Beheer je profiel en je accountinstellingen",
+        "nav": {
+            "profile": "Profiel",
+            "security": "Beveiliging",
+            "appearance": "Weergave"
+        }
+    },
+    "appearance": {
+        "title": "Weergave-instellingen",
+        "description": "Wijzig de weergave-instellingen van je account"
+    },
+    "profile": {
+        "pageTitle": "Profielinstellingen",
+        "title": "Profiel",
+        "description": "Wijzig je naam en je e-mailadres",
+        "avatar": {
+            "label": "Avatar",
+            "previewAlt": "Voorbeeld van de avatar"
+        },
+        "name": {
+            "label": "Naam",
+            "placeholder": "Volledige naam"
+        },
+        "username": {
+            "label": "Gebruikersnaam",
+            "placeholder": "gebruikersnaam"
+        },
+        "bio": {
+            "label": "Bio",
+            "placeholder": "Vertel ons over jezelf"
+        },
+        "email": {
+            "label": "E-mailadres",
+            "placeholder": "E-mailadres",
+            "unverified": "Je e-mailadres is niet geverifieerd.",
+            "resendLink": "Klik hier om de verificatie-e-mail opnieuw te versturen.",
+            "verificationSent": "Er is een nieuwe verificatielink naar je e-mailadres verzonden."
+        },
+        "visibility": {
+            "label": "Zichtbaar op het web",
+            "help": "Indien ingeschakeld, kan je Bio-pagina worden weergegeven in de openbare ledenlijst en geïndexeerd worden door zoekmachines (Google, enz.). Indien uitgeschakeld, blijft je bio voorbehouden aan ingelogde leden."
+        }
+    },
+    "security": {
+        "pageTitle": "Beveiligingsinstellingen",
+        "updatePassword": {
+            "title": "Wachtwoord bijwerken",
+            "description": "Zorg ervoor dat je account een lang en willekeurig wachtwoord gebruikt om veilig te blijven"
+        },
+        "currentPassword": {
+            "label": "Huidig wachtwoord"
+        },
+        "newPassword": {
+            "label": "Nieuw wachtwoord"
+        },
+        "confirmPassword": {
+            "label": "Wachtwoord bevestigen"
+        }
+    },
+    "completeProfile": {
+        "title": "Vervolledig je profiel",
+        "welcome": "Welkom {{name}}! Voordat je verdergaat, kies je gebruikersnaam en je stad.",
+        "username": {
+            "label": "Gebruikersnaam",
+            "placeholder": "mijnnaam",
+            "help": "Letters, cijfers, koppeltekens en underscores."
+        },
+        "city": {
+            "label": "Stad",
+            "placeholder": "Selecteer je stad"
+        },
+        "submit": "Doorgaan",
+        "avatar": {
+            "label": "Profielfoto *",
+            "help": "Verplicht — je kunt deze later nog wijzigen.",
+            "previewAlt": "Voorbeeld van de profielfoto"
+        }
+    }
+}

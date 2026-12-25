@@ -1,0 +1,17 @@
+{
+    "headTitle": "Khí hậu",
+    "title": "Khí hậu — Dị thường nhiệt độ toàn cầu",
+    "description": "Theo dõi hàng ngày các dị thường nhiệt độ toàn cầu so với mức trung bình tiền công nghiệp (1850-1900), dựa trên dữ liệu ERA5 / Copernicus Climate Pulse.",
+    "lastUpdated": "Dữ liệu được cập nhật vào {{date}}",
+    "noData": "Hình ảnh khí hậu chưa được tạo.",
+    "empty": "Hiện tại không có hình ảnh khí hậu nào khả dụng.",
+    "images": {
+        "averages": "Nhiệt độ trung bình toàn cầu theo giai đoạn",
+        "monthlyAverages": "Trung bình khí hậu hàng tháng",
+        "dailyAnomalies": "Diễn biến dị thường nhiệt độ hàng ngày",
+        "movingAveragesComparison": "So sánh các trung bình động",
+        "last15Days": "15 ngày qua",
+        "records": "Kỷ lục nhiệt độ toàn cầu",
+        "monthlyEvolution": "Diễn biến nhiệt độ trung bình hàng tháng"
+    }
+}

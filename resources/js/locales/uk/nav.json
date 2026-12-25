@@ -1,0 +1,65 @@
+{
+    "groups": {
+        "social": "Соціальне",
+        "community": "Спільноти",
+        "content": "Контент",
+        "services": "Послуги",
+        "mySpace": "Мій простір"
+    },
+    "items": {
+        "feed": "Стрічка",
+        "findRelations": "Знайти знайомства",
+        "onlineUsers": "Люди онлайн",
+        "conversations": "Розмови",
+        "nearbyPeople": "Люди поруч",
+        "discoveries": "Відкриття",
+        "newMembers": "Нові учасники",
+        "singles": "Одинокі учасники",
+        "groupFeed": "Стрічка груп",
+        "createGroup": "Створити групу",
+        "villageNews": "Новини селища",
+        "videos": "Відео",
+        "live": "Наживо",
+        "classifiedAds": "Оголошення",
+        "bio": "Bio",
+        "events": "Події",
+        "climat": "Клімат",
+        "notifications": "Сповіщення"
+    },
+    "stats": {
+        "title": "Статистика",
+        "level": "Рівень: {{level}}",
+        "levels": {
+            "zombie": "непокірний зомбі",
+            "apprentice": "пробуджений учень",
+            "cultured": "освічений розум",
+            "seasoned": "досвідчений ентузіаст",
+            "confirmed": "підтверджений талант",
+            "machine": "справжня машина",
+            "beast": "звір контенту",
+            "legend": "місцева легенда",
+            "chosen": "обранець матриці"
+        },
+        "conversations_one": "{{count}} активна розмова",
+        "conversations_other": "{{count}} активних розмов",
+        "classifiedAds_one": "{{count}} оголошення",
+        "classifiedAds_other": "{{count}} оголошень",
+        "posts_one": "{{count}} публікація",
+        "posts_other": "{{count}} публікацій",
+        "discoveries_one": "{{count}} відкриття",
+        "discoveries_other": "{{count}} відкриттів"
+    },
+    "recentBioViews": {
+        "title": "Останні переглянуті профілі ({{pinned}}/5 закріплено)",
+        "unpin": "Відкріпити",
+        "pinMax": "Максимум 5 закріплених профілів",
+        "pin": "Закріпити"
+    },
+    "header": {
+        "healthPoints": "Очки життя (знижуються при бездіяльності)",
+        "manaPoints": "Очки мани (знижуються, коли ти починаєш багато нових розмов)",
+        "unreadMessages_one": "{{count}} непрочитане повідомлення",
+        "unreadMessages_other": "{{count}} непрочитаних повідомлень",
+        "levelsLinkTitle": "Дізнатися більше про рівні"
+    }
+}

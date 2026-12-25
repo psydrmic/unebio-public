@@ -1,0 +1,82 @@
+{
+    "layout": {
+        "title": "Configuración",
+        "description": "Administra tu perfil y la configuración de tu cuenta",
+        "nav": {
+            "profile": "Perfil",
+            "security": "Seguridad",
+            "appearance": "Apariencia"
+        }
+    },
+    "appearance": {
+        "title": "Configuración de apariencia",
+        "description": "Modifica la configuración de apariencia de tu cuenta"
+    },
+    "profile": {
+        "pageTitle": "Configuración del perfil",
+        "title": "Perfil",
+        "description": "Modifica tu nombre y tu dirección de correo electrónico",
+        "avatar": {
+            "label": "Avatar",
+            "previewAlt": "Vista previa del avatar"
+        },
+        "name": {
+            "label": "Nombre",
+            "placeholder": "Nombre completo"
+        },
+        "username": {
+            "label": "Nombre de usuario",
+            "placeholder": "nombre de usuario"
+        },
+        "bio": {
+            "label": "Bio",
+            "placeholder": "Cuéntanos sobre ti"
+        },
+        "email": {
+            "label": "Correo electrónico",
+            "placeholder": "Correo electrónico",
+            "unverified": "Tu correo electrónico no está verificado.",
+            "resendLink": "Haz clic aquí para reenviar el correo de verificación.",
+            "verificationSent": "Se envió un nuevo enlace de verificación a tu correo electrónico."
+        },
+        "visibility": {
+            "label": "Visible en la Web",
+            "help": "Si está activado, tu página Bio puede mostrarse en el directorio público de miembros e indexarse por los motores de búsqueda (Google, etc.). Si está desactivado, tu bio queda reservada a los miembros conectados."
+        }
+    },
+    "security": {
+        "pageTitle": "Configuración de seguridad",
+        "updatePassword": {
+            "title": "Actualizar la contraseña",
+            "description": "Asegúrate de que tu cuenta use una contraseña larga y aleatoria para mantenerse segura"
+        },
+        "currentPassword": {
+            "label": "Contraseña actual"
+        },
+        "newPassword": {
+            "label": "Nueva contraseña"
+        },
+        "confirmPassword": {
+            "label": "Confirmar la contraseña"
+        }
+    },
+    "completeProfile": {
+        "title": "Completa tu perfil",
+        "welcome": "¡Bienvenido/a {{name}}! Antes de continuar, elige tu nombre de usuario y tu ciudad.",
+        "username": {
+            "label": "Nombre de usuario",
+            "placeholder": "minombre",
+            "help": "Letras, números, guiones y guiones bajos."
+        },
+        "city": {
+            "label": "Ciudad",
+            "placeholder": "Selecciona tu ciudad"
+        },
+        "submit": "Continuar",
+        "avatar": {
+            "label": "Foto de perfil *",
+            "help": "Obligatoria — podrás cambiarla más tarde.",
+            "previewAlt": "Vista previa de la foto de perfil"
+        }
+    }
+}

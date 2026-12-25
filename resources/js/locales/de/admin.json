@@ -1,0 +1,137 @@
+{
+    "nav": {
+        "dashboard": "Übersicht",
+        "users": "Benutzer",
+        "posts": "Beiträge",
+        "comments": "Kommentare",
+        "classifiedAds": "Kleinanzeigen",
+        "reports": "Meldungen",
+        "groups": "Gruppen",
+        "groupPosts": "Gruppenbeiträge",
+        "videos": "Videos",
+        "conversations": "Unterhaltungen"
+    },
+    "dashboard": {
+        "pageTitle": "Admin — Übersicht",
+        "heading": "Übersicht",
+        "stats": {
+            "users": "Benutzer",
+            "suspendedUsers": "Gesperrte Konten",
+            "newUsersLast7Days": "Anmeldungen (7 Tage)",
+            "activeLast7Days": "Aktiv (7 Tage)",
+            "posts": "Beiträge",
+            "comments": "Kommentare",
+            "classifiedAds": "Kleinanzeigen",
+            "pendingReports": "Ausstehende Meldungen"
+        },
+        "signupsChart": {
+            "title": "Anmeldungen — letzte 14 Tage",
+            "tooltip": "{{day}}: {{count}}"
+        }
+    },
+    "classifiedAds": {
+        "pageTitle": "Admin — Kleinanzeigen",
+        "heading": "Kleinanzeigen",
+        "untitled": "Ohne Titel",
+        "deletedAuthor": "Gelöschter Autor",
+        "viewAuthor": "Autor ansehen",
+        "deleteConfirm": "Diese Anzeige löschen?",
+        "empty": "Keine Kleinanzeigen."
+    },
+    "comments": {
+        "pageTitle": "Admin — Kommentare",
+        "heading": "Kommentare",
+        "deletedAuthor": "Gelöschter Autor",
+        "onPost": "zum Beitrag #{{id}}",
+        "viewAuthor": "Autor ansehen",
+        "deleteConfirm": "Diesen Kommentar löschen?",
+        "empty": "Keine Kommentare."
+    },
+    "conversationsIndex": {
+        "pageTitle": "Admin — Unterhaltungen",
+        "heading": "Private Unterhaltungen",
+        "disclaimer": "Nur zur Untersuchung von Meldungen oder zur Missbrauchsprävention zu verwenden — außerhalb dieses Kontexts muss die Privatsphäre der Mitglieder respektiert werden.",
+        "summary_one": "{{count}} Nachricht · letzte Aktivität {{date}}",
+        "summary_other": "{{count}} Nachrichten · letzte Aktivität {{date}}",
+        "view": "Ansehen",
+        "deleteConfirm": "Diese Unterhaltung und alle ihre Nachrichten endgültig löschen?",
+        "empty": "Keine Unterhaltungen."
+    },
+    "conversationsShow": {
+        "pageTitle": "Admin — Unterhaltung",
+        "backToConversations": "Zurück zu den Unterhaltungen",
+        "deletedUser": "Gelöschter Benutzer",
+        "empty": "Keine Nachrichten."
+    },
+    "groupPosts": {
+        "pageTitle": "Admin — Gruppenbeiträge",
+        "heading": "Gruppenbeiträge",
+        "deletedGroup": "Gelöschte Gruppe",
+        "deletedAuthor": "Gelöschter Autor",
+        "byAuthor": "von {{name}} (@{{username}})",
+        "commentsCount_one": "{{count}} Kommentar",
+        "commentsCount_other": "{{count}} Kommentare",
+        "viewGroup": "Gruppe ansehen",
+        "deleteConfirm": "Diesen Beitrag löschen?",
+        "empty": "Keine Beiträge."
+    },
+    "groups": {
+        "pageTitle": "Admin — Gruppen",
+        "heading": "Gruppen",
+        "byOwner": "von {{name}} (@{{username}})",
+        "deletedOwner": "Gelöschter Inhaber",
+        "unspecifiedCity": "Stadt nicht angegeben",
+        "createdOn": "erstellt am {{date}}",
+        "postsCount_one": "{{count}} Beitrag",
+        "postsCount_other": "{{count}} Beiträge",
+        "followersCount_one": "{{count}} Abonnent",
+        "followersCount_other": "{{count}} Abonnenten",
+        "viewsCount_one": "{{count}} Aufruf",
+        "viewsCount_other": "{{count}} Aufrufe",
+        "viewGroup": "Gruppe ansehen",
+        "deleteConfirm": "Die Gruppe \"{{name}}\" und alle ihre Beiträge löschen?",
+        "empty": "Keine Gruppen."
+    },
+    "posts": {
+        "pageTitle": "Admin — Beiträge",
+        "heading": "Beiträge",
+        "deletedAuthor": "Gelöschter Autor",
+        "commentsCount_one": "{{count}} Kommentar",
+        "commentsCount_other": "{{count}} Kommentare",
+        "viewAuthor": "Autor ansehen",
+        "deleteConfirm": "Diesen Beitrag löschen?",
+        "empty": "Keine Beiträge."
+    },
+    "users": {
+        "pageTitle": "Admin — Benutzer",
+        "heading": "Benutzer",
+        "searchPlaceholder": "Name, Benutzername oder E-Mail...",
+        "searchButton": "Suchen",
+        "suspended": "Gesperrt",
+        "emailUnverified": "E-Mail nicht bestätigt",
+        "postsCount_one": "{{count}} Beitrag",
+        "postsCount_other": "{{count}} Beiträge",
+        "reportsCount_one": "{{count}} Meldung",
+        "reportsCount_other": "{{count}} Meldungen",
+        "registeredOn": "registriert am {{date}}",
+        "viewBio": "Profil ansehen",
+        "verifyEmail": "E-Mail bestätigen",
+        "verifyEmailConfirm": "Adresse {{email}} manuell bestätigen?",
+        "reactivate": "Reaktivieren",
+        "suspend": "Sperren",
+        "reasonPlaceholder": "Grund (optional)",
+        "confirm": "Bestätigen",
+        "deleteConfirm": "Das Konto von {{name}} endgültig löschen? Diese Aktion ist unwiderruflich.",
+        "empty": "Kein Benutzer gefunden."
+    },
+    "videos": {
+        "pageTitle": "Admin — Videos",
+        "heading": "Videos",
+        "deletedAuthor": "Gelöschter Autor",
+        "byAuthor": "von {{name}} (@{{username}})",
+        "durationInfo": "{{duration}}s · veröffentlicht am {{date}} · läuft ab am {{expires}}",
+        "viewAuthor": "Autor ansehen",
+        "deleteConfirm": "Dieses Video löschen?",
+        "empty": "Keine Videos."
+    }
+}

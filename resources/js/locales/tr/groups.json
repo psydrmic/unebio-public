@@ -1,0 +1,80 @@
+{
+    "feed": {
+        "title": "Grup akışı",
+        "subtitle": "Takip ettiğin grupların, işletmelerin ve kurumların paylaşımları — kişisel akışından ayrı.",
+        "emptyFollowText": "Henüz hiçbir grubu takip etmiyorsun.",
+        "emptyFollowCta": "Grupları keşfet",
+        "emptyPosts": "Takip ettiğin gruplar henüz bir şey paylaşmadı."
+    },
+    "create": {
+        "pageTitle": "Grup oluştur",
+        "heading": "Gruplar",
+        "subtitle": "Grubun, işletmen veya kurumun için bir sayfa oluştur, ya da zaten var olanları takip et.",
+        "newGroupButton": "Grup oluştur",
+        "form": {
+            "name": "Grubun veya işletmenin adı",
+            "city": "Şehir",
+            "address": "Adres",
+            "phone": "Telefon",
+            "website": "Web sitesi",
+            "openingHours": "Çalışma saatleri",
+            "openingHoursPlaceholder": "Pzt-Cum 9.00-17.00",
+            "description": "Açıklama",
+            "avatar": "Profil resmi",
+            "coverPhoto": "Kapak fotoğrafı",
+            "previewAlt": "Önizleme",
+            "submit": "Grubu oluştur"
+        },
+        "existingGroups": {
+            "title": "Mevcut gruplar",
+            "empty": "Henüz hiç grup yok — ilk oluşturan sen ol!"
+        },
+        "followersCount_one": "{{count}} takipçi",
+        "followersCount_other": "{{count}} takipçi",
+        "follow": "Takip et",
+        "unfollow": "Takibi bırak"
+    },
+    "edit": {
+        "title": "Grubu düzenle",
+        "headTitle": "{{name}} düzenle",
+        "form": {
+            "name": "Ad",
+            "city": "Şehir",
+            "address": "Adres",
+            "phone": "Telefon",
+            "website": "Web sitesi",
+            "openingHours": "Çalışma saatleri",
+            "description": "Açıklama",
+            "avatarNew": "Yeni profil resmi (mevcut olanı korumak için boş bırak)",
+            "coverNew": "Yeni kapak fotoğrafı (mevcut olanı korumak için boş bırak)"
+        }
+    },
+    "show": {
+        "breadcrumb": "Gruplar",
+        "edit": "Düzenle",
+        "follow": "Takip et",
+        "unfollow": "Takibi bırak",
+        "followersCount_one": "{{count}} takipçi",
+        "followersCount_other": "{{count}} takipçi",
+        "viewsCount_one": "{{count}} görüntülenme",
+        "viewsCount_other": "{{count}} görüntülenme",
+        "newPostPlaceholder": "{{name}} için ne var ne yok?",
+        "submitPost": "Paylaş",
+        "emptyPosts": "Henüz bir paylaşım yok.",
+        "chooseImage": "Görsel seç",
+        "imagePreviewAlt": "Önizleme"
+    },
+    "post": {
+        "reactions": {
+            "like": "Beğendim",
+            "dislike": "Beğenmedim",
+            "share": "Paylaşıyorum",
+            "notInterested": "İlgilenmiyorum"
+        },
+        "reply": "Cevapla",
+        "replyPlaceholder": "{{name}} kişisine cevap yaz...",
+        "confirmDelete": "Bu paylaşım silinsin mi?",
+        "postImageAlt": "Paylaşım görseli",
+        "commentPlaceholder": "Bir yorum yaz..."
+    }
+}

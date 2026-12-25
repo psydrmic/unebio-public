@@ -1,0 +1,69 @@
+{
+    "meta": {
+        "title": "Unebio.com",
+        "ogTitle": "Unebio.com — Çevrendekilerle bağlantıda kalman için %100 Kanada'ya özgü bir sosyal ağ",
+        "ogDescription": "Bölgenden insanları keşfet, profilini oluştur, fikirlerini paylaş ve topluluğunla kolayca iletişim kur."
+    },
+    "nav": {
+        "goToApp": "Unebio.com'a git",
+        "login": "Giriş yap",
+        "register": "Hesap oluştur"
+    },
+    "hero": {
+        "badge": "Kanada'da tasarlanmış bir sosyal ağ",
+        "titleLine1": "Sana yakın insanlar,",
+        "titleLine2": "tek bir yerde.",
+        "subtitle": "Profilini oluştur, bölgenden insanları keşfet, fikirlerini paylaş ve topluluğunla kolayca iletişim kur.",
+        "createProfile": "Profilimi oluştur",
+        "alreadyHaveAccount": "Zaten bir hesabım var",
+        "imageAlt": "Unebio.com sosyal ağının önizlemesi"
+    },
+    "intro": {
+        "eyebrow": "Unebio.com",
+        "title": "Bağlantıda kalman için ihtiyacın olan her şey",
+        "subtitle": "Pasif tüketim yerine gerçek bağlantılar kurman için tasarlanmış bir sosyal ağ."
+    },
+    "features": {
+        "profile": {
+            "title": "Profilini oluştur",
+            "description": "Biyografin, şehrin, fotoğrafların ve ilgi alanlarınla kendini tanıt."
+        },
+        "relations": {
+            "title": "İlişki bul",
+            "description": "Sana yakın insanları keşfet ve çevreni genişlet."
+        },
+        "chat": {
+            "title": "Gerçek zamanlı sohbet et",
+            "description": "\"Yazıyor\" göstergesiyle anlık özel konuşmalar."
+        },
+        "feed": {
+            "title": "Akışında paylaş",
+            "description": "Fikirlerini, fotoğraflarını ve bağlantılarını paylaş. Tepki ver ve yorum yap."
+        },
+        "discoveries": {
+            "title": "Keşifler yap",
+            "description": "Toplulukla paylaşılan etkinlikler, fırsatlar ve aktiviteler."
+        },
+        "live": {
+            "title": "Canlı videolar",
+            "description": "Topluluğun kısa videolarında tam ekran gezin.",
+            "badge": "LIVE"
+        },
+        "classifiedAds": {
+            "title": "Küçük ilanlar",
+            "description": "Yerel topluluğunun üyeleriyle al, sat veya takas et."
+        },
+        "singles": {
+            "title": "Bekar üyeler",
+            "description": "Bölgendeki bekarları daha kolay bulman için özel bir bölüm."
+        }
+    },
+    "cta": {
+        "title": "Basit. Yerel. %100 Kanada'ya özgü.",
+        "subtitle": "Unebio.com — gerçek bağlantılar kurmak için tasarlanmış bir sosyal ağ.",
+        "join": "Unebio.com'a katıl"
+    },
+    "footer": {
+        "tagline": "%100 Kanada'ya özgü bir sosyal ağ"
+    }
+}

@@ -1,0 +1,65 @@
+{
+    "groups": {
+        "social": "ਸਮਾਜਿਕ",
+        "community": "ਭਾਈਚਾਰੇ",
+        "content": "ਸਮੱਗਰੀ",
+        "services": "ਸੇਵਾਵਾਂ",
+        "mySpace": "ਮੇਰੀ ਜਗ੍ਹਾ"
+    },
+    "items": {
+        "feed": "ਫੀਡ",
+        "findRelations": "ਸੰਬੰਧ ਲੱਭੋ",
+        "onlineUsers": "ਔਨਲਾਈਨ ਲੋਕ",
+        "conversations": "ਗੱਲਬਾਤ",
+        "nearbyPeople": "ਨੇੜਲੇ ਲੋਕ",
+        "discoveries": "ਖੋਜਾਂ",
+        "newMembers": "ਨਵੇਂ ਮੈਂਬਰ",
+        "singles": "ਸਿੰਗਲ ਮੈਂਬਰ",
+        "groupFeed": "ਸਮੂਹ ਫੀਡ",
+        "createGroup": "ਸਮੂਹ ਬਣਾਓ",
+        "villageNews": "ਪਿੰਡ ਦੀਆਂ ਖ਼ਬਰਾਂ",
+        "videos": "ਵੀਡੀਓ",
+        "live": "ਲਾਈਵ",
+        "classifiedAds": "ਵਰਗੀਕ੍ਰਿਤ ਇਸ਼ਤਿਹਾਰ",
+        "bio": "ਪ੍ਰੋਫਾਈਲ",
+        "events": "ਸਮਾਗਮ",
+        "climat": "ਜਲਵਾਯੂ",
+        "notifications": "ਸੂਚਨਾਵਾਂ"
+    },
+    "stats": {
+        "title": "ਅੰਕੜੇ",
+        "level": "ਪੱਧਰ: {{level}}",
+        "levels": {
+            "zombie": "ਇੱਕ ਬਾਗੀ ਜ਼ੋਂਬੀ",
+            "apprentice": "ਇੱਕ ਜਾਗਿਆ ਹੋਇਆ ਸਿੱਖਿਆਰਥੀ",
+            "cultured": "ਇੱਕ ਸੰਸਕ੍ਰਿਤ ਮਨ",
+            "seasoned": "ਇੱਕ ਤਜਰਬੇਕਾਰ ਸ਼ੌਕੀਨ",
+            "confirmed": "ਇੱਕ ਪੁਸ਼ਟੀ ਕੀਤੀ ਪ੍ਰਤਿਭਾ",
+            "machine": "ਇੱਕ ਅਸਲੀ ਮਸ਼ੀਨ",
+            "beast": "ਇੱਕ ਸਮੱਗਰੀ ਦਾ ਜਾਨਵਰ",
+            "legend": "ਇੱਕ ਸਥਾਨਕ ਦੰਤਕਥਾ",
+            "chosen": "ਮੈਟ੍ਰਿਕਸ ਦਾ ਇੱਕ ਚੁਣਿਆ ਹੋਇਆ"
+        },
+        "conversations_one": "{{count}} ਚੱਲ ਰਹੀ ਗੱਲਬਾਤ",
+        "conversations_other": "{{count}} ਚੱਲ ਰਹੀਆਂ ਗੱਲਬਾਤਾਂ",
+        "classifiedAds_one": "{{count}} ਵਰਗੀਕ੍ਰਿਤ ਇਸ਼ਤਿਹਾਰ",
+        "classifiedAds_other": "{{count}} ਵਰਗੀਕ੍ਰਿਤ ਇਸ਼ਤਿਹਾਰ",
+        "posts_one": "{{count}} ਪੋਸਟ",
+        "posts_other": "{{count}} ਪੋਸਟਾਂ",
+        "discoveries_one": "{{count}} ਖੋਜ",
+        "discoveries_other": "{{count}} ਖੋਜਾਂ"
+    },
+    "recentBioViews": {
+        "title": "ਹਾਲ ਹੀ ਵਿੱਚ ਵੇਖੇ ਗਏ ਪ੍ਰੋਫਾਈਲ ({{pinned}}/5 ਪਿੰਨ ਕੀਤੇ)",
+        "unpin": "ਅਨਪਿੰਨ ਕਰੋ",
+        "pinMax": "ਵੱਧ ਤੋਂ ਵੱਧ 5 ਪਿੰਨ ਕੀਤੇ ਪ੍ਰੋਫਾਈਲ",
+        "pin": "ਪਿੰਨ ਕਰੋ"
+    },
+    "header": {
+        "healthPoints": "ਜੀਵਨ ਬਿੰਦੂ (ਅਸਰਗਰਮੀ ਨਾਲ ਘਟਦੇ ਹਨ)",
+        "manaPoints": "ਮਾਨਾ ਬਿੰਦੂ (ਨਵੀਆਂ ਗੱਲਾਂਬਾਤਾਂ ਵਧਾਉਣ 'ਤੇ ਘਟਦੇ ਹਨ)",
+        "unreadMessages_one": "{{count}} ਨਾ ਪੜ੍ਹਿਆ ਸੁਨੇਹਾ",
+        "unreadMessages_other": "{{count}} ਨਾ ਪੜ੍ਹੇ ਸੁਨੇਹੇ",
+        "levelsLinkTitle": "ਪੱਧਰਾਂ ਬਾਰੇ ਹੋਰ ਜਾਣੋ"
+    }
+}

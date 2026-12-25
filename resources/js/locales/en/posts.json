@@ -1,0 +1,43 @@
+{
+    "title": "News feed",
+    "sort": {
+        "recent": "Recent",
+        "trending": "Trending"
+    },
+    "form": {
+        "placeholder": "What's new?",
+        "preview": "Preview",
+        "publish": "Publish",
+        "poll": {
+            "toggle": "Poll",
+            "questionPlaceholder": "Ask a question...",
+            "optionPlaceholder": "Option {{number}}",
+            "addOption": "Add an option",
+            "remove": "Remove this option",
+            "title": "Poll",
+            "back": "Back to post"
+        },
+        "chooseImage": "Add an image",
+        "noImageSelected": "No image selected"
+    },
+    "skipped_one": "{{count}} post couldn't be displayed properly and was skipped.",
+    "skipped_other": "{{count}} posts couldn't be displayed properly and were skipped.",
+    "empty": "No posts yet.",
+    "item": {
+        "reactions": {
+            "like": "Like",
+            "dislike": "Dislike",
+            "share": "Share to my bio",
+            "notInterested": "Not interested in this post"
+        },
+        "replyToMessage": "Reply to this message",
+        "replyPlaceholder": "Reply to {{name}}...",
+        "commentPlaceholder": "Write a comment...",
+        "postImageAlt": "Post image",
+        "postImageFullscreenAlt": "Post image, fullscreen",
+        "poll": {
+            "totalVotes_one": "{{count}} vote",
+            "totalVotes_other": "{{count}} votes"
+        }
+    }
+}

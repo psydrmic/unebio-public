@@ -1,0 +1,21 @@
+{
+    "title": "동영상",
+    "videoCount_one": "동영상 {{count}}개",
+    "videoCount_other": "동영상 {{count}}개",
+    "autoDeleteInfo": "게시 후 2개월이 지나면 자동으로 삭제됩니다.",
+    "remainingCount_one": "이번 달에 {{remaining}}/{{count}}개의 동영상을 더 올릴 수 있어요.",
+    "remainingCount_other": "이번 달에 {{remaining}}/{{count}}개의 동영상을 더 올릴 수 있어요.",
+    "addVideo": "동영상 추가",
+    "videoLabel": "동영상 (최대 30초)",
+    "titleLabel": "제목",
+    "descriptionOptionalLabel": "설명 (선택 사항)",
+    "descriptionLabel": "설명",
+    "replaceVideoLabel": "동영상 교체 (선택 사항, 비워두면 기존 동영상 유지)",
+    "publish": "동영상 게시",
+    "empty": "아직 동영상이 없습니다.",
+    "confirmDelete": "이 동영상을 삭제하시겠어요?",
+    "createdExpires": "{{created}} · {{expires}} 만료",
+    "seo": {
+        "description": "UneBio 커뮤니티가 공유한 동영상."
+    }
+}

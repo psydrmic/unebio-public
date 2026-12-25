@@ -1,0 +1,41 @@
+{
+    "title": "موجز الأخبار",
+    "sort": {
+        "recent": "الأحدث",
+        "trending": "الرائج"
+    },
+    "form": {
+        "placeholder": "ما الجديد؟",
+        "preview": "معاينة",
+        "publish": "نشر",
+        "chooseImage": "إضافة صورة",
+        "noImageSelected": "لم يتم اختيار أي صورة",
+        "poll": {
+            "toggle": "استطلاع رأي",
+            "questionPlaceholder": "اطرح سؤالك...",
+            "optionPlaceholder": "الخيار {{number}}",
+            "addOption": "إضافة خيار",
+            "remove": "إزالة هذا الخيار"
+        }
+    },
+    "skipped_one": "{{count}} منشور لم يتمكن من الظهور بشكل صحيح وتم تجاهله.",
+    "skipped_other": "{{count}} منشورات لم تتمكن من الظهور بشكل صحيح وتم تجاهلها.",
+    "empty": "لا توجد منشورات في الوقت الحالي.",
+    "item": {
+        "reactions": {
+            "like": "أحببته",
+            "dislike": "لم يعجبني",
+            "share": "أشاركه على ملفي الشخصي",
+            "notInterested": "لا يهمني هذا المنشور"
+        },
+        "replyToMessage": "الرد على هذه الرسالة",
+        "replyPlaceholder": "الرد على {{name}}...",
+        "commentPlaceholder": "كتابة تعليق...",
+        "postImageAlt": "صورة المنشور",
+        "postImageFullscreenAlt": "صورة المنشور بملء الشاشة",
+        "poll": {
+            "totalVotes_one": "{{count}} صوت",
+            "totalVotes_other": "{{count}} أصوات"
+        }
+    }
+}

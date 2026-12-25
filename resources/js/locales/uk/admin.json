@@ -1,0 +1,137 @@
+{
+    "nav": {
+        "dashboard": "Панель керування",
+        "users": "Користувачі",
+        "posts": "Публікації",
+        "comments": "Коментарі",
+        "classifiedAds": "Оголошення",
+        "reports": "Скарги",
+        "groups": "Групи",
+        "groupPosts": "Публікації груп",
+        "videos": "Відео",
+        "conversations": "Розмови"
+    },
+    "dashboard": {
+        "pageTitle": "Адмін — Панель керування",
+        "heading": "Панель керування",
+        "stats": {
+            "users": "Користувачі",
+            "suspendedUsers": "Заблоковані акаунти",
+            "newUsersLast7Days": "Реєстрації (7 дн.)",
+            "activeLast7Days": "Активні (7 дн.)",
+            "posts": "Публікації",
+            "comments": "Коментарі",
+            "classifiedAds": "Оголошення",
+            "pendingReports": "Скарги в очікуванні"
+        },
+        "signupsChart": {
+            "title": "Реєстрації — останні 14 днів",
+            "tooltip": "{{day}}: {{count}}"
+        }
+    },
+    "classifiedAds": {
+        "pageTitle": "Адмін — Оголошення",
+        "heading": "Оголошення",
+        "untitled": "Без назви",
+        "deletedAuthor": "Автора видалено",
+        "viewAuthor": "Переглянути автора",
+        "deleteConfirm": "Видалити це оголошення?",
+        "empty": "Немає оголошень."
+    },
+    "comments": {
+        "pageTitle": "Адмін — Коментарі",
+        "heading": "Коментарі",
+        "deletedAuthor": "Автора видалено",
+        "onPost": "у публікації №{{id}}",
+        "viewAuthor": "Переглянути автора",
+        "deleteConfirm": "Видалити цей коментар?",
+        "empty": "Немає коментарів."
+    },
+    "conversationsIndex": {
+        "pageTitle": "Адмін — Розмови",
+        "heading": "Приватні розмови",
+        "disclaimer": "Використовувати лише для розслідування скарг або запобігання зловживанням — конфіденційність учасників має поважатись поза цим контекстом.",
+        "summary_one": "{{count}} повідомлення · остання активність {{date}}",
+        "summary_other": "{{count}} повідомлень · остання активність {{date}}",
+        "view": "Переглянути",
+        "deleteConfirm": "Остаточно видалити цю розмову та всі її повідомлення?",
+        "empty": "Немає розмов."
+    },
+    "conversationsShow": {
+        "pageTitle": "Адмін — Розмова",
+        "backToConversations": "Назад до розмов",
+        "deletedUser": "Користувача видалено",
+        "empty": "Немає повідомлень."
+    },
+    "groupPosts": {
+        "pageTitle": "Адмін — Публікації груп",
+        "heading": "Публікації груп",
+        "deletedGroup": "Групу видалено",
+        "deletedAuthor": "Автора видалено",
+        "byAuthor": "від {{name}} (@{{username}})",
+        "commentsCount_one": "{{count}} коментар",
+        "commentsCount_other": "{{count}} коментарів",
+        "viewGroup": "Переглянути групу",
+        "deleteConfirm": "Видалити цю публікацію?",
+        "empty": "Немає публікацій."
+    },
+    "groups": {
+        "pageTitle": "Адмін — Групи",
+        "heading": "Групи",
+        "byOwner": "від {{name}} (@{{username}})",
+        "deletedOwner": "Власника видалено",
+        "unspecifiedCity": "Місто не вказано",
+        "createdOn": "створено {{date}}",
+        "postsCount_one": "{{count}} публікація",
+        "postsCount_other": "{{count}} публікацій",
+        "followersCount_one": "{{count}} підписник",
+        "followersCount_other": "{{count}} підписників",
+        "viewsCount_one": "{{count}} перегляд",
+        "viewsCount_other": "{{count}} переглядів",
+        "viewGroup": "Переглянути групу",
+        "deleteConfirm": "Видалити групу \"{{name}}\" і всі її публікації?",
+        "empty": "Немає груп."
+    },
+    "posts": {
+        "pageTitle": "Адмін — Публікації",
+        "heading": "Публікації",
+        "deletedAuthor": "Автора видалено",
+        "commentsCount_one": "{{count}} коментар",
+        "commentsCount_other": "{{count}} коментарів",
+        "viewAuthor": "Переглянути автора",
+        "deleteConfirm": "Видалити цю публікацію?",
+        "empty": "Немає публікацій."
+    },
+    "users": {
+        "pageTitle": "Адмін — Користувачі",
+        "heading": "Користувачі",
+        "searchPlaceholder": "Ім'я, ім'я користувача або email...",
+        "searchButton": "Пошук",
+        "suspended": "Заблоковано",
+        "emailUnverified": "Email не підтверджено",
+        "postsCount_one": "{{count}} публікація",
+        "postsCount_other": "{{count}} публікацій",
+        "reportsCount_one": "{{count}} скарга",
+        "reportsCount_other": "{{count}} скарг",
+        "registeredOn": "зареєстрований(-а) {{date}}",
+        "viewBio": "Переглянути bio",
+        "verifyEmail": "Підтвердити email",
+        "verifyEmailConfirm": "Підтвердити адресу {{email}} вручну?",
+        "reactivate": "Відновити",
+        "suspend": "Заблокувати",
+        "reasonPlaceholder": "Причина (необов'язково)",
+        "confirm": "Підтвердити",
+        "deleteConfirm": "Остаточно видалити акаунт {{name}}? Цю дію неможливо скасувати.",
+        "empty": "Користувачів не знайдено."
+    },
+    "videos": {
+        "pageTitle": "Адмін — Відео",
+        "heading": "Відео",
+        "deletedAuthor": "Автора видалено",
+        "byAuthor": "від {{name}} (@{{username}})",
+        "durationInfo": "{{duration}}с · опубліковано {{date}} · закінчується {{expires}}",
+        "viewAuthor": "Переглянути автора",
+        "deleteConfirm": "Видалити це відео?",
+        "empty": "Немає відео."
+    }
+}

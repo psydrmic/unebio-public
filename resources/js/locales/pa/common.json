@@ -1,0 +1,108 @@
+{
+    "footer": {
+        "privacy": "ਗੋਪਨੀਅਤਾ",
+        "terms": "ਸ਼ਰਤਾਂ",
+        "cookies": "ਕੂਕੀਜ਼",
+        "dataLicenses": "ਡਾਟਾ ਲਾਇਸੰਸ",
+        "usageRules": "ਵਰਤੋਂ ਨਿਯਮ"
+    },
+    "actions": {
+        "save": "ਸੰਭਾਲੋ",
+        "cancel": "ਰੱਦ ਕਰੋ",
+        "delete": "ਹਟਾਓ",
+        "edit": "ਸੋਧੋ",
+        "close": "ਬੰਦ ਕਰੋ",
+        "send": "ਭੇਜੋ",
+        "back": "ਵਾਪਸ",
+        "loading": "ਲੋਡ ਹੋ ਰਿਹਾ ਹੈ...",
+        "readMore": "ਮੈਂ ਹੋਰ ਪੜ੍ਹਨਾ ਚਾਹੁੰਦਾ/ਚਾਹੁੰਦੀ ਹਾਂ...",
+        "remove": "ਕੱਢੋ"
+    },
+    "language": {
+        "label": "ਭਾਸ਼ਾ"
+    },
+    "report": {
+        "button": "ਰਿਪੋਰਟ ਕਰੋ",
+        "chooseReason": "ਇੱਕ ਕਾਰਨ ਚੁਣੋ...",
+        "reasons": {
+            "inappropriateBehavior": "ਅਣਉਚਿਤ ਵਿਵਹਾਰ",
+            "fakeProfile": "ਨਕਲੀ ਪ੍ਰੋਫਾਈਲ",
+            "harassment": "ਪਰੇਸ਼ਾਨੀ",
+            "offensiveContent": "ਅਪਮਾਨਜਨਕ ਸਮੱਗਰੀ",
+            "spamOrScam": "ਸਪੈਮ ਜਾਂ ਧੋਖਾ",
+            "other": "ਹੋਰ"
+        },
+        "detailsPlaceholder": "ਵੇਰਵੇ (ਵਿਕਲਪਿਕ)",
+        "submit": "ਰਿਪੋਰਟ ਭੇਜੋ"
+    },
+    "emojiPicker": {
+        "addEmoji": "ਇਮੋਜੀ ਸ਼ਾਮਲ ਕਰੋ"
+    },
+    "youtubeEmbed": {
+        "title": "YouTube ਵੀਡੀਓ"
+    },
+    "notifications": {
+        "title": "ਸੂਚਨਾਵਾਂ",
+        "markAllRead": "ਸਭ ਨੂੰ ਪੜ੍ਹਿਆ ਗਿਆ ਵਜੋਂ ਚਿੰਨ੍ਹਿਤ ਕਰੋ",
+        "loading": "ਲੋਡ ਹੋ ਰਿਹਾ ਹੈ...",
+        "empty": "ਕੋਈ ਸੂਚਨਾ ਨਹੀਂ।",
+        "types": {
+            "message": "ਨੇ ਤੁਹਾਨੂੰ ਲਿਖਿਆ",
+            "comment": "ਨੇ ਤੁਹਾਡੀ ਪੋਸਟ 'ਤੇ ਟਿੱਪਣੀ ਕੀਤੀ",
+            "reply": "ਨੇ ਤੁਹਾਡੀ ਟਿੱਪਣੀ ਦਾ ਜਵਾਬ ਦਿੱਤਾ",
+            "groupComment": "ਨੇ ਤੁਹਾਡੇ ਸਮੂਹ 'ਤੇ ਟਿੱਪਣੀ ਕੀਤੀ",
+            "groupReply": "ਨੇ ਤੁਹਾਡੀ ਟਿੱਪਣੀ ਦਾ ਜਵਾਬ ਦਿੱਤਾ"
+        },
+        "viewAll": "ਸਾਰੀਆਂ ਸੂਚਨਾਵਾਂ ਵੇਖੋ"
+    },
+    "languageNames": {
+        "Français": "ਫ੍ਰੈਂਚ",
+        "Anglais": "ਅੰਗਰੇਜ਼ੀ",
+        "Espagnol": "ਸਪੈਨਿਸ਼",
+        "Mandarin": "ਮੈਂਡਰਿਨ",
+        "Arabe": "ਅਰਬੀ",
+        "Portugais": "ਪੁਰਤਗਾਲੀ",
+        "Italien": "ਇਤਾਲਵੀ",
+        "Allemand": "ਜਰਮਨ",
+        "Russe": "ਰੂਸੀ",
+        "Vietnamien": "ਵੀਅਤਨਾਮੀ",
+        "Créole haïtien": "ਹੈਤੀਆਈ ਕ੍ਰੀਓਲ",
+        "Tagalog": "ਤਾਗਾਲੋਗ",
+        "Pendjabi": "ਪੰਜਾਬੀ",
+        "Ourdou": "ਉਰਦੂ",
+        "Hindi": "ਹਿੰਦੀ",
+        "Bengali": "ਬੰਗਾਲੀ",
+        "Japonais": "ਜਾਪਾਨੀ",
+        "Coréen": "ਕੋਰੀਆਈ",
+        "Polonais": "ਪੋਲਿਸ਼",
+        "Roumain": "ਰੋਮਾਨੀਆਈ",
+        "Grec": "ਯੂਨਾਨੀ",
+        "Turc": "ਤੁਰਕੀ",
+        "Persan (Farsi)": "ਫ਼ਾਰਸੀ",
+        "Néerlandais": "ਡੱਚ",
+        "Ukrainien": "ਯੂਕਰੇਨੀ"
+    },
+    "infiniteScroll": {
+        "loadingMore": "ਅਗਲੀਆਂ ਪੋਸਟਾਂ ਲੋਡ ਹੋ ਰਹੀਆਂ ਹਨ...",
+        "endOfFeed": "ਤੁਸੀਂ ਸਭ ਕੁਝ ਵੇਖ ਲਿਆ ਹੈ, ਦਿਖਾਉਣ ਲਈ ਹੋਰ ਕੋਈ ਪੋਸਟ ਨਹੀਂ।",
+        "loadMoreFailed": "ਹੋਰ ਲੋਡ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਿਆ। ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ"
+    },
+    "badges": {
+        "titles": {
+            "discreet": "ਸ਼ਾਂਤ ਸੁਭਾਅ",
+            "newcomer": "ਨਵਾਂ ਚਿਹਰਾ",
+            "active": "ਸਰਗਰਮ ਗੁਆਂਢੀ",
+            "devoted": "ਸਮਰਪਿਤ ਗੁਆਂਢੀ",
+            "pillar": "ਪਿੰਡ ਦਾ ਥੰਮ੍ਹ",
+            "legend": "ਪਿੰਡ ਦੀ ਦੰਤਕਥਾ"
+        },
+        "description": {
+            "discreet": "ਪਿੰਡ ਵਿੱਚ ਅਜੇ ਵੀ ਘੱਟ ਮੌਜੂਦ",
+            "newcomer": "ਪਿੰਡ ਵਿੱਚ ਆਪਣੀ ਪਛਾਣ ਬਣਾਉਣੀ ਸ਼ੁਰੂ ਕਰਦਾ/ਕਰਦੀ ਹੈ",
+            "active": "ਨਿਯਮਤ ਅਤੇ ਪਸੰਦ ਕੀਤੀ ਮੌਜੂਦਗੀ",
+            "devoted": "ਪਿੰਡ ਦੀ ਜ਼ਿੰਦਗੀ ਵਿੱਚ ਅਕਸਰ ਅਤੇ ਸਕਾਰਾਤਮਕ ਯੋਗਦਾਨ ਪਾਉਂਦਾ/ਪਾਉਂਦੀ ਹੈ",
+            "pillar": "ਪਿੰਡ ਦਾ ਬਹੁਤ ਸਰਗਰਮ ਅਤੇ ਬਹੁਤ ਪਸੰਦ ਕੀਤਾ ਮੈਂਬਰ",
+            "legend": "ਪਿੰਡ ਦੇ ਸਭ ਤੋਂ ਮੌਜੂਦ ਅਤੇ ਖੁੱਲ੍ਹੇ ਦਿਲ ਵਾਲੇ ਮੈਂਬਰਾਂ ਵਿੱਚੋਂ"
+        }
+    }
+}

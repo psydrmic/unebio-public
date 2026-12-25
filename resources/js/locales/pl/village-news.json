@@ -1,0 +1,24 @@
+{
+    "title": "Wieści z okolicy",
+    "description": "Wieści z okolicy — informuj swoich znajomych o tym, co dzieje się w Twoim mieście: o odkrytej dziurze w drodze, o jakimś utrudnieniu w Twojej miejscowości albo o czymś, co ożywi Twoją okolicę. Bądź na bieżąco!",
+    "publishFor": "Publikuj dla {{city}}",
+    "searchPlaceholder": "Znajdź miasto lub miejscowość do obserwowania...",
+    "noCity": {
+        "text": "Dodaj swoje miasto na stronie Bio, aby móc publikować wieści dla swojej okolicy.",
+        "editProfile": "Edytuj mój profil"
+    },
+    "empty": "Żadne wieści nie zostały jeszcze opublikowane. Bądź pierwszy!",
+    "newsCount_one": "{{count}} wiadomość",
+    "newsCount_other": "{{count}} wiadomości",
+    "cityView": {
+        "pageTitle": "Wieści z {{city}}",
+        "newsCount_one": "{{count}} wiadomość",
+        "newsCount_other": "{{count}} wiadomości",
+        "contentPlaceholder": "Co nowego w {{city}}?",
+        "addImage": "Dodaj zdjęcie",
+        "previewAlt": "Podgląd",
+        "publish": "Opublikuj",
+        "empty": "Na razie brak wieści dla {{city}}. Bądź pierwszy, który opublikuje!",
+        "seoDescription": "Wiadomości, wydarzenia i lokalne dyskusje w {{city}} na UneBio."
+    }
+}

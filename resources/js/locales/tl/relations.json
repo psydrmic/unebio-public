@@ -1,0 +1,10 @@
+{
+    "title": "Maghanap ng relasyon",
+    "subtitle": "Maghanap ng lungsod para makahanap ng mga miyembro malapit sa iyo.",
+    "searchPlaceholder": "Maghanap ng lungsod...",
+    "memberCount_one": "{{count}} miyembro",
+    "memberCount_other": "{{count}} mga miyembro",
+    "noOneInCity": "Wala pang nagtukoy sa {{city}} bilang kanilang lungsod.",
+    "loadMore": "Tingnan pa",
+    "write": "Magsulat"
+}

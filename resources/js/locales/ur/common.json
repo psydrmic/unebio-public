@@ -1,0 +1,108 @@
+{
+    "footer": {
+        "privacy": "رازداری",
+        "terms": "شرائط",
+        "cookies": "کوکیز",
+        "dataLicenses": "ڈیٹا لائسنس",
+        "usageRules": "استعمال کے اصول"
+    },
+    "actions": {
+        "save": "محفوظ کریں",
+        "cancel": "منسوخ کریں",
+        "delete": "حذف کریں",
+        "edit": "ترمیم کریں",
+        "close": "بند کریں",
+        "send": "بھیجیں",
+        "back": "واپس",
+        "loading": "لوڈ ہو رہا ہے...",
+        "readMore": "میں مزید پڑھنا چاہتا/چاہتی ہوں...",
+        "remove": "ہٹا دیں"
+    },
+    "language": {
+        "label": "زبان"
+    },
+    "report": {
+        "button": "رپورٹ کریں",
+        "chooseReason": "ایک وجہ منتخب کریں...",
+        "reasons": {
+            "inappropriateBehavior": "نامناسب رویہ",
+            "fakeProfile": "جعلی پروفائل",
+            "harassment": "ہراساں کرنا",
+            "offensiveContent": "قابل اعتراض مواد",
+            "spamOrScam": "سپیم یا فراڈ",
+            "other": "دیگر"
+        },
+        "detailsPlaceholder": "تفصیلات (اختیاری)",
+        "submit": "رپورٹ بھیجیں"
+    },
+    "emojiPicker": {
+        "addEmoji": "ایموجی شامل کریں"
+    },
+    "youtubeEmbed": {
+        "title": "یوٹیوب ویڈیو"
+    },
+    "notifications": {
+        "title": "اطلاعات",
+        "markAllRead": "سب کو پڑھا ہوا نشان زد کریں",
+        "loading": "لوڈ ہو رہا ہے...",
+        "empty": "کوئی اطلاع نہیں۔",
+        "types": {
+            "message": "نے آپ کو لکھا",
+            "comment": "نے آپ کی پوسٹ پر تبصرہ کیا",
+            "reply": "نے آپ کے تبصرے کا جواب دیا",
+            "groupComment": "نے آپ کے گروپ پر تبصرہ کیا",
+            "groupReply": "نے آپ کے تبصرے کا جواب دیا"
+        },
+        "viewAll": "تمام اطلاعات دیکھیں"
+    },
+    "languageNames": {
+        "Français": "فرانسیسی",
+        "Anglais": "انگریزی",
+        "Espagnol": "ہسپانوی",
+        "Mandarin": "مینڈرین",
+        "Arabe": "عربی",
+        "Portugais": "پرتگالی",
+        "Italien": "اطالوی",
+        "Allemand": "جرمن",
+        "Russe": "روسی",
+        "Vietnamien": "ویتنامی",
+        "Créole haïtien": "ہیٹی کریول",
+        "Tagalog": "تاگالوگ",
+        "Pendjabi": "پنجابی",
+        "Ourdou": "اردو",
+        "Hindi": "ہندی",
+        "Bengali": "بنگالی",
+        "Japonais": "جاپانی",
+        "Coréen": "کوریائی",
+        "Polonais": "پولش",
+        "Roumain": "رومانیائی",
+        "Grec": "یونانی",
+        "Turc": "ترکی",
+        "Persan (Farsi)": "فارسی",
+        "Néerlandais": "ڈچ",
+        "Ukrainien": "یوکرینی"
+    },
+    "infiniteScroll": {
+        "loadingMore": "اگلی پوسٹس لوڈ ہو رہی ہیں...",
+        "endOfFeed": "آپ نے سب کچھ دیکھ لیا، دکھانے کے لیے مزید کوئی پوسٹ نہیں۔",
+        "loadMoreFailed": "مزید لوڈ نہیں ہو سکا۔ دوبارہ کوشش کریں"
+    },
+    "badges": {
+        "titles": {
+            "discreet": "خاموش روح",
+            "newcomer": "نیا چہرہ",
+            "active": "فعال پڑوسی",
+            "devoted": "پرعزم پڑوسی",
+            "pillar": "گاؤں کا ستون",
+            "legend": "گاؤں کی داستان"
+        },
+        "description": {
+            "discreet": "ابھی گاؤں میں کم موجود ہے",
+            "newcomer": "گاؤں میں اپنی جگہ بنانا شروع کر رہا/رہی ہے",
+            "active": "باقاعدہ اور پسندیدہ موجودگی",
+            "devoted": "گاؤں کی زندگی میں اکثر اور مثبت انداز میں حصہ ڈالتا/ڈالتی ہے",
+            "pillar": "گاؤں کا انتہائی فعال اور پسندیدہ ممبر",
+            "legend": "گاؤں کے سب سے زیادہ موجود اور فیاض ممبران میں شامل"
+        }
+    }
+}

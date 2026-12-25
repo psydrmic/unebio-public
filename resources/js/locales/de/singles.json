@@ -1,0 +1,17 @@
+{
+    "title": "Single-Mitglieder",
+    "subtitle": "Zuerst deine Stadt, dann bis zu {{count}} weitere Städte deiner Wahl.",
+    "maxCitiesReached": "Maximale Anzahl an Städten erreicht",
+    "addCityPlaceholder": "Weitere Stadt hinzufügen...",
+    "memberCount_one": "{{count}} Mitglied",
+    "memberCount_other": "{{count}} Mitglieder",
+    "removeCity": "{{city}} entfernen",
+    "noCity": {
+        "text": "Füge deine Stadt auf deiner Profilseite hinzu, um zuerst Singles in deiner Nähe zu sehen.",
+        "editProfile": "Mein Profil bearbeiten"
+    },
+    "yourCity": "Deine Stadt",
+    "emptyCity": "Derzeit keine Single-Mitglieder in {{city}}.",
+    "loadMore": "Mehr anzeigen",
+    "write": "Schreiben"
+}

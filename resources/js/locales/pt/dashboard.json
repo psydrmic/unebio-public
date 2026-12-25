@@ -1,0 +1,11 @@
+{
+    "title": "Pessoas próximas",
+    "noCity": {
+        "text": "Adicione sua cidade na sua página de perfil para ver os membros que moram perto de você.",
+        "editProfile": "Editar meu perfil"
+    },
+    "membersIn": "Membros em {{city}}",
+    "findRelations": "Encontrar relações",
+    "write": "Escrever",
+    "noOneInCity": "Ninguém mais indicou {{city}} como sua cidade ainda."
+}

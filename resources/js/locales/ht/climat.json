@@ -1,0 +1,17 @@
+{
+    "headTitle": "Klima",
+    "title": "Klima — Anomali tanperati mondyal",
+    "description": "Siveyans chak jou anomali tanperati mondyal parapò ak mwayèn preendistriyèl la (1850-1900), apati done ERA5 / Copernicus Climate Pulse.",
+    "lastUpdated": "Done yo mete ajou {{date}}",
+    "noData": "Imaj klimatik yo poko kreye.",
+    "empty": "Pa gen imaj klimatik disponib pou kounye a.",
+    "images": {
+        "averages": "Mwayèn tanperati mondyal pa peryòd",
+        "monthlyAverages": "Mwayèn klimatik chak mwa",
+        "dailyAnomalies": "Evolisyon anomali tanperati chak jou",
+        "movingAveragesComparison": "Konparezon mwayèn mobil yo",
+        "last15Days": "Dènye 15 jou yo",
+        "records": "Rekò tanperati mondyal yo",
+        "monthlyEvolution": "Evolisyon mwayèn tanperati chak mwa"
+    }
+}

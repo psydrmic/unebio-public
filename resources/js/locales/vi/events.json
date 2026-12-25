@@ -1,0 +1,33 @@
+{
+    "title": "Sự kiện",
+    "description": "Tổ chức hoặc tham gia các buổi gặp gỡ trực tiếp gần bạn: cà phê giữa hàng xóm, dọn rác, tiệc khu phố. Chọn thành phố của bạn để xem những gì đang được chuẩn bị ở đó.",
+    "organizeFor": "Tổ chức tại {{city}}",
+    "searchPlaceholder": "Tìm một thành phố hoặc làng để xem...",
+    "noCity": {
+        "text": "Thêm thành phố của bạn vào trang Bio của bạn để có thể tổ chức sự kiện cho làng của bạn.",
+        "editProfile": "Chỉnh sửa hồ sơ của tôi"
+    },
+    "empty": "Hiện tại không có sự kiện sắp tới.",
+    "eventsCount_one": "{{count}} sự kiện sắp tới",
+    "eventsCount_other": "{{count}} sự kiện sắp tới",
+    "cityView": {
+        "pageTitle": "Sự kiện tại {{city}}",
+        "eventsCount_one": "{{count}} sự kiện sắp tới",
+        "eventsCount_other": "{{count}} sự kiện sắp tới",
+        "titlePlaceholder": "Tiêu đề sự kiện",
+        "descriptionPlaceholder": "Chi tiết, kế hoạch, những gì cần mang theo...",
+        "locationPlaceholder": "Địa điểm chính xác (địa chỉ, công viên, quán cà phê...)",
+        "startsAt": "Bắt đầu",
+        "endsAt": "Kết thúc (tùy chọn)",
+        "publish": "Tổ chức sự kiện",
+        "empty": "Hiện tại không có sự kiện sắp tới tại {{city}}. Hãy là người tổ chức đầu tiên!",
+        "seoDescription": "Các buổi gặp gỡ và sự kiện địa phương tại {{city}} trên UneBio.",
+        "organizedBy": "Được tổ chức bởi {{name}}",
+        "going_one": "{{count}} người tham dự",
+        "going_other": "{{count}} người tham dự",
+        "interested_one": "{{count}} người quan tâm",
+        "interested_other": "{{count}} người quan tâm",
+        "cancel": "Hủy sự kiện",
+        "confirmCancel": "Hủy sự kiện này? Hành động này là vĩnh viễn."
+    }
+}

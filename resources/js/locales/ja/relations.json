@@ -1,0 +1,10 @@
+{
+    "title": "つながりを探す",
+    "subtitle": "近くのメンバーを見つけるには都市を検索してください。",
+    "searchPlaceholder": "都市を検索...",
+    "memberCount_one": "{{count}}人のメンバー",
+    "memberCount_other": "{{count}}人のメンバー",
+    "noOneInCity": "{{city}}を自分の街として登録している人はまだいません。",
+    "loadMore": "もっと見る",
+    "write": "メッセージを送る"
+}

@@ -1,0 +1,41 @@
+{
+    "title": "News feed",
+    "sort": {
+        "recent": "Kamakailan",
+        "trending": "Trending"
+    },
+    "form": {
+        "placeholder": "Ano ang bago?",
+        "preview": "Preview",
+        "publish": "I-publish",
+        "chooseImage": "Magdagdag ng larawan",
+        "noImageSelected": "Walang napiling larawan",
+        "poll": {
+            "toggle": "Botohan",
+            "questionPlaceholder": "Itanong ang iyong tanong...",
+            "optionPlaceholder": "Opsyon {{number}}",
+            "addOption": "Magdagdag ng opsyon",
+            "remove": "Alisin ang opsyong ito"
+        }
+    },
+    "skipped_one": "{{count}} post ang hindi na-display nang maayos at nalaktawan.",
+    "skipped_other": "{{count}} mga post ang hindi na-display nang maayos at nalaktawan.",
+    "empty": "Wala pang post sa ngayon.",
+    "item": {
+        "reactions": {
+            "like": "Gusto ko",
+            "dislike": "Hindi ko gusto",
+            "share": "Ibahagi sa aking profile",
+            "notInterested": "Wala akong interes sa post na ito"
+        },
+        "replyToMessage": "Sagutin ang mensaheng ito",
+        "replyPlaceholder": "Sagutin si {{name}}...",
+        "commentPlaceholder": "Magsulat ng komento...",
+        "postImageAlt": "Larawan ng post",
+        "postImageFullscreenAlt": "Larawan ng post sa buong screen",
+        "poll": {
+            "totalVotes_one": "{{count}} boto",
+            "totalVotes_other": "{{count}} na boto"
+        }
+    }
+}

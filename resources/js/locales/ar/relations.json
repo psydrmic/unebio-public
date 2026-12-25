@@ -1,0 +1,10 @@
+{
+    "title": "البحث عن علاقات",
+    "subtitle": "ابحث عن مدينة للعثور على أعضاء بالقرب منك.",
+    "searchPlaceholder": "البحث عن مدينة...",
+    "memberCount_one": "{{count}} عضو",
+    "memberCount_other": "{{count}} أعضاء",
+    "noOneInCity": "لم يحدد أحد {{city}} كمدينته حتى الآن.",
+    "loadMore": "عرض المزيد",
+    "write": "كتابة رسالة"
+}

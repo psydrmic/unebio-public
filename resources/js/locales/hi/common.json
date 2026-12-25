@@ -1,0 +1,108 @@
+{
+    "footer": {
+        "privacy": "गोपनीयता",
+        "terms": "शर्तें",
+        "cookies": "कुकीज़",
+        "dataLicenses": "डेटा लाइसेंस",
+        "usageRules": "उपयोग के नियम"
+    },
+    "actions": {
+        "save": "सहेजें",
+        "cancel": "रद्द करें",
+        "delete": "हटाएं",
+        "edit": "संपादित करें",
+        "close": "बंद करें",
+        "send": "भेजें",
+        "back": "वापस",
+        "loading": "लोड हो रहा है...",
+        "readMore": "मैं आगे पढ़ना चाहता/चाहती हूँ...",
+        "remove": "हटाएं"
+    },
+    "language": {
+        "label": "भाषा"
+    },
+    "report": {
+        "button": "रिपोर्ट करें",
+        "chooseReason": "एक कारण चुनें...",
+        "reasons": {
+            "inappropriateBehavior": "अनुचित व्यवहार",
+            "fakeProfile": "नकली प्रोफ़ाइल",
+            "harassment": "उत्पीड़न",
+            "offensiveContent": "आपत्तिजनक सामग्री",
+            "spamOrScam": "स्पैम या धोखाधड़ी",
+            "other": "अन्य"
+        },
+        "detailsPlaceholder": "विवरण (वैकल्पिक)",
+        "submit": "रिपोर्ट भेजें"
+    },
+    "emojiPicker": {
+        "addEmoji": "इमोजी जोड़ें"
+    },
+    "youtubeEmbed": {
+        "title": "YouTube वीडियो"
+    },
+    "notifications": {
+        "title": "सूचनाएं",
+        "markAllRead": "सभी को पढ़ा हुआ चिह्नित करें",
+        "loading": "लोड हो रहा है...",
+        "empty": "कोई सूचना नहीं।",
+        "types": {
+            "message": "ने आपको लिखा",
+            "comment": "ने आपकी पोस्ट पर टिप्पणी की",
+            "reply": "ने आपकी टिप्पणी का जवाब दिया",
+            "groupComment": "ने आपके समूह पर टिप्पणी की",
+            "groupReply": "ने आपकी टिप्पणी का जवाब दिया"
+        },
+        "viewAll": "सभी सूचनाएं देखें"
+    },
+    "languageNames": {
+        "Français": "फ्रेंच",
+        "Anglais": "अंग्रेज़ी",
+        "Espagnol": "स्पेनिश",
+        "Mandarin": "मंदारिन",
+        "Arabe": "अरबी",
+        "Portugais": "पुर्तगाली",
+        "Italien": "इतालवी",
+        "Allemand": "जर्मन",
+        "Russe": "रूसी",
+        "Vietnamien": "वियतनामी",
+        "Créole haïtien": "हैतियाई क्रियोल",
+        "Tagalog": "तागालोग",
+        "Pendjabi": "पंजाबी",
+        "Ourdou": "उर्दू",
+        "Hindi": "हिन्दी",
+        "Bengali": "बंगाली",
+        "Japonais": "जापानी",
+        "Coréen": "कोरियाई",
+        "Polonais": "पोलिश",
+        "Roumain": "रोमानियाई",
+        "Grec": "ग्रीक",
+        "Turc": "तुर्की",
+        "Persan (Farsi)": "फ़ारसी",
+        "Néerlandais": "डच",
+        "Ukrainien": "यूक्रेनी"
+    },
+    "infiniteScroll": {
+        "loadingMore": "अगली पोस्ट लोड हो रही हैं...",
+        "endOfFeed": "आपने सब कुछ देख लिया, दिखाने के लिए कोई और पोस्ट नहीं है।",
+        "loadMoreFailed": "आगे लोड नहीं हो सका। पुनः प्रयास करें"
+    },
+    "badges": {
+        "titles": {
+            "discreet": "शांत आत्मा",
+            "newcomer": "नया चेहरा",
+            "active": "सक्रिय पड़ोसी",
+            "devoted": "समर्पित पड़ोसी",
+            "pillar": "गांव का स्तंभ",
+            "legend": "गांव की किंवदंती"
+        },
+        "description": {
+            "discreet": "अभी गांव में बहुत कम उपस्थित",
+            "newcomer": "गांव में अपनी जगह बनाना शुरू कर रहा/रही है",
+            "active": "नियमित और पसंद की जाने वाली उपस्थिति",
+            "devoted": "गांव के जीवन में अक्सर और सकारात्मक रूप से योगदान देता/देती है",
+            "pillar": "गांव का बहुत सक्रिय और बहुत पसंद किया जाने वाला सदस्य",
+            "legend": "गांव के सबसे उपस्थित और उदार सदस्यों में से एक"
+        }
+    }
+}

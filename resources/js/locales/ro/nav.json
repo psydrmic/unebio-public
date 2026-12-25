@@ -1,0 +1,65 @@
+{
+    "groups": {
+        "social": "Social",
+        "community": "Comunități",
+        "content": "Conținut",
+        "services": "Servicii",
+        "mySpace": "Spațiul meu"
+    },
+    "items": {
+        "feed": "Feed",
+        "findRelations": "Găsește relații",
+        "onlineUsers": "Persoane online",
+        "conversations": "Conversații",
+        "nearbyPeople": "Persoane din apropiere",
+        "discoveries": "Descoperiri",
+        "newMembers": "Membri noi",
+        "singles": "Membri singuri",
+        "groupFeed": "Feed grup",
+        "createGroup": "Creează un grup",
+        "villageNews": "Știri din sat",
+        "videos": "Videoclipuri",
+        "live": "Live",
+        "classifiedAds": "Anunțuri mica publicitate",
+        "bio": "Bio",
+        "events": "Evenimente",
+        "climat": "Climă",
+        "notifications": "Notificări"
+    },
+    "stats": {
+        "title": "Statistici",
+        "level": "Nivel: {{level}}",
+        "levels": {
+            "zombie": "un zombi rebel",
+            "apprentice": "un ucenic trezit la viață",
+            "cultured": "un spirit cultivat",
+            "seasoned": "un pasionat experimentat",
+            "confirmed": "un talent confirmat",
+            "machine": "o adevărată mașinărie",
+            "beast": "o fiară a conținutului",
+            "legend": "o legendă locală",
+            "chosen": "un ales al matricei"
+        },
+        "conversations_one": "{{count}} discuție în desfășurare",
+        "conversations_other": "{{count}} discuții în desfășurare",
+        "classifiedAds_one": "{{count}} anunț de mica publicitate",
+        "classifiedAds_other": "{{count}} anunțuri de mica publicitate",
+        "posts_one": "{{count}} publicație",
+        "posts_other": "{{count}} publicații",
+        "discoveries_one": "{{count}} descoperire",
+        "discoveries_other": "{{count}} descoperiri"
+    },
+    "recentBioViews": {
+        "title": "Ultimele bio-uri vizionate ({{pinned}}/5 fixate)",
+        "unpin": "Anulează fixarea",
+        "pinMax": "Maximum 5 profiluri fixate",
+        "pin": "Fixează"
+    },
+    "header": {
+        "healthPoints": "Puncte de viață (scad odată cu inactivitatea)",
+        "manaPoints": "Puncte de mana (scad când începi multe conversații noi)",
+        "unreadMessages_one": "{{count}} mesaj necitit",
+        "unreadMessages_other": "{{count}} mesaje necitite",
+        "levelsLinkTitle": "Află mai multe despre niveluri"
+    }
+}

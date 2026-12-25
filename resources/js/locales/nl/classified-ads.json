@@ -1,0 +1,47 @@
+{
+    "title": "Kleine advertenties",
+    "summary_one": "{{count}} advertentie gedeeld door de gemeenschap.",
+    "summary_other": "{{count}} advertenties gedeeld door de gemeenschap.",
+    "newAd": "Advertentie plaatsen",
+    "empty": "Er is nog geen advertentie gedeeld.",
+    "categoryCount_one": "{{count}} advertentie",
+    "categoryCount_other": "{{count}} advertenties",
+    "form": {
+        "titleLabel": "Titel",
+        "category": "Categorie",
+        "priceType": "Type prijs",
+        "priceTypeUnspecified": "Niet gespecificeerd",
+        "priceTypes": {
+            "monthly": "Per maand",
+            "weekly": "Per week",
+            "one_time": "Eenmalige betaling",
+            "free": "Gratis",
+            "other": "Andere"
+        },
+        "price": "Prijs ($)",
+        "priceOther": "Geef de prijs aan",
+        "city": "Stad",
+        "selectCity": "Selecteer je stad",
+        "phone": "Telefoon om te contacteren",
+        "email": "E-mail om te contacteren",
+        "description": "Beschrijving (optioneel)",
+        "photos": "Foto's ({{current}}/{{max}}, maximaal 2 MB per stuk)",
+        "removePhoto": "Deze foto verwijderen",
+        "submit": "Advertentie publiceren"
+    },
+    "card": {
+        "settledBadge": "Overeenkomst gesloten",
+        "settleConfirm": "Deze advertentie als afgehandeld markeren? Ze blijft nog 30 dagen zichtbaar, wazig en zonder contactgegevens.",
+        "deleteSettled": "Advertentie verwijderen (overeenkomst gesloten)",
+        "settledNotice": "Deze advertentie is afgehandeld en wordt binnenkort verwijderd.",
+        "writePrivate": "Privébericht sturen"
+    },
+    "lightbox": {
+        "close": "Sluiten",
+        "prev": "Vorige foto",
+        "next": "Volgende foto"
+    },
+    "seo": {
+        "description": "Kleine advertenties tussen leden van de UneBio-gemeenschap."
+    }
+}

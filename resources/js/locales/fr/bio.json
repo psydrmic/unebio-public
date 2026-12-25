@@ -1,0 +1,124 @@
+{
+    "title": "Profil",
+    "seo": {
+        "description": "Découvre le profil de {{name}} sur UneBio, le réseau social 100% canadien.",
+        "descriptionWithCity": "Découvre le profil de {{name}} ({{city}}) sur UneBio, le réseau social 100% canadien."
+    },
+    "identity": {
+        "editCover": "Changer la couverture",
+        "editProfile": "Modifier ma bio",
+        "writeMessage": "Écrire",
+        "single": "Célibataire",
+        "inRelationship": "En couple",
+        "age_one": "{{count}} an",
+        "age_other": "{{count}} ans"
+    },
+    "stats": {
+        "relations_one": "{{count}} relation en cours",
+        "relations_other": "{{count}} relations en cours",
+        "discoveries_one": "{{count}} découverte ajoutée",
+        "discoveries_other": "{{count}} découvertes ajoutées",
+        "classifiedAds_one": "{{count}} petite annonce",
+        "classifiedAds_other": "{{count}} petites annonces",
+        "posts_one": "{{count}} publication",
+        "posts_other": "{{count}} publications",
+        "groups_one": "{{count}} page groupe ouverte",
+        "groups_other": "{{count}} pages groupe ouvertes",
+        "villageNews_one": "{{count}} nouvelle du village publiée",
+        "villageNews_other": "{{count}} nouvelles du village publiées",
+        "videos_one": "{{count}} vidéo",
+        "videos_other": "{{count}} vidéos",
+        "healthPoints": "Points de vie (baisse avec l'inactivité)",
+        "manaPoints": "Points de mana (baisse quand tu multiplies les nouvelles conversations)"
+    },
+    "facts": {
+        "personality": "Personnalité",
+        "favoriteMeal": "Repas préféré",
+        "favoriteRestaurant": "Restaurant préféré",
+        "favoriteMusicGenre": "Style de musique préféré",
+        "favoriteMovie": "Film préféré",
+        "favoriteActivity": "Activité préférée",
+        "favoriteWebsite": "Site web préféré",
+        "favoriteVideoGame": "Jeu vidéo préféré",
+        "favoriteArtist": "Artiste ou groupe préféré",
+        "favoriteQuebecPlace": "Lieu préféré au Canada",
+        "relationshipGoal": "Ce que je recherche",
+        "meetingPreference": "Type de rencontres",
+        "relationshipRadius": "Rayon souhaité"
+    },
+    "personalityLabels": {
+        "introvert": "Introverti",
+        "extrovert": "Extraverti",
+        "ambivert": "Ambiverti"
+    },
+    "relationshipGoalLabels": {
+        "new_relationships": "Recherche de nouvelles relations amicales ou amoureuses",
+        "not_looking": "Ne veut pas d'autres relations pour le moment"
+    },
+    "meetingPreferenceLabels": {
+        "in_person": "En présentiel",
+        "virtual": "Virtuelles seulement",
+        "both": "Présentiel et virtuel"
+    },
+    "avoidTopicLabels": {
+        "climate": "Changements climatiques",
+        "politics": "Politique",
+        "religion": "Religion",
+        "sex": "Le sexe",
+        "money": "L'argent",
+        "family": "Ma famille",
+        "other": "Autres"
+    },
+    "employmentStatusLabels": {
+        "unemployed": "Sans emploi",
+        "job_seeker": "Chômeur",
+        "disability": "Invalidité physique et/ou psychologique",
+        "employed": "Employé",
+        "retired": "Retraité",
+        "student": "Aux études",
+        "entrepreneur": "Entrepreneur",
+        "self_employed": "Travailleur autonome"
+    },
+    "dailyRhythmLabels": {
+        "morning": "Du matin",
+        "evening": "Du soir",
+        "night": "De nuit"
+    },
+    "relationshipRadiusLabels": {
+        "1km": "1 km",
+        "2-4km": "2 à 4 km",
+        "5-7km": "5 à 7 km",
+        "7-10km": "7 à 10 km",
+        "10km+": "10 km et +"
+    },
+    "sections": {
+        "avoidTopics": "Sujets à éviter",
+        "employmentStatus": "Situation professionnelle",
+        "dailyRhythm": "Tu es plutôt...",
+        "languages": "Langues parlées",
+        "pets": "Animaux",
+        "photoAlbums": "Albums photos",
+        "portfolio": "Portfolio",
+        "photos": "Photos",
+        "whatsNew": "Quoi de neuf ?",
+        "publications": "Publications"
+    },
+    "memberSince": "Profil membre depuis {{year}}",
+    "photos": {
+        "enlargeAlt": "Agrandir la photo",
+        "removeAlt": "Supprimer cette photo",
+        "add": "Ajouter",
+        "countLabel": "{{current}}/{{max}} photos · 12 Mo maximum par photo"
+    },
+    "lightbox": {
+        "previous": "Photo précédente",
+        "next": "Photo suivante",
+        "counter": "{{current}} / {{total}}"
+    },
+    "postForm": {
+        "placeholder": "Partage quelque chose avec tes relations...",
+        "imagePreviewAlt": "Aperçu",
+        "chooseImage": "Choisir une image",
+        "publish": "Publier"
+    }
+}

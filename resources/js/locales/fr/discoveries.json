@@ -1,0 +1,34 @@
+{
+    "title": "Découvertes",
+    "seo": {
+        "description": "Découvre les bons plans, activités et endroits partagés par la communauté UneBio."
+    },
+    "summary_one": "{{count}} découverte partagée par la communauté.",
+    "summary_other": "{{count}} découvertes partagées par la communauté.",
+    "newDiscovery": "Lancer une découverte",
+    "empty": "Aucune découverte n'a encore été partagée.",
+    "categoryCount_one": "{{count}} découverte",
+    "categoryCount_other": "{{count}} découvertes",
+    "form": {
+        "titleLabel": "Titre",
+        "category": "Catégorie",
+        "url": "Adresse web",
+        "location": "Lieu",
+        "locationPlaceholder": "Adresse ou nom d'un endroit",
+        "scheduledAt": "Date et heure",
+        "designated": "Personne(s) désignée(s) ou organisation",
+        "designatedPlaceholder": "Nom d'une personne, d'un groupe ou d'une organisation",
+        "description": "Description (optionnel)",
+        "descriptionEdit": "Description",
+        "image": "Image (optionnel, compressée automatiquement)",
+        "imageEdit": "Nouvelle image (laisser vide pour garder l'actuelle)",
+        "previewAlt": "Aperçu",
+        "submit": "Publier la découverte"
+    },
+    "card": {
+        "deleteConfirm": "Supprimer cette découverte ?",
+        "edit": "Modifier",
+        "delete": "Supprimer",
+        "view": "Voir"
+    }
+}

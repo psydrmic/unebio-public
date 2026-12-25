@@ -1,0 +1,33 @@
+{
+    "backHome": "Powrót do strony głównej",
+    "codes": {
+        "401": {
+            "title": "Niezalogowany",
+            "description": "Musisz się zalogować, aby uzyskać dostęp do tej strony."
+        },
+        "403": {
+            "title": "Odmowa dostępu",
+            "description": "Nie masz uprawnień, aby uzyskać dostęp do tej strony."
+        },
+        "404": {
+            "title": "Strona nie znaleziona",
+            "description": "Ta strona nie istnieje lub została przeniesiona."
+        },
+        "429": {
+            "title": "Zbyt wiele prób",
+            "description": "Próbowałeś trochę za często. Poczekaj chwilę przed ponowną próbą."
+        },
+        "500": {
+            "title": "Błąd serwera",
+            "description": "Coś poszło nie tak po naszej stronie. Spróbuj ponownie za chwilę."
+        },
+        "503": {
+            "title": "Trwa konserwacja",
+            "description": "Strona jest tymczasowo niedostępna. Spróbuj ponownie za kilka minut."
+        },
+        "default": {
+            "title": "Ups!",
+            "description": "Wystąpił nieoczekiwany błąd."
+        }
+    }
+}

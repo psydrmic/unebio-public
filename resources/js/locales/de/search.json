@@ -1,0 +1,19 @@
+{
+    "title": "Suche",
+    "description": "Durchsuche Mitglieder, Kleinanzeigen, Entdeckungen und Dorfneuigkeiten.",
+    "queryPlaceholder": "Name, Titel, Stichwort suchen...",
+    "cityPlaceholder": "Nach Stadt filtern",
+    "submit": "Suchen",
+    "prompt": "Gib ein Stichwort ein oder wähle eine Stadt, um die Suche zu starten.",
+    "empty": "Keine Ergebnisse.",
+    "sections": {
+        "members_one": "{{count}} Mitglied",
+        "members_other": "{{count}} Mitglieder",
+        "classifiedAds_one": "{{count}} Kleinanzeige",
+        "classifiedAds_other": "{{count}} Kleinanzeigen",
+        "discoveries_one": "{{count}} Entdeckung",
+        "discoveries_other": "{{count}} Entdeckungen",
+        "villageNews_one": "{{count}} Dorfneuigkeit",
+        "villageNews_other": "{{count}} Dorfneuigkeiten"
+    }
+}

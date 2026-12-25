@@ -1,0 +1,17 @@
+{
+    "title": "सिंगल सदस्य",
+    "subtitle": "पहले आपका शहर, और आपकी पसंद के {{count}} अन्य शहरों तक।",
+    "maxCitiesReached": "शहरों की अधिकतम संख्या पहुंच गई",
+    "addCityPlaceholder": "एक और शहर जोड़ें...",
+    "memberCount_one": "{{count}} सदस्य",
+    "memberCount_other": "{{count}} सदस्य",
+    "removeCity": "{{city}} हटाएं",
+    "noCity": {
+        "text": "अपने पास सिंगल लोगों को पहले देखने के लिए अपने प्रोफ़ाइल पेज पर अपना शहर जोड़ें।",
+        "editProfile": "मेरी प्रोफ़ाइल संपादित करें"
+    },
+    "yourCity": "आपका शहर",
+    "emptyCity": "फिलहाल {{city}} में कोई सिंगल सदस्य नहीं।",
+    "loadMore": "और देखें",
+    "write": "लिखें"
+}

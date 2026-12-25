@@ -1,0 +1,108 @@
+{
+    "footer": {
+        "privacy": "Privacy",
+        "terms": "Voorwaarden",
+        "cookies": "Cookies",
+        "dataLicenses": "Datalicenties",
+        "usageRules": "Gebruiksregels"
+    },
+    "actions": {
+        "save": "Opslaan",
+        "cancel": "Annuleren",
+        "delete": "Verwijderen",
+        "edit": "Bewerken",
+        "close": "Sluiten",
+        "send": "Verzenden",
+        "back": "Terug",
+        "loading": "Laden...",
+        "readMore": "Ik wil verder lezen...",
+        "remove": "Verwijderen"
+    },
+    "language": {
+        "label": "Taal"
+    },
+    "report": {
+        "button": "Melden",
+        "chooseReason": "Kies een reden...",
+        "reasons": {
+            "inappropriateBehavior": "Ongepast gedrag",
+            "fakeProfile": "Nepprofiel",
+            "harassment": "Intimidatie",
+            "offensiveContent": "Aanstootgevende inhoud",
+            "spamOrScam": "Spam of oplichting",
+            "other": "Andere"
+        },
+        "detailsPlaceholder": "Details (optioneel)",
+        "submit": "Melding verzenden"
+    },
+    "emojiPicker": {
+        "addEmoji": "Emoji toevoegen"
+    },
+    "youtubeEmbed": {
+        "title": "YouTube-video"
+    },
+    "notifications": {
+        "title": "Meldingen",
+        "markAllRead": "Alles als gelezen markeren",
+        "loading": "Laden...",
+        "empty": "Geen meldingen.",
+        "types": {
+            "message": "heeft je geschreven",
+            "comment": "heeft op je publicatie gereageerd",
+            "reply": "heeft op je reactie gereageerd",
+            "groupComment": "heeft op je groep gereageerd",
+            "groupReply": "heeft op je reactie gereageerd"
+        },
+        "viewAll": "Alle meldingen bekijken"
+    },
+    "languageNames": {
+        "Français": "Frans",
+        "Anglais": "Engels",
+        "Espagnol": "Spaans",
+        "Mandarin": "Mandarijn",
+        "Arabe": "Arabisch",
+        "Portugais": "Portugees",
+        "Italien": "Italiaans",
+        "Allemand": "Duits",
+        "Russe": "Russisch",
+        "Vietnamien": "Vietnamees",
+        "Créole haïtien": "Haïtiaans Creools",
+        "Tagalog": "Tagalog",
+        "Pendjabi": "Punjabi",
+        "Ourdou": "Urdu",
+        "Hindi": "Hindi",
+        "Bengali": "Bengaals",
+        "Japonais": "Japans",
+        "Coréen": "Koreaans",
+        "Polonais": "Pools",
+        "Roumain": "Roemeens",
+        "Grec": "Grieks",
+        "Turc": "Turks",
+        "Persan (Farsi)": "Perzisch (Farsi)",
+        "Néerlandais": "Nederlands",
+        "Ukrainien": "Oekraïens"
+    },
+    "infiniteScroll": {
+        "loadingMore": "Volgende publicaties laden...",
+        "endOfFeed": "Je hebt alles gezien, er zijn geen publicaties meer om te tonen.",
+        "loadMoreFailed": "Kan niet meer laden. Opnieuw proberen"
+    },
+    "badges": {
+        "titles": {
+            "discreet": "Discrete geest",
+            "newcomer": "Nieuw gezicht",
+            "active": "Actieve buur",
+            "devoted": "Toegewijde buur",
+            "pillar": "Pijler van het dorp",
+            "legend": "Legende van het dorp"
+        },
+        "description": {
+            "discreet": "Nog weinig aanwezig in het dorp",
+            "newcomer": "Begint een plek te vinden in het dorp",
+            "active": "Regelmatige en gewaardeerde aanwezigheid",
+            "devoted": "Draagt vaak en positief bij aan het dorpsleven",
+            "pillar": "Zeer actief en zeer gewaardeerd lid van het dorp",
+            "legend": "Een van de meest aanwezige en gulle leden van het dorp"
+        }
+    }
+}

@@ -1,0 +1,124 @@
+{
+    "title": "پروفایل",
+    "identity": {
+        "editCover": "تغییر عکس کاور",
+        "editProfile": "ویرایش پروفایلم",
+        "writeMessage": "نوشتن پیام",
+        "single": "مجرد",
+        "inRelationship": "در رابطه",
+        "age_one": "{{count}} ساله",
+        "age_other": "{{count}} ساله"
+    },
+    "stats": {
+        "relations_one": "{{count}} رابطه در جریان",
+        "relations_other": "{{count}} رابطه در جریان",
+        "discoveries_one": "{{count}} اکتشاف اضافه‌شده",
+        "discoveries_other": "{{count}} اکتشاف اضافه‌شده",
+        "classifiedAds_one": "{{count}} آگهی",
+        "classifiedAds_other": "{{count}} آگهی",
+        "posts_one": "{{count}} پست",
+        "posts_other": "{{count}} پست",
+        "groups_one": "{{count}} صفحه گروه باز شده",
+        "groups_other": "{{count}} صفحه گروه باز شده",
+        "villageNews_one": "{{count}} خبر روستا منتشرشده",
+        "villageNews_other": "{{count}} خبر روستا منتشرشده",
+        "videos_one": "{{count}} ویدیو",
+        "videos_other": "{{count}} ویدیو",
+        "healthPoints": "امتیاز سلامتی (با بی‌فعالیتی کاهش می‌یابد)",
+        "manaPoints": "امتیاز مانا (با شروع گفتگوهای جدید زیاد کاهش می‌یابد)"
+    },
+    "facts": {
+        "personality": "شخصیت",
+        "favoriteMeal": "غذای مورد علاقه",
+        "favoriteRestaurant": "رستوران مورد علاقه",
+        "favoriteMusicGenre": "سبک موسیقی مورد علاقه",
+        "favoriteMovie": "فیلم مورد علاقه",
+        "favoriteActivity": "فعالیت مورد علاقه",
+        "favoriteWebsite": "وب‌سایت مورد علاقه",
+        "favoriteVideoGame": "بازی ویدیویی مورد علاقه",
+        "favoriteArtist": "هنرمند یا گروه مورد علاقه",
+        "favoriteQuebecPlace": "مکان مورد علاقه در کانادا",
+        "relationshipGoal": "دنبال چه چیزی هستی",
+        "meetingPreference": "نوع ملاقات مورد نظر",
+        "relationshipRadius": "شعاع دلخواه"
+    },
+    "personalityLabels": {
+        "introvert": "درون‌گرا",
+        "extrovert": "برون‌گرا",
+        "ambivert": "میان‌گرا"
+    },
+    "relationshipGoalLabels": {
+        "new_relationships": "به دنبال روابط دوستانه یا عاشقانه جدید",
+        "not_looking": "فعلاً به دنبال رابطه‌ی دیگری نیست"
+    },
+    "meetingPreferenceLabels": {
+        "in_person": "حضوری",
+        "virtual": "فقط مجازی",
+        "both": "حضوری و مجازی"
+    },
+    "avoidTopicLabels": {
+        "climate": "تغییرات اقلیمی",
+        "politics": "سیاست",
+        "religion": "مذهب",
+        "sex": "مسائل جنسی",
+        "money": "پول",
+        "family": "خانواده‌ام",
+        "other": "موارد دیگر"
+    },
+    "employmentStatusLabels": {
+        "unemployed": "بیکار",
+        "job_seeker": "در جستجوی کار",
+        "disability": "دارای ناتوانی جسمی و/یا روانی",
+        "employed": "شاغل",
+        "retired": "بازنشسته",
+        "student": "دانشجو",
+        "entrepreneur": "کارآفرین",
+        "self_employed": "خوداشتغال"
+    },
+    "dailyRhythmLabels": {
+        "morning": "صبحگاهی",
+        "evening": "عصرگاهی",
+        "night": "شب‌زنده‌دار"
+    },
+    "relationshipRadiusLabels": {
+        "1km": "1 کیلومتر",
+        "2-4km": "2 تا 4 کیلومتر",
+        "5-7km": "5 تا 7 کیلومتر",
+        "7-10km": "7 تا 10 کیلومتر",
+        "10km+": "10 کیلومتر و بیشتر"
+    },
+    "sections": {
+        "avoidTopics": "موضوعاتی که باید از آن‌ها اجتناب کرد",
+        "employmentStatus": "وضعیت شغلی",
+        "dailyRhythm": "تو بیشتر...",
+        "languages": "زبان‌های صحبت‌شده",
+        "pets": "حیوانات خانگی",
+        "photoAlbums": "آلبوم‌های عکس",
+        "portfolio": "نمونه‌کار",
+        "photos": "عکس‌ها",
+        "whatsNew": "چه خبر؟",
+        "publications": "پست‌ها"
+    },
+    "memberSince": "عضو از سال {{year}}",
+    "photos": {
+        "enlargeAlt": "بزرگ‌نمایی عکس",
+        "removeAlt": "حذف این عکس",
+        "add": "افزودن",
+        "countLabel": "{{current}}/{{max}} عکس · حداکثر 12 مگابایت برای هر عکس"
+    },
+    "lightbox": {
+        "previous": "عکس قبلی",
+        "next": "عکس بعدی",
+        "counter": "{{current}} / {{total}}"
+    },
+    "postForm": {
+        "placeholder": "چیزی با روابطت به اشتراک بگذار...",
+        "imagePreviewAlt": "پیش‌نمایش",
+        "chooseImage": "انتخاب تصویر",
+        "publish": "انتشار"
+    },
+    "seo": {
+        "description": "پروفایل {{name}} رو توی UneBio، شبکه اجتماعی صددرصد کانادایی، کشف کن.",
+        "descriptionWithCity": "پروفایل {{name}} ({{city}}) رو توی UneBio، شبکه اجتماعی صددرصد کانادایی، کشف کن."
+    }
+}

@@ -1,0 +1,65 @@
+{
+    "groups": {
+        "social": "Xã hội",
+        "community": "Cộng đồng",
+        "content": "Nội dung",
+        "services": "Dịch vụ",
+        "mySpace": "Không gian của tôi"
+    },
+    "items": {
+        "feed": "Bảng tin",
+        "findRelations": "Tìm mối quan hệ",
+        "onlineUsers": "Người đang trực tuyến",
+        "conversations": "Cuộc trò chuyện",
+        "nearbyPeople": "Người ở gần",
+        "discoveries": "Khám phá",
+        "newMembers": "Thành viên mới",
+        "singles": "Thành viên độc thân",
+        "groupFeed": "Bảng tin nhóm",
+        "createGroup": "Tạo nhóm",
+        "villageNews": "Tin tức làng xã",
+        "videos": "Video",
+        "live": "Trực tiếp",
+        "classifiedAds": "Rao vặt",
+        "bio": "Hồ sơ",
+        "events": "Sự kiện",
+        "climat": "Khí hậu",
+        "notifications": "Thông báo"
+    },
+    "stats": {
+        "title": "Thống kê",
+        "level": "Cấp độ: {{level}}",
+        "levels": {
+            "zombie": "một zombie nổi loạn",
+            "apprentice": "một học viên đã thức tỉnh",
+            "cultured": "một tâm hồn có văn hóa",
+            "seasoned": "một người đam mê dày dạn",
+            "confirmed": "một tài năng được khẳng định",
+            "machine": "một cỗ máy thực thụ",
+            "beast": "một quái vật nội dung",
+            "legend": "một huyền thoại địa phương",
+            "chosen": "một người được chọn của ma trận"
+        },
+        "conversations_one": "{{count}} cuộc trò chuyện đang diễn ra",
+        "conversations_other": "{{count}} cuộc trò chuyện đang diễn ra",
+        "classifiedAds_one": "{{count}} tin rao vặt",
+        "classifiedAds_other": "{{count}} tin rao vặt",
+        "posts_one": "{{count}} bài đăng",
+        "posts_other": "{{count}} bài đăng",
+        "discoveries_one": "{{count}} khám phá",
+        "discoveries_other": "{{count}} khám phá"
+    },
+    "recentBioViews": {
+        "title": "Hồ sơ đã xem gần đây ({{pinned}}/5 đã ghim)",
+        "unpin": "Bỏ ghim",
+        "pinMax": "Tối đa 5 hồ sơ được ghim",
+        "pin": "Ghim"
+    },
+    "header": {
+        "healthPoints": "Điểm sinh lực (giảm khi không hoạt động)",
+        "manaPoints": "Điểm phép lực (giảm khi mở nhiều cuộc trò chuyện mới)",
+        "unreadMessages_one": "{{count}} tin nhắn chưa đọc",
+        "unreadMessages_other": "{{count}} tin nhắn chưa đọc",
+        "levelsLinkTitle": "Tìm hiểu thêm về các cấp độ"
+    }
+}

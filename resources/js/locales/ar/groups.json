@@ -1,0 +1,80 @@
+{
+    "feed": {
+        "title": "موجز المجموعات",
+        "subtitle": "منشورات المجموعات والشركات والمنظمات التي تتابعها — منفصلة عن موجزك الشخصي.",
+        "emptyFollowText": "أنت لا تتابع أي مجموعة حتى الآن.",
+        "emptyFollowCta": "اكتشف المجموعات",
+        "emptyPosts": "المجموعات التي تتابعها لم تنشر أي شيء حتى الآن."
+    },
+    "create": {
+        "pageTitle": "إنشاء مجموعة",
+        "heading": "المجموعات",
+        "subtitle": "أنشئ صفحة لمجموعتك أو شركتك أو منظمتك، أو تابع المجموعات الموجودة.",
+        "newGroupButton": "إنشاء مجموعة",
+        "form": {
+            "name": "اسم المجموعة أو الشركة",
+            "city": "المدينة",
+            "address": "العنوان",
+            "phone": "الهاتف",
+            "website": "الموقع الإلكتروني",
+            "openingHours": "ساعات العمل",
+            "openingHoursPlaceholder": "من الإثنين إلى الجمعة 9-17",
+            "description": "الوصف",
+            "avatar": "الصورة الرمزية",
+            "coverPhoto": "صورة الغلاف",
+            "previewAlt": "معاينة",
+            "submit": "إنشاء المجموعة"
+        },
+        "existingGroups": {
+            "title": "المجموعات الموجودة",
+            "empty": "لا توجد مجموعات حتى الآن — كن أول من ينشئ واحدة!"
+        },
+        "followersCount_one": "{{count}} متابع",
+        "followersCount_other": "{{count}} متابعين",
+        "follow": "متابعة",
+        "unfollow": "إلغاء المتابعة"
+    },
+    "edit": {
+        "title": "تعديل المجموعة",
+        "headTitle": "تعديل {{name}}",
+        "form": {
+            "name": "الاسم",
+            "city": "المدينة",
+            "address": "العنوان",
+            "phone": "الهاتف",
+            "website": "الموقع الإلكتروني",
+            "openingHours": "ساعات العمل",
+            "description": "الوصف",
+            "avatarNew": "صورة رمزية جديدة (اتركها فارغة للاحتفاظ بالحالية)",
+            "coverNew": "غلاف جديد (اتركه فارغًا للاحتفاظ بالحالي)"
+        }
+    },
+    "show": {
+        "breadcrumb": "المجموعات",
+        "edit": "تعديل",
+        "follow": "متابعة",
+        "unfollow": "إلغاء المتابعة",
+        "followersCount_one": "{{count}} متابع",
+        "followersCount_other": "{{count}} متابعين",
+        "viewsCount_one": "{{count}} مشاهدة",
+        "viewsCount_other": "{{count}} مشاهدات",
+        "newPostPlaceholder": "ما الجديد في {{name}}؟",
+        "submitPost": "نشر",
+        "emptyPosts": "لا توجد منشورات حتى الآن.",
+        "chooseImage": "اختر صورة",
+        "imagePreviewAlt": "معاينة"
+    },
+    "post": {
+        "reactions": {
+            "like": "أحببته",
+            "dislike": "لم يعجبني",
+            "share": "أشاركه",
+            "notInterested": "لا يهمني"
+        },
+        "reply": "الرد",
+        "replyPlaceholder": "الرد على {{name}}...",
+        "confirmDelete": "حذف هذا المنشور؟",
+        "postImageAlt": "صورة المنشور",
+        "commentPlaceholder": "كتابة تعليق..."
+    }
+}

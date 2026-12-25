@@ -1,0 +1,69 @@
+{
+    "meta": {
+        "title": "Unebio.com",
+        "ogTitle": "Unebio.com — O rețea socială 100% canadiană pentru a rămâne conectat cu cei din jurul tău",
+        "ogDescription": "Descoperă persoane din regiunea ta, creează-ți profilul, împărtășește-ți ideile și interacționează simplu cu comunitatea ta."
+    },
+    "nav": {
+        "goToApp": "Accesează Unebio.com",
+        "login": "Conectează-te",
+        "register": "Creează un cont"
+    },
+    "hero": {
+        "badge": "O rețea socială gândită în Canada",
+        "titleLine1": "Oamenii din jurul tău,",
+        "titleLine2": "în același loc.",
+        "subtitle": "Creează-ți profilul, descoperă persoane din regiunea ta, împărtășește-ți ideile și interacționează simplu cu comunitatea ta.",
+        "createProfile": "Creează-mi profilul",
+        "alreadyHaveAccount": "Am deja un cont",
+        "imageAlt": "Previzualizare a rețelei sociale Unebio.com"
+    },
+    "intro": {
+        "eyebrow": "Unebio.com",
+        "title": "Tot ce ai nevoie pentru a rămâne conectat",
+        "subtitle": "O rețea socială gândită pentru a recrea conexiuni reale, nu doar consum pasiv."
+    },
+    "features": {
+        "profile": {
+            "title": "Creează-ți profilul",
+            "description": "Prezintă-te cu bio-ul tău, orașul tău, fotografiile și interesele tale."
+        },
+        "relations": {
+            "title": "Găsește relații",
+            "description": "Descoperă persoane din apropierea ta și extinde-ți rețeaua."
+        },
+        "chat": {
+            "title": "Discută în timp real",
+            "description": "Conversații private instantanee, cu indicator „scrie...”."
+        },
+        "feed": {
+            "title": "Distribuie pe fluxul tău",
+            "description": "Publică-ți ideile, fotografiile și linkurile. Reacționează și comentează."
+        },
+        "discoveries": {
+            "title": "Fă descoperiri",
+            "description": "Evenimente, oferte bune și activități împărtășite de comunitate."
+        },
+        "live": {
+            "title": "Videoclipuri Live",
+            "description": "Derulează videoclipurile scurte ale comunității pe tot ecranul.",
+            "badge": "LIVE"
+        },
+        "classifiedAds": {
+            "title": "Anunțuri mica publicitate",
+            "description": "Cumpără, vinde sau schimbă cu membrii comunității tale locale."
+        },
+        "singles": {
+            "title": "Membri singuri",
+            "description": "O secțiune dedicată pentru a găsi mai ușor persoanele singure din regiunea ta."
+        }
+    },
+    "cta": {
+        "title": "Simplu. Local. 100% canadiană.",
+        "subtitle": "Unebio.com — o rețea socială făcută pentru a crea conexiuni reale.",
+        "join": "Alătură-te Unebio.com"
+    },
+    "footer": {
+        "tagline": "O rețea socială 100% canadiană"
+    }
+}

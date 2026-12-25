@@ -1,0 +1,19 @@
+{
+    "title": "Busca",
+    "description": "Pesquise entre membros, anúncios classificados, descobertas e notícias da aldeia.",
+    "queryPlaceholder": "Buscar um nome, um título, uma palavra-chave...",
+    "cityPlaceholder": "Filtrar por cidade",
+    "submit": "Buscar",
+    "prompt": "Digite uma palavra-chave ou escolha uma cidade para iniciar a busca.",
+    "empty": "Nenhum resultado.",
+    "sections": {
+        "members_one": "{{count}} membro",
+        "members_other": "{{count}} membros",
+        "classifiedAds_one": "{{count}} anúncio classificado",
+        "classifiedAds_other": "{{count}} anúncios classificados",
+        "discoveries_one": "{{count}} descoberta",
+        "discoveries_other": "{{count}} descobertas",
+        "villageNews_one": "{{count}} notícia da aldeia",
+        "villageNews_other": "{{count}} notícias da aldeia"
+    }
+}

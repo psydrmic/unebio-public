@@ -1,0 +1,47 @@
+{
+    "title": "Küçük ilanlar",
+    "summary_one": "Toplulukla paylaşılan {{count}} ilan.",
+    "summary_other": "Toplulukla paylaşılan {{count}} ilan.",
+    "newAd": "İlan ver",
+    "empty": "Henüz hiç ilan paylaşılmadı.",
+    "categoryCount_one": "{{count}} ilan",
+    "categoryCount_other": "{{count}} ilan",
+    "form": {
+        "titleLabel": "Başlık",
+        "category": "Kategori",
+        "priceType": "Fiyat türü",
+        "priceTypeUnspecified": "Belirtilmedi",
+        "priceTypes": {
+            "monthly": "Aylık",
+            "weekly": "Haftalık",
+            "one_time": "Tek seferlik ödeme",
+            "free": "Ücretsiz",
+            "other": "Diğer"
+        },
+        "price": "Fiyat ($)",
+        "priceOther": "Fiyatı belirt",
+        "city": "Şehir",
+        "selectCity": "Şehrini seç",
+        "phone": "İletişim telefonu",
+        "email": "İletişim e-postası",
+        "description": "Açıklama (isteğe bağlı)",
+        "photos": "Fotoğraflar ({{current}}/{{max}}, her biri maksimum 2 MB)",
+        "removePhoto": "Bu fotoğrafı kaldır",
+        "submit": "İlanı yayınla"
+    },
+    "card": {
+        "settledBadge": "Anlaşma sağlandı",
+        "settleConfirm": "Bu ilan tamamlandı olarak işaretlensin mi? 30 gün boyunca bulanık ve iletişim bilgileri olmadan görünür kalacak.",
+        "deleteSettled": "İlanı sil (anlaşma sağlandı)",
+        "settledNotice": "Bu ilan tamamlandı ve yakında kaldırılacak.",
+        "writePrivate": "Özelden yaz"
+    },
+    "lightbox": {
+        "close": "Kapat",
+        "prev": "Önceki fotoğraf",
+        "next": "Sonraki fotoğraf"
+    },
+    "seo": {
+        "description": "UneBio topluluğu üyeleri arasında küçük ilanlar."
+    }
+}

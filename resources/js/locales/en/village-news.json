@@ -1,0 +1,24 @@
+{
+    "title": "Village news",
+    "description": "Village news — let your other connections know about your activities around town, a pothole you found, a nuisance in your city, or anything that livens up your town. Stay connected!",
+    "publishFor": "Post for {{city}}",
+    "searchPlaceholder": "Find a town or village to watch...",
+    "noCity": {
+        "text": "Add your city on your Bio page so you can post news for your village.",
+        "editProfile": "Edit my profile"
+    },
+    "empty": "No news has been posted yet. Be the first!",
+    "newsCount_one": "{{count}} news item",
+    "newsCount_other": "{{count}} news items",
+    "cityView": {
+        "pageTitle": "News from {{city}}",
+        "newsCount_one": "{{count}} news item",
+        "newsCount_other": "{{count}} news items",
+        "contentPlaceholder": "What's new in {{city}}?",
+        "addImage": "Add an image",
+        "previewAlt": "Preview",
+        "publish": "Post",
+        "empty": "No news for {{city}} yet. Be the first to post!",
+        "seoDescription": "Local news, events and discussions in {{city}} on UneBio."
+    }
+}

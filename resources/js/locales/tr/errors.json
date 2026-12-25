@@ -1,0 +1,33 @@
+{
+    "backHome": "Ana sayfaya dön",
+    "codes": {
+        "401": {
+            "title": "Giriş yapılmadı",
+            "description": "Bu sayfaya erişmek için giriş yapmalısınız."
+        },
+        "403": {
+            "title": "Erişim reddedildi",
+            "description": "Bu sayfaya erişim izniniz yok."
+        },
+        "404": {
+            "title": "Sayfa bulunamadı",
+            "description": "Bu sayfa mevcut değil veya taşınmış."
+        },
+        "429": {
+            "title": "Çok fazla deneme",
+            "description": "Biraz fazla sık denedin. Tekrar denemeden önce birkaç an bekle."
+        },
+        "500": {
+            "title": "Sunucu hatası",
+            "description": "Bizim tarafımızda bir şeyler ters gitti. Bir süre sonra tekrar dene."
+        },
+        "503": {
+            "title": "Bakım çalışması sürüyor",
+            "description": "Site geçici olarak kullanılamıyor. Birkaç dakika sonra tekrar dene."
+        },
+        "default": {
+            "title": "Hop!",
+            "description": "Beklenmedik bir hata oluştu."
+        }
+    }
+}

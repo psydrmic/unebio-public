@@ -1,0 +1,65 @@
+{
+    "groups": {
+        "social": "সামাজিক",
+        "community": "কমিউনিটি",
+        "content": "কনটেন্ট",
+        "services": "সেবা",
+        "mySpace": "আমার জায়গা"
+    },
+    "items": {
+        "feed": "ফিড",
+        "findRelations": "সম্পর্ক খুঁজুন",
+        "onlineUsers": "অনলাইনে থাকা মানুষ",
+        "conversations": "কথোপকথন",
+        "nearbyPeople": "কাছাকাছি মানুষ",
+        "discoveries": "আবিষ্কার",
+        "newMembers": "নতুন সদস্য",
+        "singles": "সিঙ্গেল সদস্য",
+        "groupFeed": "গ্রুপ ফিড",
+        "createGroup": "একটি গ্রুপ চালু করো",
+        "villageNews": "গ্রামের খবর",
+        "videos": "ভিডিও",
+        "live": "লাইভ",
+        "classifiedAds": "শ্রেণীবদ্ধ বিজ্ঞাপন",
+        "bio": "বায়ো",
+        "events": "ইভেন্ট",
+        "climat": "জলবায়ু",
+        "notifications": "বিজ্ঞপ্তি"
+    },
+    "stats": {
+        "title": "পরিসংখ্যান",
+        "level": "স্তর: {{level}}",
+        "levels": {
+            "zombie": "একজন বিদ্রোহী জম্বি",
+            "apprentice": "একজন জেগে ওঠা শিক্ষানবিশ",
+            "cultured": "একজন সংস্কৃতিমনা আত্মা",
+            "seasoned": "একজন অভিজ্ঞ উৎসাহী",
+            "confirmed": "একজন প্রতিষ্ঠিত প্রতিভা",
+            "machine": "একটি সত্যিকারের মেশিন",
+            "beast": "কনটেন্টের একটি দানব",
+            "legend": "স্থানীয় এক কিংবদন্তি",
+            "chosen": "ম্যাট্রিক্সের একজন নির্বাচিত ব্যক্তি"
+        },
+        "conversations_one": "{{count}}টি চলমান কথোপকথন",
+        "conversations_other": "{{count}}টি চলমান কথোপকথন",
+        "classifiedAds_one": "{{count}}টি শ্রেণীবদ্ধ বিজ্ঞাপন",
+        "classifiedAds_other": "{{count}}টি শ্রেণীবদ্ধ বিজ্ঞাপন",
+        "posts_one": "{{count}}টি পোস্ট",
+        "posts_other": "{{count}}টি পোস্ট",
+        "discoveries_one": "{{count}}টি আবিষ্কার",
+        "discoveries_other": "{{count}}টি আবিষ্কার"
+    },
+    "recentBioViews": {
+        "title": "সম্প্রতি দেখা বায়োসমূহ ({{pinned}}/৫ পিন করা)",
+        "unpin": "পিন খুলো",
+        "pinMax": "সর্বোচ্চ ৫টি প্রোফাইল পিন করা যাবে",
+        "pin": "পিন করো"
+    },
+    "header": {
+        "healthPoints": "স্বাস্থ্য পয়েন্ট (নিষ্ক্রিয়তায় কমে যায়)",
+        "manaPoints": "মানা পয়েন্ট (তুমি নতুন কথোপকথন বাড়ালে কমে যায়)",
+        "unreadMessages_one": "{{count}}টি অপঠিত বার্তা",
+        "unreadMessages_other": "{{count}}টি অপঠিত বার্তা",
+        "levelsLinkTitle": "স্তরগুলো সম্পর্কে আরও জানো"
+    }
+}

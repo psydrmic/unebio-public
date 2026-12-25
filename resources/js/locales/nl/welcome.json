@@ -1,0 +1,69 @@
+{
+    "meta": {
+        "title": "Unebio.com",
+        "ogTitle": "Unebio.com — Een 100% Canadees sociaal netwerk om verbonden te blijven met de mensen om je heen",
+        "ogDescription": "Ontdek mensen uit jouw regio, maak je profiel aan, deel je ideeën en heb eenvoudig contact met je gemeenschap."
+    },
+    "nav": {
+        "goToApp": "Naar Unebio.com",
+        "login": "Inloggen",
+        "register": "Account aanmaken"
+    },
+    "hero": {
+        "badge": "Een sociaal netwerk bedacht in Canada",
+        "titleLine1": "De mensen dicht bij jou,",
+        "titleLine2": "op dezelfde plek.",
+        "subtitle": "Maak je profiel aan, ontdek mensen uit jouw regio, deel je ideeën en heb eenvoudig contact met je gemeenschap.",
+        "createProfile": "Mijn profiel aanmaken",
+        "alreadyHaveAccount": "Ik heb al een account",
+        "imageAlt": "Voorbeeld van het sociale netwerk Unebio.com"
+    },
+    "intro": {
+        "eyebrow": "Unebio.com",
+        "title": "Alles wat je nodig hebt om verbonden te blijven",
+        "subtitle": "Een sociaal netwerk bedacht om echte connecties te herstellen in plaats van passieve consumptie."
+    },
+    "features": {
+        "profile": {
+            "title": "Maak je profiel aan",
+            "description": "Stel jezelf voor met je bio, je stad, je foto's en je interesses."
+        },
+        "relations": {
+            "title": "Vind relaties",
+            "description": "Ontdek mensen bij jou in de buurt en breid je netwerk uit."
+        },
+        "chat": {
+            "title": "Chat in realtime",
+            "description": "Directe privégesprekken, met een 'aan het typen'-indicator."
+        },
+        "feed": {
+            "title": "Deel op je feed",
+            "description": "Publiceer je ideeën, je foto's en je links. Reageer en becommentarieer."
+        },
+        "discoveries": {
+            "title": "Doe ontdekkingen",
+            "description": "Evenementen, goede plannetjes en activiteiten gedeeld door de gemeenschap."
+        },
+        "live": {
+            "title": "Live video's",
+            "description": "Blader door de korte video's van de gemeenschap in volledig scherm.",
+            "badge": "LIVE"
+        },
+        "classifiedAds": {
+            "title": "Kleine advertenties",
+            "description": "Koop, verkoop of ruil met de leden van je lokale gemeenschap."
+        },
+        "singles": {
+            "title": "Single leden",
+            "description": "Een speciale sectie om gemakkelijker singles uit jouw regio te vinden."
+        }
+    },
+    "cta": {
+        "title": "Eenvoudig. Lokaal. 100% Canadees.",
+        "subtitle": "Unebio.com — een sociaal netwerk gemaakt om echte connecties te creëren.",
+        "join": "Doe mee met Unebio.com"
+    },
+    "footer": {
+        "tagline": "Een 100% Canadees sociaal netwerk"
+    }
+}

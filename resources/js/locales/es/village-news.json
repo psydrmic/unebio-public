@@ -1,0 +1,24 @@
+{
+    "title": "Noticias del pueblo",
+    "description": "Noticias del pueblo, informa a tus demás relaciones sobre tus actividades en la ciudad, el descubrimiento de un bache, un inconveniente en tu ciudad o algo que anime tu pueblo. ¡Conectado!",
+    "publishFor": "Publicar para {{city}}",
+    "searchPlaceholder": "Encuentra una ciudad o un pueblo para seguir...",
+    "noCity": {
+        "text": "Agrega tu ciudad en tu página Bio para poder publicar noticias de tu pueblo.",
+        "editProfile": "Editar mi perfil"
+    },
+    "empty": "Aún no se ha publicado ninguna noticia. ¡Sé el primero!",
+    "newsCount_one": "{{count}} noticia",
+    "newsCount_other": "{{count}} noticias",
+    "cityView": {
+        "pageTitle": "Noticias de {{city}}",
+        "newsCount_one": "{{count}} noticia",
+        "newsCount_other": "{{count}} noticias",
+        "contentPlaceholder": "¿Qué hay de nuevo en {{city}}?",
+        "addImage": "Agregar una imagen",
+        "previewAlt": "Vista previa",
+        "publish": "Publicar",
+        "empty": "Aún no hay noticias para {{city}}. ¡Sé el primero en publicar!",
+        "seoDescription": "Noticias, eventos y discusiones locales en {{city}} en UneBio."
+    }
+}

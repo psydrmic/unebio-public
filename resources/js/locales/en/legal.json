@@ -1,0 +1,290 @@
+{
+    "layout": {
+        "backToHome": "Back to home",
+        "lastUpdated": "Last updated: {{date}}"
+    },
+    "cookies": {
+        "headTitle": "Cookies",
+        "title": "Cookie Policy",
+        "updatedAt": "September 15, 2026",
+        "intro": "Unebio.com uses cookies that are strictly necessary for the site to function. We do not use any advertising or tracking cookies for commercial purposes.",
+        "section1": {
+            "title": "1. What is a cookie?",
+            "body": "A cookie is a small text file placed on your device when you visit a website. It allows the site to remember certain information between your visits or during your session."
+        },
+        "section2": {
+            "title": "2. The cookies we use",
+            "table": {
+                "headers": {
+                    "name": "Name",
+                    "purpose": "Purpose",
+                    "duration": "Duration"
+                },
+                "rows": [
+                    {
+                        "name": "unebiocom-session",
+                        "purpose": "Keeps your session active while you are logged in.",
+                        "duration": "Session"
+                    },
+                    {
+                        "name": "XSRF-TOKEN",
+                        "purpose": "Protects the site against cross-site request forgery attacks (security).",
+                        "duration": "Session"
+                    },
+                    {
+                        "name": "remember_web_*",
+                        "purpose": "Keeps you logged in between visits if you choose the \"Remember me\" option.",
+                        "duration": "Up to 5 years (or until you log out)"
+                    },
+                    {
+                        "name": "appearance",
+                        "purpose": "Remembers your display preference (light, dark, or automatic).",
+                        "duration": "1 year"
+                    },
+                    {
+                        "name": "sidebar_state",
+                        "purpose": "Remembers whether the sidebar menu is open or collapsed.",
+                        "duration": "1 year"
+                    }
+                ]
+            }
+        },
+        "section3": {
+            "title": "3. Third-party cookies",
+            "body": "We do not use any advertising, analytics-tracking, or third-party social network cookies."
+        },
+        "section4": {
+            "title": "4. Managing cookies",
+            "body": "Since the cookies we use are essential to the site's operation (login, security), blocking them will prevent Unebio.com from working properly. You can manage or delete cookies directly in your browser settings."
+        },
+        "section5": {
+            "title": "5. Contact us",
+            "contactPrefix": "For any questions about this policy, write to:"
+        }
+    },
+    "cookieBanner": {
+        "title": "Cookies",
+        "message": "We only use cookies that are essential to the site's operation. We don't use any advertising or tracking cookies.",
+        "learnMore": "Learn more",
+        "accept": "Accept",
+        "reject": "Reject"
+    },
+    "privacyPolicy": {
+        "headTitle": "Privacy Policy",
+        "title": "Privacy Policy",
+        "updatedAt": "September 15, 2026",
+        "introBeforeEm": "Unebio.com (\"we,\" \"our\") operates a social network designed to connect members from the same region. This policy explains what personal information we collect, why, and how we protect it, in accordance with the",
+        "introEm": "Act respecting the protection of personal information in the private sector",
+        "introAfterEm": "of Québec (Law 25).",
+        "section1": {
+            "title": "1. Information we collect",
+            "lead": "When you use Unebio.com, we collect:",
+            "items": {
+                "signup": {
+                    "strong": "At sign-up:",
+                    "text": "name, email address, username, password (encrypted)."
+                },
+                "profile": {
+                    "strong": "On your profile (optional):",
+                    "text": "bio, city, date of birth, photos, personal preferences (activities, music, movies, languages, etc.), relationship status."
+                },
+                "content": {
+                    "strong": "Content you post:",
+                    "text": "posts, comments, reactions, discoveries, classified ads, videos."
+                },
+                "messages": {
+                    "strong": "Private messages",
+                    "text": "exchanged with other members."
+                },
+                "technical": {
+                    "strong": "Technical data:",
+                    "text": "IP address, browser type, connection logs, for security purposes and to keep the site running properly."
+                }
+            }
+        },
+        "section2": {
+            "title": "2. Why we collect this information",
+            "items": [
+                "Create and manage your account and public profile.",
+                "Allow you to interact with other members (messages, posts, reactions).",
+                "Ensure the security of the platform and prevent abuse.",
+                "Process reports submitted by members and enforce our terms of service.",
+                "Communicate with you about your account."
+            ],
+            "footer": "We never sell your personal information to third parties."
+        },
+        "section3": {
+            "title": "3. Data retention",
+            "items": {
+                "activeProfile": "Your profile and content are kept for as long as your account is active.",
+                "videosBefore": "Short videos are automatically deleted",
+                "videosStrong": "2 months",
+                "videosAfter": "after they are posted.",
+                "deletion": "If you delete your account, your personal information is removed from our active systems, subject to any applicable legal retention obligations."
+            }
+        },
+        "section4": {
+            "title": "4. Sharing information",
+            "body1": "Your name, username, bio, and any information you choose to make public are visible to other members. We do not share your information with third parties for advertising purposes. We may disclose information where required by law.",
+            "body2": "For security purposes and to prevent unlawful activity (harassment, fraud, criminal content), we reserve the right to review private messages exchanged on the platform, in response to a report or as part of an internal investigation."
+        },
+        "section5": {
+            "title": "5. Hosting and security",
+            "body": "The site is hosted on a private server. Passwords are encrypted. We take reasonable measures to protect your information against unauthorized access, but no system is 100% foolproof."
+        },
+        "section6": {
+            "title": "6. Your rights",
+            "body1": "In accordance with Law 25, you have the right to access your personal information, have it corrected, and request its deletion. You may also withdraw your consent to its processing at any time (which may result in your account being closed).",
+            "body2Before": "To exercise these rights, contact us at the address below. You also have the right to file a complaint with the",
+            "body2LinkText": "Commission d'accès à l'information du Québec (CAI)"
+        },
+        "section7": {
+            "title": "7. Minimum age",
+            "body": "Unebio.com is reserved for people aged 18 and over."
+        },
+        "section8": {
+            "title": "8. Contact us",
+            "contactPrefix": "For any questions about this policy or your personal information, write to:"
+        },
+        "section9": {
+            "title": "9. Changes",
+            "body": "This policy may be updated from time to time. The date of the last update is shown at the top of this page."
+        }
+    },
+    "terms": {
+        "headTitle": "Terms of Service",
+        "title": "Terms of Service",
+        "updatedAt": "September 15, 2026",
+        "intro": "By creating an account on Unebio.com, you agree to the following terms. Please read them carefully.",
+        "section1": {
+            "title": "1. Eligibility",
+            "body": "You must be at least 18 years old to create an account on Unebio.com. By signing up, you confirm that the information provided is accurate and that you have the legal right to enter into this agreement."
+        },
+        "section2": {
+            "title": "2. Your account",
+            "items": [
+                "You are responsible for keeping your password confidential and for any activity carried out under your account.",
+                "One account per person. Fake profiles are prohibited.",
+                "We reserve the right to suspend or delete any account that violates these terms."
+            ]
+        },
+        "section3": {
+            "title": "3. Content you post",
+            "body1": "You retain all rights to the content you post (posts, photos, videos, comments). By posting it on Unebio.com, you grant us a limited, non-exclusive license to display and distribute it on the platform as part of its normal operation.",
+            "body2": "You are solely responsible for the content you post. It is prohibited to post content that is:",
+            "items": [
+                "Illegal, defamatory, harassing, or threatening.",
+                "Sexual in nature involving minors, in any form whatsoever.",
+                "In violation of the copyright or intellectual property of others.",
+                "Impersonating another person.",
+                "Constituting spam, fraud, or a scam."
+            ]
+        },
+        "section4": {
+            "title": "4. Short videos",
+            "body": "Posted videos are limited to 30 seconds and to a maximum of 15 videos per month per member. Any video is automatically deleted 2 months after it is posted."
+        },
+        "section5": {
+            "title": "5. Reports and moderation",
+            "body": "If you witness inappropriate behavior, you can report a profile or a piece of content. We reserve the right to remove any content or suspend any account that violates these terms, at our sole discretion."
+        },
+        "section6": {
+            "title": "6. Prohibited use",
+            "lead": "It is prohibited to:",
+            "items": [
+                "Use bots or automated scripts to access the site.",
+                "Attempt to access other members' accounts.",
+                "Circumvent the site's security measures.",
+                "Use the platform for unauthorized commercial purposes."
+            ]
+        },
+        "section7": {
+            "title": "7. Termination",
+            "body": "You may close your account at any time. We may also suspend or terminate your access if you violate these terms, without notice in serious cases."
+        },
+        "section8": {
+            "title": "8. Limitation of liability",
+            "body": "Unebio.com is provided \"as is,\" without warranty of any kind. We are not responsible for interactions between members, whether online or in person. Use your judgment and take reasonable precautions when meeting other members."
+        },
+        "section9": {
+            "title": "9. Changes",
+            "body": "We may modify these terms from time to time. Significant changes will be announced on the site. Continued use of Unebio.com after a modification constitutes your acceptance of the new terms."
+        },
+        "section10": {
+            "title": "10. Governing law",
+            "body": "These terms are governed by the laws of the province of Québec and the applicable laws of Canada."
+        },
+        "section11": {
+            "title": "11. Contact us",
+            "contactPrefix": "For any questions about these terms, write to:"
+        }
+    },
+    "dataLicenses": {
+        "headTitle": "Data licenses",
+        "title": "Data licenses",
+        "updatedAt": "September 18, 2026",
+        "intro": "Unebio.com uses open data about Canadian cities from the following sources, whose authors we thank.",
+        "section1": {
+            "title": "1. Simplemaps — Canada Cities Database",
+            "body": "The list of Canadian cities used for the city search on the site partly comes from Simplemaps.com's free Canada Cities database.",
+            "linkText": "View the source: simplemaps.com/data/canada-cities"
+        },
+        "section2": {
+            "title": "2. Brandon Himpfen — Canadian Cities and Municipalities Dataset",
+            "body": "Some of the city data also comes from Brandon Himpfen's open dataset, distributed under the MIT license.",
+            "linkText": "View the source: github.com/brandonhimpfen/cities-canada"
+        }
+    },
+    "usageRules": {
+        "headTitle": "Usage Rules",
+        "title": "Usage Rules",
+        "updatedAt": "September 20, 2026",
+        "intro": "Unebio.com is a local social network: we cross paths here, chat, and sometimes meet in person. These rules complement our terms of service and explain in concrete terms what we expect from you so the community stays pleasant and safe for everyone.",
+        "section1": {
+            "title": "1. Respect and courtesy",
+            "lead": "Unebio.com is built on mutual respect between members. The following are prohibited at all times:",
+            "items": [
+                "Harassment, intimidation, or threats toward another member.",
+                "Hateful remarks related to origin, religion, sexual orientation, gender, disability, or any other personal characteristic.",
+                "Persisting after a person has asked you to stop contacting them.",
+                "Publicly disparaging a member (name, photo, or screenshot) following a bad experience."
+            ]
+        },
+        "section2": {
+            "title": "2. Profile authenticity",
+            "lead": "So that connections remain based on trust:",
+            "items": [
+                "Use your real first name and recent photos of yourself.",
+                "Do not impersonate someone else or use another person's photos.",
+                "One profile per person.",
+                "Honestly indicate your city: it's used to connect you with members in your area."
+            ]
+        },
+        "section3": {
+            "title": "3. Shared content (posts, photos, videos)",
+            "body": "Posts, photos, and videos must remain appropriate for a public space shared by adults from all walks of life. Explicit sexual, violent, or shocking content has no place on the main feed, groups, or village news. Post content you'd be comfortable seeing displayed with your name next to it."
+        },
+        "section4": {
+            "title": "4. Solicitation and commerce",
+            "body": "Classified ads are reserved for members to sell, give away, or rent items between individuals. Repeated commercial solicitation, canvassing, spam in private messages or posts, and promoting another site or service unrelated to community life are not permitted."
+        },
+        "section5": {
+            "title": "5. Meeting other members in person",
+            "lead": "Unebio.com facilitates connections, but what happens in person remains your responsibility. A few simple reflexes:",
+            "items": [
+                "Meet in a public place for a first meeting.",
+                "Let someone close to you know the time and place of your meeting.",
+                "Trust your judgment: you never have to justify ending a conversation or leaving a meeting that makes you uncomfortable.",
+                "Report any inappropriate behavior to us, before, during, or after a meeting."
+            ]
+        },
+        "section6": {
+            "title": "6. Reporting a problem",
+            "body": "Every profile and every post can be reported directly from the platform. We review every report and may remove content, warn, or suspend an account depending on the severity of the situation, in accordance with our terms of service."
+        },
+        "section7": {
+            "title": "7. Contact us",
+            "contactPrefix": "For any question about these rules, write to:"
+        }
+    }
+}

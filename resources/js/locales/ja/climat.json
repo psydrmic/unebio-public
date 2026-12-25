@@ -1,0 +1,17 @@
+{
+    "headTitle": "気候",
+    "title": "気候 — 世界気温異常",
+    "description": "ERA5 / Copernicus Climate Pulseのデータに基づく、産業革命前の平均（1850〜1900年）と比較した世界気温異常の日次追跡。",
+    "lastUpdated": "データは{{date}}に更新されました",
+    "noData": "気候画像はまだ生成されていません。",
+    "empty": "現在利用可能な気候画像はありません。",
+    "images": {
+        "averages": "期間別の世界気温平均",
+        "monthlyAverages": "月次気候平均",
+        "dailyAnomalies": "日次気温異常の推移",
+        "movingAveragesComparison": "移動平均の比較",
+        "last15Days": "直近15日間",
+        "records": "世界気温記録",
+        "monthlyEvolution": "月次平均気温の推移"
+    }
+}

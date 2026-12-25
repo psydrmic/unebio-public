@@ -1,0 +1,69 @@
+{
+    "meta": {
+        "title": "Unebio.com",
+        "ogTitle": "Unebio.com — w 100% kanadyjska sieć społecznościowa, dzięki której zostajesz w kontakcie z tymi, którzy Cię otaczają",
+        "ogDescription": "Poznawaj osoby z Twojej okolicy, twórz swój profil, dziel się pomysłami i wymieniaj się wiadomościami ze swoją społecznością."
+    },
+    "nav": {
+        "goToApp": "Przejdź do Unebio.com",
+        "login": "Zaloguj się",
+        "register": "Załóż konto"
+    },
+    "hero": {
+        "badge": "Sieć społecznościowa stworzona w Kanadzie",
+        "titleLine1": "Ludzie blisko Ciebie,",
+        "titleLine2": "w jednym miejscu.",
+        "subtitle": "Stwórz swój profil, poznawaj osoby z Twojej okolicy, dziel się pomysłami i wymieniaj się wiadomościami ze swoją społecznością.",
+        "createProfile": "Stwórz mój profil",
+        "alreadyHaveAccount": "Mam już konto",
+        "imageAlt": "Podgląd sieci społecznościowej Unebio.com"
+    },
+    "intro": {
+        "eyebrow": "Unebio.com",
+        "title": "Wszystko, czego potrzebujesz, aby zostać w kontakcie",
+        "subtitle": "Sieć społecznościowa stworzona po to, by odbudować prawdziwe relacje zamiast biernej konsumpcji."
+    },
+    "features": {
+        "profile": {
+            "title": "Stwórz swój profil",
+            "description": "Przedstaw się poprzez swoje bio, miasto, zdjęcia i zainteresowania."
+        },
+        "relations": {
+            "title": "Znajdź relacje",
+            "description": "Poznawaj osoby blisko Ciebie i poszerzaj swoją sieć kontaktów."
+        },
+        "chat": {
+            "title": "Czatuj na żywo",
+            "description": "Błyskawiczne prywatne rozmowy, z informacją o tym, że ktoś \"pisze\"."
+        },
+        "feed": {
+            "title": "Dziel się na swojej tablicy",
+            "description": "Publikuj swoje pomysły, zdjęcia i linki. Reaguj i komentuj."
+        },
+        "discoveries": {
+            "title": "Odkrywaj nowe rzeczy",
+            "description": "Wydarzenia, dobre okazje i aktywności, którymi dzieli się społeczność."
+        },
+        "live": {
+            "title": "Filmy na żywo",
+            "description": "Przeglądaj krótkie filmy społeczności na pełnym ekranie.",
+            "badge": "NA ŻYWO"
+        },
+        "classifiedAds": {
+            "title": "Ogłoszenia drobne",
+            "description": "Kupuj, sprzedawaj lub wymieniaj się z członkami Twojej lokalnej społeczności."
+        },
+        "singles": {
+            "title": "Single",
+            "description": "Sekcja poświęcona łatwiejszemu znajdowaniu singli z Twojej okolicy."
+        }
+    },
+    "cta": {
+        "title": "Prosto. Lokalnie. W 100% kanadyjsko.",
+        "subtitle": "Unebio.com — sieć społecznościowa stworzona, by budować prawdziwe relacje.",
+        "join": "Dołącz do Unebio.com"
+    },
+    "footer": {
+        "tagline": "W 100% kanadyjska sieć społecznościowa"
+    }
+}

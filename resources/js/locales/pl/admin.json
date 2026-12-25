@@ -1,0 +1,137 @@
+{
+    "nav": {
+        "dashboard": "Panel",
+        "users": "Użytkownicy",
+        "posts": "Posty",
+        "comments": "Komentarze",
+        "classifiedAds": "Ogłoszenia drobne",
+        "reports": "Zgłoszenia",
+        "groups": "Grupy",
+        "groupPosts": "Posty grup",
+        "videos": "Filmy",
+        "conversations": "Konwersacje"
+    },
+    "dashboard": {
+        "pageTitle": "Admin — Panel",
+        "heading": "Panel",
+        "stats": {
+            "users": "Użytkownicy",
+            "suspendedUsers": "Zawieszone konta",
+            "newUsersLast7Days": "Rejestracje (7 dni)",
+            "activeLast7Days": "Aktywni (7 dni)",
+            "posts": "Posty",
+            "comments": "Komentarze",
+            "classifiedAds": "Ogłoszenia drobne",
+            "pendingReports": "Zgłoszenia oczekujące"
+        },
+        "signupsChart": {
+            "title": "Rejestracje — ostatnie 14 dni",
+            "tooltip": "{{day}}: {{count}}"
+        }
+    },
+    "classifiedAds": {
+        "pageTitle": "Admin — Ogłoszenia drobne",
+        "heading": "Ogłoszenia drobne",
+        "untitled": "Bez tytułu",
+        "deletedAuthor": "Autor usunięty",
+        "viewAuthor": "Zobacz autora",
+        "deleteConfirm": "Usunąć to ogłoszenie?",
+        "empty": "Brak ogłoszeń drobnych."
+    },
+    "comments": {
+        "pageTitle": "Admin — Komentarze",
+        "heading": "Komentarze",
+        "deletedAuthor": "Autor usunięty",
+        "onPost": "w poście #{{id}}",
+        "viewAuthor": "Zobacz autora",
+        "deleteConfirm": "Usunąć ten komentarz?",
+        "empty": "Brak komentarzy."
+    },
+    "conversationsIndex": {
+        "pageTitle": "Admin — Konwersacje",
+        "heading": "Prywatne konwersacje",
+        "disclaimer": "Do wykorzystania wyłącznie w celu zbadania zgłoszeń lub zapobiegania nadużyciom — poza tym kontekstem należy zachować poufność członków.",
+        "summary_one": "{{count}} wiadomość · ostatnia aktywność {{date}}",
+        "summary_other": "{{count}} wiadomości · ostatnia aktywność {{date}}",
+        "view": "Zobacz",
+        "deleteConfirm": "Trwale usunąć tę konwersację i wszystkie jej wiadomości?",
+        "empty": "Brak konwersacji."
+    },
+    "conversationsShow": {
+        "pageTitle": "Admin — Konwersacja",
+        "backToConversations": "Powrót do konwersacji",
+        "deletedUser": "Użytkownik usunięty",
+        "empty": "Brak wiadomości."
+    },
+    "groupPosts": {
+        "pageTitle": "Admin — Posty grup",
+        "heading": "Posty grup",
+        "deletedGroup": "Grupa usunięta",
+        "deletedAuthor": "Autor usunięty",
+        "byAuthor": "autor: {{name}} (@{{username}})",
+        "commentsCount_one": "{{count}} komentarz",
+        "commentsCount_other": "{{count}} komentarzy",
+        "viewGroup": "Zobacz grupę",
+        "deleteConfirm": "Usunąć ten post?",
+        "empty": "Brak postów."
+    },
+    "groups": {
+        "pageTitle": "Admin — Grupy",
+        "heading": "Grupy",
+        "byOwner": "właściciel: {{name}} (@{{username}})",
+        "deletedOwner": "Właściciel usunięty",
+        "unspecifiedCity": "Miasto nieokreślone",
+        "createdOn": "utworzono {{date}}",
+        "postsCount_one": "{{count}} post",
+        "postsCount_other": "{{count}} postów",
+        "followersCount_one": "{{count}} obserwujący",
+        "followersCount_other": "{{count}} obserwujących",
+        "viewsCount_one": "{{count}} wyświetlenie",
+        "viewsCount_other": "{{count}} wyświetleń",
+        "viewGroup": "Zobacz grupę",
+        "deleteConfirm": "Usunąć grupę \"{{name}}\" i wszystkie jej posty?",
+        "empty": "Brak grup."
+    },
+    "posts": {
+        "pageTitle": "Admin — Posty",
+        "heading": "Posty",
+        "deletedAuthor": "Autor usunięty",
+        "commentsCount_one": "{{count}} komentarz",
+        "commentsCount_other": "{{count}} komentarzy",
+        "viewAuthor": "Zobacz autora",
+        "deleteConfirm": "Usunąć ten post?",
+        "empty": "Brak postów."
+    },
+    "users": {
+        "pageTitle": "Admin — Użytkownicy",
+        "heading": "Użytkownicy",
+        "searchPlaceholder": "Imię, nazwa użytkownika lub e-mail...",
+        "searchButton": "Szukaj",
+        "suspended": "Zawieszony",
+        "emailUnverified": "E-mail niezweryfikowany",
+        "postsCount_one": "{{count}} post",
+        "postsCount_other": "{{count}} postów",
+        "reportsCount_one": "{{count}} zgłoszenie",
+        "reportsCount_other": "{{count}} zgłoszeń",
+        "registeredOn": "zarejestrowany {{date}}",
+        "viewBio": "Zobacz bio",
+        "verifyEmail": "Zweryfikuj e-mail",
+        "verifyEmailConfirm": "Ręcznie zweryfikować adres {{email}}?",
+        "reactivate": "Reaktywuj",
+        "suspend": "Zawieś",
+        "reasonPlaceholder": "Powód (opcjonalnie)",
+        "confirm": "Potwierdź",
+        "deleteConfirm": "Trwale usunąć konto {{name}}? Tej czynności nie można cofnąć.",
+        "empty": "Nie znaleziono żadnego użytkownika."
+    },
+    "videos": {
+        "pageTitle": "Admin — Filmy",
+        "heading": "Filmy",
+        "deletedAuthor": "Autor usunięty",
+        "byAuthor": "autor: {{name}} (@{{username}})",
+        "durationInfo": "{{duration}}s · opublikowano {{date}} · wygasa {{expires}}",
+        "viewAuthor": "Zobacz autora",
+        "deleteConfirm": "Usunąć ten film?",
+        "empty": "Brak filmów."
+    }
+}

@@ -1,0 +1,33 @@
+{
+    "backHome": "Retour à l'accueil",
+    "codes": {
+        "401": {
+            "title": "Non connecté",
+            "description": "Tu dois être connecté pour accéder à cette page."
+        },
+        "403": {
+            "title": "Accès refusé",
+            "description": "Tu n'as pas la permission d'accéder à cette page."
+        },
+        "404": {
+            "title": "Page introuvable",
+            "description": "Cette page n'existe pas ou a été déplacée."
+        },
+        "429": {
+            "title": "Trop de tentatives",
+            "description": "Tu as essayé un peu trop souvent. Attends quelques instants avant de réessayer."
+        },
+        "500": {
+            "title": "Erreur du serveur",
+            "description": "Quelque chose s'est mal passé de notre côté. Réessaie dans un instant."
+        },
+        "503": {
+            "title": "Maintenance en cours",
+            "description": "Le site est temporairement indisponible. Réessaie dans quelques minutes."
+        },
+        "default": {
+            "title": "Oups !",
+            "description": "Une erreur inattendue est survenue."
+        }
+    }
+}

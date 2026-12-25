@@ -1,0 +1,10 @@
+{
+    "title": "Βρες σχέσεις",
+    "subtitle": "Αναζήτησε μια πόλη για να βρεις μέλη κοντά σου.",
+    "searchPlaceholder": "Αναζήτησε μια πόλη...",
+    "memberCount_one": "{{count}} μέλος",
+    "memberCount_other": "{{count}} μέλη",
+    "noOneInCity": "Κανείς δεν έχει δηλώσει ακόμα την πόλη {{city}} ως δική του.",
+    "loadMore": "Δες περισσότερα",
+    "write": "Γράψε"
+}

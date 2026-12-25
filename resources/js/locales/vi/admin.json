@@ -1,0 +1,137 @@
+{
+    "nav": {
+        "dashboard": "Bảng điều khiển",
+        "users": "Người dùng",
+        "posts": "Bài đăng",
+        "comments": "Bình luận",
+        "classifiedAds": "Rao vặt",
+        "reports": "Báo cáo",
+        "groups": "Nhóm",
+        "groupPosts": "Bài đăng nhóm",
+        "videos": "Video",
+        "conversations": "Cuộc trò chuyện"
+    },
+    "dashboard": {
+        "pageTitle": "Quản trị — Bảng điều khiển",
+        "heading": "Bảng điều khiển",
+        "stats": {
+            "users": "Người dùng",
+            "suspendedUsers": "Tài khoản bị tạm khóa",
+            "newUsersLast7Days": "Đăng ký (7 ngày)",
+            "activeLast7Days": "Hoạt động (7 ngày)",
+            "posts": "Bài đăng",
+            "comments": "Bình luận",
+            "classifiedAds": "Rao vặt",
+            "pendingReports": "Báo cáo đang chờ"
+        },
+        "signupsChart": {
+            "title": "Đăng ký — 14 ngày qua",
+            "tooltip": "{{day}}: {{count}}"
+        }
+    },
+    "classifiedAds": {
+        "pageTitle": "Quản trị — Rao vặt",
+        "heading": "Rao vặt",
+        "untitled": "Không có tiêu đề",
+        "deletedAuthor": "Tác giả đã bị xóa",
+        "viewAuthor": "Xem tác giả",
+        "deleteConfirm": "Xóa tin rao vặt này?",
+        "empty": "Không có tin rao vặt nào."
+    },
+    "comments": {
+        "pageTitle": "Quản trị — Bình luận",
+        "heading": "Bình luận",
+        "deletedAuthor": "Tác giả đã bị xóa",
+        "onPost": "trên bài đăng #{{id}}",
+        "viewAuthor": "Xem tác giả",
+        "deleteConfirm": "Xóa bình luận này?",
+        "empty": "Không có bình luận nào."
+    },
+    "conversationsIndex": {
+        "pageTitle": "Quản trị — Cuộc trò chuyện",
+        "heading": "Cuộc trò chuyện riêng tư",
+        "disclaimer": "Chỉ sử dụng để điều tra báo cáo hoặc ngăn chặn lạm dụng — quyền riêng tư của thành viên phải được tôn trọng ngoài phạm vi này.",
+        "summary_one": "{{count}} tin nhắn · hoạt động cuối {{date}}",
+        "summary_other": "{{count}} tin nhắn · hoạt động cuối {{date}}",
+        "view": "Xem",
+        "deleteConfirm": "Xóa vĩnh viễn cuộc trò chuyện này và tất cả tin nhắn?",
+        "empty": "Không có cuộc trò chuyện nào."
+    },
+    "conversationsShow": {
+        "pageTitle": "Quản trị — Cuộc trò chuyện",
+        "backToConversations": "Quay lại cuộc trò chuyện",
+        "deletedUser": "Người dùng đã bị xóa",
+        "empty": "Không có tin nhắn nào."
+    },
+    "groupPosts": {
+        "pageTitle": "Quản trị — Bài đăng nhóm",
+        "heading": "Bài đăng nhóm",
+        "deletedGroup": "Nhóm đã bị xóa",
+        "deletedAuthor": "Tác giả đã bị xóa",
+        "byAuthor": "bởi {{name}} (@{{username}})",
+        "commentsCount_one": "{{count}} bình luận",
+        "commentsCount_other": "{{count}} bình luận",
+        "viewGroup": "Xem nhóm",
+        "deleteConfirm": "Xóa bài đăng này?",
+        "empty": "Không có bài đăng nào."
+    },
+    "groups": {
+        "pageTitle": "Quản trị — Nhóm",
+        "heading": "Nhóm",
+        "byOwner": "bởi {{name}} (@{{username}})",
+        "deletedOwner": "Chủ sở hữu đã bị xóa",
+        "unspecifiedCity": "Chưa xác định thành phố",
+        "createdOn": "tạo ngày {{date}}",
+        "postsCount_one": "{{count}} bài đăng",
+        "postsCount_other": "{{count}} bài đăng",
+        "followersCount_one": "{{count}} người theo dõi",
+        "followersCount_other": "{{count}} người theo dõi",
+        "viewsCount_one": "{{count}} lượt xem",
+        "viewsCount_other": "{{count}} lượt xem",
+        "viewGroup": "Xem nhóm",
+        "deleteConfirm": "Xóa nhóm \"{{name}}\" và tất cả bài đăng?",
+        "empty": "Không có nhóm nào."
+    },
+    "posts": {
+        "pageTitle": "Quản trị — Bài đăng",
+        "heading": "Bài đăng",
+        "deletedAuthor": "Tác giả đã bị xóa",
+        "commentsCount_one": "{{count}} bình luận",
+        "commentsCount_other": "{{count}} bình luận",
+        "viewAuthor": "Xem tác giả",
+        "deleteConfirm": "Xóa bài đăng này?",
+        "empty": "Không có bài đăng nào."
+    },
+    "users": {
+        "pageTitle": "Quản trị — Người dùng",
+        "heading": "Người dùng",
+        "searchPlaceholder": "Tên, tên người dùng hoặc email...",
+        "searchButton": "Tìm kiếm",
+        "suspended": "Đã tạm khóa",
+        "emailUnverified": "Email chưa xác minh",
+        "postsCount_one": "{{count}} bài đăng",
+        "postsCount_other": "{{count}} bài đăng",
+        "reportsCount_one": "{{count}} báo cáo",
+        "reportsCount_other": "{{count}} báo cáo",
+        "registeredOn": "đăng ký ngày {{date}}",
+        "viewBio": "Xem hồ sơ",
+        "verifyEmail": "Xác minh email",
+        "verifyEmailConfirm": "Xác minh thủ công địa chỉ {{email}}?",
+        "reactivate": "Kích hoạt lại",
+        "suspend": "Tạm khóa",
+        "reasonPlaceholder": "Lý do (không bắt buộc)",
+        "confirm": "Xác nhận",
+        "deleteConfirm": "Xóa vĩnh viễn tài khoản của {{name}}? Hành động này không thể hoàn tác.",
+        "empty": "Không tìm thấy người dùng nào."
+    },
+    "videos": {
+        "pageTitle": "Quản trị — Video",
+        "heading": "Video",
+        "deletedAuthor": "Tác giả đã bị xóa",
+        "byAuthor": "bởi {{name}} (@{{username}})",
+        "durationInfo": "{{duration}}s · đăng ngày {{date}} · hết hạn ngày {{expires}}",
+        "viewAuthor": "Xem tác giả",
+        "deleteConfirm": "Xóa video này?",
+        "empty": "Không có video nào."
+    }
+}

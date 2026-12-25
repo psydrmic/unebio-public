@@ -1,0 +1,47 @@
+{
+    "title": "Ogłoszenia drobne",
+    "summary_one": "{{count}} ogłoszenie udostępnione przez społeczność.",
+    "summary_other": "{{count}} ogłoszeń udostępnionych przez społeczność.",
+    "newAd": "Dodaj ogłoszenie",
+    "empty": "Nie udostępniono jeszcze żadnego ogłoszenia.",
+    "categoryCount_one": "{{count}} ogłoszenie",
+    "categoryCount_other": "{{count}} ogłoszeń",
+    "form": {
+        "titleLabel": "Tytuł",
+        "category": "Kategoria",
+        "priceType": "Typ ceny",
+        "priceTypeUnspecified": "Nieokreślony",
+        "priceTypes": {
+            "monthly": "Miesięcznie",
+            "weekly": "Tygodniowo",
+            "one_time": "Jednorazowa płatność",
+            "free": "Za darmo",
+            "other": "Inne"
+        },
+        "price": "Cena ($)",
+        "priceOther": "Podaj cenę",
+        "city": "Miasto",
+        "selectCity": "Wybierz swoje miasto",
+        "phone": "Telefon kontaktowy",
+        "email": "E-mail kontaktowy",
+        "description": "Opis (opcjonalnie)",
+        "photos": "Zdjęcia ({{current}}/{{max}}, maksymalnie 2 MB każde)",
+        "removePhoto": "Usuń to zdjęcie",
+        "submit": "Opublikuj ogłoszenie"
+    },
+    "card": {
+        "settledBadge": "Umowa uzgodniona",
+        "settleConfirm": "Oznaczyć to ogłoszenie jako zakończone? Pozostanie widoczne przez 30 dni, rozmyte i bez danych kontaktowych.",
+        "deleteSettled": "Usuń ogłoszenie (umowa uzgodniona)",
+        "settledNotice": "To ogłoszenie zostało zakończone i wkrótce zniknie.",
+        "writePrivate": "Napisz prywatnie"
+    },
+    "lightbox": {
+        "close": "Zamknij",
+        "prev": "Poprzednie zdjęcie",
+        "next": "Następne zdjęcie"
+    },
+    "seo": {
+        "description": "Ogłoszenia drobne między członkami społeczności UneBio."
+    }
+}

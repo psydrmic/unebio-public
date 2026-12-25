@@ -1,0 +1,33 @@
+{
+    "backHome": "Bumalik sa home",
+    "codes": {
+        "401": {
+            "title": "Hindi naka-log in",
+            "description": "Kailangan mong mag-log in para ma-access ang pahinang ito."
+        },
+        "403": {
+            "title": "Tinanggihan ang access",
+            "description": "Wala kang pahintulot na i-access ang pahinang ito."
+        },
+        "404": {
+            "title": "Hindi nahanap ang pahina",
+            "description": "Hindi umiiral ang pahinang ito o inilipat na ito."
+        },
+        "429": {
+            "title": "Sobrang dami ng pagsubok",
+            "description": "Medyo sobra ang bilang ng pagsubok mo. Maghintay ng ilang sandali bago subukan muli."
+        },
+        "500": {
+            "title": "Error sa server",
+            "description": "May nagkamali sa aming panig. Subukan muli mamaya."
+        },
+        "503": {
+            "title": "Isinasagawa ang maintenance",
+            "description": "Pansamantalang hindi available ang site. Subukan muli pagkalipas ng ilang minuto."
+        },
+        "default": {
+            "title": "Oops!",
+            "description": "May naganap na hindi inaasahang error."
+        }
+    }
+}

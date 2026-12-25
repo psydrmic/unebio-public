@@ -1,0 +1,80 @@
+{
+    "feed": {
+        "title": "Feed groupe",
+        "subtitle": "Les publications des groupes, entreprises et organismes que tu suis — séparées de ton fil personnel.",
+        "emptyFollowText": "Tu ne suis encore aucun groupe.",
+        "emptyFollowCta": "Découvrir des groupes",
+        "emptyPosts": "Les groupes que tu suis n'ont encore rien publié."
+    },
+    "create": {
+        "pageTitle": "Lancer un groupe",
+        "heading": "Groupes",
+        "subtitle": "Lance une page pour ton groupe, ton entreprise ou ton organisme, ou suis ceux qui existent déjà.",
+        "newGroupButton": "Lancer un groupe",
+        "form": {
+            "name": "Nom du groupe ou de l'entreprise",
+            "city": "Ville",
+            "address": "Adresse",
+            "phone": "Téléphone",
+            "website": "Site web",
+            "openingHours": "Heures d'ouverture",
+            "openingHoursPlaceholder": "Lun-Ven 9h-17h",
+            "description": "Description",
+            "avatar": "Avatar",
+            "coverPhoto": "Photo de couverture",
+            "previewAlt": "Aperçu",
+            "submit": "Créer le groupe"
+        },
+        "existingGroups": {
+            "title": "Groupes existants",
+            "empty": "Aucun groupe pour l'instant — sois le premier à en lancer un !"
+        },
+        "followersCount_one": "{{count}} abonné",
+        "followersCount_other": "{{count}} abonnés",
+        "follow": "Suivre",
+        "unfollow": "Ne plus suivre"
+    },
+    "edit": {
+        "title": "Modifier le groupe",
+        "headTitle": "Modifier {{name}}",
+        "form": {
+            "name": "Nom",
+            "city": "Ville",
+            "address": "Adresse",
+            "phone": "Téléphone",
+            "website": "Site web",
+            "openingHours": "Heures d'ouverture",
+            "description": "Description",
+            "avatarNew": "Nouvel avatar (laisser vide pour garder l'actuel)",
+            "coverNew": "Nouvelle couverture (laisser vide pour garder l'actuelle)"
+        }
+    },
+    "show": {
+        "breadcrumb": "Groupes",
+        "edit": "Modifier",
+        "follow": "Suivre",
+        "unfollow": "Ne plus suivre",
+        "followersCount_one": "{{count}} abonné",
+        "followersCount_other": "{{count}} abonnés",
+        "viewsCount_one": "{{count}} vue",
+        "viewsCount_other": "{{count}} vues",
+        "newPostPlaceholder": "Quoi de neuf chez {{name}} ?",
+        "submitPost": "Publier",
+        "emptyPosts": "Aucune publication pour l'instant.",
+        "chooseImage": "Choisir une image",
+        "imagePreviewAlt": "Aperçu"
+    },
+    "post": {
+        "reactions": {
+            "like": "J'aime",
+            "dislike": "Je n'aime pas",
+            "share": "Je le partage",
+            "notInterested": "Aucun intérêt"
+        },
+        "reply": "Répondre",
+        "replyPlaceholder": "Répondre à {{name}}...",
+        "confirmDelete": "Supprimer cette publication ?",
+        "postImageAlt": "Image de la publication",
+        "commentPlaceholder": "Écrire un commentaire..."
+    }
+}

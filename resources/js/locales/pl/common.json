@@ -1,0 +1,108 @@
+{
+    "footer": {
+        "privacy": "Prywatność",
+        "terms": "Warunki",
+        "cookies": "Pliki cookie",
+        "dataLicenses": "Licencje danych",
+        "usageRules": "Zasady korzystania"
+    },
+    "actions": {
+        "save": "Zapisz",
+        "cancel": "Anuluj",
+        "delete": "Usuń",
+        "edit": "Edytuj",
+        "close": "Zamknij",
+        "send": "Wyślij",
+        "back": "Wstecz",
+        "loading": "Ładowanie...",
+        "readMore": "Chcę przeczytać więcej...",
+        "remove": "Usuń"
+    },
+    "language": {
+        "label": "Język"
+    },
+    "report": {
+        "button": "Zgłoś",
+        "chooseReason": "Wybierz powód...",
+        "reasons": {
+            "inappropriateBehavior": "Nieodpowiednie zachowanie",
+            "fakeProfile": "Fałszywy profil",
+            "harassment": "Nękanie",
+            "offensiveContent": "Obraźliwe treści",
+            "spamOrScam": "Spam lub oszustwo",
+            "other": "Inne"
+        },
+        "detailsPlaceholder": "Szczegóły (opcjonalnie)",
+        "submit": "Wyślij zgłoszenie"
+    },
+    "emojiPicker": {
+        "addEmoji": "Dodaj emotikonę"
+    },
+    "youtubeEmbed": {
+        "title": "Film z YouTube"
+    },
+    "notifications": {
+        "title": "Powiadomienia",
+        "markAllRead": "Oznacz wszystkie jako przeczytane",
+        "loading": "Ładowanie...",
+        "empty": "Brak powiadomień.",
+        "types": {
+            "message": "napisał(a) do Ciebie",
+            "comment": "skomentował(a) Twój post",
+            "reply": "odpowiedział(a) na Twój komentarz",
+            "groupComment": "skomentował(a) Twoją grupę",
+            "groupReply": "odpowiedział(a) na Twój komentarz"
+        },
+        "viewAll": "Zobacz wszystkie powiadomienia"
+    },
+    "languageNames": {
+        "Français": "francuski",
+        "Anglais": "angielski",
+        "Espagnol": "hiszpański",
+        "Mandarin": "mandaryński",
+        "Arabe": "arabski",
+        "Portugais": "portugalski",
+        "Italien": "włoski",
+        "Allemand": "niemiecki",
+        "Russe": "rosyjski",
+        "Vietnamien": "wietnamski",
+        "Créole haïtien": "kreolski haitański",
+        "Tagalog": "tagalog",
+        "Pendjabi": "pendżabski",
+        "Ourdou": "urdu",
+        "Hindi": "hindi",
+        "Bengali": "bengalski",
+        "Japonais": "japoński",
+        "Coréen": "koreański",
+        "Polonais": "polski",
+        "Roumain": "rumuński",
+        "Grec": "grecki",
+        "Turc": "turecki",
+        "Persan (Farsi)": "perski (farsi)",
+        "Néerlandais": "niderlandzki",
+        "Ukrainien": "ukraiński"
+    },
+    "infiniteScroll": {
+        "loadingMore": "Ładowanie kolejnych publikacji...",
+        "endOfFeed": "Zobaczyłeś(-aś) już wszystko, nie ma więcej publikacji do wyświetlenia.",
+        "loadMoreFailed": "Nie udało się załadować więcej. Spróbuj ponownie"
+    },
+    "badges": {
+        "titles": {
+            "discreet": "Skryty duch",
+            "newcomer": "Nowa twarz",
+            "active": "Aktywny sąsiad",
+            "devoted": "Oddany sąsiad",
+            "pillar": "Filar okolicy",
+            "legend": "Legenda okolicy"
+        },
+        "description": {
+            "discreet": "Jeszcze mało obecny(-a) w okolicy",
+            "newcomer": "Zaczyna oswajać się z okolicą",
+            "active": "Regularna i doceniana obecność",
+            "devoted": "Często i pozytywnie wpływa na życie okolicy",
+            "pillar": "Bardzo aktywny i doceniany członek okolicy",
+            "legend": "Wśród najbardziej obecnych i hojnych członków okolicy"
+        }
+    }
+}

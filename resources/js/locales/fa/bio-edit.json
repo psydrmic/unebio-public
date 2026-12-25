@@ -1,0 +1,140 @@
+{
+    "pageTitle": "ویرایش پروفایلم",
+    "pageSubtitle": "این اطلاعات در صفحه بیوی عمومی‌ات نمایش داده می‌شود.",
+    "avatar": {
+        "previewAlt": "آواتار",
+        "changeAlt": "تغییر عکس پروفایل",
+        "sectionLabel": "عکس پروفایل",
+        "chooseImage": "انتخاب یک تصویر",
+        "maxSize": "حداکثر ۲ مگابایت"
+    },
+    "bio": {
+        "label": "بیو",
+        "hint": "نکته: همه جزئیات زندگی‌نامه‌ات را در این متن نگنجان — برای متمایز شدن از بقیه بیوها، کمی مرموز و جذاب بمان."
+    },
+    "city": {
+        "label": "شهر",
+        "placeholder": "شهرت را انتخاب کن"
+    },
+    "personality": {
+        "label": "شخصیت",
+        "options": {
+            "introvert": "درون‌گرا",
+            "extrovert": "برون‌گرا",
+            "ambivert": "میان‌گرا"
+        }
+    },
+    "languages": {
+        "label": "زبان‌های صحبت‌شده",
+        "hint": "می‌توانی چند زبان انتخاب کنی."
+    },
+    "dailyRhythm": {
+        "label": "تو بیشتر...",
+        "hint": "می‌توانی بیش از یک گزینه انتخاب کنی.",
+        "options": {
+            "morning": "صبح‌ها فعال",
+            "evening": "عصرها فعال",
+            "night": "شب‌ها فعال"
+        }
+    },
+    "employmentStatus": {
+        "label": "وضعیت شغلی",
+        "hint": "می‌توانی چند گزینه انتخاب کنی.",
+        "options": {
+            "unemployed": "بیکار",
+            "job_seeker": "در جستجوی کار",
+            "disability": "دارای معلولیت جسمی و/یا روانی",
+            "employed": "شاغل",
+            "retired": "بازنشسته",
+            "student": "دانشجو",
+            "entrepreneur": "کارآفرین",
+            "self_employed": "خویش‌فرما"
+        }
+    },
+    "birthDate": {
+        "label": "تاریخ تولد",
+        "hint": "فقط سن تو به‌صورت عمومی نمایش داده می‌شود، هرگز تاریخ تولدت."
+    },
+    "height": {
+        "label": "قد",
+        "feetUnit": "فوت",
+        "inchUnit": "اینچ"
+    },
+    "favorites": {
+        "meal": "غذای مورد علاقه",
+        "restaurant": "رستوران مورد علاقه",
+        "musicGenre": "سبک موسیقی مورد علاقه",
+        "movie": "فیلم مورد علاقه",
+        "activity": "فعالیت مورد علاقه",
+        "website": "وب‌سایت مورد علاقه",
+        "videoGame": "بازی ویدیویی مورد علاقه",
+        "artist": "هنرمند یا گروه مورد علاقه",
+        "quebecPlace": "مکان مورد علاقه در کانادا"
+    },
+    "pets": {
+        "sectionLabel": "حیوانات خانگی ({{count}}/{{max}})",
+        "addButton": "افزودن حیوان خانگی",
+        "speciesPlaceholder": "گونه (مثلاً سگ)",
+        "namePlaceholder": "نام",
+        "removeAlt": "حذف این حیوان",
+        "empty": "هنوز هیچ حیوان خانگی اضافه نشده است."
+    },
+    "isSingle": {
+        "label": "من مجرد هستم"
+    },
+    "avoidTopics": {
+        "label": "موضوعاتی که باید از آن‌ها اجتناب کرد",
+        "hint": "موضوعاتی را که ترجیح می‌دهی درباره‌شان صحبت نشود انتخاب کن. می‌توانی چند مورد را انتخاب کنی.",
+        "options": {
+            "climate": "تغییرات اقلیمی",
+            "politics": "سیاست",
+            "religion": "دین",
+            "sex": "رابطه جنسی",
+            "money": "پول",
+            "family": "خانواده‌ام",
+            "other": "موارد دیگر"
+        },
+        "otherPlaceholder": "موضوع را مشخص کن..."
+    },
+    "relationshipGoal": {
+        "label": "چیزی که دنبالش هستی",
+        "options": {
+            "new_relationships": "به دنبال روابط دوستانه یا عاشقانه جدید هستم",
+            "not_looking": "فعلاً به دنبال رابطه دیگری نیستم"
+        }
+    },
+    "meetingPreference": {
+        "label": "نوع ملاقات مورد نظر",
+        "options": {
+            "in_person": "حضوری",
+            "virtual": "فقط مجازی",
+            "both": "هر دو"
+        }
+    },
+    "relationshipRadius": {
+        "label": "شعاع جغرافیایی موردنظر برای شروع رابطه",
+        "options": {
+            "1km": "۱ کیلومتر",
+            "2-4km": "۲ تا ۴ کیلومتر",
+            "5-7km": "۵ تا ۷ کیلومتر",
+            "7-10km": "۷ تا ۱۰ کیلومتر",
+            "10km+": "۱۰ کیلومتر و بیشتر"
+        }
+    },
+    "portfolio": {
+        "sectionLabel": "نمونه‌کارها ({{count}}/{{max}})",
+        "addButton": "افزودن سایت",
+        "titlePlaceholder": "عنوان سایت",
+        "descriptionPlaceholder": "توضیحات (اختیاری)",
+        "removeAlt": "حذف این لینک",
+        "empty": "هنوز هیچ سایتی اضافه نشده است."
+    },
+    "photoAlbums": {
+        "sectionLabel": "آلبوم‌های عکس ({{count}}/{{max}})",
+        "addButton": "افزودن آلبوم",
+        "hint": "لینک به یک آلبوم خارجی (Google Photos، Flickr و غیره) به همراه یک عنوان.",
+        "titlePlaceholder": "عنوان آلبوم",
+        "removeAlt": "حذف این آلبوم",
+        "empty": "هنوز هیچ آلبومی اضافه نشده است."
+    }
+}

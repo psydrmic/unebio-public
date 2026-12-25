@@ -1,0 +1,17 @@
+{
+    "title": "Bekar üyeler",
+    "subtitle": "Önce şehrin, ardından seçtiğin en fazla {{count}} başka şehir.",
+    "maxCitiesReached": "Maksimum şehir sayısına ulaşıldı",
+    "addCityPlaceholder": "Başka bir şehir ekle...",
+    "memberCount_one": "{{count}} üye",
+    "memberCount_other": "{{count}} üye",
+    "removeCity": "{{city}} şehrini kaldır",
+    "noCity": {
+        "text": "Sana yakın bekarları önce görmek için Profil sayfanda şehrini ekle.",
+        "editProfile": "Profilimi düzenle"
+    },
+    "yourCity": "Senin şehrin",
+    "emptyCity": "{{city}} şehrinde şu anda bekar üye yok.",
+    "loadMore": "Daha fazla göster",
+    "write": "Yaz"
+}

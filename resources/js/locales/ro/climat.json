@@ -1,0 +1,17 @@
+{
+    "headTitle": "Climă",
+    "title": "Climă — Anomalii ale temperaturii globale",
+    "description": "Urmărire zilnică a anomaliilor de temperatură globală față de media preindustrială (1850-1900), pe baza datelor ERA5 / Copernicus Climate Pulse.",
+    "lastUpdated": "Date actualizate la {{date}}",
+    "noData": "Imaginile climatice nu au fost încă generate.",
+    "empty": "Nicio imagine climatică disponibilă momentan.",
+    "images": {
+        "averages": "Medii ale temperaturilor globale pe perioadă",
+        "monthlyAverages": "Medii climatice lunare",
+        "dailyAnomalies": "Evoluția anomaliei de temperatură zilnice",
+        "movingAveragesComparison": "Comparație a mediilor mobile",
+        "last15Days": "Ultimele 15 zile",
+        "records": "Recorduri ale temperaturilor globale",
+        "monthlyEvolution": "Evoluția temperaturilor medii lunare"
+    }
+}

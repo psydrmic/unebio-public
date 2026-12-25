@@ -1,0 +1,140 @@
+{
+    "pageTitle": "编辑我的资料",
+    "pageSubtitle": "这些信息会显示在您的公开个人主页上。",
+    "avatar": {
+        "previewAlt": "头像",
+        "changeAlt": "更换头像",
+        "sectionLabel": "个人头像",
+        "chooseImage": "选择图片",
+        "maxSize": "最大2MB"
+    },
+    "bio": {
+        "label": "个人简介",
+        "hint": "小提示：不要把下面所有的个人信息都写进这段文字里 —— 保持简洁而有吸引力，让你的资料脱颖而出。"
+    },
+    "city": {
+        "label": "城市",
+        "placeholder": "选择您的城市"
+    },
+    "personality": {
+        "label": "性格",
+        "options": {
+            "introvert": "内向型",
+            "extrovert": "外向型",
+            "ambivert": "中间型"
+        }
+    },
+    "languages": {
+        "label": "会说的语言",
+        "hint": "您可以选择多种语言。"
+    },
+    "dailyRhythm": {
+        "label": "您更偏向于...",
+        "hint": "您可以选择多个选项。",
+        "options": {
+            "morning": "早起型",
+            "evening": "晚间型",
+            "night": "夜猫子"
+        }
+    },
+    "employmentStatus": {
+        "label": "职业状况",
+        "hint": "您可以选择多个选项。",
+        "options": {
+            "unemployed": "待业",
+            "job_seeker": "求职中",
+            "disability": "身体和/或心理残疾",
+            "employed": "在职",
+            "retired": "退休",
+            "student": "在读学生",
+            "entrepreneur": "创业者",
+            "self_employed": "自由职业者"
+        }
+    },
+    "birthDate": {
+        "label": "出生日期",
+        "hint": "只有您的年龄会公开显示，出生日期永远不会公开。"
+    },
+    "height": {
+        "label": "身高",
+        "feetUnit": "英尺",
+        "inchUnit": "英寸"
+    },
+    "favorites": {
+        "meal": "最喜欢的餐点",
+        "restaurant": "最喜欢的餐厅",
+        "musicGenre": "最喜欢的音乐类型",
+        "movie": "最喜欢的电影",
+        "activity": "最喜欢的活动",
+        "website": "最喜欢的网站",
+        "videoGame": "最喜欢的电子游戏",
+        "artist": "最喜欢的艺人或乐队",
+        "quebecPlace": "在加拿大最喜欢的地方"
+    },
+    "pets": {
+        "sectionLabel": "宠物（{{count}}/{{max}}）",
+        "addButton": "添加宠物",
+        "speciesPlaceholder": "品种（例如：狗）",
+        "namePlaceholder": "名字",
+        "removeAlt": "删除这只宠物",
+        "empty": "还没有添加任何宠物。"
+    },
+    "isSingle": {
+        "label": "我是单身"
+    },
+    "avoidTopics": {
+        "label": "想要避免的话题",
+        "hint": "选择您不希望讨论的话题。您可以选择多个。",
+        "options": {
+            "climate": "气候变化",
+            "politics": "政治",
+            "religion": "宗教",
+            "sex": "性",
+            "money": "金钱",
+            "family": "我的家庭",
+            "other": "其他"
+        },
+        "otherPlaceholder": "请说明具体话题..."
+    },
+    "relationshipGoal": {
+        "label": "您在寻找什么",
+        "options": {
+            "new_relationships": "我在寻找新的友情或爱情关系",
+            "not_looking": "目前我不想建立其他关系"
+        }
+    },
+    "meetingPreference": {
+        "label": "偏好的见面方式",
+        "options": {
+            "in_person": "面对面",
+            "virtual": "仅限线上",
+            "both": "两者皆可"
+        }
+    },
+    "relationshipRadius": {
+        "label": "希望的恋爱对象地理范围",
+        "options": {
+            "1km": "1公里",
+            "2-4km": "2至4公里",
+            "5-7km": "5至7公里",
+            "7-10km": "7至10公里",
+            "10km+": "10公里以上"
+        }
+    },
+    "portfolio": {
+        "sectionLabel": "作品集（{{count}}/{{max}}）",
+        "addButton": "添加网站",
+        "titlePlaceholder": "网站标题",
+        "descriptionPlaceholder": "描述（可选）",
+        "removeAlt": "删除此链接",
+        "empty": "还没有添加任何网站。"
+    },
+    "photoAlbums": {
+        "sectionLabel": "相册（{{count}}/{{max}}）",
+        "addButton": "添加相册",
+        "hint": "外部相册链接（Google相册、Flickr等），并附带标题。",
+        "titlePlaceholder": "相册标题",
+        "removeAlt": "删除这个相册",
+        "empty": "还没有添加任何相册。"
+    }
+}

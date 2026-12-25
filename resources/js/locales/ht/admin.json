@@ -1,0 +1,137 @@
+{
+    "nav": {
+        "dashboard": "Tablo bò",
+        "users": "Itilizatè",
+        "posts": "Piblikasyon",
+        "comments": "Kòmantè",
+        "classifiedAds": "Anons klase",
+        "reports": "Rapò",
+        "groups": "Gwoup",
+        "groupPosts": "Piblikasyon gwoup",
+        "videos": "Videyo",
+        "conversations": "Konvèsasyon"
+    },
+    "dashboard": {
+        "pageTitle": "Admin — Tablo bò",
+        "heading": "Tablo bò",
+        "stats": {
+            "users": "Itilizatè",
+            "suspendedUsers": "Kont sispann",
+            "newUsersLast7Days": "Enskripsyon (7 jou)",
+            "activeLast7Days": "Aktif (7 jou)",
+            "posts": "Piblikasyon",
+            "comments": "Kòmantè",
+            "classifiedAds": "Anons klase",
+            "pendingReports": "Rapò annatant"
+        },
+        "signupsChart": {
+            "title": "Enskripsyon — 14 dènye jou",
+            "tooltip": "{{day}}: {{count}}"
+        }
+    },
+    "classifiedAds": {
+        "pageTitle": "Admin — Anons klase",
+        "heading": "Anons klase",
+        "untitled": "San tit",
+        "deletedAuthor": "Otè efase",
+        "viewAuthor": "Gade otè a",
+        "deleteConfirm": "Efase anons sa a?",
+        "empty": "Pa gen anons klase."
+    },
+    "comments": {
+        "pageTitle": "Admin — Kòmantè",
+        "heading": "Kòmantè",
+        "deletedAuthor": "Otè efase",
+        "onPost": "sou piblikasyon #{{id}}",
+        "viewAuthor": "Gade otè a",
+        "deleteConfirm": "Efase kòmantè sa a?",
+        "empty": "Pa gen kòmantè."
+    },
+    "conversationsIndex": {
+        "pageTitle": "Admin — Konvèsasyon",
+        "heading": "Konvèsasyon prive",
+        "disclaimer": "Sèlman pou envestige rapò oswa anpeche abi — respekte vi prive manm yo an deyò kontèks sa a.",
+        "summary_one": "{{count}} mesaj · dènye aktivite {{date}}",
+        "summary_other": "{{count}} mesaj · dènye aktivite {{date}}",
+        "view": "Gade",
+        "deleteConfirm": "Efase konvèsasyon sa a ak tout mesaj li yo pou tout tan?",
+        "empty": "Pa gen konvèsasyon."
+    },
+    "conversationsShow": {
+        "pageTitle": "Admin — Konvèsasyon",
+        "backToConversations": "Retounen nan konvèsasyon yo",
+        "deletedUser": "Itilizatè efase",
+        "empty": "Pa gen mesaj."
+    },
+    "groupPosts": {
+        "pageTitle": "Admin — Piblikasyon gwoup",
+        "heading": "Piblikasyon gwoup",
+        "deletedGroup": "Gwoup efase",
+        "deletedAuthor": "Otè efase",
+        "byAuthor": "pa {{name}} (@{{username}})",
+        "commentsCount_one": "{{count}} kòmantè",
+        "commentsCount_other": "{{count}} kòmantè",
+        "viewGroup": "Gade gwoup la",
+        "deleteConfirm": "Efase piblikasyon sa a?",
+        "empty": "Pa gen piblikasyon."
+    },
+    "groups": {
+        "pageTitle": "Admin — Gwoup",
+        "heading": "Gwoup",
+        "byOwner": "pa {{name}} (@{{username}})",
+        "deletedOwner": "Pwopriyetè efase",
+        "unspecifiedCity": "Vil pa presize",
+        "createdOn": "kreye nan {{date}}",
+        "postsCount_one": "{{count}} piblikasyon",
+        "postsCount_other": "{{count}} piblikasyon",
+        "followersCount_one": "{{count}} abòne",
+        "followersCount_other": "{{count}} abòne",
+        "viewsCount_one": "{{count}} vizyonnman",
+        "viewsCount_other": "{{count}} vizyonnman",
+        "viewGroup": "Gade gwoup la",
+        "deleteConfirm": "Efase gwoup \"{{name}}\" ak tout piblikasyon li yo?",
+        "empty": "Pa gen gwoup."
+    },
+    "posts": {
+        "pageTitle": "Admin — Piblikasyon",
+        "heading": "Piblikasyon",
+        "deletedAuthor": "Otè efase",
+        "commentsCount_one": "{{count}} kòmantè",
+        "commentsCount_other": "{{count}} kòmantè",
+        "viewAuthor": "Gade otè a",
+        "deleteConfirm": "Efase piblikasyon sa a?",
+        "empty": "Pa gen piblikasyon."
+    },
+    "users": {
+        "pageTitle": "Admin — Itilizatè",
+        "heading": "Itilizatè",
+        "searchPlaceholder": "Non, non itilizatè oswa imèl...",
+        "searchButton": "Chèche",
+        "suspended": "Sispann",
+        "emailUnverified": "Imèl pa verifye",
+        "postsCount_one": "{{count}} piblikasyon",
+        "postsCount_other": "{{count}} piblikasyon",
+        "reportsCount_one": "{{count}} rapò",
+        "reportsCount_other": "{{count}} rapò",
+        "registeredOn": "enskri nan {{date}}",
+        "viewBio": "Gade pwofil la",
+        "verifyEmail": "Valide imèl la",
+        "verifyEmailConfirm": "Valide adrès {{email}} a manyèlman?",
+        "reactivate": "Reyaktive",
+        "suspend": "Sispann",
+        "reasonPlaceholder": "Rezon (opsyonèl)",
+        "confirm": "Konfime",
+        "deleteConfirm": "Efase kont {{name}} pou tout tan? Aksyon sa a pa ka anile.",
+        "empty": "Pa jwenn okenn itilizatè."
+    },
+    "videos": {
+        "pageTitle": "Admin — Videyo",
+        "heading": "Videyo",
+        "deletedAuthor": "Otè efase",
+        "byAuthor": "pa {{name}} (@{{username}})",
+        "durationInfo": "{{duration}}s · pibliye nan {{date}} · ekspire nan {{expires}}",
+        "viewAuthor": "Gade otè a",
+        "deleteConfirm": "Efase videyo sa a?",
+        "empty": "Pa gen videyo."
+    }
+}

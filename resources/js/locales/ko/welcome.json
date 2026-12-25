@@ -1,0 +1,69 @@
+{
+    "meta": {
+        "title": "Unebio.com",
+        "ogTitle": "Unebio.com — 주변 사람들과 연결을 유지하는 캐나다 100% 소셜 네트워크",
+        "ogDescription": "우리 동네 사람들을 만나고, 프로필을 만들고, 생각을 나누며 커뮤니티와 편하게 소통해보세요."
+    },
+    "nav": {
+        "goToApp": "Unebio.com으로 이동",
+        "login": "로그인",
+        "register": "계정 만들기"
+    },
+    "hero": {
+        "badge": "캐나다에서 만든 소셜 네트워크",
+        "titleLine1": "내 주변 사람들을,",
+        "titleLine2": "한 곳에서.",
+        "subtitle": "프로필을 만들고, 우리 동네 사람들을 발견하고, 생각을 나누며 커뮤니티와 편하게 소통해보세요.",
+        "createProfile": "내 프로필 만들기",
+        "alreadyHaveAccount": "이미 계정이 있어요",
+        "imageAlt": "Unebio.com 소셜 네트워크 미리보기"
+    },
+    "intro": {
+        "eyebrow": "Unebio.com",
+        "title": "연결을 유지하는 데 필요한 모든 것",
+        "subtitle": "수동적인 소비 대신 진짜 관계를 다시 만들기 위해 설계된 소셜 네트워크입니다."
+    },
+    "features": {
+        "profile": {
+            "title": "프로필 만들기",
+            "description": "소개, 도시, 사진, 관심사로 나를 표현해보세요."
+        },
+        "relations": {
+            "title": "관계 찾기",
+            "description": "내 주변 사람들을 발견하고 인맥을 넓혀보세요."
+        },
+        "chat": {
+            "title": "실시간 채팅",
+            "description": "'입력 중' 표시가 있는 즉각적인 개인 대화."
+        },
+        "feed": {
+            "title": "피드에 공유하기",
+            "description": "생각, 사진, 링크를 게시하세요. 반응하고 댓글을 남기세요."
+        },
+        "discoveries": {
+            "title": "새로운 발견하기",
+            "description": "커뮤니티가 공유하는 행사, 알짜 정보, 활동들."
+        },
+        "live": {
+            "title": "라이브 동영상",
+            "description": "커뮤니티의 짧은 동영상을 전체 화면으로 넘겨보세요.",
+            "badge": "라이브"
+        },
+        "classifiedAds": {
+            "title": "벼룩시장",
+            "description": "우리 지역 회원들과 사고, 팔고, 교환해보세요."
+        },
+        "singles": {
+            "title": "싱글 회원",
+            "description": "우리 지역의 싱글 회원을 더 쉽게 찾을 수 있는 전용 공간."
+        }
+    },
+    "cta": {
+        "title": "간단하게. 지역 중심으로. 100% 캐나다.",
+        "subtitle": "Unebio.com — 진짜 관계를 만들기 위한 소셜 네트워크.",
+        "join": "Unebio.com에 가입하기"
+    },
+    "footer": {
+        "tagline": "100% 캐나다 소셜 네트워크"
+    }
+}

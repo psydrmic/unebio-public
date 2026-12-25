@@ -1,0 +1,65 @@
+{
+    "groups": {
+        "social": "Social",
+        "community": "Community",
+        "content": "Content",
+        "services": "Services",
+        "mySpace": "My space"
+    },
+    "items": {
+        "feed": "Feed",
+        "findRelations": "Find connections",
+        "onlineUsers": "People online",
+        "conversations": "Conversations",
+        "nearbyPeople": "Nearby people",
+        "discoveries": "Discoveries",
+        "newMembers": "New members",
+        "singles": "Single members",
+        "groupFeed": "Group feed",
+        "createGroup": "Start a group",
+        "villageNews": "Village news",
+        "events": "Events",
+        "videos": "Videos",
+        "live": "Live",
+        "classifiedAds": "Classified ads",
+        "bio": "Bio",
+        "notifications": "Notifications",
+        "climat": "Climate"
+    },
+    "stats": {
+        "title": "Stats",
+        "level": "Level: {{level}}",
+        "levels": {
+            "zombie": "a rebel zombie",
+            "apprentice": "an awakening apprentice",
+            "cultured": "a cultured mind",
+            "seasoned": "a seasoned enthusiast",
+            "confirmed": "a proven talent",
+            "machine": "a real machine",
+            "beast": "a content beast",
+            "legend": "a local legend",
+            "chosen": "one of the chosen ones"
+        },
+        "conversations_one": "{{count}} ongoing conversation",
+        "conversations_other": "{{count}} ongoing conversations",
+        "classifiedAds_one": "{{count}} classified ad",
+        "classifiedAds_other": "{{count}} classified ads",
+        "posts_one": "{{count}} post",
+        "posts_other": "{{count}} posts",
+        "discoveries_one": "{{count}} discovery",
+        "discoveries_other": "{{count}} discoveries"
+    },
+    "recentBioViews": {
+        "title": "Recently viewed bios ({{pinned}}/5 pinned)",
+        "unpin": "Unpin",
+        "pinMax": "Maximum of 5 pinned profiles",
+        "pin": "Pin"
+    },
+    "header": {
+        "healthPoints": "Health points (drops with inactivity)",
+        "manaPoints": "Mana points (drops when you start many new conversations)",
+        "levelsLinkTitle": "Learn more about levels",
+        "unreadMessages_one": "{{count}} unread message",
+        "unreadMessages_other": "{{count}} unread messages"
+    }
+}

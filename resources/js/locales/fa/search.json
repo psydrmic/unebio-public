@@ -1,0 +1,19 @@
+{
+    "title": "جستجو",
+    "description": "در میان اعضا، آگهی‌ها، کشف‌ها و اخبار دهکده جستجو کنید.",
+    "queryPlaceholder": "جستجوی نام، عنوان، کلمه کلیدی...",
+    "cityPlaceholder": "فیلتر بر اساس شهر",
+    "submit": "جستجو",
+    "prompt": "برای شروع جستجو، یک کلمه کلیدی وارد کنید یا شهری را انتخاب کنید.",
+    "empty": "نتیجه‌ای یافت نشد.",
+    "sections": {
+        "members_one": "{{count}} عضو",
+        "members_other": "{{count}} عضو",
+        "classifiedAds_one": "{{count}} آگهی",
+        "classifiedAds_other": "{{count}} آگهی",
+        "discoveries_one": "{{count}} کشف",
+        "discoveries_other": "{{count}} کشف",
+        "villageNews_one": "{{count}} خبر دهکده",
+        "villageNews_other": "{{count}} خبر دهکده"
+    }
+}

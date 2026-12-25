@@ -1,0 +1,41 @@
+{
+    "title": "Tablica aktualności",
+    "sort": {
+        "recent": "Najnowsze",
+        "trending": "Popularne"
+    },
+    "form": {
+        "placeholder": "Co nowego?",
+        "preview": "Podgląd",
+        "publish": "Opublikuj",
+        "chooseImage": "Dodaj zdjęcie",
+        "noImageSelected": "Nie wybrano zdjęcia",
+        "poll": {
+            "toggle": "Ankieta",
+            "questionPlaceholder": "Zadaj swoje pytanie...",
+            "optionPlaceholder": "Opcja {{number}}",
+            "addOption": "Dodaj opcję",
+            "remove": "Usuń tę opcję"
+        }
+    },
+    "skipped_one": "{{count}} post nie mógł zostać wyświetlony poprawnie i został pominięty.",
+    "skipped_other": "{{count}} postów nie mogło zostać wyświetlonych poprawnie i zostały pominięte.",
+    "empty": "Na razie brak postów.",
+    "item": {
+        "reactions": {
+            "like": "Lubię to",
+            "dislike": "Nie lubię tego",
+            "share": "Udostępniam na moim bio",
+            "notInterested": "Nie jestem tym zainteresowany(-a)"
+        },
+        "replyToMessage": "Odpowiedz na tę wiadomość",
+        "replyPlaceholder": "Odpowiedz {{name}}...",
+        "commentPlaceholder": "Napisz komentarz...",
+        "postImageAlt": "Zdjęcie posta",
+        "postImageFullscreenAlt": "Zdjęcie posta w trybie pełnoekranowym",
+        "poll": {
+            "totalVotes_one": "{{count}} głos",
+            "totalVotes_other": "{{count}} głosów"
+        }
+    }
+}

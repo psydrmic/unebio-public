@@ -1,0 +1,47 @@
+{
+    "title": "クラシファイド広告",
+    "summary_one": "コミュニティがシェアした広告{{count}}件。",
+    "summary_other": "コミュニティがシェアした広告{{count}}件。",
+    "newAd": "広告を出す",
+    "empty": "まだ広告はシェアされていません。",
+    "categoryCount_one": "広告{{count}}件",
+    "categoryCount_other": "広告{{count}}件",
+    "form": {
+        "titleLabel": "タイトル",
+        "category": "カテゴリー",
+        "priceType": "価格タイプ",
+        "priceTypeUnspecified": "指定なし",
+        "priceTypes": {
+            "monthly": "月額",
+            "weekly": "週額",
+            "one_time": "一括払い",
+            "free": "無料",
+            "other": "その他"
+        },
+        "price": "価格（$）",
+        "priceOther": "価格を入力してください",
+        "city": "街",
+        "selectCity": "街を選択してください",
+        "phone": "連絡先の電話番号",
+        "email": "連絡先のメールアドレス",
+        "description": "説明（任意）",
+        "photos": "写真（{{current}}/{{max}}枚、各2MBまで）",
+        "removePhoto": "この写真を削除",
+        "submit": "広告を投稿する"
+    },
+    "card": {
+        "settledBadge": "取引成立",
+        "settleConfirm": "この広告を成立済みにしますか？その後30日間は、連絡先を隠してぼかした状態で表示され続けます。",
+        "deleteSettled": "広告を削除する（取引成立）",
+        "settledNotice": "この広告は取引が成立し、まもなく削除されます。",
+        "writePrivate": "個別にメッセージを送る"
+    },
+    "lightbox": {
+        "close": "閉じる",
+        "prev": "前の写真",
+        "next": "次の写真"
+    },
+    "seo": {
+        "description": "UneBioコミュニティのメンバー同士のクラシファイド広告。"
+    }
+}

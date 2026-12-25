@@ -1,0 +1,41 @@
+{
+    "title": "Ροή ειδήσεων",
+    "sort": {
+        "recent": "Πρόσφατα",
+        "trending": "Δημοφιλή"
+    },
+    "form": {
+        "placeholder": "Τι νέα;",
+        "preview": "Προεπισκόπηση",
+        "publish": "Δημοσίευση",
+        "chooseImage": "Πρόσθεσε εικόνα",
+        "noImageSelected": "Δεν έχει επιλεγεί εικόνα",
+        "poll": {
+            "toggle": "Δημοσκόπηση",
+            "questionPlaceholder": "Θέσε την ερώτησή σου...",
+            "optionPlaceholder": "Επιλογή {{number}}",
+            "addOption": "Πρόσθεσε επιλογή",
+            "remove": "Αφαίρεση αυτής της επιλογής"
+        }
+    },
+    "skipped_one": "{{count}} δημοσίευση δεν μπόρεσε να εμφανιστεί σωστά και παραλείφθηκε.",
+    "skipped_other": "{{count}} δημοσιεύσεις δεν μπόρεσαν να εμφανιστούν σωστά και παραλείφθηκαν.",
+    "empty": "Καμία δημοσίευση προς το παρόν.",
+    "item": {
+        "reactions": {
+            "like": "Μου αρέσει",
+            "dislike": "Δεν μου αρέσει",
+            "share": "Το μοιράζομαι στο bio μου",
+            "notInterested": "Δεν με ενδιαφέρει αυτή η δημοσίευση"
+        },
+        "replyToMessage": "Απάντησε σε αυτό το μήνυμα",
+        "replyPlaceholder": "Απάντησε στον/στην {{name}}...",
+        "commentPlaceholder": "Γράψε ένα σχόλιο...",
+        "postImageAlt": "Εικόνα της δημοσίευσης",
+        "postImageFullscreenAlt": "Εικόνα της δημοσίευσης σε πλήρη οθόνη",
+        "poll": {
+            "totalVotes_one": "{{count}} ψήφος",
+            "totalVotes_other": "{{count}} ψήφοι"
+        }
+    }
+}

@@ -1,0 +1,41 @@
+{
+    "title": "نیوز فیڈ",
+    "sort": {
+        "recent": "حالیہ",
+        "trending": "ٹرینڈنگ"
+    },
+    "form": {
+        "placeholder": "کیا نیا ہے؟",
+        "preview": "پیش منظر",
+        "publish": "شائع کریں",
+        "chooseImage": "تصویر شامل کریں",
+        "noImageSelected": "کوئی تصویر منتخب نہیں",
+        "poll": {
+            "toggle": "پول",
+            "questionPlaceholder": "اپنا سوال پوچھیں...",
+            "optionPlaceholder": "آپشن {{number}}",
+            "addOption": "ایک آپشن شامل کریں",
+            "remove": "یہ آپشن ہٹا دیں"
+        }
+    },
+    "skipped_one": "{{count}} پوسٹ صحیح طریقے سے ظاہر نہ ہو سکی اور اسے نظر انداز کر دیا گیا۔",
+    "skipped_other": "{{count}} پوسٹس صحیح طریقے سے ظاہر نہ ہو سکیں اور انہیں نظر انداز کر دیا گیا۔",
+    "empty": "فی الحال کوئی پوسٹ نہیں۔",
+    "item": {
+        "reactions": {
+            "like": "پسند",
+            "dislike": "ناپسند",
+            "share": "میری پروفائل پر شیئر کریں",
+            "notInterested": "مجھے اس پوسٹ میں دلچسپی نہیں"
+        },
+        "replyToMessage": "اس پیغام کا جواب دیں",
+        "replyPlaceholder": "{{name}} کو جواب دیں...",
+        "commentPlaceholder": "تبصرہ لکھیں...",
+        "postImageAlt": "پوسٹ کی تصویر",
+        "postImageFullscreenAlt": "پوسٹ کی تصویر فل اسکرین میں",
+        "poll": {
+            "totalVotes_one": "{{count}} ووٹ",
+            "totalVotes_other": "{{count}} ووٹس"
+        }
+    }
+}

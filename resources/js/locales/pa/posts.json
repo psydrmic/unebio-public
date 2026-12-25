@@ -1,0 +1,41 @@
+{
+    "title": "ਨਿਊਜ਼ ਫੀਡ",
+    "sort": {
+        "recent": "ਤਾਜ਼ਾ",
+        "trending": "ਰੁਝਾਨ"
+    },
+    "form": {
+        "placeholder": "ਕੀ ਨਵਾਂ ਹੈ?",
+        "preview": "ਝਲਕ",
+        "publish": "ਪ੍ਰਕਾਸ਼ਿਤ ਕਰੋ",
+        "chooseImage": "ਤਸਵੀਰ ਸ਼ਾਮਲ ਕਰੋ",
+        "noImageSelected": "ਕੋਈ ਤਸਵੀਰ ਨਹੀਂ ਚੁਣੀ ਗਈ",
+        "poll": {
+            "toggle": "ਸਰਵੇਖਣ",
+            "questionPlaceholder": "ਆਪਣਾ ਸਵਾਲ ਪੁੱਛੋ...",
+            "optionPlaceholder": "ਵਿਕਲਪ {{number}}",
+            "addOption": "ਵਿਕਲਪ ਸ਼ਾਮਲ ਕਰੋ",
+            "remove": "ਇਹ ਵਿਕਲਪ ਹਟਾਓ"
+        }
+    },
+    "skipped_one": "{{count}} ਪੋਸਟ ਸਹੀ ਢੰਗ ਨਾਲ ਪ੍ਰਦਰਸ਼ਿਤ ਨਹੀਂ ਹੋ ਸਕੀ ਅਤੇ ਛੱਡ ਦਿੱਤੀ ਗਈ।",
+    "skipped_other": "{{count}} ਪੋਸਟਾਂ ਸਹੀ ਢੰਗ ਨਾਲ ਪ੍ਰਦਰਸ਼ਿਤ ਨਹੀਂ ਹੋ ਸਕੀਆਂ ਅਤੇ ਛੱਡ ਦਿੱਤੀਆਂ ਗਈਆਂ।",
+    "empty": "ਇਸ ਸਮੇਂ ਕੋਈ ਪੋਸਟ ਨਹੀਂ।",
+    "item": {
+        "reactions": {
+            "like": "ਪਸੰਦ",
+            "dislike": "ਨਾਪਸੰਦ",
+            "share": "ਮੇਰੇ ਪ੍ਰੋਫਾਈਲ 'ਤੇ ਸਾਂਝਾ ਕਰੋ",
+            "notInterested": "ਮੈਨੂੰ ਇਸ ਪੋਸਟ ਵਿੱਚ ਦਿਲਚਸਪੀ ਨਹੀਂ"
+        },
+        "replyToMessage": "ਇਸ ਸੁਨੇਹੇ ਦਾ ਜਵਾਬ ਦਿਓ",
+        "replyPlaceholder": "{{name}} ਨੂੰ ਜਵਾਬ ਦਿਓ...",
+        "commentPlaceholder": "ਟਿੱਪਣੀ ਲਿਖੋ...",
+        "postImageAlt": "ਪੋਸਟ ਦੀ ਤਸਵੀਰ",
+        "postImageFullscreenAlt": "ਪੂਰੀ ਸਕ੍ਰੀਨ ਵਿੱਚ ਪੋਸਟ ਦੀ ਤਸਵੀਰ",
+        "poll": {
+            "totalVotes_one": "{{count}} ਵੋਟ",
+            "totalVotes_other": "{{count}} ਵੋਟਾਂ"
+        }
+    }
+}

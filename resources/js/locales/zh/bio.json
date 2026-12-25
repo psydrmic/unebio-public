@@ -1,0 +1,124 @@
+{
+    "title": "个人主页",
+    "identity": {
+        "editCover": "更换封面",
+        "editProfile": "编辑我的资料",
+        "writeMessage": "发消息",
+        "single": "单身",
+        "inRelationship": "恋爱中",
+        "age_one": "{{count}} 岁",
+        "age_other": "{{count}} 岁"
+    },
+    "stats": {
+        "relations_one": "{{count}} 段进行中的关系",
+        "relations_other": "{{count}} 段进行中的关系",
+        "discoveries_one": "{{count}} 个已添加的发现",
+        "discoveries_other": "{{count}} 个已添加的发现",
+        "classifiedAds_one": "{{count}} 条分类广告",
+        "classifiedAds_other": "{{count}} 条分类广告",
+        "posts_one": "{{count}} 篇帖子",
+        "posts_other": "{{count}} 篇帖子",
+        "groups_one": "{{count}} 个已创建的群组页面",
+        "groups_other": "{{count}} 个已创建的群组页面",
+        "villageNews_one": "{{count}} 条已发布的小镇新闻",
+        "villageNews_other": "{{count}} 条已发布的小镇新闻",
+        "videos_one": "{{count}} 个视频",
+        "videos_other": "{{count}} 个视频",
+        "healthPoints": "生命值（不活跃会下降）",
+        "manaPoints": "法力值（同时开启多个新对话会下降）"
+    },
+    "facts": {
+        "personality": "性格",
+        "favoriteMeal": "最喜欢的餐点",
+        "favoriteRestaurant": "最喜欢的餐厅",
+        "favoriteMusicGenre": "最喜欢的音乐类型",
+        "favoriteMovie": "最喜欢的电影",
+        "favoriteActivity": "最喜欢的活动",
+        "favoriteWebsite": "最喜欢的网站",
+        "favoriteVideoGame": "最喜欢的电子游戏",
+        "favoriteArtist": "最喜欢的艺人或乐队",
+        "favoriteQuebecPlace": "在加拿大最喜欢的地方",
+        "relationshipGoal": "我在寻找什么",
+        "meetingPreference": "见面方式",
+        "relationshipRadius": "希望的范围"
+    },
+    "personalityLabels": {
+        "introvert": "内向型",
+        "extrovert": "外向型",
+        "ambivert": "中间型"
+    },
+    "relationshipGoalLabels": {
+        "new_relationships": "在寻找新的友情或爱情关系",
+        "not_looking": "目前不想建立其他关系"
+    },
+    "meetingPreferenceLabels": {
+        "in_person": "面对面",
+        "virtual": "仅限线上",
+        "both": "面对面和线上皆可"
+    },
+    "avoidTopicLabels": {
+        "climate": "气候变化",
+        "politics": "政治",
+        "religion": "宗教",
+        "sex": "性",
+        "money": "金钱",
+        "family": "我的家庭",
+        "other": "其他"
+    },
+    "employmentStatusLabels": {
+        "unemployed": "待业",
+        "job_seeker": "求职中",
+        "disability": "身体和/或心理残疾",
+        "employed": "在职",
+        "retired": "退休",
+        "student": "在读学生",
+        "entrepreneur": "创业者",
+        "self_employed": "自由职业者"
+    },
+    "dailyRhythmLabels": {
+        "morning": "早起型",
+        "evening": "晚间型",
+        "night": "夜猫子"
+    },
+    "relationshipRadiusLabels": {
+        "1km": "1公里",
+        "2-4km": "2至4公里",
+        "5-7km": "5至7公里",
+        "7-10km": "7至10公里",
+        "10km+": "10公里以上"
+    },
+    "sections": {
+        "avoidTopics": "想要避免的话题",
+        "employmentStatus": "职业状况",
+        "dailyRhythm": "您更偏向于...",
+        "languages": "会说的语言",
+        "pets": "宠物",
+        "photoAlbums": "相册",
+        "portfolio": "作品集",
+        "photos": "照片",
+        "whatsNew": "有什么新鲜事？",
+        "publications": "帖子"
+    },
+    "memberSince": "会员资料创建于 {{year}} 年",
+    "photos": {
+        "enlargeAlt": "放大照片",
+        "removeAlt": "删除这张照片",
+        "add": "添加",
+        "countLabel": "{{current}}/{{max}} 张照片 · 每张最大12MB"
+    },
+    "lightbox": {
+        "previous": "上一张照片",
+        "next": "下一张照片",
+        "counter": "{{current}} / {{total}}"
+    },
+    "postForm": {
+        "placeholder": "与您的好友分享一些内容...",
+        "imagePreviewAlt": "预览",
+        "chooseImage": "选择图片",
+        "publish": "发布"
+    },
+    "seo": {
+        "description": "在 UneBio（100%加拿大本土社交网络）上探索 {{name}} 的个人主页。",
+        "descriptionWithCity": "在 UneBio（100%加拿大本土社交网络）上探索 {{name}}（{{city}}）的个人主页。"
+    }
+}

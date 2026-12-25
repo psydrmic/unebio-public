@@ -1,0 +1,12 @@
+{
+    "title": "近くの人たち",
+    "noCity": {
+        "text": "近くに住むメンバーを見つけるには、Bioページで自分の街を登録しよう。",
+        "editProfile": "プロフィールを編集"
+    },
+    "membersIn": "{{city}}のメンバー",
+    "findRelations": "つながりを探す",
+    "single": "独身",
+    "write": "メッセージを送る",
+    "noOneInCity": "{{city}}を自分の街として登録している人は他にまだいません。"
+}

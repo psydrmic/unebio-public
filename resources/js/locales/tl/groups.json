@@ -1,0 +1,80 @@
+{
+    "feed": {
+        "title": "Feed ng mga grupo",
+        "subtitle": "Ang mga post ng mga grupo, negosyo, at organisasyong sinusundan mo — hiwalay sa iyong personal na feed.",
+        "emptyFollowText": "Wala ka pang sinusundang grupo.",
+        "emptyFollowCta": "Tuklasin ang mga grupo",
+        "emptyPosts": "Ang mga grupong sinusundan mo ay wala pang na-post."
+    },
+    "create": {
+        "pageTitle": "Gumawa ng grupo",
+        "heading": "Mga grupo",
+        "subtitle": "Gumawa ng page para sa iyong grupo, negosyo, o organisasyon, o sundan ang mga umiiral na.",
+        "newGroupButton": "Gumawa ng grupo",
+        "form": {
+            "name": "Pangalan ng grupo o negosyo",
+            "city": "Lungsod",
+            "address": "Address",
+            "phone": "Telepono",
+            "website": "Website",
+            "openingHours": "Oras ng pagbukas",
+            "openingHoursPlaceholder": "Lun-Biy 9am-5pm",
+            "description": "Deskripsyon",
+            "avatar": "Avatar",
+            "coverPhoto": "Cover photo",
+            "previewAlt": "Preview",
+            "submit": "Gumawa ng grupo"
+        },
+        "existingGroups": {
+            "title": "Mga umiiral na grupo",
+            "empty": "Wala pang grupo — maging una sa paggawa ng isa!"
+        },
+        "followersCount_one": "{{count}} follower",
+        "followersCount_other": "{{count}} mga follower",
+        "follow": "Sundan",
+        "unfollow": "Huwag nang sundan"
+    },
+    "edit": {
+        "title": "I-edit ang grupo",
+        "headTitle": "I-edit ang {{name}}",
+        "form": {
+            "name": "Pangalan",
+            "city": "Lungsod",
+            "address": "Address",
+            "phone": "Telepono",
+            "website": "Website",
+            "openingHours": "Oras ng pagbukas",
+            "description": "Deskripsyon",
+            "avatarNew": "Bagong avatar (iwanan blangko para panatilihin ang kasalukuyan)",
+            "coverNew": "Bagong cover (iwanan blangko para panatilihin ang kasalukuyan)"
+        }
+    },
+    "show": {
+        "breadcrumb": "Mga grupo",
+        "edit": "I-edit",
+        "follow": "Sundan",
+        "unfollow": "Huwag nang sundan",
+        "followersCount_one": "{{count}} follower",
+        "followersCount_other": "{{count}} mga follower",
+        "viewsCount_one": "{{count}} panonood",
+        "viewsCount_other": "{{count}} mga panonood",
+        "newPostPlaceholder": "Ano ang bago sa {{name}}?",
+        "submitPost": "I-post",
+        "emptyPosts": "Wala pang post.",
+        "chooseImage": "Pumili ng larawan",
+        "imagePreviewAlt": "Preview"
+    },
+    "post": {
+        "reactions": {
+            "like": "Gusto ko",
+            "dislike": "Hindi ko gusto",
+            "share": "Ibahagi",
+            "notInterested": "Walang interes"
+        },
+        "reply": "Sumagot",
+        "replyPlaceholder": "Sagutin si {{name}}...",
+        "confirmDelete": "Tanggalin ang post na ito?",
+        "postImageAlt": "Larawan ng post",
+        "commentPlaceholder": "Magsulat ng komento..."
+    }
+}

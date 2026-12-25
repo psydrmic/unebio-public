@@ -1,0 +1,290 @@
+{
+    "layout": {
+        "backToHome": "Ana sayfaya dön",
+        "lastUpdated": "Son güncelleme: {{date}}"
+    },
+    "cookies": {
+        "headTitle": "Çerezler",
+        "title": "Çerez politikası",
+        "updatedAt": "15 Eylül 2026",
+        "intro": "Unebio.com, sitenin çalışması için kesinlikle gerekli olan çerezleri kullanır. Ticari amaçlı hiçbir reklam veya izleme çerezi kullanmıyoruz.",
+        "section1": {
+            "title": "1. Çerez nedir?",
+            "body": "Çerez, bir web sitesini ziyaret ettiğinde cihazına yerleştirilen küçük bir metin dosyasıdır. Sitenin, ziyaretlerin arasında veya oturumun boyunca belirli bilgileri hatırlamasını sağlar."
+        },
+        "section2": {
+            "title": "2. Kullandığımız çerezler",
+            "table": {
+                "headers": {
+                    "name": "Ad",
+                    "purpose": "Amaç",
+                    "duration": "Süre"
+                },
+                "rows": [
+                    {
+                        "name": "unebiocom-session",
+                        "purpose": "Bağlıyken oturumunu aktif tutar.",
+                        "duration": "Oturum"
+                    },
+                    {
+                        "name": "XSRF-TOKEN",
+                        "purpose": "Siteyi istek sahteciliği (CSRF) saldırılarına karşı korur (güvenlik).",
+                        "duration": "Oturum"
+                    },
+                    {
+                        "name": "remember_web_*",
+                        "purpose": "\"Beni hatırla\" seçeneğini işaretlersen iki ziyaret arasında bağlı kalmanı sağlar.",
+                        "duration": "5 yıla kadar (veya çıkış yapana kadar)"
+                    },
+                    {
+                        "name": "appearance",
+                        "purpose": "Görünüm tercihini hatırlar (açık, koyu veya otomatik).",
+                        "duration": "1 yıl"
+                    },
+                    {
+                        "name": "sidebar_state",
+                        "purpose": "Yan menünün açık mı yoksa daraltılmış mı olduğunu hatırlar.",
+                        "duration": "1 yıl"
+                    }
+                ]
+            }
+        },
+        "section3": {
+            "title": "3. Üçüncü taraf çerezleri",
+            "body": "Hiçbir reklam, analitik izleme veya üçüncü taraf sosyal ağ çerezi kullanmıyoruz."
+        },
+        "section4": {
+            "title": "4. Çerezleri yönetme",
+            "body": "Kullandığımız çerezler sitenin çalışması için gerekli olduğundan (bağlantı, güvenlik), bunları engellemek Unebio.com'un düzgün çalışmasını önleyecektir. Çerezleri tarayıcı ayarlarından doğrudan yönetebilir veya silebilirsin."
+        },
+        "section5": {
+            "title": "5. Bize ulaş",
+            "contactPrefix": "Bu politikayla ilgili her türlü soru için bize şu adresten yaz:"
+        }
+    },
+    "cookieBanner": {
+        "title": "Çerezler",
+        "message": "Yalnızca sitenin çalışması için gerekli çerezleri kullanıyoruz. Reklam veya izleme amaçlı hiçbir çerez kullanmıyoruz.",
+        "learnMore": "Daha fazla bilgi",
+        "accept": "Kabul et",
+        "reject": "Reddet"
+    },
+    "privacyPolicy": {
+        "headTitle": "Gizlilik politikası",
+        "title": "Gizlilik politikası",
+        "updatedAt": "15 Eylül 2026",
+        "introBeforeEm": "Unebio.com (\"biz\", \"bizim\"), aynı bölgedeki üyeleri bir araya getirmeyi amaçlayan bir sosyal ağ işletir. Bu politika, hangi kişisel bilgileri hangi amaçla topladığımızı ve bunları nasıl koruduğumuzu, Québec'in",
+        "introEm": "Özel Sektörde Kişisel Bilgilerin Korunması Yasası'na",
+        "introAfterEm": "(Yasa 25) uygun olarak açıklar.",
+        "section1": {
+            "title": "1. Topladığımız bilgiler",
+            "lead": "Unebio.com'u kullanırken şunları topluyoruz:",
+            "items": {
+                "signup": {
+                    "strong": "Kayıt sırasında:",
+                    "text": "ad, e-posta adresi, kullanıcı adı, şifre (şifrelenmiş)."
+                },
+                "profile": {
+                    "strong": "Profilinde (isteğe bağlı):",
+                    "text": "biyografi, şehir, doğum tarihi, fotoğraflar, kişisel tercihler (aktiviteler, müzik, filmler, diller vb.), ilişki durumu."
+                },
+                "content": {
+                    "strong": "Paylaştığın içerik:",
+                    "text": "paylaşımlar, yorumlar, tepkiler, keşifler, küçük ilanlar, videolar."
+                },
+                "messages": {
+                    "strong": "Özel mesajlar",
+                    "text": "diğer üyelerle yapılan yazışmalar."
+                },
+                "technical": {
+                    "strong": "Teknik veriler:",
+                    "text": "güvenlik ve sitenin düzgün çalışması amacıyla IP adresi, tarayıcı türü, bağlantı kayıtları."
+                }
+            }
+        },
+        "section2": {
+            "title": "2. Bu bilgileri neden topluyoruz",
+            "items": [
+                "Hesabını ve herkese açık profilini oluşturmak ve yönetmek.",
+                "Diğer üyelerle etkileşimde bulunmanı sağlamak (mesajlar, paylaşımlar, tepkiler).",
+                "Platformun güvenliğini sağlamak ve kötüye kullanımı önlemek.",
+                "Üyeler tarafından yapılan bildirimleri işleme almak ve genel koşullarımızı uygulamak.",
+                "Hesabınla ilgili seninle iletişim kurmak."
+            ],
+            "footer": "Kişisel bilgilerini asla üçüncü taraflara satmayız."
+        },
+        "section3": {
+            "title": "3. Verilerin saklanması",
+            "items": {
+                "activeProfile": "Profilin ve içeriğin, hesabın aktif olduğu sürece saklanır.",
+                "videosBefore": "Kısa videolar, yayınlanmalarından",
+                "videosStrong": "2 ay",
+                "videosAfter": "sonra otomatik olarak silinir.",
+                "deletion": "Hesabını silersen, geçerli yasal saklama yükümlülükleri saklı kalmak kaydıyla, kişisel bilgilerin aktif sistemlerimizden silinir."
+            }
+        },
+        "section4": {
+            "title": "4. Bilgilerin paylaşımı",
+            "body1": "Adın, kullanıcı adın, biyografin ve herkese açık hale getirmeyi seçtiğin bilgiler diğer üyeler tarafından görülebilir. Bilgilerini reklam amacıyla üçüncü taraflarla paylaşmıyoruz. Yasanın gerektirdiği durumlarda bilgi açıklayabiliriz.",
+            "body2": "Güvenlik amacıyla ve yasa dışı faaliyetleri (taciz, dolandırıcılık, suç içerikli içerik) önlemek için, bir bildirime yanıt olarak veya iç soruşturma kapsamında platformda gönderilen özel mesajları inceleme hakkımızı saklı tutarız."
+        },
+        "section5": {
+            "title": "5. Barındırma ve güvenlik",
+            "body": "Site özel bir sunucuda barındırılmaktadır. Şifreler şifrelenir. Bilgilerini yetkisiz erişime karşı korumak için makul önlemler alıyoruz, ancak hiçbir sistem %100 hatasız değildir."
+        },
+        "section6": {
+            "title": "6. Hakların",
+            "body1": "Yasa 25 uyarınca, kişisel bilgilerine erişme, düzeltilmesini isteme ve silinmesini talep etme hakkına sahipsin. Ayrıca bilgilerinin işlenmesine verdiğin rızayı istediğin zaman geri çekebilirsin (bu durum hesabının kapatılmasına yol açabilir).",
+            "body2Before": "Bu haklarını kullanmak için aşağıdaki adresten bize ulaş. Ayrıca",
+            "body2LinkText": "Québec Bilgi Erişim Komisyonu'na (CAI)"
+        },
+        "section7": {
+            "title": "7. Asgari yaş",
+            "body": "Unebio.com yalnızca 18 yaş ve üzeri kişilere açıktır."
+        },
+        "section8": {
+            "title": "8. Bize ulaş",
+            "contactPrefix": "Bu politika veya kişisel bilgilerinle ilgili her türlü soru için bize şu adresten yaz:"
+        },
+        "section9": {
+            "title": "9. Değişiklikler",
+            "body": "Bu politika zaman zaman güncellenebilir. Son güncelleme tarihi bu sayfanın üst kısmında belirtilir."
+        }
+    },
+    "terms": {
+        "headTitle": "Genel koşullar",
+        "title": "Genel kullanım koşulları",
+        "updatedAt": "15 Eylül 2026",
+        "intro": "Unebio.com'da bir hesap oluşturarak aşağıdaki koşulları kabul etmiş olursun. Lütfen dikkatlice oku.",
+        "section1": {
+            "title": "1. Uygunluk",
+            "body": "Unebio.com'da hesap oluşturmak için en az 18 yaşında olman gerekir. Kaydolarak, verdiğin bilgilerin doğru olduğunu ve bu anlaşmayı yapma konusunda yasal hakka sahip olduğunu onaylarsın."
+        },
+        "section2": {
+            "title": "2. Hesabın",
+            "items": [
+                "Şifreni gizli tutmaktan ve hesabın altında yapılan tüm faaliyetlerden sen sorumlusun.",
+                "Kişi başına yalnızca bir hesap. Sahte profiller yasaktır.",
+                "Bu koşulları ihlal eden herhangi bir hesabı askıya alma veya silme hakkımızı saklı tutarız."
+            ]
+        },
+        "section3": {
+            "title": "3. Paylaştığın içerik",
+            "body1": "Paylaştığın içerik (paylaşımlar, fotoğraflar, videolar, yorumlar) üzerindeki tüm haklarını korursun. Bunu Unebio.com'da paylaşarak, platformun normal işleyişi çerçevesinde bunu görüntülememize ve dağıtmamıza izin veren sınırlı, münhasır olmayan bir lisans verirsin.",
+            "body2": "Paylaştığın içerikten yalnızca sen sorumlusun. Aşağıdaki türde içerik paylaşmak yasaktır:",
+            "items": [
+                "Yasa dışı, iftira niteliğinde, taciz edici veya tehdit içeren içerik.",
+                "Herhangi bir biçimde küçükleri içeren cinsel içerik.",
+                "Başkalarının telif haklarını veya fikri mülkiyetini ihlal eden içerik.",
+                "Başka bir kişinin kimliğine bürünen içerik.",
+                "Spam, dolandırıcılık veya sahtekarlık niteliğinde içerik."
+            ]
+        },
+        "section4": {
+            "title": "4. Kısa videolar",
+            "body": "Yayınlanan videolar en fazla 30 saniyeyle ve üye başına ayda en fazla 15 videoyla sınırlıdır. Her video, yayınlanmasından 2 ay sonra otomatik olarak silinir."
+        },
+        "section5": {
+            "title": "5. Bildirimler ve moderasyon",
+            "body": "Uygunsuz bir davranışa tanık olursan bir profili veya içeriği bildirebilirsin. Bu koşulları ihlal eden herhangi bir içeriği kaldırma veya herhangi bir hesabı askıya alma hakkımızı, tamamen kendi takdirimize bağlı olarak, saklı tutarız."
+        },
+        "section6": {
+            "title": "6. Yasak kullanımlar",
+            "lead": "Aşağıdakiler yasaktır:",
+            "items": [
+                "Siteye erişmek için robot veya otomatik betikler kullanmak.",
+                "Diğer üyelerin hesaplarına erişmeye çalışmak.",
+                "Sitenin güvenlik önlemlerini atlatmak.",
+                "Platformu izinsiz ticari amaçlarla kullanmak."
+            ]
+        },
+        "section7": {
+            "title": "7. Fesih",
+            "body": "Hesabını istediğin zaman kapatabilirsin. Bu koşulları ihlal etmen durumunda, ciddi vakalarda önceden bildirimde bulunmaksızın, erişimini askıya alabilir veya sonlandırabiliriz."
+        },
+        "section8": {
+            "title": "8. Sorumluluk sınırlaması",
+            "body": "Unebio.com \"olduğu gibi\" sunulur, hiçbir garanti verilmez. Üyeler arasında çevrimiçi veya yüz yüze gerçekleşen etkileşimlerden sorumlu değiliz. Diğer üyelerle buluşurken sağduyunu kullan ve makul önlemler al."
+        },
+        "section9": {
+            "title": "9. Değişiklikler",
+            "body": "Bu koşulları zaman zaman değiştirebiliriz. Önemli değişiklikler sitede duyurulacaktır. Bir değişiklikten sonra Unebio.com'u kullanmaya devam etmen, yeni koşulları kabul ettiğin anlamına gelir."
+        },
+        "section10": {
+            "title": "10. Geçerli hukuk",
+            "body": "Bu koşullar, Québec eyaleti ve geçerli Kanada yasalarına tabidir."
+        },
+        "section11": {
+            "title": "11. Bize ulaş",
+            "contactPrefix": "Bu koşullarla ilgili her türlü soru için bize şu adresten yaz:"
+        }
+    },
+    "dataLicenses": {
+        "headTitle": "Veri lisansları",
+        "title": "Veri lisansları",
+        "updatedAt": "18 Eylül 2026",
+        "intro": "Unebio.com, yazarlarına teşekkür ettiğimiz aşağıdaki kaynaklardan Kanada şehirleriyle ilgili açık verileri kullanır.",
+        "section1": {
+            "title": "1. Simplemaps — Canada Cities Database",
+            "body": "Sitedeki şehir aramasında kullanılan Kanada şehirleri listesi kısmen Simplemaps.com'un ücretsiz Canada Cities veritabanından gelmektedir.",
+            "linkText": "Kaynağı görüntüle: simplemaps.com/data/canada-cities"
+        },
+        "section2": {
+            "title": "2. Brandon Himpfen — Canadian Cities and Municipalities Dataset",
+            "body": "Şehir verilerinin bir kısmı da MIT lisansı altında dağıtılan Brandon Himpfen'in açık veri setinden gelmektedir.",
+            "linkText": "Kaynağı görüntüle: github.com/brandonhimpfen/cities-canada"
+        }
+    },
+    "usageRules": {
+        "headTitle": "Kullanım Kuralları",
+        "title": "Kullanım Kuralları",
+        "updatedAt": "20 Eylül 2026",
+        "intro": "Unebio.com, yakın çevre sosyal ağıdır: burada karşılaşır, sohbet eder, bazen de yüz yüze tanışırsın. Bu kurallar genel koşullarımızı tamamlar ve topluluğun herkes için keyifli ve güvenli kalması için senden ne beklediğimizi somut olarak açıklar.",
+        "section1": {
+            "title": "1. Saygı ve nezaket",
+            "lead": "Unebio.com, üyeler arasındaki karşılıklı saygıya dayanır. Her zaman yasaktır:",
+            "items": [
+                "Başka bir üyeye yönelik taciz, gözdağı veya tehdit.",
+                "Köken, din, cinsel yönelim, cinsiyet, engellilik veya başka herhangi bir kişisel özellikle ilgili nefret söylemi.",
+                "Bir kişi seninle iletişimi kesmeni istediği hâlde ısrar etmek.",
+                "Kötü bir deneyimin ardından bir üyenin (adı, fotoğrafı veya ekran görüntüsü) herkese açık şekilde karalanması."
+            ]
+        },
+        "section2": {
+            "title": "2. Profil doğruluğu",
+            "lead": "Tanışmaların güvene dayalı kalması için:",
+            "items": [
+                "Gerçek adını ve kendine ait güncel fotoğraflar kullan.",
+                "Başka biri gibi davranma ve başka birinin fotoğraflarını kullanma.",
+                "Kişi başına yalnızca bir profil.",
+                "Şehrini dürüstçe belirt: bölgendeki üyelerle seni eşleştirmek için kullanılır."
+            ]
+        },
+        "section3": {
+            "title": "3. Paylaşılan içerik (paylaşımlar, fotoğraflar, videolar)",
+            "body": "Paylaşımlar, fotoğraflar ve videolar, her kesimden yetişkinin paylaştığı ortak bir alana uygun kalmalıdır. Açıkça cinsel, şiddet içeren veya rahatsız edici içeriklerin ana akışta, gruplarda veya köy haberlerinde yeri yoktur. Adının yanında görünmesine razı olacağın içerikleri paylaş."
+        },
+        "section4": {
+            "title": "4. Tanıtım ve ticaret",
+            "body": "Küçük ilanlar, üyelerin kendi aralarında satış, bağış veya kiralama yapması için ayrılmıştır. Tekrarlayan ticari tanıtım, doğrudan pazarlama, özel mesajlarda veya paylaşımlarda spam ve topluluk yaşamıyla ilgisi olmayan başka bir site veya hizmetin tanıtımı yasaktır."
+        },
+        "section5": {
+            "title": "5. Diğer üyelerle yüz yüze buluşmak",
+            "lead": "Unebio.com bağlantı kurmayı kolaylaştırır, ancak yüz yüze yaşananlar senin sorumluluğundadır. Birkaç basit ipucu:",
+            "items": [
+                "İlk buluşma için kamuya açık bir yer seç.",
+                "Buluşmanın saatini ve yerini yakınlarından birine bildir.",
+                "Kendi sezgine güven: rahatsız hissettiğin bir görüşmeyi bitirmek veya bir buluşmayı terk etmek için asla kendini açıklamak zorunda değilsin.",
+                "Buluşmadan önce, sırasında veya sonrasında uygunsuz bir davranışı bize bildir."
+            ]
+        },
+        "section6": {
+            "title": "6. Bir sorun bildir",
+            "body": "Her profil ve her paylaşım doğrudan platform üzerinden bildirilebilir. Tüm bildirimleri inceliyoruz ve duruma göre içerik kaldırabilir, uyarabilir veya bir hesabı askıya alabiliriz; bunu genel koşullarımıza uygun şekilde yaparız."
+        },
+        "section7": {
+            "title": "7. Bize ulaş",
+            "contactPrefix": "Bu kurallarla ilgili her türlü soru için bize şu adresten yaz:"
+        }
+    }
+}

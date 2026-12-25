@@ -1,0 +1,290 @@
+{
+    "layout": {
+        "backToHome": "Retounen sou paj akèy",
+        "lastUpdated": "Dènye mizajou: {{date}}"
+    },
+    "cookies": {
+        "headTitle": "Cookie",
+        "title": "Politik cookie",
+        "updatedAt": "15 septanm 2026",
+        "intro": "Unebio.com sèvi ak cookie ki strikteman nesesè pou fonksyònman sit la. Nou pa itilize okenn cookie piblisite ni swivi pou rezon komèsyal.",
+        "section1": {
+            "title": "1. Kisa yon cookie ye?",
+            "body": "Yon cookie se yon ti fichye tèks yo depoze sou aparèy ou lè w vizite yon sit entènèt. Li pèmèt sit la sonje sèten enfòmasyon ant vizit ou yo oswa pandan sesyon w lan."
+        },
+        "section2": {
+            "title": "2. Cookie nou itilize yo",
+            "table": {
+                "headers": {
+                    "name": "Non",
+                    "purpose": "Objektif",
+                    "duration": "Dire"
+                },
+                "rows": [
+                    {
+                        "name": "unebiocom-session",
+                        "purpose": "Kenbe sesyon w aktif pandan w konekte.",
+                        "duration": "Sesyon"
+                    },
+                    {
+                        "name": "XSRF-TOKEN",
+                        "purpose": "Pwoteje sit la kont atak fabrikasyon demand (sekirite).",
+                        "duration": "Sesyon"
+                    },
+                    {
+                        "name": "remember_web_*",
+                        "purpose": "Kenbe w konekte ant de vizit si w chwazi opsyon «Sonje m».",
+                        "duration": "Jiska 5 an (oswa dekoneksyon)"
+                    },
+                    {
+                        "name": "appearance",
+                        "purpose": "Sonje preferans afichaj ou (klè, fonse, oswa otomatik).",
+                        "duration": "1 an"
+                    },
+                    {
+                        "name": "sidebar_state",
+                        "purpose": "Sonje si meni lateral la ouvè oswa redwi.",
+                        "duration": "1 an"
+                    }
+                ]
+            }
+        },
+        "section3": {
+            "title": "3. Cookie tyès pati",
+            "body": "Nou pa itilize okenn cookie piblisite, analitik oswa rezo sosyal tyès pati."
+        },
+        "section4": {
+            "title": "4. Jere cookie yo",
+            "body": "Kòmsi cookie nou itilize yo esansyèl pou fonksyònman sit la (koneksyon, sekirite), bloke yo ap anpeche Unebio.com fonksyone kòrèkteman. Ou ka jere oswa efase cookie yo dirèkteman nan paramèt navigatè w la."
+        },
+        "section5": {
+            "title": "5. Kontakte nou",
+            "contactPrefix": "Pou nenpòt kesyon konsènan politik sa a, ekri nou nan:"
+        }
+    },
+    "cookieBanner": {
+        "title": "Cookie",
+        "message": "Nou sèlman itilize cookies ki nesesè pou fonksyònman sit la. Nou pa itilize okenn cookie piblisite oswa swiv.",
+        "learnMore": "Aprann plis",
+        "accept": "Aksepte",
+        "reject": "Refize"
+    },
+    "privacyPolicy": {
+        "headTitle": "Politik konfidansyalite",
+        "title": "Politik konfidansyalite",
+        "updatedAt": "15 septanm 2026",
+        "introBeforeEm": "Unebio.com («nou», «pa nou») opere yon rezo sosyal ki gen objektif konekte manm ki nan menm rejyon an. Politik sa a eksplike ki enfòmasyon pèsonèl nou kolekte, poukisa, ak kijan nou pwoteje yo, konfòmeman ak",
+        "introEm": "Lwa sou pwoteksyon enfòmasyon pèsonèl nan sektè prive a",
+        "introAfterEm": "nan Quebec (Lwa 25).",
+        "section1": {
+            "title": "1. Enfòmasyon nou kolekte",
+            "lead": "Lè w itilize Unebio.com, nou kolekte:",
+            "items": {
+                "signup": {
+                    "strong": "Nan enskripsyon:",
+                    "text": "non, adrès imèl, non itilizatè, modpas (chifre)."
+                },
+                "profile": {
+                    "strong": "Sou pwofil ou (opsyonèl):",
+                    "text": "byografi, vil, dat nesans, foto, preferans pèsonèl (aktivite, mizik, fim, lang, elatriye), estati relasyon."
+                },
+                "content": {
+                    "strong": "Kontni w pibliye:",
+                    "text": "piblikasyon, kòmantè, reyaksyon, dekouvèt, anons klase, videyo."
+                },
+                "messages": {
+                    "strong": "Mesaj prive",
+                    "text": "ki echanje ak lòt manm."
+                },
+                "technical": {
+                    "strong": "Done teknik:",
+                    "text": "adrès IP, kalite navigatè, jounal koneksyon, pou rezon sekirite ak bon fonksyònman sit la."
+                }
+            }
+        },
+        "section2": {
+            "title": "2. Poukisa nou kolekte enfòmasyon sa yo",
+            "items": [
+                "Kreye ak jere kont ou ak pwofil piblik ou.",
+                "Pèmèt ou entèraji ak lòt manm (mesaj, piblikasyon, reyaksyon).",
+                "Asire sekirite platfòm nan epi anpeche abi.",
+                "Trete rapò manm yo soumèt yo epi aplike kondisyon jeneral nou yo.",
+                "Kominike avè w konsènan kont ou."
+            ],
+            "footer": "Nou pa janm vann enfòmasyon pèsonèl ou bay tyès pati."
+        },
+        "section3": {
+            "title": "3. Konsèvasyon done yo",
+            "items": {
+                "activeProfile": "Pwofil ou ak kontni ou konsève toutotan kont ou aktif.",
+                "videosBefore": "Videyo kout yo efase otomatikman",
+                "videosStrong": "2 mwa",
+                "videosAfter": "apre yo pibliye yo.",
+                "deletion": "Si w efase kont ou, enfòmasyon pèsonèl ou yo efase nan sistèm aktif nou yo, sib ak obligasyon legal konsèvasyon ki aplikab yo."
+            }
+        },
+        "section4": {
+            "title": "4. Pataje enfòmasyon",
+            "body1": "Non ou, non itilizatè w, byografi w ak enfòmasyon w chwazi fè piblik yo vizib pou lòt manm yo. Nou pa pataje enfòmasyon w ak tyès pati pou rezon piblisite. Nou ka divilge enfòmasyon si lalwa egzije li.",
+            "body2": "Pou rezon sekirite ak pou anpeche aktivite ilegal (arasman, fwod, kontni kriminèl), nou rezève dwa pou konsilte mesaj prive ki echanje sou platfòm lan, an repons a yon rapò oswa nan kad yon envestigasyon entèn."
+        },
+        "section5": {
+            "title": "5. Ebèjman ak sekirite",
+            "body": "Sit la ebèje sou yon sèvè prive. Modpas yo chifre. Nou pran mezi rezonab pou pwoteje enfòmasyon ou kont aksè san otorizasyon, men okenn sistèm pa 100% san erè."
+        },
+        "section6": {
+            "title": "6. Dwa ou yo",
+            "body1": "Konfòmeman ak Lwa 25, ou gen dwa pou aksede enfòmasyon pèsonèl ou, korije yo, epi mande yo efase. Ou ka retire konsantman w tou pou tretman yo nenpòt kilè (sa ka mennen nan fèmti kont ou).",
+            "body2Before": "Pou egzèse dwa sa yo, kontakte nou nan adrès anba a. Ou gen dwa tou pou depoze yon plent bay",
+            "body2LinkText": "Komisyon Aksè a Enfòmasyon Quebec la (CAI)"
+        },
+        "section7": {
+            "title": "7. Laj minimòm",
+            "body": "Unebio.com rezève pou moun ki gen 18 an oswa plis."
+        },
+        "section8": {
+            "title": "8. Kontakte nou",
+            "contactPrefix": "Pou nenpòt kesyon konsènan politik sa a oswa enfòmasyon pèsonèl ou, ekri nou nan:"
+        },
+        "section9": {
+            "title": "9. Modifikasyon",
+            "body": "Politik sa a ka mete ajou tanzantan. Dat dènye mizajou a endike anlè paj sa a."
+        }
+    },
+    "terms": {
+        "headTitle": "Kondisyon jeneral",
+        "title": "Kondisyon jeneral itilizasyon",
+        "updatedAt": "15 septanm 2026",
+        "intro": "Lè w kreye yon kont sou Unebio.com, ou aksepte kondisyon sa yo. Tanpri li yo ak atansyon.",
+        "section1": {
+            "title": "1. Kondisyon pou kalifye",
+            "body": "Ou dwe gen omwen 18 an pou kreye yon kont sou Unebio.com. Lè w enskri, ou konfime enfòmasyon ou bay yo egzat epi ou gen dwa legal pou siyen antant sa a."
+        },
+        "section2": {
+            "title": "2. Kont ou",
+            "items": [
+                "Ou responsab pou kenbe modpas ou konfidansyèl ak pou tout aktivite ki fèt anba kont ou.",
+                "Yon sèl kont pou chak moun. Fo pwofil entèdi.",
+                "Nou rezève dwa pou sispann oswa efase nenpòt kont ki vyole kondisyon sa yo."
+            ]
+        },
+        "section3": {
+            "title": "3. Kontni w pibliye",
+            "body1": "Ou kenbe tout dwa sou kontni w pibliye a (piblikasyon, foto, videyo, kòmantè). Lè w pibliye l sou Unebio.com, ou ban nou yon lisans limite, ki pa esklizif, pou afiche l epi distribye l sou platfòm lan nan kad fonksyònman nòmal li.",
+            "body2": "Se sèlman ou ki responsab kontni w pibliye a. Entèdi pibliye kontni ki:",
+            "items": [
+                "Ilegal, difamatwa, ki arase oswa ki menase.",
+                "Ki gen karaktè seksyèl ki enplike minè, nan nenpòt fòm.",
+                "Ki vyole dwa otè oswa pwopriyete entelektyèl lòt moun.",
+                "Ki fè tankou yon lòt moun.",
+                "Ki konstitiye spam, fwod oswa eskwokri."
+            ]
+        },
+        "section4": {
+            "title": "4. Videyo kout",
+            "body": "Videyo yo pibliye limite a 30 segond ak yon maksimòm 15 videyo pa mwa pou chak manm. Chak videyo efase otomatikman 2 mwa apre yo pibliye l."
+        },
+        "section5": {
+            "title": "5. Rapò ak modarasyon",
+            "body": "Si w temwen yon konpòtman inapwopriye, ou ka rapòte yon pwofil oswa yon kontni. Nou rezève dwa pou retire nenpòt kontni oswa sispann nenpòt kont ki vyole kondisyon sa yo, selon pwòp jijman nou."
+        },
+        "section6": {
+            "title": "6. Itilizasyon entèdi",
+            "lead": "Entèdi:",
+            "items": [
+                "Itilize wobo oswa script otomatize pou aksede sit la.",
+                "Eseye jwenn aksè nan kont lòt manm yo.",
+                "Kontoune mezi sekirite sit la.",
+                "Itilize platfòm nan pou rezon komèsyal ki pa otorize."
+            ]
+        },
+        "section7": {
+            "title": "7. Rezilyasyon",
+            "body": "Ou ka fèmen kont ou nenpòt kilè. Nou ka tou sispann oswa mete fen nan aksè w si w vyole kondisyon sa yo, san avètisman davans nan ka grav."
+        },
+        "section8": {
+            "title": "8. Limitasyon responsabilite",
+            "body": "Unebio.com bay «jan li ye a», san okenn garanti. Nou pa responsab entèraksyon ant manm yo, sou entènèt oswa an pèsòn. Itilize jijman w epi pran prekosyon rezonab lè w rankontre lòt manm."
+        },
+        "section9": {
+            "title": "9. Modifikasyon",
+            "body": "Nou ka modifye kondisyon sa yo tanzantan. Chanjman enpòtan yo ap anonse sou sit la. Kontinyasyon itilizasyon Unebio.com apre yon modifikasyon konstitiye akseptasyon w pou nouvo kondisyon yo."
+        },
+        "section10": {
+            "title": "10. Lwa aplikab",
+            "body": "Kondisyon sa yo regi pa lwa pwovens Quebec ak lwa Canada ki aplikab yo."
+        },
+        "section11": {
+            "title": "11. Kontakte nou",
+            "contactPrefix": "Pou nenpòt kesyon konsènan kondisyon sa yo, ekri nou nan:"
+        }
+    },
+    "dataLicenses": {
+        "headTitle": "Lisans done",
+        "title": "Lisans done",
+        "updatedAt": "18 septanm 2026",
+        "intro": "Unebio.com itilize done ouvè sou vil Kanadyen ki soti nan sous sa yo, nou remèsye otè yo.",
+        "section1": {
+            "title": "1. Simplemaps — Canada Cities Database",
+            "body": "Lis vil Kanadyen yo itilize pou rechèch vil sou sit la soti an pati nan baz done gratis Canada Cities Simplemaps.com.",
+            "linkText": "Gade sous la: simplemaps.com/data/canada-cities"
+        },
+        "section2": {
+            "title": "2. Brandon Himpfen — Canadian Cities and Municipalities Dataset",
+            "body": "Yon pati nan done vil yo soti tou nan ansanm done ouvè Brandon Himpfen, ki distribye anba lisans MIT.",
+            "linkText": "Gade sous la: github.com/brandonhimpfen/cities-canada"
+        }
+    },
+    "usageRules": {
+        "headTitle": "Règ itilizasyon",
+        "title": "Règ itilizasyon",
+        "updatedAt": "20 septanm 2026",
+        "intro": "Unebio.com se yon rezo sosyal pwoksimite: ou kwaze moun, ou pale, pafwa ou menm rankontre yo an pèsòn. Règ sa yo konplete kondisyon jeneral nou yo epi yo eksplike konkrètman sa n ap tann de ou pou kominote a rete agreyab e an sekirite pou tout moun.",
+        "section1": {
+            "title": "1. Respè ak politès",
+            "lead": "Unebio.com chita sou respè mityèl ant manm yo. Bagay sa yo entèdi tout tan:",
+            "items": [
+                "Arasman, entimidasyon oswa menas anvè yon lòt manm.",
+                "Pawòl ki gen rapò ak rayisman ki lye ak orijin, relijyon, oryantasyon seksyèl, sèks, andikap oswa nenpòt lòt karakteristik pèsonèl.",
+                "Kontinye kontakte yon moun apre li mande w sispann kontakte l.",
+                "Denigre yon manm an piblik (non, foto oswa kapti ekran) apre yon move eksperyans."
+            ]
+        },
+        "section2": {
+            "title": "2. Otantisite pwofil la",
+            "lead": "Pou rankont yo toujou baze sou konfyans:",
+            "items": [
+                "Itilize vrè non ou ak foto resan de tèt ou.",
+                "Pa fè kòmsi ou se yon lòt moun epi pa itilize foto yon lòt moun.",
+                "Yon sèl pwofil pou chak moun.",
+                "Bay vil ou onètman: sa sèvi pou konekte w ak manm nan rejyon ou."
+            ]
+        },
+        "section3": {
+            "title": "3. Kontni pataje (piblikasyon, foto, videyo)",
+            "body": "Piblikasyon, foto ak videyo yo dwe rete apwopriye pou yon espas piblik adilt tout orijin pataje. Kontni ki gen karaktè seksyèl eksplisit, vyolan oswa ki chokan pa gen plas nan fil prensipal la, gwoup yo oswa nouvèl bouk yo. Pibliye kontni ou ta dakò wè afiche ak non w akote l."
+        },
+        "section4": {
+            "title": "4. Sòlisitasyon ak komès",
+            "body": "Anons klase yo rezève pou manm yo pou vann, bay oswa lwe ant patikilye. Sòlisitasyon komèsyal repete, demachaj, spam nan mesaj prive oswa piblikasyon yo, ansanm ak pwomosyon yon lòt sit oswa sèvis ki pa gen rapò ak lavi kominote a, pa pèmèt."
+        },
+        "section5": {
+            "title": "5. Rankontre lòt manm an pèsòn",
+            "lead": "Unebio.com fasilite koneksyon, men sa k pase an pèsòn rete anba responsablite w. Kèk refleks senp:",
+            "items": [
+                "Bay tèt ou randevou nan yon kote piblik pou premye rankont lan.",
+                "Enfòme yon moun pwòch ou sou lè ak kote rankont ou a.",
+                "Fye jijman w: ou pa janm bezwen jistifye tèt ou pou w mete fen nan yon echanj oswa kite yon rankont ki mete w malalèz.",
+                "Rapòte nou nenpòt konpòtman inapwopriye, anvan, pandan oswa apre yon rankont."
+            ]
+        },
+        "section6": {
+            "title": "6. Rapòte yon pwoblèm",
+            "body": "Yo ka rapòte chak pwofil ak chak piblikasyon dirèkteman soti nan platfòm lan. Nou egzamine tout rapò yo epi nou ka retire kontni, avèti oswa sispann yon kont selon gravite sitiyasyon an, konfòmeman ak kondisyon jeneral nou yo."
+        },
+        "section7": {
+            "title": "7. Kontakte nou",
+            "contactPrefix": "Pou nenpòt kesyon sou règ sa yo, ekri nou nan:"
+        }
+    }
+}

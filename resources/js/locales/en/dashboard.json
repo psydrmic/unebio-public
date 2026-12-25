@@ -1,0 +1,11 @@
+{
+    "title": "Nearby people",
+    "noCity": {
+        "text": "Add your city on your Bio page to see members who live near you.",
+        "editProfile": "Edit my profile"
+    },
+    "membersIn": "Members in {{city}}",
+    "findRelations": "Find connections",
+    "write": "Message",
+    "noOneInCity": "No one else has listed {{city}} as their city yet."
+}

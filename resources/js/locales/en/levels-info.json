@@ -1,0 +1,12 @@
+{
+    "pageTitle": "Levels",
+    "title": "What are levels for?",
+    "intro": "Your level, shown in the sidebar, simply reflects your involvement in the community over time. There's nothing to unlock or lose: the more you post, the higher it climbs.",
+    "postsExplanation": "It's calculated from your total number of posts: both your feed and your village news posts count.",
+    "threshold": {
+        "zero": "0 posts",
+        "min_one": "from {{count}} post",
+        "min_other": "from {{count}} posts"
+    },
+    "backToDashboard": "Back to the feed"
+}

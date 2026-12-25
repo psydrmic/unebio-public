@@ -1,0 +1,19 @@
+{
+    "title": "Поиск",
+    "description": "Ищите среди участников, объявлений, открытий и новостей деревни.",
+    "queryPlaceholder": "Искать имя, заголовок, ключевое слово...",
+    "cityPlaceholder": "Фильтр по городу",
+    "submit": "Искать",
+    "prompt": "Введите ключевое слово или выберите город, чтобы начать поиск.",
+    "empty": "Нет результатов.",
+    "sections": {
+        "members_one": "{{count}} участник",
+        "members_other": "{{count}} участников",
+        "classifiedAds_one": "{{count}} объявление",
+        "classifiedAds_other": "{{count}} объявлений",
+        "discoveries_one": "{{count}} открытие",
+        "discoveries_other": "{{count}} открытий",
+        "villageNews_one": "{{count}} новость деревни",
+        "villageNews_other": "{{count}} новостей деревни"
+    }
+}

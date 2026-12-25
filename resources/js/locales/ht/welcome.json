@@ -1,0 +1,69 @@
+{
+    "meta": {
+        "title": "Unebio.com",
+        "ogTitle": "Unebio.com — Yon rezo sosyal 100% Kanadyen pou rete konekte ak moun ki antoure w",
+        "ogDescription": "Dekouvri moun nan rejyon w, kreye pwofil ou, pataje lide w epi echanje fasilman ak kominote w."
+    },
+    "nav": {
+        "goToApp": "Ale sou Unebio.com",
+        "login": "Konekte",
+        "register": "Kreye yon kont"
+    },
+    "hero": {
+        "badge": "Yon rezo sosyal ki panse nan Kanada",
+        "titleLine1": "Moun toupre w yo,",
+        "titleLine2": "nan menm kote a.",
+        "subtitle": "Kreye pwofil ou, dekouvri moun nan rejyon w, pataje lide w epi echanje fasilman ak kominote w.",
+        "createProfile": "Kreye pwofil mwen",
+        "alreadyHaveAccount": "Mwen gen yon kont deja",
+        "imageAlt": "Apèsi rezo sosyal Unebio.com"
+    },
+    "intro": {
+        "eyebrow": "Unebio.com",
+        "title": "Tout sa w bezwen pou rete konekte",
+        "subtitle": "Yon rezo sosyal ki panse pou rekreye vrè koneksyon olye de konsomasyon pasif."
+    },
+    "features": {
+        "profile": {
+            "title": "Kreye pwofil ou",
+            "description": "Prezante tèt ou ak byografi w, vil ou, foto w ak enterè w yo."
+        },
+        "relations": {
+            "title": "Jwenn relasyon",
+            "description": "Dekouvri moun toupre w epi elaji rezo w."
+        },
+        "chat": {
+            "title": "Chat an tan reyèl",
+            "description": "Konvèsasyon prive enstantane, ak endikatè «ap ekri»."
+        },
+        "feed": {
+            "title": "Pataje sou fil ou",
+            "description": "Pibliye lide w, foto w ak lyen w. Reyaji epi kòmante."
+        },
+        "discoveries": {
+            "title": "Fè dekouvèt",
+            "description": "Evènman, bon plan ak aktivite kominote a pataje."
+        },
+        "live": {
+            "title": "Videyo an dirèk",
+            "description": "Fè defile videyo kout kominote a nan tout ekran.",
+            "badge": "AN DIRÈK"
+        },
+        "classifiedAds": {
+            "title": "Anons klase",
+            "description": "Achte, vann oswa echanje ak manm kominote lokal ou."
+        },
+        "singles": {
+            "title": "Manm selibatè",
+            "description": "Yon seksyon dedye pou pi fasil jwenn selibatè nan rejyon w."
+        }
+    },
+    "cta": {
+        "title": "Senp. Lokal. 100% Kanadyen.",
+        "subtitle": "Unebio.com — yon rezo sosyal fèt pou kreye vrè koneksyon.",
+        "join": "Rejwenn Unebio.com"
+    },
+    "footer": {
+        "tagline": "Yon rezo sosyal 100% Kanadyen"
+    }
+}

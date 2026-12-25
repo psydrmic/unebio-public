@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Compose gère le theming (voir ui/theme/Theme.kt) ; ce thème XML ne
+         sert qu'à la fenêtre d'accueil (splash système) et à satisfaire
+         les exigences du manifest. -->
+    <style name="Theme.UneBio" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">#082f49</item>
+        <item name="android:windowBackground">@android:color/white</item>
+    </style>
+</resources>

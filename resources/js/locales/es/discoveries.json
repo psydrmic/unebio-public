@@ -1,0 +1,34 @@
+{
+    "title": "Descubrimientos",
+    "summary_one": "{{count}} descubrimiento compartido por la comunidad.",
+    "summary_other": "{{count}} descubrimientos compartidos por la comunidad.",
+    "newDiscovery": "Publicar un descubrimiento",
+    "empty": "Aún no se ha compartido ningún descubrimiento.",
+    "categoryCount_one": "{{count}} descubrimiento",
+    "categoryCount_other": "{{count}} descubrimientos",
+    "form": {
+        "titleLabel": "Título",
+        "category": "Categoría",
+        "url": "Dirección web",
+        "location": "Lugar",
+        "locationPlaceholder": "Dirección o nombre de un lugar",
+        "scheduledAt": "Fecha y hora",
+        "designated": "Persona(s) designada(s) u organización",
+        "designatedPlaceholder": "Nombre de una persona, grupo u organización",
+        "description": "Descripción (opcional)",
+        "descriptionEdit": "Descripción",
+        "image": "Imagen (opcional, comprimida automáticamente)",
+        "imageEdit": "Nueva imagen (dejar vacío para conservar la actual)",
+        "previewAlt": "Vista previa",
+        "submit": "Publicar el descubrimiento"
+    },
+    "card": {
+        "deleteConfirm": "¿Eliminar este descubrimiento?",
+        "edit": "Editar",
+        "delete": "Eliminar",
+        "view": "Ver"
+    },
+    "seo": {
+        "description": "Descubre los buenos planes, actividades y lugares compartidos por la comunidad UneBio."
+    }
+}

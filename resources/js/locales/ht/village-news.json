@@ -1,0 +1,24 @@
+{
+    "title": "Nouvèl bouk la",
+    "description": "Nouvèl bouk la, enfòme lòt relasyon w yo sou aktivite w nan vil la, sou yon twou w dekouvri, yon dezagreman nan vil ou oswa nenpòt bagay k ap anime bouk ou a. Konekte!",
+    "publishFor": "Pibliye pou {{city}}",
+    "searchPlaceholder": "Jwenn yon vil oswa yon bouk pou swiv...",
+    "noCity": {
+        "text": "Ajoute vil ou sou paj Pwofil ou pou w ka pibliye nouvèl pou bouk ou.",
+        "editProfile": "Modifye pwofil mwen"
+    },
+    "empty": "Poko gen nouvèl pibliye. Se ou k ap premye a!",
+    "newsCount_one": "{{count}} nouvèl",
+    "newsCount_other": "{{count}} nouvèl",
+    "cityView": {
+        "pageTitle": "Nouvèl {{city}}",
+        "newsCount_one": "{{count}} nouvèl",
+        "newsCount_other": "{{count}} nouvèl",
+        "contentPlaceholder": "Ki sa k nouvo nan {{city}}?",
+        "addImage": "Ajoute yon imaj",
+        "previewAlt": "Apèsi",
+        "publish": "Pibliye",
+        "empty": "Poko gen nouvèl pou {{city}} kounye a. Se ou k ap premye moun ki pibliye!",
+        "seoDescription": "Nouvèl, evènman ak diskisyon lokal nan {{city}} sou UneBio."
+    }
+}

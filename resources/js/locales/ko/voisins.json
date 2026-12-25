@@ -1,0 +1,12 @@
+{
+    "title": "가까운 사람들",
+    "noCity": {
+        "text": "내 Bio 페이지에 도시를 추가하면 근처에 사는 회원들을 볼 수 있어요.",
+        "editProfile": "내 프로필 수정"
+    },
+    "membersIn": "{{city}}의 회원",
+    "findRelations": "관계 찾기",
+    "single": "싱글",
+    "write": "메시지 쓰기",
+    "noOneInCity": "아직 {{city}}를 자신의 도시로 등록한 다른 사람이 없습니다."
+}

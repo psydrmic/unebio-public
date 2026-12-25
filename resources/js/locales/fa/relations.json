@@ -1,0 +1,10 @@
+{
+    "title": "یافتن رابطه",
+    "subtitle": "برای پیدا کردن اعضای نزدیک به خودت، یک شهر جستجو کن.",
+    "searchPlaceholder": "جستجوی یک شهر...",
+    "memberCount_one": "{{count}} عضو",
+    "memberCount_other": "{{count}} عضو",
+    "noOneInCity": "هنوز کسی {{city}} را به‌عنوان شهر خود ثبت نکرده است.",
+    "loadMore": "نمایش بیشتر",
+    "write": "نوشتن پیام"
+}

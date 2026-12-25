@@ -1,0 +1,82 @@
+{
+    "layout": {
+        "title": "설정",
+        "description": "프로필과 계정 설정을 관리하세요",
+        "nav": {
+            "profile": "프로필",
+            "security": "보안",
+            "appearance": "화면 설정"
+        }
+    },
+    "appearance": {
+        "title": "화면 설정",
+        "description": "계정의 화면 설정을 변경하세요"
+    },
+    "profile": {
+        "pageTitle": "프로필 설정",
+        "title": "프로필",
+        "description": "이름과 이메일 주소를 변경하세요",
+        "avatar": {
+            "label": "아바타",
+            "previewAlt": "아바타 미리보기"
+        },
+        "name": {
+            "label": "이름",
+            "placeholder": "전체 이름"
+        },
+        "username": {
+            "label": "사용자 이름",
+            "placeholder": "사용자 이름"
+        },
+        "bio": {
+            "label": "소개",
+            "placeholder": "자신에 대해 소개해 주세요"
+        },
+        "email": {
+            "label": "이메일 주소",
+            "placeholder": "이메일 주소",
+            "unverified": "이메일 주소가 아직 인증되지 않았습니다.",
+            "resendLink": "인증 이메일을 다시 받으려면 여기를 클릭하세요.",
+            "verificationSent": "새 인증 링크가 이메일 주소로 전송되었습니다."
+        },
+        "visibility": {
+            "label": "웹에 공개",
+            "help": "활성화하면 회원님의 Bio 페이지가 공개 회원 디렉터리에 표시되고 검색 엔진(Google 등)에 색인될 수 있습니다. 비활성화하면 Bio는 로그인한 회원에게만 공개됩니다."
+        }
+    },
+    "security": {
+        "pageTitle": "보안 설정",
+        "updatePassword": {
+            "title": "비밀번호 변경",
+            "description": "계정을 안전하게 보호하려면 길고 무작위한 비밀번호를 사용하세요"
+        },
+        "currentPassword": {
+            "label": "현재 비밀번호"
+        },
+        "newPassword": {
+            "label": "새 비밀번호"
+        },
+        "confirmPassword": {
+            "label": "비밀번호 확인"
+        }
+    },
+    "completeProfile": {
+        "title": "프로필 완성하기",
+        "welcome": "환영합니다, {{name}}님! 계속하기 전에 사용자 이름과 도시를 선택해 주세요.",
+        "username": {
+            "label": "사용자 이름",
+            "placeholder": "내이름",
+            "help": "영문자, 숫자, 하이픈, 밑줄을 사용할 수 있습니다."
+        },
+        "city": {
+            "label": "도시",
+            "placeholder": "도시를 선택하세요"
+        },
+        "submit": "계속하기",
+        "avatar": {
+            "label": "프로필 사진 *",
+            "help": "필수 항목입니다 — 나중에 변경할 수 있어요.",
+            "previewAlt": "프로필 사진 미리보기"
+        }
+    }
+}

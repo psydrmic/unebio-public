@@ -1,0 +1,80 @@
+{
+    "feed": {
+        "title": "Лента групп",
+        "subtitle": "Публикации групп, компаний и организаций, на которые вы подписаны — отдельно от вашей личной ленты.",
+        "emptyFollowText": "Вы пока ни на одну группу не подписаны.",
+        "emptyFollowCta": "Найти группы",
+        "emptyPosts": "Группы, на которые вы подписаны, пока ничего не опубликовали."
+    },
+    "create": {
+        "pageTitle": "Создать группу",
+        "heading": "Группы",
+        "subtitle": "Создайте страницу для своей группы, компании или организации, либо подпишитесь на уже существующие.",
+        "newGroupButton": "Создать группу",
+        "form": {
+            "name": "Название группы или компании",
+            "city": "Город",
+            "address": "Адрес",
+            "phone": "Телефон",
+            "website": "Сайт",
+            "openingHours": "Часы работы",
+            "openingHoursPlaceholder": "Пн-Пт 9:00-17:00",
+            "description": "Описание",
+            "avatar": "Аватар",
+            "coverPhoto": "Фото обложки",
+            "previewAlt": "Предпросмотр",
+            "submit": "Создать группу"
+        },
+        "existingGroups": {
+            "title": "Существующие группы",
+            "empty": "Пока нет групп — станьте первым, кто создаст одну!"
+        },
+        "followersCount_one": "{{count}} подписчик",
+        "followersCount_other": "{{count}} подписчиков",
+        "follow": "Подписаться",
+        "unfollow": "Отписаться"
+    },
+    "edit": {
+        "title": "Редактировать группу",
+        "headTitle": "Редактировать {{name}}",
+        "form": {
+            "name": "Название",
+            "city": "Город",
+            "address": "Адрес",
+            "phone": "Телефон",
+            "website": "Сайт",
+            "openingHours": "Часы работы",
+            "description": "Описание",
+            "avatarNew": "Новый аватар (оставьте пустым, чтобы сохранить текущий)",
+            "coverNew": "Новая обложка (оставьте пустым, чтобы сохранить текущую)"
+        }
+    },
+    "show": {
+        "breadcrumb": "Группы",
+        "edit": "Редактировать",
+        "follow": "Подписаться",
+        "unfollow": "Отписаться",
+        "followersCount_one": "{{count}} подписчик",
+        "followersCount_other": "{{count}} подписчиков",
+        "viewsCount_one": "{{count}} просмотр",
+        "viewsCount_other": "{{count}} просмотров",
+        "newPostPlaceholder": "Что нового в {{name}}?",
+        "submitPost": "Опубликовать",
+        "emptyPosts": "Пока нет публикаций.",
+        "chooseImage": "Выбрать изображение",
+        "imagePreviewAlt": "Предпросмотр"
+    },
+    "post": {
+        "reactions": {
+            "like": "Нравится",
+            "dislike": "Не нравится",
+            "share": "Поделиться",
+            "notInterested": "Не интересно"
+        },
+        "reply": "Ответить",
+        "replyPlaceholder": "Ответить {{name}}...",
+        "confirmDelete": "Удалить эту публикацию?",
+        "postImageAlt": "Изображение публикации",
+        "commentPlaceholder": "Написать комментарий..."
+    }
+}

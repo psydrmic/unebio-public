@@ -1,0 +1,33 @@
+{
+    "title": "이벤트",
+    "description": "근처에서 열리는 오프라인 모임을 주최하거나 참여하세요: 이웃 간의 커피 타임, 쓰레기 줍기, 동네 파티 등. 도시를 선택해 어떤 일이 준비되고 있는지 확인하세요.",
+    "organizeFor": "{{city}}에서 주최하기",
+    "searchPlaceholder": "볼 도시나 마을 찾기...",
+    "noCity": {
+        "text": "마을에서 이벤트를 주최하려면 바이오 페이지에 도시를 추가하세요.",
+        "editProfile": "내 프로필 수정"
+    },
+    "empty": "현재 예정된 이벤트가 없습니다.",
+    "eventsCount_one": "예정된 이벤트 {{count}}건",
+    "eventsCount_other": "예정된 이벤트 {{count}}건",
+    "cityView": {
+        "pageTitle": "{{city}}의 이벤트",
+        "eventsCount_one": "예정된 이벤트 {{count}}건",
+        "eventsCount_other": "예정된 이벤트 {{count}}건",
+        "titlePlaceholder": "이벤트 제목",
+        "descriptionPlaceholder": "세부 사항, 계획, 준비물...",
+        "locationPlaceholder": "정확한 장소(주소, 공원, 카페 등)",
+        "startsAt": "시작",
+        "endsAt": "종료(선택 사항)",
+        "publish": "이벤트 주최하기",
+        "empty": "현재 {{city}}에 예정된 이벤트가 없습니다. 첫 이벤트를 주최해 보세요!",
+        "seoDescription": "UneBio에서 {{city}}의 지역 모임 및 이벤트.",
+        "organizedBy": "{{name}}님이 주최",
+        "going_one": "참석 {{count}}명",
+        "going_other": "참석 {{count}}명",
+        "interested_one": "관심 {{count}}명",
+        "interested_other": "관심 {{count}}명",
+        "cancel": "이벤트 취소",
+        "confirmCancel": "이 이벤트를 취소하시겠습니까? 이 작업은 되돌릴 수 없습니다."
+    }
+}

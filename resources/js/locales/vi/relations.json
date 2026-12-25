@@ -1,0 +1,10 @@
+{
+    "title": "Tìm mối quan hệ",
+    "subtitle": "Tìm kiếm một thành phố để tìm các thành viên gần bạn.",
+    "searchPlaceholder": "Tìm kiếm một thành phố...",
+    "memberCount_one": "{{count}} thành viên",
+    "memberCount_other": "{{count}} thành viên",
+    "noOneInCity": "Chưa có ai chọn {{city}} làm thành phố của họ.",
+    "loadMore": "Xem thêm",
+    "write": "Nhắn tin"
+}

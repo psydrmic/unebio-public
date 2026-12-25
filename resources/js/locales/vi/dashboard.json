@@ -1,0 +1,11 @@
+{
+    "title": "Người ở gần",
+    "noCity": {
+        "text": "Thêm thành phố của bạn trên trang hồ sơ để xem các thành viên sống gần bạn.",
+        "editProfile": "Chỉnh sửa hồ sơ của tôi"
+    },
+    "membersIn": "Thành viên ở {{city}}",
+    "findRelations": "Tìm mối quan hệ",
+    "write": "Nhắn tin",
+    "noOneInCity": "Chưa có ai khác chọn {{city}} làm thành phố của họ."
+}

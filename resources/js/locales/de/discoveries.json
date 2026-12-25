@@ -1,0 +1,34 @@
+{
+    "title": "Entdeckungen",
+    "summary_one": "{{count}} Entdeckung von der Community geteilt.",
+    "summary_other": "{{count}} Entdeckungen von der Community geteilt.",
+    "newDiscovery": "Entdeckung veröffentlichen",
+    "empty": "Noch keine Entdeckung geteilt.",
+    "categoryCount_one": "{{count}} Entdeckung",
+    "categoryCount_other": "{{count}} Entdeckungen",
+    "form": {
+        "titleLabel": "Titel",
+        "category": "Kategorie",
+        "url": "Webadresse",
+        "location": "Ort",
+        "locationPlaceholder": "Adresse oder Name eines Ortes",
+        "scheduledAt": "Datum und Uhrzeit",
+        "designated": "Bezeichnete Person(en) oder Organisation",
+        "designatedPlaceholder": "Name einer Person, Gruppe oder Organisation",
+        "description": "Beschreibung (optional)",
+        "descriptionEdit": "Beschreibung",
+        "image": "Bild (optional, automatisch komprimiert)",
+        "imageEdit": "Neues Bild (leer lassen, um das aktuelle zu behalten)",
+        "previewAlt": "Vorschau",
+        "submit": "Entdeckung veröffentlichen"
+    },
+    "card": {
+        "deleteConfirm": "Diese Entdeckung löschen?",
+        "edit": "Bearbeiten",
+        "delete": "Löschen",
+        "view": "Ansehen"
+    },
+    "seo": {
+        "description": "Entdecke die guten Adressen, Aktivitäten und Orte, die von der UneBio-Community geteilt werden."
+    }
+}

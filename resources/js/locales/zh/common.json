@@ -1,0 +1,108 @@
+{
+    "footer": {
+        "privacy": "隐私政策",
+        "terms": "使用条款",
+        "cookies": "Cookie",
+        "dataLicenses": "数据许可",
+        "usageRules": "使用规则"
+    },
+    "actions": {
+        "save": "保存",
+        "cancel": "取消",
+        "delete": "删除",
+        "edit": "编辑",
+        "close": "关闭",
+        "send": "发送",
+        "back": "返回",
+        "loading": "加载中...",
+        "readMore": "我想继续阅读...",
+        "remove": "移除"
+    },
+    "language": {
+        "label": "语言"
+    },
+    "report": {
+        "button": "举报",
+        "chooseReason": "选择原因...",
+        "reasons": {
+            "inappropriateBehavior": "不当行为",
+            "fakeProfile": "虚假资料",
+            "harassment": "骚扰",
+            "offensiveContent": "冒犯性内容",
+            "spamOrScam": "垃圾信息或诈骗",
+            "other": "其他"
+        },
+        "detailsPlaceholder": "详情（可选）",
+        "submit": "提交举报"
+    },
+    "emojiPicker": {
+        "addEmoji": "添加表情符号"
+    },
+    "youtubeEmbed": {
+        "title": "YouTube 视频"
+    },
+    "notifications": {
+        "title": "通知",
+        "markAllRead": "全部标记为已读",
+        "loading": "加载中...",
+        "empty": "没有通知。",
+        "types": {
+            "message": "给您发了消息",
+            "comment": "评论了您的帖子",
+            "reply": "回复了您的评论",
+            "groupComment": "评论了您的群组",
+            "groupReply": "回复了您的评论"
+        },
+        "viewAll": "查看全部通知"
+    },
+    "languageNames": {
+        "Français": "法语",
+        "Anglais": "英语",
+        "Espagnol": "西班牙语",
+        "Mandarin": "普通话",
+        "Arabe": "阿拉伯语",
+        "Portugais": "葡萄牙语",
+        "Italien": "意大利语",
+        "Allemand": "德语",
+        "Russe": "俄语",
+        "Vietnamien": "越南语",
+        "Créole haïtien": "海地克里奥尔语",
+        "Tagalog": "他加禄语",
+        "Pendjabi": "旁遮普语",
+        "Ourdou": "乌尔都语",
+        "Hindi": "印地语",
+        "Bengali": "孟加拉语",
+        "Japonais": "日语",
+        "Coréen": "韩语",
+        "Polonais": "波兰语",
+        "Roumain": "罗马尼亚语",
+        "Grec": "希腊语",
+        "Turc": "土耳其语",
+        "Persan (Farsi)": "波斯语（法尔西语）",
+        "Néerlandais": "荷兰语",
+        "Ukrainien": "乌克兰语"
+    },
+    "infiniteScroll": {
+        "loadingMore": "正在加载更多帖子...",
+        "endOfFeed": "您已经看完所有内容，没有更多帖子可显示了。",
+        "loadMoreFailed": "无法加载更多内容。重试"
+    },
+    "badges": {
+        "titles": {
+            "discreet": "低调的灵魂",
+            "newcomer": "新面孔",
+            "active": "活跃邻居",
+            "devoted": "热心邻居",
+            "pillar": "小镇支柱",
+            "legend": "小镇传奇"
+        },
+        "description": {
+            "discreet": "在小镇上还不太活跃",
+            "newcomer": "开始融入小镇生活",
+            "active": "经常出现，深受喜爱",
+            "devoted": "经常为小镇生活做出积极贡献",
+            "pillar": "小镇上非常活跃、深受喜爱的成员",
+            "legend": "小镇上最活跃、最慷慨的成员之一"
+        }
+    }
+}

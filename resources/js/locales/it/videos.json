@@ -1,0 +1,21 @@
+{
+    "title": "Video",
+    "videoCount_one": "{{count}} video",
+    "videoCount_other": "{{count}} video",
+    "autoDeleteInfo": "viene eliminato automaticamente 2 mesi dopo la pubblicazione.",
+    "remainingCount_one": "Ti resta {{remaining}}/{{count}} video questo mese.",
+    "remainingCount_other": "Ti restano {{remaining}}/{{count}} video questo mese.",
+    "addVideo": "Aggiungi un video",
+    "videoLabel": "Video (massimo 30 secondi)",
+    "titleLabel": "Titolo",
+    "descriptionOptionalLabel": "Descrizione (facoltativo)",
+    "descriptionLabel": "Descrizione",
+    "replaceVideoLabel": "Sostituisci il video (facoltativo, lascia vuoto per mantenere quello attuale)",
+    "publish": "Pubblica il video",
+    "empty": "Nessun video per ora.",
+    "confirmDelete": "Eliminare questo video?",
+    "createdExpires": "{{created}} · scade il {{expires}}",
+    "seo": {
+        "description": "Video condivisi dalla community UneBio."
+    }
+}

@@ -1,0 +1,124 @@
+{
+    "title": "ਪ੍ਰੋਫਾਈਲ",
+    "identity": {
+        "editCover": "ਕਵਰ ਬਦਲੋ",
+        "editProfile": "ਮੇਰਾ ਬਾਇਓ ਸੋਧੋ",
+        "writeMessage": "ਲਿਖੋ",
+        "single": "ਸਿੰਗਲ",
+        "inRelationship": "ਸੰਬੰਧ ਵਿੱਚ",
+        "age_one": "{{count}} ਸਾਲ",
+        "age_other": "{{count}} ਸਾਲ"
+    },
+    "stats": {
+        "relations_one": "{{count}} ਚੱਲ ਰਿਹਾ ਸੰਬੰਧ",
+        "relations_other": "{{count}} ਚੱਲ ਰਹੇ ਸੰਬੰਧ",
+        "discoveries_one": "{{count}} ਸ਼ਾਮਲ ਕੀਤੀ ਖੋਜ",
+        "discoveries_other": "{{count}} ਸ਼ਾਮਲ ਕੀਤੀਆਂ ਖੋਜਾਂ",
+        "classifiedAds_one": "{{count}} ਵਰਗੀਕ੍ਰਿਤ ਇਸ਼ਤਿਹਾਰ",
+        "classifiedAds_other": "{{count}} ਵਰਗੀਕ੍ਰਿਤ ਇਸ਼ਤਿਹਾਰ",
+        "posts_one": "{{count}} ਪੋਸਟ",
+        "posts_other": "{{count}} ਪੋਸਟਾਂ",
+        "groups_one": "{{count}} ਖੁੱਲ੍ਹਾ ਸਮੂਹ ਪੇਜ",
+        "groups_other": "{{count}} ਖੁੱਲ੍ਹੇ ਸਮੂਹ ਪੇਜ",
+        "villageNews_one": "{{count}} ਪਿੰਡ ਦੀ ਖ਼ਬਰ ਪ੍ਰਕਾਸ਼ਿਤ",
+        "villageNews_other": "{{count}} ਪਿੰਡ ਦੀਆਂ ਖ਼ਬਰਾਂ ਪ੍ਰਕਾਸ਼ਿਤ",
+        "videos_one": "{{count}} ਵੀਡੀਓ",
+        "videos_other": "{{count}} ਵੀਡੀਓ",
+        "healthPoints": "ਜੀਵਨ ਬਿੰਦੂ (ਅਸਰਗਰਮੀ ਨਾਲ ਘਟਦੇ ਹਨ)",
+        "manaPoints": "ਮਾਨਾ ਬਿੰਦੂ (ਨਵੀਆਂ ਗੱਲਾਂਬਾਤਾਂ ਵਧਾਉਣ 'ਤੇ ਘਟਦੇ ਹਨ)"
+    },
+    "facts": {
+        "personality": "ਸ਼ਖਸੀਅਤ",
+        "favoriteMeal": "ਪਸੰਦੀਦਾ ਖਾਣਾ",
+        "favoriteRestaurant": "ਪਸੰਦੀਦਾ ਰੈਸਟੋਰੈਂਟ",
+        "favoriteMusicGenre": "ਪਸੰਦੀਦਾ ਸੰਗੀਤ ਸ਼ੈਲੀ",
+        "favoriteMovie": "ਪਸੰਦੀਦਾ ਫਿਲਮ",
+        "favoriteActivity": "ਪਸੰਦੀਦਾ ਗਤੀਵਿਧੀ",
+        "favoriteWebsite": "ਪਸੰਦੀਦਾ ਵੈੱਬਸਾਈਟ",
+        "favoriteVideoGame": "ਪਸੰਦੀਦਾ ਵੀਡੀਓ ਗੇਮ",
+        "favoriteArtist": "ਪਸੰਦੀਦਾ ਕਲਾਕਾਰ ਜਾਂ ਬੈਂਡ",
+        "favoriteQuebecPlace": "ਕੈਨੇਡਾ ਵਿੱਚ ਪਸੰਦੀਦਾ ਸਥਾਨ",
+        "relationshipGoal": "ਮੈਂ ਕੀ ਲੱਭ ਰਿਹਾ/ਰਹੀ ਹਾਂ",
+        "meetingPreference": "ਮੁਲਾਕਾਤ ਦੀ ਕਿਸਮ",
+        "relationshipRadius": "ਲੋੜੀਂਦਾ ਘੇਰਾ"
+    },
+    "personalityLabels": {
+        "introvert": "ਅੰਤਰਮੁਖੀ",
+        "extrovert": "ਬਹਿਰਮੁਖੀ",
+        "ambivert": "ਦੋਵੇਂ"
+    },
+    "relationshipGoalLabels": {
+        "new_relationships": "ਨਵੇਂ ਦੋਸਤਾਨਾ ਜਾਂ ਪਿਆਰ ਸੰਬੰਧ ਲੱਭ ਰਿਹਾ/ਰਹੀ ਹੈ",
+        "not_looking": "ਹਾਲ ਵਿੱਚ ਹੋਰ ਸੰਬੰਧ ਨਹੀਂ ਚਾਹੁੰਦਾ/ਚਾਹੁੰਦੀ"
+    },
+    "meetingPreferenceLabels": {
+        "in_person": "ਵਿਅਕਤੀਗਤ ਤੌਰ 'ਤੇ",
+        "virtual": "ਸਿਰਫ਼ ਵਰਚੁਅਲ",
+        "both": "ਵਿਅਕਤੀਗਤ ਅਤੇ ਵਰਚੁਅਲ"
+    },
+    "avoidTopicLabels": {
+        "climate": "ਜਲਵਾਯੂ ਤਬਦੀਲੀ",
+        "politics": "ਰਾਜਨੀਤੀ",
+        "religion": "ਧਰਮ",
+        "sex": "ਸੈਕਸ",
+        "money": "ਪੈਸਾ",
+        "family": "ਮੇਰਾ ਪਰਿਵਾਰ",
+        "other": "ਹੋਰ"
+    },
+    "employmentStatusLabels": {
+        "unemployed": "ਬੇਰੁਜ਼ਗਾਰ",
+        "job_seeker": "ਨੌਕਰੀ ਦੀ ਭਾਲ ਵਿੱਚ",
+        "disability": "ਸਰੀਰਕ ਅਤੇ/ਜਾਂ ਮਾਨਸਿਕ ਅਪੰਗਤਾ",
+        "employed": "ਨੌਕਰੀਸ਼ੁਦਾ",
+        "retired": "ਰਿਟਾਇਰਡ",
+        "student": "ਵਿਦਿਆਰਥੀ",
+        "entrepreneur": "ਉੱਦਮੀ",
+        "self_employed": "ਸਵੈ-ਰੁਜ਼ਗਾਰ"
+    },
+    "dailyRhythmLabels": {
+        "morning": "ਸਵੇਰ ਦੇ ਵਿਅਕਤੀ",
+        "evening": "ਸ਼ਾਮ ਦੇ ਵਿਅਕਤੀ",
+        "night": "ਰਾਤ ਦੇ ਵਿਅਕਤੀ"
+    },
+    "relationshipRadiusLabels": {
+        "1km": "1 ਕਿਲੋਮੀਟਰ",
+        "2-4km": "2 ਤੋਂ 4 ਕਿਲੋਮੀਟਰ",
+        "5-7km": "5 ਤੋਂ 7 ਕਿਲੋਮੀਟਰ",
+        "7-10km": "7 ਤੋਂ 10 ਕਿਲੋਮੀਟਰ",
+        "10km+": "10 ਕਿਲੋਮੀਟਰ ਅਤੇ ਵੱਧ"
+    },
+    "sections": {
+        "avoidTopics": "ਬਚਣ ਵਾਲੇ ਵਿਸ਼ੇ",
+        "employmentStatus": "ਪੇਸ਼ੇਵਰ ਸਥਿਤੀ",
+        "dailyRhythm": "ਤੁਸੀਂ ਜ਼ਿਆਦਾ...",
+        "languages": "ਬੋਲੀਆਂ ਜਾਣ ਵਾਲੀਆਂ ਭਾਸ਼ਾਵਾਂ",
+        "pets": "ਪਾਲਤੂ ਜਾਨਵਰ",
+        "photoAlbums": "ਫੋਟੋ ਐਲਬਮਾਂ",
+        "portfolio": "ਪੋਰਟਫੋਲੀਓ",
+        "photos": "ਫੋਟੋਆਂ",
+        "whatsNew": "ਕੀ ਨਵਾਂ ਹੈ?",
+        "publications": "ਪੋਸਟਾਂ"
+    },
+    "memberSince": "{{year}} ਤੋਂ ਮੈਂਬਰ",
+    "photos": {
+        "enlargeAlt": "ਫੋਟੋ ਵੱਡੀ ਕਰੋ",
+        "removeAlt": "ਇਹ ਫੋਟੋ ਹਟਾਓ",
+        "add": "ਸ਼ਾਮਲ ਕਰੋ",
+        "countLabel": "{{current}}/{{max}} ਫੋਟੋਆਂ · ਪ੍ਰਤੀ ਫੋਟੋ ਵੱਧ ਤੋਂ ਵੱਧ 12 MB"
+    },
+    "lightbox": {
+        "previous": "ਪਿਛਲੀ ਫੋਟੋ",
+        "next": "ਅਗਲੀ ਫੋਟੋ",
+        "counter": "{{current}} / {{total}}"
+    },
+    "postForm": {
+        "placeholder": "ਆਪਣੇ ਸੰਬੰਧਾਂ ਨਾਲ ਕੁਝ ਸਾਂਝਾ ਕਰੋ...",
+        "imagePreviewAlt": "ਝਲਕ",
+        "chooseImage": "ਇੱਕ ਤਸਵੀਰ ਚੁਣੋ",
+        "publish": "ਪ੍ਰਕਾਸ਼ਿਤ ਕਰੋ"
+    },
+    "seo": {
+        "description": "UneBio 'ਤੇ {{name}} ਦਾ ਪ੍ਰੋਫਾਈਲ ਖੋਜੋ, 100% ਕੈਨੇਡੀਅਨ ਸੋਸ਼ਲ ਨੈੱਟਵਰਕ।",
+        "descriptionWithCity": "UneBio 'ਤੇ {{name}} ({{city}}) ਦਾ ਪ੍ਰੋਫਾਈਲ ਖੋਜੋ, 100% ਕੈਨੇਡੀਅਨ ਸੋਸ਼ਲ ਨੈੱਟਵਰਕ।"
+    }
+}

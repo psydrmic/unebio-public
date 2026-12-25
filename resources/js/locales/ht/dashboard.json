@@ -1,0 +1,11 @@
+{
+    "title": "Moun toupre",
+    "noCity": {
+        "text": "Ajoute vil ou sou paj Pwofil ou pou wè manm k ap viv toupre w.",
+        "editProfile": "Modifye pwofil mwen"
+    },
+    "membersIn": "Manm nan {{city}}",
+    "findRelations": "Jwenn relasyon",
+    "write": "Ekri",
+    "noOneInCity": "Poko gen lòt moun ki endike {{city}} kòm vil yo."
+}

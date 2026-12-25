@@ -1,0 +1,19 @@
+{
+    "title": "खोज",
+    "description": "सदस्यों, वर्गीकृत विज्ञापनों, खोजों और गांव की खबरों के बीच खोजें।",
+    "queryPlaceholder": "एक नाम, शीर्षक, कीवर्ड खोजें...",
+    "cityPlaceholder": "शहर के अनुसार फ़िल्टर करें",
+    "submit": "खोजें",
+    "prompt": "खोज शुरू करने के लिए एक कीवर्ड दर्ज करें या एक शहर चुनें।",
+    "empty": "कोई परिणाम नहीं।",
+    "sections": {
+        "members_one": "{{count}} सदस्य",
+        "members_other": "{{count}} सदस्य",
+        "classifiedAds_one": "{{count}} वर्गीकृत विज्ञापन",
+        "classifiedAds_other": "{{count}} वर्गीकृत विज्ञापन",
+        "discoveries_one": "{{count}} खोज",
+        "discoveries_other": "{{count}} खोजें",
+        "villageNews_one": "{{count}} गांव की खबर",
+        "villageNews_other": "{{count}} गांव की खबरें"
+    }
+}

@@ -1,0 +1,12 @@
+{
+    "pageTitle": "Nivo",
+    "title": "Pou ki sa nivo yo sèvi?",
+    "intro": "Nivo ou, ou ka wè li nan ba akote a, senpleman montre angajman ou nan kominote a nan tan. Pa gen anyen pou debloke ni pou pèdi: plis ou pibliye, plis li progrese.",
+    "postsExplanation": "Yo kalkile l apati nonb total piblikasyon ou fè: fil aktyalite ou ak nouvèl vilaj ou konte toude.",
+    "threshold": {
+        "zero": "0 piblikasyon",
+        "min_one": "a pati de {{count}} piblikasyon",
+        "min_other": "a pati de {{count}} piblikasyon"
+    },
+    "backToDashboard": "Tounen nan fil la"
+}

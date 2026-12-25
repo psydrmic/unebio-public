@@ -1,0 +1,12 @@
+{
+    "title": "Malapit na mga tao",
+    "noCity": {
+        "text": "Idagdag ang iyong lungsod sa iyong profile page para makita ang mga miyembrong naninirahan malapit sa iyo.",
+        "editProfile": "I-edit ang aking profile"
+    },
+    "membersIn": "Mga miyembro sa {{city}}",
+    "findRelations": "Maghanap ng relasyon",
+    "single": "Single",
+    "write": "Magsulat",
+    "noOneInCity": "Wala pang ibang taong nagtukoy sa {{city}} bilang kanilang lungsod."
+}

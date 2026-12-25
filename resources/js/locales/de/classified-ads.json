@@ -1,0 +1,47 @@
+{
+    "title": "Kleinanzeigen",
+    "summary_one": "{{count}} Anzeige von der Community geteilt.",
+    "summary_other": "{{count}} Anzeigen von der Community geteilt.",
+    "newAd": "Anzeige veröffentlichen",
+    "empty": "Noch keine Anzeige geteilt.",
+    "categoryCount_one": "{{count}} Anzeige",
+    "categoryCount_other": "{{count}} Anzeigen",
+    "form": {
+        "titleLabel": "Titel",
+        "category": "Kategorie",
+        "priceType": "Preisart",
+        "priceTypeUnspecified": "Nicht angegeben",
+        "priceTypes": {
+            "monthly": "Pro Monat",
+            "weekly": "Pro Woche",
+            "one_time": "Einmalzahlung",
+            "free": "Kostenlos",
+            "other": "Andere"
+        },
+        "price": "Preis ($)",
+        "priceOther": "Preis angeben",
+        "city": "Stadt",
+        "selectCity": "Wähle deine Stadt",
+        "phone": "Telefon für Kontakt",
+        "email": "E-Mail für Kontakt",
+        "description": "Beschreibung (optional)",
+        "photos": "Fotos ({{current}}/{{max}}, maximal 2 MB pro Foto)",
+        "removePhoto": "Dieses Foto entfernen",
+        "submit": "Anzeige veröffentlichen"
+    },
+    "card": {
+        "settledBadge": "Deal abgeschlossen",
+        "settleConfirm": "Diese Anzeige als abgeschlossen markieren? Sie bleibt 30 Tage lang sichtbar, unscharf und ohne Kontaktdaten.",
+        "deleteSettled": "Anzeige löschen (Deal abgeschlossen)",
+        "settledNotice": "Diese Anzeige ist abgeschlossen und wird bald entfernt.",
+        "writePrivate": "Privat schreiben"
+    },
+    "lightbox": {
+        "close": "Schließen",
+        "prev": "Vorheriges Foto",
+        "next": "Nächstes Foto"
+    },
+    "seo": {
+        "description": "Kleinanzeigen zwischen Mitgliedern der UneBio-Community."
+    }
+}

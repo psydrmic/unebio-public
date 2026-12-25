@@ -1,0 +1,10 @@
+{
+    "title": "Găsește relații",
+    "subtitle": "Caută un oraș pentru a găsi membri aproape de tine.",
+    "searchPlaceholder": "Caută un oraș...",
+    "memberCount_one": "{{count}} membru",
+    "memberCount_other": "{{count}} membri",
+    "noOneInCity": "Nimeni nu a indicat încă {{city}} ca oraș al său.",
+    "loadMore": "Vezi mai mult",
+    "write": "Scrie"
+}

@@ -1,0 +1,20 @@
+{
+    "pageTitle": "Levens- en manapunten",
+    "title": "Hoe werken levens- en manapunten?",
+    "intro": "Deze twee meters, zichtbaar in de zijbalk, weerspiegelen je aanwezigheid en activiteit op UneBio. Ze dienen nergens anders voor: geen ranglijst, geen verborgen straf.",
+    "health": {
+        "title": "Levenspunten",
+        "description": "Weerspiegelen je recente aanwezigheid op UneBio.",
+        "up": "Stijgen met 5% de eerste keer dat je op een dag inlogt (tot 100%).",
+        "down": "Dalen met 10% per dag van inactiviteit (tot 0%).",
+        "tip": "De enige manier om ze vol te houden: regelmatig terugkomen."
+    },
+    "mana": {
+        "title": "Manapunten",
+        "description": "Weerspiegelen je beschikbare sociale energie.",
+        "up": "Stijgen met 2% elke keer dat je een bijdrage publiceert: een bericht op de feed, een dorpsnieuwtje, een ontdekking of een advertentie.",
+        "down": "Dalen met 1% elke keer dat je een nieuw gesprek start.",
+        "tip": "Draag bij aan communitycontent om je mana aan te vullen."
+    },
+    "backToDashboard": "Terug naar de feed"
+}

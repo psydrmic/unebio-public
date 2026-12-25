@@ -1,0 +1,7 @@
+{
+    "title": "Người đang trực tuyến",
+    "onlineCount_one": "{{count}} người đang trực tuyến.",
+    "onlineCount_other": "{{count}} người đang trực tuyến.",
+    "empty": "Hiện không có ai trực tuyến.",
+    "single": "Độc thân"
+}

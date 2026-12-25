@@ -1,0 +1,34 @@
+{
+    "title": "Odkrycia",
+    "summary_one": "{{count}} odkrycie udostępnione przez społeczność.",
+    "summary_other": "{{count}} odkryć udostępnionych przez społeczność.",
+    "newDiscovery": "Dodaj odkrycie",
+    "empty": "Nie udostępniono jeszcze żadnego odkrycia.",
+    "categoryCount_one": "{{count}} odkrycie",
+    "categoryCount_other": "{{count}} odkryć",
+    "form": {
+        "titleLabel": "Tytuł",
+        "category": "Kategoria",
+        "url": "Adres internetowy",
+        "location": "Miejsce",
+        "locationPlaceholder": "Adres lub nazwa miejsca",
+        "scheduledAt": "Data i godzina",
+        "designated": "Wskazana osoba (-y) lub organizacja",
+        "designatedPlaceholder": "Imię osoby, nazwa grupy lub organizacji",
+        "description": "Opis (opcjonalnie)",
+        "descriptionEdit": "Opis",
+        "image": "Zdjęcie (opcjonalnie, kompresowane automatycznie)",
+        "imageEdit": "Nowe zdjęcie (zostaw puste, aby zachować obecne)",
+        "previewAlt": "Podgląd",
+        "submit": "Opublikuj odkrycie"
+    },
+    "card": {
+        "deleteConfirm": "Usunąć to odkrycie?",
+        "edit": "Edytuj",
+        "delete": "Usuń",
+        "view": "Zobacz"
+    },
+    "seo": {
+        "description": "Odkryj sprawdzone okazje, aktywności i miejsca polecane przez społeczność UneBio."
+    }
+}

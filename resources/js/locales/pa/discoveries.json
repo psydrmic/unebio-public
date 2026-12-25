@@ -1,0 +1,34 @@
+{
+    "title": "ਖੋਜਾਂ",
+    "summary_one": "ਭਾਈਚਾਰੇ ਦੁਆਰਾ {{count}} ਖੋਜ ਸਾਂਝੀ ਕੀਤੀ ਗਈ।",
+    "summary_other": "ਭਾਈਚਾਰੇ ਦੁਆਰਾ {{count}} ਖੋਜਾਂ ਸਾਂਝੀਆਂ ਕੀਤੀਆਂ ਗਈਆਂ।",
+    "newDiscovery": "ਇੱਕ ਖੋਜ ਪੋਸਟ ਕਰੋ",
+    "empty": "ਹਾਲੇ ਤੱਕ ਕੋਈ ਖੋਜ ਸਾਂਝੀ ਨਹੀਂ ਕੀਤੀ ਗਈ।",
+    "categoryCount_one": "{{count}} ਖੋਜ",
+    "categoryCount_other": "{{count}} ਖੋਜਾਂ",
+    "form": {
+        "titleLabel": "ਸਿਰਲੇਖ",
+        "category": "ਸ਼੍ਰੇਣੀ",
+        "url": "ਵੈੱਬ ਪਤਾ",
+        "location": "ਸਥਾਨ",
+        "locationPlaceholder": "ਪਤਾ ਜਾਂ ਸਥਾਨ ਦਾ ਨਾਮ",
+        "scheduledAt": "ਮਿਤੀ ਅਤੇ ਸਮਾਂ",
+        "designated": "ਨਿਰਧਾਰਤ ਵਿਅਕਤੀ ਜਾਂ ਸੰਸਥਾ",
+        "designatedPlaceholder": "ਵਿਅਕਤੀ, ਸਮੂਹ ਜਾਂ ਸੰਸਥਾ ਦਾ ਨਾਮ",
+        "description": "ਵੇਰਵਾ (ਵਿਕਲਪਿਕ)",
+        "descriptionEdit": "ਵੇਰਵਾ",
+        "image": "ਤਸਵੀਰ (ਵਿਕਲਪਿਕ, ਆਪਣੇ ਆਪ ਸੰਕੁਚਿਤ)",
+        "imageEdit": "ਨਵੀਂ ਤਸਵੀਰ (ਮੌਜੂਦਾ ਰੱਖਣ ਲਈ ਖਾਲੀ ਛੱਡੋ)",
+        "previewAlt": "ਝਲਕ",
+        "submit": "ਖੋਜ ਪੋਸਟ ਕਰੋ"
+    },
+    "card": {
+        "deleteConfirm": "ਇਹ ਖੋਜ ਹਟਾਉਣੀ ਹੈ?",
+        "edit": "ਸੋਧੋ",
+        "delete": "ਹਟਾਓ",
+        "view": "ਵੇਖੋ"
+    },
+    "seo": {
+        "description": "UneBio ਭਾਈਚਾਰੇ ਦੁਆਰਾ ਸਾਂਝੇ ਕੀਤੇ ਵਧੀਆ ਸੁਝਾਅ, ਗਤੀਵਿਧੀਆਂ ਅਤੇ ਸਥਾਨਾਂ ਦੀ ਖੋਜ ਕਰੋ।"
+    }
+}

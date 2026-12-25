@@ -1,0 +1,137 @@
+{
+    "nav": {
+        "dashboard": "ড্যাশবোর্ড",
+        "users": "ব্যবহারকারীরা",
+        "posts": "পোস্টসমূহ",
+        "comments": "মন্তব্যসমূহ",
+        "classifiedAds": "শ্রেণীবদ্ধ বিজ্ঞাপন",
+        "reports": "রিপোর্টসমূহ",
+        "groups": "গ্রুপসমূহ",
+        "groupPosts": "গ্রুপ পোস্টসমূহ",
+        "videos": "ভিডিওসমূহ",
+        "conversations": "কথোপকথন"
+    },
+    "dashboard": {
+        "pageTitle": "অ্যাডমিন — ড্যাশবোর্ড",
+        "heading": "ড্যাশবোর্ড",
+        "stats": {
+            "users": "ব্যবহারকারীরা",
+            "suspendedUsers": "স্থগিত অ্যাকাউন্ট",
+            "newUsersLast7Days": "নিবন্ধন (৭ দিন)",
+            "activeLast7Days": "সক্রিয় (৭ দিন)",
+            "posts": "পোস্টসমূহ",
+            "comments": "মন্তব্যসমূহ",
+            "classifiedAds": "শ্রেণীবদ্ধ বিজ্ঞাপন",
+            "pendingReports": "অমীমাংসিত রিপোর্ট"
+        },
+        "signupsChart": {
+            "title": "নিবন্ধন — গত ১৪ দিন",
+            "tooltip": "{{day}} : {{count}}"
+        }
+    },
+    "classifiedAds": {
+        "pageTitle": "অ্যাডমিন — শ্রেণীবদ্ধ বিজ্ঞাপন",
+        "heading": "শ্রেণীবদ্ধ বিজ্ঞাপন",
+        "untitled": "শিরোনামহীন",
+        "deletedAuthor": "লেখক মুছে ফেলা হয়েছে",
+        "viewAuthor": "লেখক দেখুন",
+        "deleteConfirm": "এই বিজ্ঞাপনটি মুছে ফেলবেন?",
+        "empty": "কোনো শ্রেণীবদ্ধ বিজ্ঞাপন নেই।"
+    },
+    "comments": {
+        "pageTitle": "অ্যাডমিন — মন্তব্যসমূহ",
+        "heading": "মন্তব্যসমূহ",
+        "deletedAuthor": "লেখক মুছে ফেলা হয়েছে",
+        "onPost": "পোস্ট #{{id}} এ",
+        "viewAuthor": "লেখক দেখুন",
+        "deleteConfirm": "এই মন্তব্যটি মুছে ফেলবেন?",
+        "empty": "কোনো মন্তব্য নেই।"
+    },
+    "conversationsIndex": {
+        "pageTitle": "অ্যাডমিন — কথোপকথন",
+        "heading": "ব্যক্তিগত কথোপকথন",
+        "disclaimer": "শুধুমাত্র রিপোর্ট তদন্ত বা অপব্যবহার প্রতিরোধের জন্য ব্যবহার করুন — এই প্রেক্ষাপটের বাইরে সদস্যদের গোপনীয়তা সম্মান করতে হবে।",
+        "summary_one": "{{count}}টি বার্তা · শেষ কার্যকলাপ {{date}}",
+        "summary_other": "{{count}}টি বার্তা · শেষ কার্যকলাপ {{date}}",
+        "view": "দেখুন",
+        "deleteConfirm": "এই কথোপকথন এবং এর সব বার্তা স্থায়ীভাবে মুছে ফেলবেন?",
+        "empty": "কোনো কথোপকথন নেই।"
+    },
+    "conversationsShow": {
+        "pageTitle": "অ্যাডমিন — কথোপকথন",
+        "backToConversations": "কথোপকথনে ফিরে যান",
+        "deletedUser": "ব্যবহারকারী মুছে ফেলা হয়েছে",
+        "empty": "কোনো বার্তা নেই।"
+    },
+    "groupPosts": {
+        "pageTitle": "অ্যাডমিন — গ্রুপ পোস্টসমূহ",
+        "heading": "গ্রুপ পোস্টসমূহ",
+        "deletedGroup": "গ্রুপ মুছে ফেলা হয়েছে",
+        "deletedAuthor": "লেখক মুছে ফেলা হয়েছে",
+        "byAuthor": "{{name}} (@{{username}}) দ্বারা",
+        "commentsCount_one": "{{count}}টি মন্তব্য",
+        "commentsCount_other": "{{count}}টি মন্তব্য",
+        "viewGroup": "গ্রুপ দেখুন",
+        "deleteConfirm": "এই পোস্টটি মুছে ফেলবেন?",
+        "empty": "কোনো পোস্ট নেই।"
+    },
+    "groups": {
+        "pageTitle": "অ্যাডমিন — গ্রুপসমূহ",
+        "heading": "গ্রুপসমূহ",
+        "byOwner": "{{name}} (@{{username}}) দ্বারা",
+        "deletedOwner": "মালিক মুছে ফেলা হয়েছে",
+        "unspecifiedCity": "শহর উল্লেখ করা হয়নি",
+        "createdOn": "তৈরি হয়েছে {{date}}",
+        "postsCount_one": "{{count}}টি পোস্ট",
+        "postsCount_other": "{{count}}টি পোস্ট",
+        "followersCount_one": "{{count}} জন অনুসরণকারী",
+        "followersCount_other": "{{count}} জন অনুসরণকারী",
+        "viewsCount_one": "{{count}}টি ভিউ",
+        "viewsCount_other": "{{count}}টি ভিউ",
+        "viewGroup": "গ্রুপ দেখুন",
+        "deleteConfirm": "\"{{name}}\" গ্রুপ এবং এর সব পোস্ট মুছে ফেলবেন?",
+        "empty": "কোনো গ্রুপ নেই।"
+    },
+    "posts": {
+        "pageTitle": "অ্যাডমিন — পোস্টসমূহ",
+        "heading": "পোস্টসমূহ",
+        "deletedAuthor": "লেখক মুছে ফেলা হয়েছে",
+        "commentsCount_one": "{{count}}টি মন্তব্য",
+        "commentsCount_other": "{{count}}টি মন্তব্য",
+        "viewAuthor": "লেখক দেখুন",
+        "deleteConfirm": "এই পোস্টটি মুছে ফেলবেন?",
+        "empty": "কোনো পোস্ট নেই।"
+    },
+    "users": {
+        "pageTitle": "অ্যাডমিন — ব্যবহারকারীরা",
+        "heading": "ব্যবহারকারীরা",
+        "searchPlaceholder": "নাম, ইউজারনেম বা ইমেইল...",
+        "searchButton": "অনুসন্ধান করুন",
+        "suspended": "স্থগিত",
+        "emailUnverified": "ইমেল যাচাই করা হয়নি",
+        "postsCount_one": "{{count}}টি পোস্ট",
+        "postsCount_other": "{{count}}টি পোস্ট",
+        "reportsCount_one": "{{count}}টি রিপোর্ট",
+        "reportsCount_other": "{{count}}টি রিপোর্ট",
+        "registeredOn": "নিবন্ধিত হয়েছে {{date}}",
+        "viewBio": "বায়ো দেখুন",
+        "verifyEmail": "ইমেল যাচাই করুন",
+        "verifyEmailConfirm": "{{email}} ঠিকানাটি হাতে যাচাই করবেন?",
+        "reactivate": "পুনরায় সক্রিয় করুন",
+        "suspend": "স্থগিত করুন",
+        "reasonPlaceholder": "কারণ (ঐচ্ছিক)",
+        "confirm": "নিশ্চিত করুন",
+        "deleteConfirm": "{{name}}-এর অ্যাকাউন্ট স্থায়ীভাবে মুছে ফেলবেন? এই কাজটি অপরিবর্তনীয়।",
+        "empty": "কোনো ব্যবহারকারী পাওয়া যায়নি।"
+    },
+    "videos": {
+        "pageTitle": "অ্যাডমিন — ভিডিওসমূহ",
+        "heading": "ভিডিওসমূহ",
+        "deletedAuthor": "লেখক মুছে ফেলা হয়েছে",
+        "byAuthor": "{{name}} (@{{username}}) দ্বারা",
+        "durationInfo": "{{duration}} সেকেন্ড · প্রকাশিত হয়েছে {{date}} · মেয়াদ শেষ হবে {{expires}}",
+        "viewAuthor": "লেখক দেখুন",
+        "deleteConfirm": "এই ভিডিওটি মুছে ফেলবেন?",
+        "empty": "কোনো ভিডিও নেই।"
+    }
+}

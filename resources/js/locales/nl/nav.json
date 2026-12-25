@@ -1,0 +1,65 @@
+{
+    "groups": {
+        "social": "Sociaal",
+        "community": "Gemeenschappen",
+        "content": "Inhoud",
+        "services": "Diensten",
+        "mySpace": "Mijn ruimte"
+    },
+    "items": {
+        "feed": "Feed",
+        "findRelations": "Relaties zoeken",
+        "onlineUsers": "Mensen online",
+        "conversations": "Gesprekken",
+        "nearbyPeople": "Mensen in de buurt",
+        "discoveries": "Ontdekkingen",
+        "newMembers": "Nieuwe leden",
+        "singles": "Single leden",
+        "groupFeed": "Groepsfeed",
+        "createGroup": "Groep starten",
+        "villageNews": "Dorpsnieuws",
+        "videos": "Video's",
+        "live": "Live",
+        "classifiedAds": "Kleine advertenties",
+        "bio": "Bio",
+        "events": "Evenementen",
+        "climat": "Klimaat",
+        "notifications": "Meldingen"
+    },
+    "stats": {
+        "title": "Statistieken",
+        "level": "Niveau: {{level}}",
+        "levels": {
+            "zombie": "een rebelse zombie",
+            "apprentice": "een ontwaakte leerling",
+            "cultured": "een ontwikkelde geest",
+            "seasoned": "een doorgewinterde liefhebber",
+            "confirmed": "een bevestigd talent",
+            "machine": "een echte machine",
+            "beast": "een contentbeest",
+            "legend": "een plaatselijke legende",
+            "chosen": "een uitverkorene van de matrix"
+        },
+        "conversations_one": "{{count}} lopend gesprek",
+        "conversations_other": "{{count}} lopende gesprekken",
+        "classifiedAds_one": "{{count}} kleine advertentie",
+        "classifiedAds_other": "{{count}} kleine advertenties",
+        "posts_one": "{{count}} publicatie",
+        "posts_other": "{{count}} publicaties",
+        "discoveries_one": "{{count}} ontdekking",
+        "discoveries_other": "{{count}} ontdekkingen"
+    },
+    "recentBioViews": {
+        "title": "Laatst bekeken bio's ({{pinned}}/5 vastgezet)",
+        "unpin": "Losmaken",
+        "pinMax": "Maximaal 5 vastgezette profielen",
+        "pin": "Vastzetten"
+    },
+    "header": {
+        "healthPoints": "Levenspunten (dalen bij inactiviteit)",
+        "manaPoints": "Manapunten (dalen als je veel nieuwe gesprekken start)",
+        "unreadMessages_one": "{{count}} ongelezen bericht",
+        "unreadMessages_other": "{{count}} ongelezen berichten",
+        "levelsLinkTitle": "Meer weten over niveaus"
+    }
+}

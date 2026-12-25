@@ -1,0 +1,124 @@
+{
+    "title": "Профиль",
+    "identity": {
+        "editCover": "Изменить обложку",
+        "editProfile": "Редактировать мой профиль",
+        "writeMessage": "Написать",
+        "single": "Свободен/свободна",
+        "inRelationship": "В отношениях",
+        "age_one": "{{count}} год",
+        "age_other": "{{count}} лет"
+    },
+    "stats": {
+        "relations_one": "{{count}} текущее знакомство",
+        "relations_other": "{{count}} текущих знакомств",
+        "discoveries_one": "{{count}} добавленное открытие",
+        "discoveries_other": "{{count}} добавленных открытий",
+        "classifiedAds_one": "{{count}} объявление",
+        "classifiedAds_other": "{{count}} объявлений",
+        "posts_one": "{{count}} публикация",
+        "posts_other": "{{count}} публикаций",
+        "groups_one": "{{count}} открытая групповая страница",
+        "groups_other": "{{count}} открытых групповых страниц",
+        "villageNews_one": "{{count}} опубликованная новость деревни",
+        "villageNews_other": "{{count}} опубликованных новостей деревни",
+        "videos_one": "{{count}} видео",
+        "videos_other": "{{count}} видео",
+        "healthPoints": "Очки здоровья (снижаются при бездействии)",
+        "manaPoints": "Очки маны (снижаются при увеличении количества новых бесед)"
+    },
+    "facts": {
+        "personality": "Личность",
+        "favoriteMeal": "Любимое блюдо",
+        "favoriteRestaurant": "Любимый ресторан",
+        "favoriteMusicGenre": "Любимый музыкальный жанр",
+        "favoriteMovie": "Любимый фильм",
+        "favoriteActivity": "Любимое занятие",
+        "favoriteWebsite": "Любимый сайт",
+        "favoriteVideoGame": "Любимая видеоигра",
+        "favoriteArtist": "Любимый исполнитель или группа",
+        "favoriteQuebecPlace": "Любимое место в Канаде",
+        "relationshipGoal": "Что я ищу",
+        "meetingPreference": "Тип встреч",
+        "relationshipRadius": "Желаемый радиус"
+    },
+    "personalityLabels": {
+        "introvert": "Интроверт",
+        "extrovert": "Экстраверт",
+        "ambivert": "Амбиверт"
+    },
+    "relationshipGoalLabels": {
+        "new_relationships": "Ищет новые дружеские или романтические отношения",
+        "not_looking": "Не хочет других отношений сейчас"
+    },
+    "meetingPreferenceLabels": {
+        "in_person": "Лично",
+        "virtual": "Только виртуально",
+        "both": "Лично и виртуально"
+    },
+    "avoidTopicLabels": {
+        "climate": "Изменение климата",
+        "politics": "Политика",
+        "religion": "Религия",
+        "sex": "Секс",
+        "money": "Деньги",
+        "family": "Моя семья",
+        "other": "Другое"
+    },
+    "employmentStatusLabels": {
+        "unemployed": "Безработный",
+        "job_seeker": "В поиске работы",
+        "disability": "Физическая и/или психологическая инвалидность",
+        "employed": "Работающий",
+        "retired": "На пенсии",
+        "student": "Студент",
+        "entrepreneur": "Предприниматель",
+        "self_employed": "Самозанятый"
+    },
+    "dailyRhythmLabels": {
+        "morning": "Жаворонок",
+        "evening": "Вечерний тип",
+        "night": "Сова"
+    },
+    "relationshipRadiusLabels": {
+        "1km": "1 км",
+        "2-4km": "От 2 до 4 км",
+        "5-7km": "От 5 до 7 км",
+        "7-10km": "От 7 до 10 км",
+        "10km+": "10 км и более"
+    },
+    "sections": {
+        "avoidTopics": "Темы, которых стоит избегать",
+        "employmentStatus": "Трудовой статус",
+        "dailyRhythm": "Вы скорее...",
+        "languages": "Разговорные языки",
+        "pets": "Домашние животные",
+        "photoAlbums": "Фотоальбомы",
+        "portfolio": "Портфолио",
+        "photos": "Фото",
+        "whatsNew": "Что нового?",
+        "publications": "Публикации"
+    },
+    "memberSince": "Участник с {{year}} года",
+    "photos": {
+        "enlargeAlt": "Увеличить фото",
+        "removeAlt": "Удалить это фото",
+        "add": "Добавить",
+        "countLabel": "{{current}}/{{max}} фото · максимум 12 МБ на фото"
+    },
+    "lightbox": {
+        "previous": "Предыдущее фото",
+        "next": "Следующее фото",
+        "counter": "{{current}} / {{total}}"
+    },
+    "postForm": {
+        "placeholder": "Поделитесь чем-нибудь со своими знакомыми...",
+        "imagePreviewAlt": "Предпросмотр",
+        "chooseImage": "Выбрать изображение",
+        "publish": "Опубликовать"
+    },
+    "seo": {
+        "description": "Познакомься с профилем {{name}} на UneBio — стопроцентно канадской социальной сети.",
+        "descriptionWithCity": "Познакомься с профилем {{name}} ({{city}}) на UneBio — стопроцентно канадской социальной сети."
+    }
+}

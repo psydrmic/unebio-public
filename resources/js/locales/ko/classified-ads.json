@@ -1,0 +1,47 @@
+{
+    "title": "벼룩시장",
+    "summary_one": "커뮤니티에서 공유한 게시물 {{count}}개.",
+    "summary_other": "커뮤니티에서 공유한 게시물 {{count}}개.",
+    "newAd": "게시물 등록하기",
+    "empty": "아직 등록된 게시물이 없습니다.",
+    "categoryCount_one": "게시물 {{count}}개",
+    "categoryCount_other": "게시물 {{count}}개",
+    "form": {
+        "titleLabel": "제목",
+        "category": "카테고리",
+        "priceType": "가격 유형",
+        "priceTypeUnspecified": "미지정",
+        "priceTypes": {
+            "monthly": "월별",
+            "weekly": "주별",
+            "one_time": "일시불",
+            "free": "무료",
+            "other": "기타"
+        },
+        "price": "가격 ($)",
+        "priceOther": "가격을 입력하세요",
+        "city": "도시",
+        "selectCity": "거주 도시를 선택하세요",
+        "phone": "연락처 전화번호",
+        "email": "연락처 이메일",
+        "description": "설명 (선택 사항)",
+        "photos": "사진 ({{current}}/{{max}}, 각 최대 2MB)",
+        "removePhoto": "이 사진 삭제",
+        "submit": "게시물 등록"
+    },
+    "card": {
+        "settledBadge": "거래 완료",
+        "settleConfirm": "이 게시물을 거래 완료로 표시할까요? 30일간 흐림 처리된 상태로 표시되며 연락처 정보 없이 노출됩니다.",
+        "deleteSettled": "게시물 삭제 (거래 완료)",
+        "settledNotice": "이 게시물은 거래가 완료되어 곧 삭제됩니다.",
+        "writePrivate": "개인 메시지 보내기"
+    },
+    "lightbox": {
+        "close": "닫기",
+        "prev": "이전 사진",
+        "next": "다음 사진"
+    },
+    "seo": {
+        "description": "UneBio 커뮤니티 회원들 간의 벼룩시장 게시물."
+    }
+}

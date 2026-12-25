@@ -1,0 +1,10 @@
+{
+    "title": "İlişki bul",
+    "subtitle": "Yakınındaki üyeleri bulmak için bir şehir ara.",
+    "searchPlaceholder": "Bir şehir ara...",
+    "memberCount_one": "{{count}} üye",
+    "memberCount_other": "{{count}} üye",
+    "noOneInCity": "{{city}} şehrini henüz kimse belirtmedi.",
+    "loadMore": "Daha fazla göster",
+    "write": "Yaz"
+}

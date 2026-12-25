@@ -1,0 +1,33 @@
+{
+    "backHome": "Înapoi la pagina principală",
+    "codes": {
+        "401": {
+            "title": "Neconectat",
+            "description": "Trebuie să fii conectat pentru a accesa această pagină."
+        },
+        "403": {
+            "title": "Acces refuzat",
+            "description": "Nu ai permisiunea de a accesa această pagină."
+        },
+        "404": {
+            "title": "Pagina nu a fost găsită",
+            "description": "Această pagină nu există sau a fost mutată."
+        },
+        "429": {
+            "title": "Prea multe încercări",
+            "description": "Ai încercat cam des. Așteaptă câteva momente înainte de a încerca din nou."
+        },
+        "500": {
+            "title": "Eroare de server",
+            "description": "Ceva nu a mers bine din partea noastră. Încearcă din nou într-un moment."
+        },
+        "503": {
+            "title": "Mentenanță în curs",
+            "description": "Site-ul este temporar indisponibil. Încearcă din nou peste câteva minute."
+        },
+        "default": {
+            "title": "Hopa!",
+            "description": "A apărut o eroare neașteptată."
+        }
+    }
+}

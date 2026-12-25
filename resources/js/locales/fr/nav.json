@@ -1,0 +1,65 @@
+{
+    "groups": {
+        "social": "Social",
+        "community": "Communautés",
+        "content": "Contenu",
+        "services": "Services",
+        "mySpace": "Mon espace"
+    },
+    "items": {
+        "feed": "Feed",
+        "findRelations": "Trouver des relations",
+        "onlineUsers": "Personnes en ligne",
+        "conversations": "Conversations",
+        "nearbyPeople": "Personnes proches",
+        "discoveries": "Découvertes",
+        "newMembers": "Nouveaux membres",
+        "singles": "Membres célibataires",
+        "groupFeed": "Feed groupe",
+        "createGroup": "Lancer un groupe",
+        "villageNews": "Nouvelles du village",
+        "events": "Événements",
+        "videos": "Vidéos",
+        "live": "Live",
+        "climat": "Climat",
+        "classifiedAds": "Petites annonces",
+        "bio": "Bio",
+        "notifications": "Notifications"
+    },
+    "stats": {
+        "title": "Statistiques",
+        "level": "Niveau : {{level}}",
+        "levels": {
+            "zombie": "un rebelle zombie",
+            "apprentice": "un apprenti éveillé",
+            "cultured": "un esprit cultivé",
+            "seasoned": "un passionné aguerri",
+            "confirmed": "un talent confirmé",
+            "machine": "une vraie machine",
+            "beast": "une bête de contenu",
+            "legend": "une légende locale",
+            "chosen": "un élu de la matrice"
+        },
+        "conversations_one": "{{count}} dialogue en cours",
+        "conversations_other": "{{count}} dialogues en cours",
+        "classifiedAds_one": "{{count}} petite annonce",
+        "classifiedAds_other": "{{count}} petites annonces",
+        "posts_one": "{{count}} publication",
+        "posts_other": "{{count}} publications",
+        "discoveries_one": "{{count}} découverte",
+        "discoveries_other": "{{count}} découvertes"
+    },
+    "recentBioViews": {
+        "title": "Dernières bios regardées ({{pinned}}/5 épinglées)",
+        "unpin": "Désépingler",
+        "pinMax": "Maximum de 5 profils épinglés",
+        "pin": "Épingler"
+    },
+    "header": {
+        "healthPoints": "Points de vie (baisse avec l'inactivité)",
+        "manaPoints": "Points de mana (baisse quand tu multiplies les nouvelles conversations)",
+        "levelsLinkTitle": "En savoir plus sur les niveaux",
+        "unreadMessages_one": "{{count}} message non lu",
+        "unreadMessages_other": "{{count}} messages non lus"
+    }
+}
